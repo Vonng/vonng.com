@@ -65,6 +65,7 @@ Upstream `OpenHalo` had been frozen on PostgreSQL 14 ever since its initial open
 | [Oink](https://github.com/pgsty/oink) | Replaces heavyweight Google Docsy | AI-native engineering docs & static-site foundation | Built in-house · Knowledge platform & SDD engine powering dozens of sites |
 | [Barn](https://github.com/pgsty/barn) | Replaces abandoned HashiCorp Vagrant | Local multi-node VM fleet orchestrator | Built in-house · Spins up local test clusters across 16 OS variants in one command |
 | [sow](https://github.com/pgsty/sow) & [pig](https://github.com/pgsty/pig) | Replaces clunky legacy APT / YUM repo tooling | Software repo manager & extension package manager | Built in-house · End-to-end repo & packaging pipeline, culminating in my own Linux distro |
+{.wide .expand}
 
 Watching neglected projects come back to life is genuinely rewarding. Social feeds right now are flooded with people burning Fable 5.2 tokens on generated videos and flashy one-shot toy demos. I don't really have the appetite for that, and I'm too stingy with my token budget to spend it on parlor tricks. Pointing frontier models at unglamorous, abandoned open-source infrastructure and bringing it back into production shape feels like a much better stress test of where the capability frontier actually sits (and frankly, it's a lot more fun).
 

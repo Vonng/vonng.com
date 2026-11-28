@@ -65,6 +65,7 @@ images: [rank.webp]
 | [Oink](https://github.com/pgsty/oink) | 替代笨重的 Google Docsy | AI 原生工程文档与静态站点底座 | 自研替代 · 知识管理平台，SDD，驱动数十个站点 |
 | [Barn](https://github.com/pgsty/barn) | 替代跑路的 HashiCorp Vagrant | 本地多节点虚拟机舰队编排工具 | 自研替代 · 一键拉起 16 种操作系统的本地测试集群 |
 | [sow](https://github.com/pgsty/sow) & [pig](https://github.com/pgsty/pig) | 替代繁琐传统 APT / YUM 工具链 | 软件仓库管理器与扩展包管理器 | 自研仓库与包管理闭环 · 做出了自己的 Linux 发行版 |
+{.wide .expand}
 
 看着这些老项目重新焕发生机，还是挺有成就感的。现在网上到处是用 Fable 5.2 做视频、搓小 Demo 的展示，老冯没那么无聊，也舍不得把宝贵的 Token 浪费在这种事情上。拿前沿模型哐哐去接盘、救活硬核开源项目，才算是把大模型的能力边界又往前推了一步。
 

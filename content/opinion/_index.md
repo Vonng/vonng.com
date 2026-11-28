@@ -119,3 +119,4 @@ cascade:
 | **托拉与塔木德双层演化律** | PG 内核如《托拉》极度克制守正，500+ 扩展生态如《塔木德》百花齐放吞吐新范式 | [可扩展性魔法与 PostgreSQL 发行版哲学](/opinion/db/distro-philosophy/) |
 | **公有云五倍地租税率律** | 稳态负载在公有云上的计算、NVMe IOPS、带宽与 RDS 综合成本约为现代裸金属自建的 5～10 倍 | [赛博地主商业模型与云资源暴利扒皮](/opinion/cloud/cloud-tax-anatomy/) |
 | **数据主权三位一体铁律** | 代码开源可审计 + 开放标准格式无锁定 + 现代裸金属与开源发行版自主可控 = 免于数字农奴制 | [数字封建制、《数据主权宣言》与 SaaS 生杀开关](/opinion/cloud/data-sovereignty-saas/) |
+{.wide .expand}
