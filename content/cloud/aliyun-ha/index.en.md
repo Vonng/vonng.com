@@ -14,14 +14,14 @@ Of course, availability at 88% or 99% is now a minor issue — the real question
 > As of 09-17, key services like ECS, OSS, EBS, NAS, RDS are still in abnormal state
 
 Generally speaking, if it's just a small-scale fire in the data center, the problem wouldn't be particularly severe since power and UPS are usually placed in separate rooms, isolated from server rooms.
-But once fire suppression sprinklers are triggered, the problem becomes serious: once servers experience a comprehensive power outage, recovery time is basically measured in days;
+But once fire suppression sprinklers are triggered, the problem becomes serious: once servers experience a comprehensive power outage, recovery time is basically measured in days.
 If flooded, it's not just about availability anymore, but whether data can be recovered — a matter of **data integrity**.
 
 [![event.webp](event.webp)](https://status.aliyun.com/#/eventDetail?eventId=21)
 
 According to current announcements, a batch of servers were removed on the evening of the 14th and were being dried, still not completed by the 16th. From this "drying" description, there's a high probability of water damage.
 Although we cannot definitively state the facts before any official announcement, based on common sense, data consistency damage is highly probable — it's just a matter of how much is lost.
-So the impact of this Singapore fire incident is estimated to be on the same scale or even larger than the [Hong Kong PCCW data center major failure](https://help.aliyun.com/noticelist/articleid/1061819219.html) at the end of 2022 and the [Double 11 global unavailability](/cloud/aliyun/) failure in 2023.
+So the impact of this Singapore fire incident is estimated to be on the same scale or even larger than the [Hong Kong PCCW data center major failure](https://help.aliyun.com/noticelist/articleid/1061819219.html) at the end of 2022 and the [Double 11 global unavailability](/en/cloud/aliyun/) failure in 2023.
 
 Natural disasters and human misfortunes are unpredictable. The probability of failures won't drop to zero. What's important is what experience and lessons we can learn from these failures?
 
@@ -43,7 +43,7 @@ The core metrics of disaster recovery are **RTO** (Recovery Time Objective) and 
 | Primary-Secondary + <i class="fa-solid fa-infinity text-primary"></i> Automatic failover + <i class="fa-solid fa-rotate text-success"></i> Synchronous commit | <i class="fa-solid fa-circle-check text-success"></i> Within one minute | <i class="fa-solid fa-circle-check text-success"></i> No data loss |
 {.wide .expand}
 
-After all, the multiple 9s availability metrics specified in [**SLA**](/cloud/sla/) are **not actual historical performance**, but promises to compensate with XX yuan vouchers if this level isn't achieved. To examine the real disaster recovery capability of products, we need to rely on drills or actual performance under real disasters.
+After all, the multiple 9s availability metrics specified in [**SLA**](/en/cloud/sla/) are **not actual historical performance**, but promises to compensate with XX yuan vouchers if this level isn't achieved. To examine the real disaster recovery capability of products, we need to rely on drills or actual performance under real disasters.
 
 But what about actual performance? In this Singapore fire, how long did the entire availability zone RDS service switchover take — multi-AZ high availability RDS services completed switching around 11:30, **taking 70 minutes** (failure started at 10:20), meaning **RTO < 70 minutes**.
 
@@ -60,7 +60,7 @@ That is, high-availability RDS has RTO < 30s, basic single-machine version has R
 
 I believe when a single cluster's primary instance experiences single-machine hardware failure, Alibaba-Cloud RDS can achieve the above disaster recovery metrics — but since this claims "**multi-availability zone disaster recovery**", users' reasonable expectation is that RDS failover can also achieve this when an entire availability zone fails.
 
-Availability zone disaster recovery is a reasonable requirement, especially considering Alibaba-Cloud has experienced several availability zone-wide failures in just the past year (**[even one global/all-service level failure](/cloud/aliyun/)**.
+Availability zone disaster recovery is a reasonable requirement, especially considering Alibaba-Cloud has experienced several availability zone-wide failures in just the past year (**[even one global/all-service level failure](/en/cloud/aliyun/)**).
 
 > 2024-09-10 [**Singapore Zone C Data Center Fire**](https://status.aliyun.com/#/eventDetail?eventId=21)
 >
@@ -72,7 +72,7 @@ Availability zone disaster recovery is a reasonable requirement, especially cons
 >
 > 2023-11-27 [**Alibaba-Cloud Partial Region Cloud Database Console Access Abnormal**](https://status.aliyun.com/#/eventDetail?eventId=17)
 >
-> 2023-11-12 [**Alibaba-Cloud Product Console Service Abnormal**](https://status.aliyun.com/#/eventDetail?eventId=16) ([Global Major Failure](/cloud/aliyun/))
+> 2023-11-12 [**Alibaba-Cloud Product Console Service Abnormal**](https://status.aliyun.com/#/eventDetail?eventId=16) ([Global Major Failure](/en/cloud/aliyun/))
 >
 > 2023-11-09 [Mainland China Access to Hong Kong, Singapore Region Partial EIP Inaccessible](https://status.aliyun.com/#/eventDetail?eventId=15)
 >
@@ -164,29 +164,29 @@ TBD
 
 The three elements of information security CIA: Confidentiality, Integrity, Availability. Recently Alibaba has encountered major failures in all of them.
 
-First there was [Alibaba-Cloud Drive's catastrophic BUG](https://mp.weixin.qq.com/s/C7XGgGmzvMjKJGbBGVmrzw) leaking private photos and breaking confidentiality;
+First there was [Alibaba-Cloud Drive's catastrophic BUG](https://mp.weixin.qq.com/s/C7XGgGmzvMjKJGbBGVmrzw) leaking private photos and breaking confidentiality.
 
 Now this availability zone failure, shattering the multi-availability zone/single availability zone availability myth, even threatening the lifeline — data integrity.
 
 ## Further Reading
 
-[Is It Time to Abandon Cloud Computing?](/cloud/exit/)
+[Is It Time to Abandon Cloud Computing?](/en/cloud/exit/)
 
-[Cloud-Exit Odyssey](/cloud/odyssey/)
+[Cloud-Exit Odyssey](/cloud/odyssey/) (in Chinese)
 
-[The End of FinOps is Cloud-Exit](/cloud/finops/)
+[The End of FinOps is Cloud-Exit](/en/cloud/finops/)
 
-[Why Cloud Computing Isn't as Profitable as Digging Sand?](/cloud/profit/)
+[Why Cloud Computing Isn't as Profitable as Digging Sand?](/en/cloud/profit/)
 
-[Is Cloud SLA Just a Placebo?](/cloud/sla/)
+[Is Cloud SLA Just a Placebo?](/en/cloud/sla/)
 
-[Is Cloud Storage a Pig Butchering Scam?](/cloud/ebs/)
+[Is Cloud Storage a Pig Butchering Scam?](/en/cloud/ebs/)
 
-[Is Cloud Database an IQ Tax?](/cloud/rds/)
+[Is Cloud Database an IQ Tax?](/en/cloud/rds/)
 
-[Paradigm Shift: From Cloud to Local First](/cloud/paradigm/)
+[Paradigm Shift: From Cloud to Local First](/en/cloud/paradigm/)
 
-[Tencent Cloud CDN: From Getting Started to Giving Up](/cloud/cdn/)
+[Tencent Cloud CDN: From Getting Started to Giving Up](/en/cloud/cdn/)
 
 ------
 

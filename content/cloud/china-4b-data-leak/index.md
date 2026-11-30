@@ -24,11 +24,11 @@ tags: [云计算, 安全, 社会观察]
 
 ![有史以来最大的中国数据泄露：逾 40 亿条支付宝微信数据](01.webp)
 
-Cybernews 团队的最新发现显示，这次超大规模泄露主要影响中国用户：一个容量高达 631 GB、未设置任何密码保护的数据库公之于众，暴露了令人震惊的 40 亿条记录。
+Cybernews 团队的最新发现显示，这次超大规模泄露主要影响中国用户：一个容量高达 631 GB、未设置任何密码保护的数据库暴露在公网上，暴露了令人震惊的 40 亿条记录。
 
 安全研究员、SecurityDiscovery.com 负责人 Bob Dyachenko 与 Cybernews 团队共同发现了这批庞大的公开数据。
 
-数据库由多个数据集构成，每个集包含自 50 万至逾 8 亿不等的记录。研究者推测，这些数据被精心聚合与维护，目的是为几乎所有中国公民建立详尽的行为、经济与社会画像。
+数据库由多个数据集构成，各数据集的记录数从 50 万到逾 8 亿不等。研究者推测，这些数据被精心聚合与维护，目的是为几乎所有中国公民建立详尽的行为、经济与社会画像。
 
 > “如此海量且多样的数据类型暗示着，这极可能是一个集中式的聚合枢纽，用于监控、画像或数据增值。” ——Cybernews 研究团队
 
@@ -52,11 +52,11 @@ Cybernews 团队的最新发现显示，这次超大规模泄露主要影响中�
 
 ![有史以来最大的中国数据泄露：逾 40 亿条支付宝微信数据](02.webp)
 
-仅凭前述前三个集合，经验丰富的袭击者即可交叉关联住址与消费习惯、负债与储蓄等信息，准确描摹个人画像。支付宝相关集合更可能导致非法支付、账号接管或身份盗用，对受害者造成灾难性后果。
+仅凭表中前三个集合，经验丰富的袭击者即可交叉关联住址与消费习惯、负债与储蓄等信息，准确描摹个人画像。支付宝相关集合更可能导致非法支付、账号接管或身份盗用，对受害者造成灾难性后果。
 
 ## 中国数据泄露的老大难问题
 
-研究团队无法将数据归因于任何可识别的组织。数据库中既无所有者标识，也无指向性的 HTTP 头信息；被发现后不久，相关基础设施即被撤离公共访问。
+研究团队无法将数据归因于任何可识别的组织。数据库中既无所有者标识，也无指向性的 HTTP 头信息；被发现后不久，相关基础设施便无法从公网访问了。
 
 > “受影响个体由于所有者匿名且缺乏通知渠道，几乎没有直接求助途径。” ——Cybernews 研究团队
 
@@ -75,11 +75,14 @@ Cybernews 团队的最新发现显示，这次超大规模泄露主要影响中�
 
 ### References
 
-- `[1]` : *<https://cybernews.com/security/chinese-data-leak-billiones-records-exposed/>*`[2]` 150 亿条： *<https://cybernews.com/security/chinese-data-leak-expose-didi-weibo-kfc-communist-party/>*`[3]` 12 亿条： *<https://cybernews.com/security/mysterious-actor-exposes-billion-chinese-users/>*`[4]` 6 200 万条： <https://cybernews.com/privacy/iphone-users-data-leak-china-privacy-breach/>
+- `[1]` : *<https://cybernews.com/security/chinese-data-leak-billiones-records-exposed/>*
+- `[2]` 150 亿条： *<https://cybernews.com/security/chinese-data-leak-expose-didi-weibo-kfc-communist-party/>*
+- `[3]` 12 亿条： *<https://cybernews.com/security/mysterious-actor-exposes-billion-chinese-users/>*
+- `[4]` 6 200 万条： <https://cybernews.com/privacy/iphone-users-data-leak-china-privacy-breach/>
 
 ## 老冯评论
 
-看上去这次爆炸泄露的是一个 MongoDB，为什么这么多数据泄漏事件都跟 MongoDB 有关呢？一个重要的原因是，即使到今天，MongoDB 的默认配置依然没有密码，所以会有很多监听公网不带 Auth 的的裸奔 MongoDB。
+看上去这次爆炸泄露的是一个 MongoDB，为什么这么多数据泄漏事件都跟 MongoDB 有关呢？一个重要的原因是，即使到今天，MongoDB 的默认配置依然没有密码，所以会有很多监听公网、未启用 Auth 的裸奔 MongoDB。
 
 虽然在个案上来说，这肯定是运维的黑锅没跑了，但在总体上说，MongoDB 的默认安全设置也难辞其咎。更多关于 MongoDB 的评论，请看：[MongoDB 没有未来：“好营销”救不了烂芒果](/db/bad-mongo/)
 
@@ -89,7 +92,7 @@ Cybernews 团队的最新发现显示，这次超大规模泄露主要影响中�
 
 [Oracle 云大翻车：6 百万用户认证数据泄漏](/cloud/oracle-cloud-leak/)
 
-[阿里云：从上到下烂到根了【去除原文版】](/cloud/aliyun-supabase/)
+[阿里云：从上到下烂到根了【去除原文版】](/cloud/aliyun-rotten/)
 
 [硬编码密码泄漏，阿里云的软件工程也太差了](https://mp.weixin.qq.com/s/43pIBxYvsszeBZGk7LU7_w)
 

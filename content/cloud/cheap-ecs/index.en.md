@@ -16,7 +16,7 @@ While I often mock public cloud as **pig-butchering schemes**, that's targeted a
 
 What can you do with an ECS? Use it as a jump server, temporary file transfer station, build a static website, personal blog, run scheduled scripts and services, set up a proxy, create your own Git repository, software sources, Wiki sites, deploy privately hosted forums/social media sites.
 
-Students can use it to learn Linux, build software compilation environments, learn various databases: PostgreSQL, Redis, MinIO, do data analysis with SQL and Python, play with data visualization using Grafana and Echarts.
+Students can use it to learn Linux, build software compilation environments, learn various databases: PostgreSQL, Redis, MinIO, do data analysis with SQL and Python, play with data visualization using Grafana and ECharts.
 
 Pigsty provides a one-click installation, out-of-the-box foundation for these needs, giving you a production-grade DevBox on ECS immediately.
 
@@ -31,7 +31,7 @@ We'll also introduce a series of interesting topics:
 * [Sample Application: ISD, analyzing and visualizing global weather data](/en/misc/isd/)
 * Database 101: Quick start with the database all-rounder: PostgreSQL
 * Quick visualization start, using Grafana for data analysis charting
-* Static websites: Using hugo to build your own static personal website
+* Static websites: Using Hugo to build your own static personal website
 * Jump server: How to use this ECS as a jump server to access home computers?
 * Site publishing: How to let users access your personal website through domain names
 * SSL certificates: How to use Let's Encrypt free certificates for encryption
@@ -62,7 +62,7 @@ After purchasing the cloud server, click console. Or click the menu icon beside 
 
 Directly click "Stop" beside the instance, click the instance name link to enter details page, select "Change Operating System." Then select "Public Images," choose your desired OS image. Pigsty supports EL 7/8/9 and compatible operating systems, Ubuntu 22.04/20.04, Debian 12/11.
 
-Here we recommend using **RockyLinux 8.8 64-bit**, currently the mainstream enterprise OS, achieving balance between stability and software freshness. **OpenAnolis 8.8 RHCK**, **RockyLinux 9.2**, or **Ubuntu 22.04** are also good choices, but our demonstrations use **Rocky 8.8** — beginners better not mess around here.
+Here we recommend using **Rocky Linux 8.8 64-bit**, currently the mainstream enterprise OS, achieving balance between stability and software freshness. **OpenAnolis 8.8 RHCK**, **Rocky Linux 9.2**, or **Ubuntu 22.04** are also good choices, but our demonstrations use **Rocky 8.8** — beginners better not mess around here.
 
 > 《Which EL System Compatibility is Strongest?》
 
@@ -81,7 +81,7 @@ For example, I bought a `pdata.cc` domain for tens of yuan on Alibaba-Cloud, the
 
 ![Alibaba Cloud DNS settings for pdata.cc with wildcard and root A records](aliyun-dns-resolv.en.webp)
 
-With a domain, you can login using `ssh root@pdata.cc` without remembering IP addresses. You can also configure more subdomains here pointing to different addresses. If the domain is for websites, in mainland China you also need ICP filing — Alibaba-Cloud also provides one-stop service.
+With a domain, you can log in using `ssh root@pdata.cc` without remembering IP addresses. You can also configure more subdomains here pointing to different addresses. If the domain is for websites, in mainland China you also need ICP filing — Alibaba-Cloud also provides one-stop service.
 
 ### Configuring Security Group Rules
 
@@ -101,7 +101,7 @@ In summary, after the above steps, you have a ready cloud server! You can login/
 
 ## Installing and Configuring Pigsty
 
-Now you can login to this server as root user via SSH. Next, download, install, configure Pigsty.
+Now you can log in to this server as root user via SSH. Next, download, install, configure Pigsty.
 
 While using `root` user isn't production best practice, for personal DevBox it doesn't matter — we won't bother creating management users. Use `root` user directly:
 
@@ -115,7 +115,7 @@ cd ~/pigsty      # Enter Pigsty source directory, complete subsequent preparatio
 
 Pigsty official documentation provides detailed installation configuration tutorials: https://pigsty.cc/docs/setup/install/
 
-After installation, you can access the web interface via domain or `80/443` ports through Nginx, access default PostgreSQL database service via `5432` port, login to Grafana via `3000` port.
+After installation, you can access the web interface via domain or `80/443` ports through Nginx, access default PostgreSQL database service via `5432` port, log in to Grafana via `3000` port.
 
 Enter `http://<public-IP>:3000` in browser to access Pigsty's Grafana monitoring system. ECS's 3M bandwidth small pipe will take some effort initially loading Grafana. You can access anonymously or use default username/password `admin` / `pigsty` to login. Please change this default password to prevent others from randomly entering and causing damage.
 

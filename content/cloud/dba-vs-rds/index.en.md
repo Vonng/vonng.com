@@ -12,7 +12,7 @@ Two days ago, the ninth episode of Open-Source Talks had the theme "[Will DBAs B
 
 ## DBAs Help Users Use Databases Well
 
-Many places need DBAs: terrible schema design, horrific query performance, backups of unknown utility; and so on. Unfortunately, among people working in software, few understand what a DBA is. Being a DBA means engaging in endless battles against the entropy created by developers.
+Many places need DBAs: terrible schema design, horrific query performance, backups of unknown utility, and so on. Unfortunately, among people working in software, few understand what a DBA is. Being a DBA means engaging in endless battles against the entropy created by developers.
 
 DBA - Database Administrator - also formerly called database coordinator or database programmer. A DBA is a broad role spanning development and operations teams, involving DA, SA, Dev, Ops, and SRE responsibilities, handling various data and database-related issues: setting management policies and operational standards, planning software and hardware architecture, coordinating and managing databases, validating table schema design, optimizing SQL queries, analyzing execution plans, and even handling emergency failures and data recovery.
 

@@ -26,7 +26,7 @@ Open source distributed extension Citus does have quite a reputation in the Post
 
 ![Consultation about replacing TimescaleDB with Citus for tables with tens of billions of rows and 5,000 QPS](intro.en.webp)
 
-But old friends know I'm not fond of distributed databases. ([Are Distributed Databases Fake Requirements?](/db/distributive-bullshit/))
+But old friends know I'm not fond of distributed databases. ([Are Distributed Databases Fake Requirements?](/en/db/distributive-bullshit/))
 
 The basic principle of distributed databases is: if your problem can be solved within classic master-slave scope, don't mess with distributed. So as routine, I had to ask about the actual scale.
 
@@ -75,7 +75,7 @@ So tracing the source, where did distributed database requirements come from?—
 
 This problem can't be cured just by switching to "distributed database" or using S3 databases. To truly cure it, first ask: why is cloud block storage so outrageous?
 
-Actually, in [Are Public Clouds Pig-Butchering Schemes?](/cloud/ebs/), I already told you the answer long ago.
+Actually, in [Are Public Clouds Pig-Butchering Schemes?](/en/cloud/ebs/), I already told you the answer long ago.
 
 ## Paying for Pain, Don't Be the Big Cloud Fool
 

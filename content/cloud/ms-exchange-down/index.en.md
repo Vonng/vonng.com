@@ -115,8 +115,6 @@ Put bluntly, moving to the cloud means signing a lopsided adhesion contract wher
 
 [**Alibaba Cloud "Borrows" Supabase: The Gray Zone Between Open Source and Cloud Vendors**](/en/cloud/aliyun-supabase/)
 
-[**AWS's Official Outage Postmortem**](/en/cloud/aws-postmotem/)
-
 [**How One AWS DNS Failure Cascaded Across Half the Internet**](/en/cloud/aws-dns-failure/)
 
 [**Major Outage in AWS's Largest Region Takes Down Multiple Services**](/en/cloud/aws-dns-failure/)
@@ -140,8 +138,6 @@ Put bluntly, moving to the cloud means signing a lopsided adhesion contract wher
 [**Shopify's April Fools' Outage Was No Prank**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247489406&idx=1&sn=f51aea1ea2148f7d281f1bded9de8888&scene=21#wechat_redirect)
 
 [**Oracle Cloud Fiasco: 6 Million Authentication Records Leaked**](/cloud/oracle-cloud-leak/)
-
-[**OpenAI's Global Outage Postmortem: Circular Dependencies in Kubernetes**](/en/cloud/openai-failure/)
 
 [**Alipay Goes Down Right on Schedule for Singles' Day (11.11)**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488632&idx=1&sn=dba2c78f37bb4af2421677e842b57fdd&scene=21#wechat_redirect)
 
@@ -173,10 +169,6 @@ Put bluntly, moving to the cloud means signing a lopsided adhesion contract wher
 
 [**Even taobao.com Let Its TLS Certificate Expire**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487367&idx=1&sn=d6e4abd2b2249d27bd8b8146b591b026&scene=21#wechat_redirect)
 
-[**What Can We Learn from Tencent Cloud's Outage Postmortem?**](/en/cloud/qcloud/)
-
-[**Cloud SLAs: Placebo or Toilet-Paper Contract?**](/en/cloud/sla/)
-
 [**Tencent Cloud: Amateur Hour in Plain Sight**](/cloud/tencent-disgrace/)
 
 [**Tencent Cloud's Second Epic Meltdown**](/cloud/tencent-epic-fail-2/)
@@ -186,8 +178,6 @@ Put bluntly, moving to the cloud means signing a lopsided adhesion contract wher
 [**From Cost-Cutting Punchline to Real Operational Efficiency**](/en/cloud/smile/)
 
 [**Alibaba Cloud's Weekly Meltdown: The Managed Database Control Plane Is Down Again**](/cloud/aliyun-weekly-crash/)
-
-[**What Can We Learn from Alibaba Cloud's Epic Outage?**](/en/cloud/aliyun/)
 
 [**Alibaba Cloud's Epic Meltdown**](/en/cloud/aliyun/)
 
@@ -231,10 +221,17 @@ Put bluntly, moving to the cloud means signing a lopsided adhesion contract wher
 
 [**The Single-Tenant Era: A SaaS Paradigm Shift**](/cloud/single-tenant-saas/)
 
-[**Stop Fetishizing Complexity: Staying Reliable Off the Cloud**](/en/cloud/uptime/)
-
 [**Six Months Out, ¥10M ($1.4M) Saved: DHH's Cloud Exit FAQ**](/cloud/cloud-exit-faq/)
 
 [**Is It Time to Walk Away from the Cloud?**](/cloud/odyssey/)
 
 [**The Cloud-Exit Odyssey**](/cloud/odyssey/)
+
+## Related reading
+
+- [**AWS's Official Outage Postmortem**](/en/cloud/aws-postmotem/)
+- [**What Can We Learn from Tencent Cloud's Outage Postmortem?**](/en/cloud/qcloud/)
+- [**OpenAI's Global Outage Postmortem: Circular Dependencies in Kubernetes**](/en/cloud/openai-failure/)
+- [**What Can We Learn from Alibaba Cloud's Epic Outage?**](/en/cloud/aliyun/)
+- [**Stop Fetishizing Complexity: Staying Reliable Off the Cloud**](/en/cloud/uptime/)
+- [**Cloud SLAs: Placebo or Toilet-Paper Contract?**](/en/cloud/sla/)

@@ -14,13 +14,13 @@ tags: [云计算, AWS, 故障复盘]
 
 ## 故障通知
 
-**4 月 15 日凌晨 1:51（太平洋** 夏令时间）凌晨 12:40 至凌晨 1:43 之间，我们在 AP-NORTHEAST-1 区域的单个可用区 (apne1-az4) 中遇到了与部分 EC2 实例的连接问题。这是由于受影响 EC2 实例的主电源和备用电源中断造成的。在此期间，客户在受影响区域启动的实例以及使用受影响 EC2 实例的其他 AWS API 的错误率和延迟可能增加。工程师在几分钟内就自动介入，并立即开始研究缓解措施。我们预计此问题不会再次发生。剩余的少数实例托管在受断电不利影响的硬件上。虽然我们将继续努力恢复所有受影响的实例和卷，但为了立即恢复，我们建议尽可能替换任何剩余的受影响实例或卷。该问题已解决，服务正常运行。
+**4 月 15 日凌晨 1:51（太平洋夏令时间）** 凌晨 12:40 至凌晨 1:43 之间，我们在 AP-NORTHEAST-1 区域的单个可用区 (apne1-az4) 中遇到了与部分 EC2 实例的连接问题。这是由于受影响 EC2 实例的主电源和备用电源中断造成的。在此期间，客户在受影响区域启动的实例以及使用受影响 EC2 实例的其他 AWS API 的错误率和延迟可能增加。工程师在几分钟内就自动介入，并立即开始研究缓解措施。我们预计此问题不会再次发生。剩余的少数实例托管在受断电不利影响的硬件上。虽然我们将继续努力恢复所有受影响的实例和卷，但为了立即恢复，我们建议尽可能替换任何剩余的受影响实例或卷。该问题已解决，服务正常运行。
 
 **4 月 15 日凌晨 1:21（太平洋夏令时）** 我们已看到初步恢复迹象，但仍在持续监控并努力实现全面恢复。其他 AWS 服务也受到此问题的影响，目前仍在观察恢复情况。我们将在接下来的 30-60 分钟内再次发布更新。
 
 **4 月 15 日凌晨 1:15 太平洋夏令时间** 我们正在调查影响 AP-NORTHEAST-1 区域内单个可用区 (apne1-az4) 中的实例的连接问题。
 
-[云计算泥石流](/cloud/exit/)点一个关注 ⭐️，精彩不迷路\
+[云计算泥石流](/cloud/exit/)点一个关注 ⭐️，精彩不迷路
 
 ### DHH
 
@@ -28,9 +28,7 @@ tags: [云计算, AWS, 故障复盘]
 
 [单租户时代：SaaS 范式转移](/cloud/single-tenant-saas/)
 
-[拒绝用复杂度自慰，下云也保稳定运行](/cloud/uptime/)
-
-[是时候放弃云计算了吗？](/cloud/odyssey/)
+[是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 
 [下云奥德赛](/cloud/odyssey/)
 
@@ -48,21 +46,17 @@ tags: [云计算, AWS, 故障复盘]
 
 [重新拿回计算机硬件的红利](/cloud/bonus/)
 
-[是时候放弃云计算了吗？](/cloud/odyssey/)
+[是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 
 [下云奥德赛](/cloud/odyssey/)
 
 ### 阿里云
 
-[阿里云：高可用容灾神话的破灭](/cloud/aliyun-ha/)
-
-[阿里云故障预报：本次事故将持续至 20 年后？](/cloud/aliyun-ha/)
+[阿里云故障预报：本次事故将持续至 20 年后？](https://mp.weixin.qq.com/s/G41IN2y8DrC002FQ_BXtXw)
 
 [阿里云新加坡可用区 C 故障，网传机房着火](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488345&idx=1&sn=684398668bdddc05d4218c42f5a383b0&scene=21#wechat_redirect "阿里云新加坡可用区C故障，网传机房着火")
 
 [草台班子唱大戏，阿里云 RDS 翻车记](/cloud/rds-failure/)
-
-[阿里云又挂了，这次是光缆被挖断了？](/cloud/aliyun-fiber-cut/)
 
 [云计算：菜就是一种原罪](https://mp.weixin.qq.com/s/jYIqj94B07oTu9KC85bjtQ)
 
@@ -92,10 +86,6 @@ tags: [云计算, AWS, 故障复盘]
 
 [腾讯真的走通云原生之路了吗？](https://mp.weixin.qq.com/s/v0vbsy_OXIDNrbBvUUMV9Q)
 
-[我们能从腾讯云故障复盘中学到什么？](/cloud/qcloud/)
-
-[云 SLA 是安慰剂还是厕纸合同？](/cloud/sla/)
-
 [腾讯云：颜面尽失的草台班子](/cloud/tencent-disgrace/)
 
 [【腾讯】云计算史诗级二翻车来了](/cloud/tencent-epic-fail-2/)
@@ -107,6 +97,14 @@ tags: [云计算, AWS, 故障复盘]
 [删库：Google 云爆破了大基金的整个云账户](/cloud/gcp-unisuper/)
 
 [云计算不能做成云算计之一：云行贿必须清理](https://mp.weixin.qq.com/s/GetqBeJqO3mHWmyItej9Cw)
+
+## 推荐阅读
+
+- [阿里云：高可用容灾神话的破灭](/cloud/aliyun-ha/)
+- [阿里云又挂了，这次是光缆被挖断了？](/cloud/aliyun-fiber-cut/)
+- [我们能从腾讯云故障复盘中学到什么？](/cloud/qcloud/)
+- [云 SLA 是安慰剂还是厕纸合同？](/cloud/sla/)
+- [拒绝用复杂度自慰，下云也保稳定运行](/cloud/uptime/)
 
 ---
 

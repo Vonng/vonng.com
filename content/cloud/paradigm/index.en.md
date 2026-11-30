@@ -6,7 +6,7 @@ summary: >
   Cloud databases' exorbitant markups—sometimes 10x or more—are undoubtedly a scam for users outside the applicable spectrum. But we can dig deeper: why are public clouds, especially cloud databases, like this? And based on their underlying logic, make predictions about the industry's future.
 tags: [Cloud-Exit, Open Source]
 ---
-In the previous article, we used data to answer "[Are Cloud Databases an Intelligence Tax?](/cloud/rds/)"—**the exorbitant markups of several to over ten times are undoubtedly a scam for users outside the applicable spectrum**. But we can dig deeper: why are public clouds, especially cloud databases, like this? And based on their underlying logic, make predictions and judgments about the industry's future.
+In the previous article, we used data to answer "[Are Cloud Databases an Intelligence Tax?](/en/cloud/rds/)"—**the exorbitant markups of several to over ten times are undoubtedly a scam for users outside the applicable spectrum**. But we can dig deeper: why are public clouds, especially cloud databases, like this? And based on their underlying logic, make predictions and judgments about the industry's future.
 
 [![Paradigm Shift: From Cloud to Local-First (figure 1)](featured.png)](https://mp.weixin.qq.com/s/Yp6L0hh4b4HuJQRPD3aJYw)
 
@@ -131,7 +131,7 @@ Just as Microsoft, once the arch-enemy of the open source movement, now chooses 
 
 ## Further Reading
 
-[1] [Are Cloud Databases an Intelligence Tax?](/cloud/rds/)
+[1] [Are Cloud Databases an Intelligence Tax?](/en/cloud/rds/)
 
 [2] [Why Software Should Be Free](https://www.gnu.org/philosophy/shouldbefree.zh-cn.html)
 

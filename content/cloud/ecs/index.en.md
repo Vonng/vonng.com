@@ -6,11 +6,11 @@ summary: >
   Alibaba-Cloud claimed major price cuts, but a detailed analysis of cloud server costs reveals that cloud computing and storage remain outrageously expensive. 
 tags: [Cloud-Exit, Alibaba Cloud]
 ---
-On Crazy Thursday, February 29, 2024, Alibaba-Cloud staged a **major price cut**, with [**promotional content**](https://mp.weixin.qq.com/s/CXkqD_d-pIpTl9sM_3iHoA) flying everywhere. As the **cloud computing mudslide**, many followers asked me to comment. The flashy 20%, 50% off banners look impressive, but outsiders see the spectacle while insiders see the real deal: [**the major cost driver in cloud services is storage**](/cloud/ebs).
+On Crazy Thursday, February 29, 2024, Alibaba-Cloud staged a **major price cut**, with [**promotional content**](https://mp.weixin.qq.com/s/CXkqD_d-pIpTl9sM_3iHoA) flying everywhere. As the **cloud computing mudslide**, many followers asked me to comment. The flashy 20%, 50% off banners look impressive, but outsiders see the spectacle while insiders see the real deal: [**the major cost driver in cloud services is storage**](/en/cloud/ebs/).
 
 The real cash cow for cloud providers - ESSD - didn't drop a penny. The price cuts for EC2 and OSS weren't on list prices, but on the minimum annual contract discounts - mainstream instance types can get about 10% off on 1, 3, and 5-year plans. So basically they cut nothing, and it's utterly useless for customers already enjoying lower commercial discounts.
 
-We've analyzed before: cloud [**ECS computing**](/cloud/bonus/) can cost **ten times** local self-built infrastructure, while cloud [**ESSD storage**](/cloud/ebs/) can cost **one hundred times** local alternatives. Cloud databases [**RDS**](/cloud/rds) fall somewhere in between. A 10% computing discount compared to these premiums is like scratching an itch.
+We've analyzed before: cloud [**ECS computing**](/en/cloud/bonus/) can cost **ten times** local self-built infrastructure, while cloud [**ESSD storage**](/en/cloud/ebs/) can cost **one hundred times** local alternatives. Cloud databases [**RDS**](/en/cloud/rds/) fall somewhere in between. A 10% computing discount compared to these premiums is like scratching an itch.
 
 However, since Alibaba-Cloud claimed major price cuts, let me pull out the baseline resource prices and do another cost comparison using 2024 prices.
 
@@ -83,7 +83,7 @@ Aside from system disks/HDDs and other budget options, Alibaba-Cloud offers four
 | Self-Built Cost Reduces to % |       4%       |      6%      |      8%     |      12%      |      14%      |
 {.wide .expand}
 
-In "[Is Cloud Disk a Slaughter Plate](/cloud/ebs)" we've already detailed the performance, reliability, and cost comparison between cloud disks and local disks, so here we mainly use ESSD PL3 closest to local NVMe SSD for comparison. If we configure 64 GiB PL3 block storage per CPU core, the adjusted cloud server unit price becomes: **381 RMB**. Based on this: on-demand requires additional 50% premium at **571 RMB**; annual prepaid at **298 RMB**, 3-year gets 44% discount at **181 RMB**, 5-year prepaid gets 30% discount at **165 RMB**.
+In "[Is Cloud Disk a Slaughter Plate](/en/cloud/ebs/)" we've already detailed the performance, reliability, and cost comparison between cloud disks and local disks, so here we mainly use ESSD PL3 closest to local NVMe SSD for comparison. If we configure 64 GiB PL3 block storage per CPU core, the adjusted cloud server unit price becomes: **381 RMB**. Based on this: on-demand requires additional 50% premium at **571 RMB**; annual prepaid at **298 RMB**, 3-year gets 44% discount at **181 RMB**, 5-year prepaid gets 30% discount at **165 RMB**.
 
 Compared to DHH/Tantan's self-built unit price with storage of **22.4 RMB**, cloud server unit prices reach **6-25 times** self-built!
 
@@ -121,7 +121,7 @@ Note that ESSD block storage and ECS computing have different discount structure
 | **Pure Computing Price** | 0%                | 0%                | 0%                | 0%                | 0%              | 0%               | 0%           |
 {.wide .expand}
 
-Some argue that cloud ESSD should be compared to SAN storage, while local NVMe SSD should be compared to instance storage. This issue was already explained in "[Is Cloud Disk a Slaughter Plate](/cloud/ebs)". Direct user-facing database services almost all use EBS rather than instance storage; furthermore, Alibaba-Cloud does have instance types with local NVMe SSD instance storage, like the `i` series, but unit prices here are far from cheap either.
+Some argue that cloud ESSD should be compared to SAN storage, while local NVMe SSD should be compared to instance storage. This issue was already explained in "[Is Cloud Disk a Slaughter Plate](/en/cloud/ebs/)". Direct user-facing database services almost all use EBS rather than instance storage; furthermore, Alibaba-Cloud does have instance types with local NVMe SSD instance storage, like the `i` series, but unit prices here are far from cheap either.
 
 ## Prepaid Impact on Unit Prices
 

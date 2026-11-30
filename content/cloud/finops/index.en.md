@@ -39,7 +39,7 @@ As cost reduction and efficiency become the main theme, cloud repatriation is be
 
 > Attract customers with cheap EC2/S3, then slaughter them with EBS/RDS pricing.
 
-The elasticity touted by public clouds is designed for their business model: **low startup costs, exorbitant maintenance costs**. Low initial costs lure users onto the cloud, and its good elasticity can adapt to business growth at any time. However, once the business stabilizes, vendor lock-in occurs, making it difficult to switch providers without incurring high costs, turning maintenance into a financial nightmare for users. This model is colloquially known as a [**pig slaughterhouse**](/cloud/ebs/).
+The elasticity touted by public clouds is designed for their business model: **low startup costs, exorbitant maintenance costs**. Low initial costs lure users onto the cloud, and its good elasticity can adapt to business growth at any time. However, once the business stabilizes, vendor lock-in occurs, making it difficult to switch providers without incurring high costs, turning maintenance into a financial nightmare for users. This model is colloquially known as a [**pig slaughterhouse**](/en/cloud/ebs/).
 
 **To slaughter pigs, one must first raise them**. You can't catch a wolf without putting your child at risk. Hence, for new users, startups, and small businesses, public clouds offer sweet deals, even at a loss, to make noise and attract business. New users get first-time discounts, startups receive free or half-price credits, and there's a sophisticated pricing strategy. Taking AWS RDS pricing as an example, the mini models with 1 or 2 cores are priced at just **a few dollars per core per month**, translating to a few hundred yuan per year (excluding storage). This is an affordable option for those needing a low-usage database for small data storage.
 
@@ -59,7 +59,7 @@ Using a 3.2TB enterprise-grade PCI-E SSD card as a benchmark, **the rent-to-buy 
 
 [![FinOps: Endgame Cloud-Exit — Local SSD, Alibaba Cloud ESSD PL3, and AWS io2 comparison (figure 4)](finops-3-en.webp)](https://v45.pgsty.pro/docs/about/compare/cost/#ebs-cost-reference)
 
-> 《[EBS: a real Scam](/cloud/ebs/)》
+> 《[EBS: a real Scam](/en/cloud/ebs/)》
 
 The price markup ratio of cloud databases (RDS) falls between that of cloud disks and cloud servers. For example, using RDS for PostgreSQL on AWS, a 64C / 256GB RDS costs $25,817 per month, equivalent to 180,000 yuan per month. One month's rent is enough to purchase two servers with much better performance for in-house use. **The rent-to-buy ratio is not even a month**; renting for just over ten days would be enough to purchase an entire server.
 
@@ -89,7 +89,7 @@ Comparing the costs of self-hosting versus using a cloud database:
 | Alibaba-Cloud RDS PG High-Availability pg.x4m.8xlarge.2c, 64C / 256GB / 3.2TB ESSD PL3 | 25 ~ 50              |
 | AWS RDS PG High-Availability db.m5.16xlarge, 64C / 256GB / 3.2TB io1 x 80k IOPS        | 160 ~ 217            |
 
-> **RDS** pricing compared to self-hosting, see "[Is Cloud Database an idiot Tax?](/cloud/rds/)"
+> **RDS** pricing compared to self-hosting, see "[Is Cloud Database an idiot Tax?](/en/cloud/rds/)"
 
 Any meaningful cost reduction and efficiency increase initiative cannot ignore this issue: if there's potential to slash resource prices by 50% to 200%, then focusing on a 30% reduction in waste is not a priority. As long as your main business is on the cloud, traditional FinOps is like scratching an itch through a boot — **migrating off the cloud is the focal point of FinOps**.
 
@@ -115,7 +115,7 @@ When the times are favorable, the world joins forces; when fortune fades, even h
 
 ![FinOps: Endgame Cloud-Exit — Revenue growth of four global cloud providers, 2020–2022 (figure 5)](finops-5-en.webp)
 
-> 《["Why Cloud Computing Hasn't Yet Hit Its Stride in Earning Profits"](/cloud/profit/)》
+> 《["Why Cloud Computing Hasn't Yet Hit Its Stride in Earning Profits"](/en/cloud/profit/)》
 
 The underlying trend is the emergence of **open-source alternatives**, breaking down the **technical barriers** of public clouds; the advent of resource clouds/IDC2.0, offering a cost-effective alternative to public cloud resources; and the release of technical talents from large layoffs, along with the future of AI models, giving every industry the opportunity to possess the expert knowledge and capability required for self-hosting. Combining these trends, **the combination of IDC2.0 + open-source self-hosting is becoming increasingly competitive**: **Bypassing the public cloud intermediaries and working directly with IDCs is clearly a more economical choice**.
 
@@ -145,7 +145,7 @@ With Kubernetes (K8S) orchestration and database high-availability switching, re
 
 In terms of capability, with the emergence of sufficiently robust open-source alternatives, the difficulty of self-hosting has dramatically decreased compared to a few years ago.
 
-For example, Kubernetes/OpenStack/SealOS are open-source alternatives to cloud providers' EC2/ECS/VPS management software; MinIO/Ceph aim to replace S3/OSS; while Pigsty and various database operators serve as open-source substitutes for RDS cloud database management. There's a plethora of open-source software available for effectively utilizing these resources, along with numerous commercial entities offering transparently priced support services.
+For example, Kubernetes/OpenStack/SealOS are open-source alternatives to cloud providers' EC2/ECS/VPS management software; MinIO/Ceph aim to replace S3/OSS, while Pigsty and various database operators serve as open-source substitutes for RDS cloud database management. There's a plethora of open-source software available for effectively utilizing these resources, along with numerous commercial entities offering transparently priced support services.
 
 Your operations should ideally converge to using just virtual machines and object storage, the lowest common denominator across all cloud providers. Ideally, all applications should run on Kubernetes, which can operate in any environment—be it a cloud-hosted K8S, ECS, dedicated servers, or your own data center. External states like database backups and big data warehouses should be managed with compute-storage separation, using MinIO/S3 storage.
 
@@ -163,7 +163,7 @@ Stateless apps on K8S or offline big data platforms pose little fatal risk when 
 
 Most IT system architectures are centered around the database, making it the key risk point in cloud migration, particularly with OLTP databases/RDS. Many users hesitate to move off the cloud and self-host due to the lack of reliable database services — traditional Kubernetes Operators don’t fully replicate the cloud database experience: hosting OLTP databases on K8S/containers with EBS is not yet a mature practice.
 
-**There's a growing demand for a viable open-source alternative to RDS**, and that's precisely what we aim to address: enabling users to establish a local RDS service in any environment that matches or exceeds cloud databases — **Pigsty**, a free open-source alternative to RDS PG. It empowers users to effectively utilize [PostgreSQL, the world’s most advanced and successful database](/pg/pg-is-best/).
+**There's a growing demand for a viable open-source alternative to RDS**, and that's precisely what we aim to address: enabling users to establish a local RDS service in any environment that matches or exceeds cloud databases — **Pigsty**, a free open-source alternative to RDS PG. It empowers users to effectively utilize [PostgreSQL, the world’s most advanced and successful database](/en/pg/pg-is-best/).
 
 Pigsty is a non-profit, open-source software powered by community love. It offers a ready-to-use, feature-rich PostgreSQL distribution with automatic high availability, PITR, top-tier monitoring systems, Infrastructure as Code, cloud-based Terraform templates, local Vagrant sandbox for one-click installation, and SOP manuals for various operations, enabling quick RDS self-setup without needing a professional DBA.
 
@@ -199,4 +199,4 @@ Perhaps it's the socialist ethos of Nordic companies that nurtures such pure fre
 
 [11] [微服务是不是个蠢主意？](https://mp.weixin.qq.com/s/mEmz8pviahEAWy1-SA8vcg)
 
-[12] [更好的开源RDS替代：Pigsty](/pigsty/better-rds-alternative/)
+[12] [更好的开源RDS替代：Pigsty](/pigsty/better-rds-alternative/) (in Chinese)

@@ -40,7 +40,7 @@ DHH 的下云故事又进入了全新的篇章，从两年前提出构想到现�
 
 [下云奥德赛](/cloud/odyssey/)
 
-[是时候放弃云计算了吗？](/cloud/odyssey/)
+[是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 
 [DHH：下云超预期，能省一个亿](/cloud/odyssey-done/)
 
@@ -67,7 +67,7 @@ DHH 的例子再次说明认知的重要性 —— 仅仅是进行简单的小�
 - `[1]` 每张卡能存 150TB： <https://www.tomshardware.com/pc-components/storage/pure-storage-exec-teases-150tb-ssd-modules-volume-shipments-of-75tb-ssd-modules-have-only-just-begun>
 - `[2]` It's five grand a day to miss our S3 exit: <https://world.hey.com/dhh/it-s-five-grand-a-day-to-miss-our-s3-exit-b8293563>
 
-[云计算泥石流](/cloud/exit/)点一个关注 ⭐️，精彩不迷路\
+[云计算泥石流](/cloud/exit/)点一个关注 ⭐️，精彩不迷路
 
 #### DHH
 
@@ -75,15 +75,9 @@ DHH 的例子再次说明认知的重要性 —— 仅仅是进行简单的小�
 
 [单租户时代：SaaS 范式转移](/cloud/single-tenant-saas/)
 
-[拒绝用复杂度自慰，下云也保稳定运行](/cloud/uptime/)
-
-[是时候放弃云计算了吗？](/cloud/odyssey/)
-
-[下云奥德赛](/cloud/odyssey/)
+[是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 
 ### 亚马逊
-
-[Ahrefs 不上云，省下四亿美元](/cloud/ahrefs-saving/)
 
 [云上黑暗森林：打爆云账单，只需要 S3 桶名](/cloud/s3-scam/)
 
@@ -91,11 +85,9 @@ DHH 的例子再次说明认知的重要性 —— 仅仅是进行简单的小�
 
 [RDS 阉掉了 PostgreSQL 的灵魂](/cloud/rds-castrates-pg/)
 
-[扒皮对象存储：从降本到杀猪](/cloud/s3/)
-
 [重新拿回计算机硬件的红利](/cloud/bonus/)
 
-[是时候放弃云计算了吗？](/cloud/odyssey/)
+[是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 
 [下云奥德赛](/cloud/odyssey/)
 
@@ -103,7 +95,7 @@ DHH 的例子再次说明认知的重要性 —— 仅仅是进行简单的小�
 
 [阿里云：高可用容灾神话的破灭](/cloud/aliyun-ha/)
 
-[阿里云故障预报：本次事故将持续至 20 年后？](/cloud/aliyun-ha/)
+[阿里云故障预报：本次事故将持续至 20 年后？](https://mp.weixin.qq.com/s/G41IN2y8DrC002FQ_BXtXw)
 
 [阿里云新加坡可用区 C 故障，网传机房着火](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488345&idx=1&sn=684398668bdddc05d4218c42f5a383b0&scene=21#wechat_redirect "阿里云新加坡可用区C故障，网传机房着火")
 
@@ -154,6 +146,13 @@ DHH 的例子再次说明认知的重要性 —— 仅仅是进行简单的小�
 [删库：Google 云爆破了大基金的整个云账户](/cloud/gcp-unisuper/)
 
 [Oracle 云大翻车：传 6 百万用户认证数据泄漏](/cloud/oracle-cloud-leak/)
+
+## 推荐阅读
+
+- [扒皮对象存储：从降本到杀猪](/cloud/s3/)
+- [下云奥德赛](/cloud/odyssey/)
+- [拒绝用复杂度自慰，下云也保稳定运行](/cloud/uptime/)
+- [Ahrefs 不上云，省下四亿美元](/cloud/ahrefs-saving/)
 
 ---
 

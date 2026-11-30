@@ -87,7 +87,7 @@ Cloud economist Corey Quinn put it plainly in [The Register](https://www.theregi
 
 ## A colder future: designing for fragility
 
-A few months ago a [Google IAM outage](https://mp.weixin.qq.com/s/yZOUzoEHQdBuNFrSIXVB9w) took down half the internet. Less than half a year later, AWS repeated the feat with DNS. When a single DNS record inside one hyperscaler can disrupt tens of millions of lives, we need to admit the obvious: **cloud convenience bought us systemic fragility.**
+A few months ago, a [Google IAM outage](https://mp.weixin.qq.com/s/yZOUzoEHQdBuNFrSIXVB9w) took down half the internet. Less than half a year later, AWS repeated the feat with DNS. When a single DNS record inside one hyperscaler can disrupt tens of millions of lives, we need to admit the obvious: **cloud convenience bought us systemic fragility.**
 
 Three U.S. companies control 63% of global cloud infrastructure. That’s not just a tech risk; it’s geopolitical exposure. Convenience vs. concentration is a lose-lose paradox.
 
@@ -199,18 +199,15 @@ For teams with resources, **hybrid deployment** makes sense: keep the crown jewe
 
 **2:48 PM PDT** – EC2 launch throttling back to normal; residual services wrapping up recovery. Incident closed by 3:53 PM.
 
-## Extra reading
+## Cloud outages, costs and migrations {#extra-reading}
 
 ### Outage & failure stories
 
 - [Shanghai’s “Gongjiao e Line” Lost Its App Because Tencent Cloud Missed a ¥2 Bill](https://mp.weixin.qq.com/s/Gz_Y2qyByg1y17eWILJsLw)
-- [AWS Tokyo AZ Outage Hit 13 Services](https://mp.weixin.qq.com/s/4no4Raj26u6GbUiHECBAjA)
 - [Shopify’s April Fool’s Outage](https://mp.weixin.qq.com/s/9352Km9U-mnv8dmsHhSdMg)
 - [Oracle Cloud: 6M Users’ Auth Data Leaked](https://mp.weixin.qq.com/s/5z3jUV8CrKPinUYzOnlC6g)
-- [OpenAI Global Outage Postmortem: K8s Circular Dependency](https://mp.weixin.qq.com/s/ze4y9x7VpPmibitH7tAGMQ)
 - [Alipay Down Again During Double-11](https://mp.weixin.qq.com/s/D2XmL2YYN2kqHtwFN4FVGQ)
 - [Apple Music Certificate Expired](https://mp.weixin.qq.com/s/eawgZ3hE63b3fRfrJ1sqfw)
-- [Alicloud’s High-Availability Myth Shattered](https://mp.weixin.qq.com/s/rXwEayprvDKCgba4m-naoQ)
 - [Predicting an Alicloud Outage Lasting 20 Years](https://mp.weixin.qq.com/s/G41IN2y8DrC002FQ_BXtXw)
 - [Alicloud Drive Bug Leaked Everyone’s Photos](https://mp.weixin.qq.com/s/C7XGgGmzvMjKJGbBGVmrzw)
 - [Alicloud Singapore AZ-C Fire](https://mp.weixin.qq.com/s/EDRmP7ninfSx-CgNDb8mpg)
@@ -218,7 +215,6 @@ For teams with resources, **hybrid deployment** makes sense: keep the crown jewe
 - [Alicloud RDS Trainwreck](https://mp.weixin.qq.com/s/kOIw8uPjZUZ0-QisC1TBOA)
 - [What We Learned From the NetEase Cloud Music Outage](https://mp.weixin.qq.com/s/tmlP1ol9qP2SIxB9VbvpEg)
 - [GitHub Went Down Again—Database Flipped the Car](https://mp.weixin.qq.com/s/nOzSFkULOJeuQ4NChGxE5w)
-- [Global Windows Blue Screen: Both Sides Were Clown Cars](https://mp.weixin.qq.com/s/s7i7bSYzNY8mrcpfkHPjOg)
 - [Another Alicloud Outage—Was It a Fiber Cut?](https://mp.weixin.qq.com/s/cb2Lh56uINxacM2uUaB6Vw)
 - [Google Cloud Nuked a Giant Fund’s Entire Account](https://mp.weixin.qq.com/s/eH5HBbL7cQhjQY8rm1gFLQ)
 - [Dark Forest of the Cloud: Exploding Your Bill With an S3 Bucket Name](https://mp.weixin.qq.com/s/35ScjtPjC1GNGKaSArJhcA)
@@ -230,7 +226,6 @@ For teams with resources, **hybrid deployment** makes sense: keep the crown jewe
 - [The Ragtag Bands Behind Internet Outages](https://mp.weixin.qq.com/s/OxhhJ4U1P43di_eaE1uGPw)
 - [From “Save Costs, Crack Jokes” to Actual Efficiency Gains](https://mp.weixin.qq.com/s/FIOB_Oqefx1oez1iu7AGGg)
 - [Alicloud Weekly: Control Plane Down Again](https://mp.weixin.qq.com/s/3F1ud-tWB3eymu1-dxSHMA)
-- [Lessons From Alicloud’s Epic Outage](https://mp.weixin.qq.com/s/OIlR0rolEQff9YfCpj3wIQ)
 - [Alicloud’s Epic Crash, Again](https://mp.weixin.qq.com/s/cTge3xOlIQCALQc8Mi-P8w)
 
 ### Cloud economics & resources
@@ -253,10 +248,18 @@ For teams with resources, **hybrid deployment** makes sense: keep the crown jewe
 - [Paying to Suffer: Escape From Cloud Myawaddy](https://mp.weixin.qq.com/s/zwJ2T2Vh_R7xD8IKPso31Q)
 - [Alicloud RDS Trainwreck](https://mp.weixin.qq.com/s/kOIw8uPjZUZ0-QisC1TBOA)
 - [DHH: One Day Late Leaving S3 Cost $40k](https://mp.weixin.qq.com/s/yQbtyDv1mc-r_bn9RNCSRA)
-- [DHH: Leaving the Cloud Saved Nine Figures](https://mp.weixin.qq.com/s/mknFXO5DSfxw7st8hhxjBQ)
 - [Optimize Carbon-Based BIO Cores Before Silicon](https://mp.weixin.qq.com/s/Yxyir8kjRDUZwkkE_dscZQ)
 - [Single-Tenant SaaS Is the New Paradigm](https://mp.weixin.qq.com/s/jKv9l_ro6rWei4QnXck-zw)
 - [No, Complexity Isn’t a Religion—You Can Leave the Cloud and Stay Stable](https://mp.weixin.qq.com/s/yIVal-9U6_TXX-dZpVtjBg)
 - [Leaving the Cloud Saved Millions in Six Months: FAQ](https://mp.weixin.qq.com/s/xaa079P4DRCz0hzNovGoOA)
 - [Is It Time to Abandon Cloud Computing?](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 - [Downcloud Odyssey](https://mp.weixin.qq.com/s/H2S3TV-AsqS43A5Hh-XMhQ)
+
+## Related reading
+
+- [OpenAI Global Outage Postmortem: K8s Circular Dependency](/en/cloud/openai-failure/)
+- [Lessons From Alicloud’s Epic Outage](/en/cloud/aliyun/)
+- [AWS Tokyo AZ Outage Hit 13 Services](/cloud/aws-tokyo-outage/) (in Chinese)
+- [Alicloud’s High-Availability Myth Shattered](/en/cloud/aliyun-ha/)
+- [Global Windows Blue Screen: Both Sides Were Clown Cars](/en/cloud/bsod-friday/)
+- [DHH: Leaving the Cloud Saved Nine Figures](/en/cloud/odyssey-done/)

@@ -7,7 +7,7 @@ summary: >
 categories: [Cloud]
 tags: [Cloud-Exit, Cloud]
 ---
-We already answer the question: [Is RDS an Idiot Tax?](/cloud/rds/).
+We already answer the question: [Is RDS an Idiot Tax?](/en/cloud/rds/).
 But when compared to the **hundredfold markup of public cloud block storage**, cloud databases seem almost reasonable. This article uses real data to reveal the true business model of public cloud: **"Cheap" EC2/S3 to attract customers, and fleece with "Expensive" EBS/RDS**. Such practices have led public clouds to diverge from their original mission and vision.
 
 - [TLDR](#tl-dr)
@@ -26,7 +26,7 @@ EC2/S3/EBS pricing serves as the anchor for all cloud services pricing. While th
 
 Why is there such a staggering markup for plug-and-play disk hardware? Cloud providers fail to justify the exorbitant prices. When considering the design and pricing models of other cloud storage services, there's only one plausible explanation: **The high markup on EBS is a deliberately set barrier, intended to fleece cloud database customers**.
 
-With EC2 and EBS serving as the pricing anchors for cloud databases, their markups are several and several dozen times higher, respectively, thus supporting the exorbitant profit margins of cloud databases. However, such monopolistic profits are unsustainable: the impact of IDC 2.0/telecom/national cloud on IaaS; private cloud/cloud/-native/open source as alternatives to PaaS; and the tech industry's massive layoffs, AI disruption, and the impact of China's low labor costs on cloud services (through IT outsourcing/shared expertise). **If public clouds continue to adhere to their current fleecing model, diverging from their original mission of providing fundamental compute and storage infrastructure, they will inevitably face increasingly severe competition and challenges from the aforementioned forces.**
+With EC2 and EBS serving as the pricing anchors for cloud databases, their markups are several and several dozen times higher, respectively, thus supporting the exorbitant profit margins of cloud databases. However, such monopolistic profits are unsustainable: the impact of IDC 2.0/telecom/national cloud on IaaS; private cloud/cloud-native/open source as alternatives to PaaS; and the tech industry's massive layoffs, AI disruption, and the impact of China's low labor costs on cloud services (through IT outsourcing/shared expertise). **If public clouds continue to adhere to their current fleecing model, diverging from their original mission of providing fundamental compute and storage infrastructure, they will inevitably face increasingly severe competition and challenges from the aforementioned forces.**
 
 ## WHAT a Scam!
 
@@ -56,7 +56,7 @@ Some "experts" claim that cloud block storage is stable and reliable, offering m
 
 ![EBS: Pig Slaughter Scam — WHAT a Scam! (figure 5)](ebs-4.png)
 
-> 《[Is the Cloud SLA Just a Placebo?](/cloud/sla/)》
+> 《[Is the Cloud SLA Just a Placebo?](/en/cloud/sla/)》
 
 In plain language: if the service is down for a day and a half in a month (95% availability), you get a 100% coupon for that month's service fee; seven hours of downtime (99%) yields a 30% coupon; and a few minutes of downtime (99.9% for a single disk, 99.99% for a region) earns a 10% coupon. Cloud providers charge a hundredfold more, yet offer mere coupons as compensation for significant outages. Applications that can't tolerate even a few minutes of downtime wouldn't benefit from these meager coupons, reminiscent of the past incident, "The Disaster Tencent Cloud Brought to a Startup Company."
 
@@ -138,7 +138,7 @@ Comparing the costs of self-hosting versus using a cloud database:
 | Alibaba-Cloud RDS PG High-Availability pg.x4m.8xlarge.2c, 64C / 256GB / 3.2TB ESSD PL3 | 25 ~ 50              |
 | AWS RDS PG High-Availability db.m5.16xlarge, 64C / 256GB / 3.2TB io1 x 80k IOPS        | 160 ~ 217            |
 
-> **RDS** pricing compared to self-hosting, see "[Is Cloud Database an idiot Tax?](/cloud/rds/)"
+> **RDS** pricing compared to self-hosting, see "[Is Cloud Database an idiot Tax?](/en/cloud/rds/)"
 
 Any rational business user can see the logic here: **If the purchase of such a service is not for short-term, temporary needs, then it is definitely considered a major financial misstep.**
 
@@ -198,9 +198,9 @@ Staying true to the original mission is essential. Public clouds do an admirable
 
 【1】[撤离 AWS：3年省下27.5亿元](https://mp.weixin.qq.com/s/w5XKsXf_NLWnKB6G-sbZaw)
 
-【2】[云数据库是不是智商税](/cloud/rds/)
+【2】[云数据库是不是智商税](/en/cloud/rds/)
 
-【3】[范式转移：从云到本地优先](/cloud/paradigm/)
+【3】[范式转移：从云到本地优先](/en/cloud/paradigm/)
 
 【4】[腾讯云CDN：从入门到放弃](https://mp.weixin.qq.com/s/ANFnbDXwuhKI99fgYRZ9ug)
 

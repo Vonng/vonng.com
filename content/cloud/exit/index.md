@@ -62,7 +62,7 @@ tags: [下云]
 
 ## **商业模式篇**
 
-[DBA 会被云淘汰吗？](/pg/pg-convention-2018/)
+[DBA 会被云淘汰吗？](/cloud/dba-vs-rds/)
 
 [FinOps 终点是下云](/cloud/finops/)
 
@@ -123,14 +123,14 @@ tags: [下云]
 - 2023-10-29 [是时候放弃云计算了吗？](/cloud/odyssey/)
 - 2023-07-07 [下云奥德赛](/cloud/odyssey/)
 
-#### 阿里云
+### 阿里云
 
 - 2025-12-25 [小红书究竟有没有下云？](/cloud/rednote-cloud-exit/)
 - 2025-12-05 [支付宝淘宝闲鱼崩了？又是消息队列的锅？](/cloud/alipay-crash/)
 - 2025-07-03 [草台互殴，赔三千万？阿里大战小旺神](/misc/alibaba-vs-wangshen/)
 - 2025-06-26 [阿里云故障，CDN 挂了，记得申请 SLA 赔付](/cloud/aliyun-cdn-sla/)
 - 2025-06-06 [大故障：阿里云核心域名被拖走了](/cloud/aliyun-domain-seized/)
-- 2025-05-30 [阿里云：从上到下烂到根了(去除原文版)](/cloud/aliyun-supabase/)
+- 2025-05-30 [阿里云：从上到下烂到根了(去除原文版)](/cloud/aliyun-rotten/)
 - 2025-05-30 [硬编码密码泄漏，阿里云的软件工程也太差了](https://mp.weixin.qq.com/s/43pIBxYvsszeBZGk7LU7_w) 马工
 - 2025-01-13 [花钱买罪受的大冤种：逃离云计算妙瓦底](/cloud/patsy/)
 - 2024-11-11 [支付宝崩了？双十一整活王又来了](https://mp.weixin.qq.com/s/D2XmL2YYN2kqHtwFN4FVGQ)
@@ -153,7 +153,7 @@ tags: [下云]
 - 2023-11-09 [阿里云的羊毛抓紧薅，五千的云服务器三百拿](/cloud/cheap-ecs/)
 - 2023-11-06 [云厂商眼中的客户：又穷又闲又缺爱](https://mp.weixin.qq.com/s/y9IradwxTxOsUGcOHia1XQ) 马工
 
-#### 腾讯云
+### 腾讯云
 
 - 2024-04-17 [腾讯真的走通云原生之路了吗？](https://mp.weixin.qq.com/s/v0vbsy_OXIDNrbBvUUMV9Q) 马工
 - 2024-04-14 [我们能从腾讯云故障复盘中学到什么？](/cloud/qcloud/)
@@ -162,25 +162,25 @@ tags: [下云]
 - 2024-04-08 [【腾讯】云计算史诗级二翻车来了](/cloud/tencent-epic-fail-2/)
 - 2023-03-08 [垃圾腾讯云 CDN：从入门到放弃](/cloud/cdn/)
 
-#### Cloudflare
+### Cloudflare
 
 - 2025-11-19 [Cloudflare 11-18 故障复盘报告](/cloud/cf-ck-down/)
 - 2024-04-23 [赛博菩萨 Cloudflare 圆桌访谈与问答录](/cloud/cf-interview/)
 - 2024-04-03 [吊打公有云的赛博佛祖 Cloudflare](/cloud/cloudflare/)
 
-#### Google
+### Google
 
 - 2024-05-11 [删库：Google 云爆破了大基金的整个云账户](/cloud/gcp-unisuper/)
 
-#### Microsoft
+### Microsoft
 
 - 2024-07-23 [全球 Windows 蓝屏：甲乙双方都是草台班子](/cloud/bsod-friday/)
 
-#### Oracle OCI
+### Oracle OCI
 
 - 2025-03-29 [Oracle 云大翻车：6 百万用户认证数据泄漏](/cloud/oracle-cloud-leak/)
 
-#### 其他
+### 其他
 
 - 2025-07-08 [盘古之殇后续：讨王某檄文](https://mp.weixin.qq.com/s/mEtV1Uc2i9kzkw7s9MKO0g)
 - 2025-10-17 [知乎挂了：证书问题还是 CDN 翻车？](/cloud/zhihu-outage/)
@@ -194,7 +194,7 @@ tags: [下云]
 - 2024-09-19 [我们能从网易云音乐故障中学到什么？](/cloud/netease/)
 - 2024-08-15 [GitHub 全站故障，又是数据库上翻的车？](/cloud/github-outage/)
 
-#### DHH
+### DHH
 
 - 2025-03-30 [DHH 下云：S3 晚搬一天，就多花四万](/cloud/dhh-s3-migration/)
 - 2024-10-19 [DHH：下云超预期，能省一个亿](/cloud/odyssey-done/)
@@ -205,7 +205,7 @@ tags: [下云]
 - 2023-10-29 [是时候放弃云计算了吗？](/cloud/odyssey/)
 - 2023-07-07 [下云奥德赛](/cloud/odyssey/)
 
-#### DBA vs RDS
+### DBA vs RDS
 
 - 2024-08-20 [草台班子唱大戏，阿里云 RDS 翻车记](/cloud/rds-failure/)
 - 2024-03-14 [RDS 阉掉了 PostgreSQL 的灵魂](/cloud/rds-castrates-pg/)
@@ -216,9 +216,9 @@ tags: [下云]
 - 2023-01-31 [你怎么还在招聘 DBA?](https://mp.weixin.qq.com/s/PqCD80H927s0yJrBr4QQqw) 马工
 - 2022-05-16 [云 RDS：从删库到跑路](/cloud/drop-rds/)
 
-#### 开源软件
+### 开源软件
 
-- 2025-08-04 [KubeSphere：开源断供背后的信任塌方](/cloud/kubesphere-rugpull/))
+- 2025-08-04 [KubeSphere：开源断供背后的信任塌方](/cloud/kubesphere-rugpull/)
 - 2024-10-17 [WordPress 社区内战：论共同体划界问题](/cloud/wordpress-drama/)
 - 2024-08-30 [ElasticSearch 又重新开源了？？？](/db/elasticsearch-reopen/)
 - 2024-03-26 [Redis 不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
@@ -234,14 +234,14 @@ tags: [下云]
 - 2025-10-20 [AWS 最大区域故障，带崩多项服务](/cloud/aws-dns-failure/)
 - 2025-10-17 [知乎挂了：证书问题还是 CDN 翻车？](/cloud/zhihu-outage/)
 - 2025-08-16 [便宜云服务器哪家强？](/cloud/cheap-vps/)
-- 2025-08-04 [KubeSphere：开源断供背后的信任塌方](/cloud/kubesphere-rugpull/))
+- 2025-08-04 [KubeSphere：开源断供背后的信任塌方](/cloud/kubesphere-rugpull/)
 - 2025-07-08 [盘古之殇后续：讨王某檄文](https://mp.weixin.qq.com/s/mEtV1Uc2i9kzkw7s9MKO0g)
 - 2025-07-03 [草台互殴，赔三千万？阿里大战小旺神](/misc/alibaba-vs-wangshen/)
 - 2025-06-26 [阿里云故障，CDN 挂了，记得申请 SLA 赔付](/cloud/aliyun-cdn-sla/)
 - 2025-06-20 [Apple,Google,FB,TG 160 亿登录信息泄露](/cloud/16b-credentials-leak/)
 - 2025-06-13 [带瘫全球互联网，Google 云/Cloudflare 全球故障](/cloud/gcp-cf-outage/)
 - 2025-06-06 [大故障：阿里云核心域名被拖走了](/cloud/aliyun-domain-seized/)
-- 2025-05-30 [阿里云：从上到下烂到根了去除原文版](/cloud/aliyun-supabase/)
+- 2025-05-30 [阿里云：从上到下烂到根了去除原文版](/cloud/aliyun-rotten/)
 - 2025-05-30 [硬编码密码泄漏，阿里云的软件工程也太差了](https://mp.weixin.qq.com/s/43pIBxYvsszeBZGk7LU7_w) 马工
 - 2025-05-13 [深度分析：迪奥数据泄露事件，云配置失当的锅？](/cloud/dior-leak/)
 - 2025-04-29 [10 万用户的软件，因腾讯云欠费 2 元灰飞烟灭？](/cloud/tencent-2yuan/)

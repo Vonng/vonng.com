@@ -93,8 +93,8 @@ Large cloud failures involving identity and control-plane services are not unpre
 
 ## Related Reading
 
-- [Lessons from Alibaba Cloud's Epic Outage](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486468&idx=1&sn=7fead2b49f12bc2a2a94aae942403c22&scene=21#wechat_redirect)
-- [Lessons from Tencent Cloud's Outage Postmortem](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487348&idx=1&sn=412cf2afcd93c3f0a83d65219c4a28e8&scene=21#wechat_redirect)
-- [How an AWS DNS Failure Cascaded Across Half the Internet](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490494&idx=1&sn=964ee450baae997f8036b26cae6328c4&scene=21#wechat_redirect)
+- [Lessons from Alibaba Cloud's Epic Outage](/en/cloud/aliyun/) ([WeChat original, in Chinese](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486468&idx=1&sn=7fead2b49f12bc2a2a94aae942403c22&scene=21#wechat_redirect))
+- [Lessons from Tencent Cloud's Outage Postmortem](/en/cloud/qcloud/) ([WeChat original, in Chinese](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487348&idx=1&sn=412cf2afcd93c3f0a83d65219c4a28e8&scene=21#wechat_redirect))
+- [How an AWS DNS Failure Cascaded Across Half the Internet](/en/cloud/aws-dns-failure/) ([WeChat original, in Chinese](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490494&idx=1&sn=964ee450baae997f8036b26cae6328c4&scene=21#wechat_redirect))
 - [AWS's Largest Regional Outage Took Down Multiple Services](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490479&idx=1&sn=62bc2239ab634d167ac8a599ad910d58&scene=21#wechat_redirect)
-- [AWS's Official Outage Postmortem](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490504&idx=1&sn=963e7026f1e3dd9245bed5d2235e1553&scene=21#wechat_redirect)
+- [AWS's Official Outage Postmortem](/en/cloud/aws-postmotem/) ([WeChat original, in Chinese](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490504&idx=1&sn=963e7026f1e3dd9245bed5d2235e1553&scene=21#wechat_redirect))

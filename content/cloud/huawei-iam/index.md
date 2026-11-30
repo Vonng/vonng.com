@@ -95,8 +95,8 @@ StatusGator 将最早的异常描述为“登录问题和错误消息”，页�
 
 ## 相关阅读
 
-- [我们能从阿里云史诗级故障中学到什么](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486468&idx=1&sn=7fead2b49f12bc2a2a94aae942403c22&scene=21#wechat_redirect)
-- [我们能从腾讯云故障复盘中学到什么？](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487348&idx=1&sn=412cf2afcd93c3f0a83d65219c4a28e8&scene=21#wechat_redirect)
-- [一次 AWS DNS 故障如何级联瘫痪半个互联网](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490494&idx=1&sn=964ee450baae997f8036b26cae6328c4&scene=21#wechat_redirect)
+- [我们能从阿里云史诗级故障中学到什么](/cloud/aliyun/)（[微信原文](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486468&idx=1&sn=7fead2b49f12bc2a2a94aae942403c22&scene=21#wechat_redirect)）
+- [我们能从腾讯云故障复盘中学到什么？](/cloud/qcloud/)（[微信原文](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487348&idx=1&sn=412cf2afcd93c3f0a83d65219c4a28e8&scene=21#wechat_redirect)）
+- [一次 AWS DNS 故障如何级联瘫痪半个互联网](/cloud/aws-dns-failure/)（[微信原文](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490494&idx=1&sn=964ee450baae997f8036b26cae6328c4&scene=21#wechat_redirect)）
 - [AWS 最大区域故障，带崩多项服务](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490479&idx=1&sn=62bc2239ab634d167ac8a599ad910d58&scene=21#wechat_redirect)
-- [AWS 故障官方复盘报告](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490504&idx=1&sn=963e7026f1e3dd9245bed5d2235e1553&scene=21#wechat_redirect)
+- [AWS 故障官方复盘报告](/cloud/aws-postmotem/)（[微信原文](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490504&idx=1&sn=963e7026f1e3dd9245bed5d2235e1553&scene=21#wechat_redirect)）

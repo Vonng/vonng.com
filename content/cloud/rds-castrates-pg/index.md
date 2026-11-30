@@ -6,9 +6,9 @@ summary: >
   RDS 上缺少了许多重要扩展，用户无法在 RDS 上自由加装扩展，而这些强力扩展也注定不会出现在云RDS中。
 tags: [PostgreSQL, RDS, 扩展]
 ---
-在上一篇《[**PostgreSQL 正在吞噬数据库世界**](/pg/pg-eat-db-world/)》中，我们提到，尽管 PostgreSQL 是世界上最先进的开源关系型数据库，但其独一无二的特点在于其**极致可扩展性，与繁荣的扩展生态**！
+在上一篇《[**PostgreSQL 正在吞噬数据库世界**](/pg/pg-eat-db-world/)》中，我们提到，尽管 PostgreSQL 是世界上最先进的开源关系型数据库，但其独一无二的特点在于其**极致可扩展性与繁荣的扩展生态**！
 
-不幸地是，**云上的 RDS 阉割掉了 PostgreSQL 的灵魂** —— 用户无法在 RDS 上自由加装扩展，而一些强力扩展也注定不会出现在 [**RDS**](/cloud/rds/) 中。使用 RDS 无法发挥出 PostgreSQL 真正的实力，而这是一个对云厂商来说无法解决的缺陷。
+不幸的是，**云上的 RDS 阉割掉了 PostgreSQL 的灵魂** —— 用户无法在 RDS 上自由加装扩展，而一些强力扩展也注定不会出现在 [**RDS**](/cloud/rds/) 中。使用 RDS 无法发挥出 PostgreSQL 真正的实力，而这是一个对云厂商来说无法解决的缺陷。
 
 ## RDS 缺失重要扩展
 
@@ -28,7 +28,7 @@ tags: [PostgreSQL, RDS, 扩展]
 
 ![图片](02.webp)
 
-更重要的是，云 RDS 不可能给用户自行加装扩展的能力。而这些缺失的扩展，也基本上不太可能出现在 RDS 中
+更重要的是，云 RDS 不可能给用户自行加装扩展的能力。而这些缺失的扩展，也基本上不太可能出现在 RDS 中。
 
 ## 为什么 RDS 不提供扩展？
 
@@ -48,7 +48,7 @@ AGPLv3 是专门用于遏制云厂商和同业白嫖的开源协议，**对于�
 
 Contrib 模块作为 PostgreSQL 本体的一部分，已经包含了 73 个扩展插件，加上 PostgreSQL 官方仓库 PGDG 收录的约 100 个扩展，Pigsty 作为 PG 发行版自身维护打包了 20 个强力扩展插件，在 EL/Deb 平台上总共可用的扩展已经达到了 234 个 —— 覆盖了 PG 生态的主要有生力量。
 
-然而云上的 RDS 却在这一方面存在极大的缺陷。例如，AWS RDS 只提供了 94 个扩展，阿里云 RDS 提供了 104 个扩展。在 PG 自带的 73 个扩展中，阿里云保留了 23 个阉割了 49 个；AWS 保留了 49 个，阉割了 24 个。
+然而云上的 RDS 却在这一方面存在极大的缺陷。例如，AWS RDS 只提供了 94 个扩展，阿里云 RDS 提供了 104 个扩展。在 PG 自带的 73 个扩展中，阿里云保留了 23 个，阉割了 49 个；AWS 保留了 49 个，阉割了 24 个。
 
 进一步刨除 PGDG 仓库里原本就有的扩展，阿里云独有的扩展仅有：ganos，tde，index-adviser，pasee，rds_ccl 等。AWS 独有的扩展稍微多一些：pg_transport，pgactive，pg_tle，log_fdw，flow_control，aws_s3，aws_lambda，aws_commons，rds_tools。
 

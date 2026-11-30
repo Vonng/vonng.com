@@ -51,7 +51,7 @@ Hardware failures in storage/compute or data center power outages would at most 
 
 > Alibaba-Cloud's incident progress announcement: the issue was with a certain underlying service component, not network or data center hardware problems.
 
-The root cause being **Auth** has the highest probability, with the most direct evidence being: cloud services deeply integrated with **Auth** — Object Storage **OSS** (S3-like), Table Store **OTS** (DynamoDB-like), and other services heavily dependent on **Auth** — directly experienced availability issues. Meanwhile, cloud resources that don't depend on **Auth** for operation, like cloud servers **ECS**/cloud/ databases **RDS** and networking, could still "run normally", users just couldn't manage or modify them through consoles and APIs. Additionally, one way to rule out **billing service** issues is that during the outage, some users still successfully paid for [ECS deals](/cloud/ecs/).
+The root cause being **Auth** has the highest probability, with the most direct evidence being: cloud services deeply integrated with **Auth** — Object Storage **OSS** (S3-like), Table Store **OTS** (DynamoDB-like), and other services heavily dependent on **Auth** — directly experienced availability issues. Meanwhile, cloud resources that don't depend on **Auth** for operation, like cloud servers **ECS**/cloud/ databases **RDS** and networking, could still "run normally", users just couldn't manage or modify them through consoles and APIs. Additionally, one way to rule out **billing service** issues is that during the outage, some users still successfully paid for [ECS deals](/en/cloud/ecs/).
 
 While the above analysis is just inference, it aligns with leaked internal messages: **authentication** failed, causing all services to malfunction. As for how the authentication service itself failed, until a post-mortem report emerges, we can only speculate: **human configuration error** has the highest probability — since the failure wasn't during regular change windows and had no gradual rollout, it doesn't seem like code/binary deployment. But the specific configuration error — certificates, blacklists/whitelists, circular dependency deadlocks, or something else — remains unknown.
 
@@ -89,7 +89,7 @@ Compared to lost user trust, technical reputation, and commercial credibility, t
 
 ## Comments and opinions?
 
-Elon Musk's Twitter X and DHH's 37 Signal [saved millions in real money through cloud exit](/cloud/exit/), creating "cost reduction and efficiency improvement" miracles, making cloud exit a trend. Cloud users hesitate over bills wondering whether to leave the cloud, while non-cloud users are conflicted. Against this backdrop, such a major failure by Alibaba-Cloud, the domestic cloud leader, deals a heavy blow to hesitant observers' confidence. This outage will likely become a **pivotal landmark event for public cloud**.
+Elon Musk's Twitter X and DHH's 37 Signal [saved millions in real money through cloud exit](/en/cloud/exit/), creating "cost reduction and efficiency improvement" miracles, making cloud exit a trend. Cloud users hesitate over bills wondering whether to leave the cloud, while non-cloud users are conflicted. Against this backdrop, such a major failure by Alibaba-Cloud, the domestic cloud leader, deals a heavy blow to hesitant observers' confidence. This outage will likely become a **pivotal landmark event for public cloud**.
 
 Alibaba-Cloud has always prided itself on security, stability, and high availability, just last week boasting about extreme stability at their cloud conference. But countless supposed disaster recovery, high availability, multi-active, multi-center, and degradation solutions were simultaneously breached, shattering the N-nines myth. Such widespread, long-duration, broadly impactful failures set historical records in cloud computing.
 
@@ -113,43 +113,43 @@ The past cannot be retained, the gone cannot be pursued. Rather than mourning ir
 
 **Use cloud authentication services cautiously**: Auth is the foundation of cloud services, everyone expects it to work normally — yet the more something seems impossible to fail, the more devastating the damage when it actually does. If unnecessary, don't add entities; more dependencies mean more failure points and lower reliability: as in this outage, ECS/RDS using their own authentication mechanisms weren't directly impacted. Heavy use of cloud vendor AK/SK/IAM not only creates vendor lock-in but also exposes you to shared infrastructure single-point risks.
 
-**Use cloud services cautiously, prioritize pure resources**. In this outage, **cloud services** were affected while **cloud resources** remained available. Pure resources like ECS/ESSD, and RDS using only these two, can continue running unaffected by control plane failures. Basic cloud resources (ECS/EBS) are the **greatest common denominator** of all cloud vendors' services; using only resources helps users choose optimally between different public clouds and on-premises builds. However, it's hard to imagine not using object storage on public cloud — building object storage services with MinIO on ECS and expensive ESSD isn't truly viable, involving core secrets of public cloud business models: [cheap S3 customer acquisition](/cloud/s3), [expensive EBS cash grab](/cloud/ebs/).
+**Use cloud services cautiously, prioritize pure resources**. In this outage, **cloud services** were affected while **cloud resources** remained available. Pure resources like ECS/ESSD, and RDS using only these two, can continue running unaffected by control plane failures. Basic cloud resources (ECS/EBS) are the **greatest common denominator** of all cloud vendors' services; using only resources helps users choose optimally between different public clouds and on-premises builds. However, it's hard to imagine not using object storage on public cloud — building object storage services with MinIO on ECS and expensive ESSD isn't truly viable, involving core secrets of public cloud business models: [cheap S3 customer acquisition](/en/cloud/s3/), [expensive EBS cash grab](/en/cloud/ebs/).
 
-**Self-hosting is the ultimate path to controlling your destiny**: If users want to truly control their fate, they'll eventually walk the self-hosting path. Internet pioneers built these services from scratch, and doing so now is only easier: IDC 2.0 solves hardware resource issues, open-source alternatives solve software issues, mass layoffs release experts solving human resource issues. Bypassing public cloud middlemen and cooperating directly with IDCs is obviously more economical. For users with any scale, [money saved from cloud exit](/cloud/finops/) can hire several senior SREs from big tech companies with surplus. More importantly, when your own people cause problems, you can use rewards and punishments to motivate improvement, but when cloud fails, what do you get — a few cents in vouchers? — *"Who are you to deserve high-P attention?"*
+**Self-hosting is the ultimate path to controlling your destiny**: If users want to truly control their fate, they'll eventually walk the self-hosting path. Internet pioneers built these services from scratch, and doing so now is only easier: IDC 2.0 solves hardware resource issues, open-source alternatives solve software issues, mass layoffs release experts solving human resource issues. Bypassing public cloud middlemen and cooperating directly with IDCs is obviously more economical. For users with any scale, [money saved from cloud exit](/en/cloud/finops/) can hire several senior SREs from big tech companies with surplus. More importantly, when your own people cause problems, you can use rewards and punishments to motivate improvement, but when cloud fails, what do you get — a few cents in vouchers? — *"Who are you to deserve high-P attention?"*
 
 **Understand that cloud vendor SLAs are marketing tools, not performance promises**
 
-In the cloud computing world, [**Service Level Agreements**](/cloud/sla/) (SLAs) were once viewed as cloud vendors' commitments to service quality. However, when examining these agreements composed of multiple 9s, we find they can't "backstop" as expected. Rather than compensating users, SLAs are more like "penalties" for cloud vendors when service quality falls short. Compared to experts who might lose bonuses and jobs due to failures, SLA penalties don't hurt cloud vendors — more like token self-punishment. If penalties are meaningless, cloud vendors lack motivation to provide better service quality. So SLAs aren't insurance policies backstopping users' losses. In worst cases, they block substantial recourse attempts; in best cases, they're emotional comfort placebos.
+In the cloud computing world, [**Service Level Agreements**](/en/cloud/sla/) (SLAs) were once viewed as cloud vendors' commitments to service quality. However, when examining these agreements composed of multiple 9s, we find they can't "backstop" as expected. Rather than compensating users, SLAs are more like "penalties" for cloud vendors when service quality falls short. Compared to experts who might lose bonuses and jobs due to failures, SLA penalties don't hurt cloud vendors — more like token self-punishment. If penalties are meaningless, cloud vendors lack motivation to provide better service quality. So SLAs aren't insurance policies backstopping users' losses. In worst cases, they block substantial recourse attempts; in best cases, they're emotional comfort placebos.
 
 **Finally, respect technology and treat engineers well**
 
-Alibaba-Cloud has been aggressively pursuing "cost reduction and efficiency improvement" these past two years: copying Musk's Twitter mass layoffs, laying off tens of thousands while others lay off thousands. But while Twitter users grudgingly continue using despite outages, ToB businesses can't tolerate continuous layoffs and outages. Team instability and low morale naturally affect stability.
+Alibaba-Cloud has been aggressively pursuing "cost reduction and efficiency improvement" these past two years: copying Musk's Twitter mass layoffs, laying off tens of thousands while others lay off thousands. But while Twitter users grudgingly continue using it despite outages, ToB businesses can't tolerate continuous layoffs and outages. Team instability and low morale naturally affect stability.
 
 It's hard to say this isn't related to corporate culture: 996 overtime culture, endless time wasted on meetings and reports. Leaders don't understand technology, responsible for summarizing weekly reports and writing PowerPoint presentations; P9s talk, P8s lead teams, real work gets done by 5-6-7 levels with no promotion prospects but first in line for layoffs; truly capable top talent won't tolerate such PUA frustration and leave in batches to start their own businesses — environmental salinization: academic requirements rise while talent density falls.
 
 An example I personally witnessed: a single independent open-source contributor's [**open-source RDS**](https://mp.weixin.qq.com/s/-E_-HZ7LvOze5lmzy3QbQA) for PostgreSQL can [**outperform**](https://mp.weixin.qq.com/s/LefEAXTcBH-KBJNhXNoc7A) dozens of RDS team members' product, while the opposing team lacks courage to defend or refute — Alibaba-Cloud certainly has capable product managers and engineers, but why can such things happen? This requires reflection.
 
-As the domestic public cloud leader, Alibaba-Cloud should be a banner — so it can do better, not what it looks like now. As a former Alibaba employee, I hope Alibaba-Cloud learns from this outage, respects technology, works pragmatically, and treats engineers well. Don't get lost in [**cash grab quick money**](/cloud/profit/) schemes while forgetting original vision — **providing affordable, high-quality public computing services, making storage and computing resources as ubiquitous as water and electricity**.
+As the domestic public cloud leader, Alibaba-Cloud should be a banner — so it can do better, not what it looks like now. As a former Alibaba employee, I hope Alibaba-Cloud learns from this outage, respects technology, works pragmatically, and treats engineers well. Don't get lost in [**cash grab quick money**](/en/cloud/profit/) schemes while forgetting original vision — **providing affordable, high-quality public computing services, making storage and computing resources as ubiquitous as water and electricity**.
 
 ## References
 
-[Should We Give Up on Cloud Computing?](/cloud/exit/)
+[Should We Give Up on Cloud Computing?](/en/cloud/exit/)
 
-[Cloud-Exit Odyssey](/cloud/odyssey/)
+[Cloud-Exit Odyssey](/cloud/odyssey/) (in Chinese)
 
-[FinOps Ends in Cloud-Exit](/cloud/finops/)
+[FinOps Ends in Cloud-Exit](/en/cloud/finops/)
 
-[Why Doesn't Cloud Computing Make More Money Than Sand Mining?](/cloud/profit/)
+[Why Doesn't Cloud Computing Make More Money Than Sand Mining?](/en/cloud/profit/)
 
-[Are Cloud SLAs Just Placebos?](/cloud/sla/)
+[Are Cloud SLAs Just Placebos?](/en/cloud/sla/)
 
-[Are Cloud Disks Just Scam Schemes?](/cloud/ebs/)
+[Are Cloud Disks Just Scam Schemes?](/en/cloud/ebs/)
 
-[Are Cloud Databases Just Intelligence Taxes?](/cloud/rds/)
+[Are Cloud Databases Just Intelligence Taxes?](/en/cloud/rds/)
 
-[Paradigm Shift: From Cloud to Local-First](/cloud/paradigm/)
+[Paradigm Shift: From Cloud to Local-First](/en/cloud/paradigm/)
 
-[Tencent Cloud CDN: From Getting Started to Giving Up](/cloud/cdn/)
+[Tencent Cloud CDN: From Getting Started to Giving Up](/en/cloud/cdn/)
 
 [【Alibaba】Epic Cloud Computing Disaster Strikes](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486452&idx=1&sn=29cff4ee30b90483bd0a4f0963876f28&chksm=fe4b3e2fc93cb739af6ce49cffa4fa3d010781190d99d3052b4dbfa87d28c0386f44667e4908#rd)
 

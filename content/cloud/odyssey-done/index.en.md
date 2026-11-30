@@ -62,7 +62,7 @@ For example, DHH's Rails World conference presentation raised this question, sho
 
 ![hetzner.png](hetzner.png)
 
-The main obstacle previously preventing users from doing this was that [**PaaS self-building was too difficult**](/cloud/finops) for databases and k8s, but now countless PaaS specialty vendors can provide better solutions than cloud providers. (Like MinIO vs S3, [**Pigsty**](https://pigsty.io) vs RDS, SealOS vs K8S, AutoMQ vs Kafka, ...)
+The main obstacle previously preventing users from doing this was that [**PaaS self-building was too difficult**](/en/cloud/finops/) for databases and k8s, but now countless PaaS specialty vendors can provide better solutions than cloud providers. (Like MinIO vs S3, [**Pigsty**](https://pigsty.io) vs RDS, SealOS vs K8S, AutoMQ vs Kafka, ...)
 
 Actually, more cloud providers are realizing this. For example, DigitalOcean, Hetzner, Linode, Cloudflare are all launching "honest pricing" — high-quality, affordable cloud service products.
 Users can enjoy cloud conveniences while purchasing resources at dozens of times lower costs from these "budget clouds."

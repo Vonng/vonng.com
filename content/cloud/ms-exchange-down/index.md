@@ -71,7 +71,7 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 
 **当你选择使用云巨头的服务时，你买到的不只是省事，更是全盘继承了云巨头的复杂度与风险性。**
 
-不妨退一步想想看：假如你在传统的 IDC 机房里自己托管几台物理服务器，安安分分跑一套自己的业务或者邮件系统，你几乎不可能想象 “机房因为推了一行底层网络配置，结果把我的安全连接进程和健康检查搞出死循环雪崩”这种离奇死法。
+不妨退一步想想看：假如你在传统的 IDC 机房里自己托管几台物理服务器，安安分分跑一套自己的业务或者邮件系统，你几乎不可能想象“机房因为推了一行底层网络配置，结果把我的安全连接进程和健康检查搞出死循环雪崩”这种离奇死法。
 
 但在巨头公有云平台上，我们已经反反复复看到一样的剧本重复上演—— DNS 故障，OSS/IAM 循环依赖，白名单配错，某处控制面变更把全球租户一起带进沟里。**Mega-scale 有 Mega-scale 专属的病，而这些问题在你自己的 Scale 里，根本就不会存在。**
 
@@ -115,8 +115,6 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 
 [**阿里云"借用"Supabase：开源与云的灰色地带**](/cloud/aliyun-supabase/)
 
-[**AWS 故障官方复盘报告**](/cloud/aws-postmotem/)
-
 [**一次AWS DNS故障如何级联瘫痪半个互联网**](/cloud/aws-dns-failure/)
 
 [**AWS最大区域故障，带崩多项服务**](/cloud/aws-dns-failure/)
@@ -140,8 +138,6 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 [**Shopify：愚人节真的翻车了**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247489406&idx=1&sn=f51aea1ea2148f7d281f1bded9de8888&scene=21#wechat_redirect)
 
 [**Oracle云大翻车：6百万用户认证数据泄漏**](/cloud/oracle-cloud-leak/)
-
-[**OpenAI全球宕机复盘：K8S循环依赖**](/cloud/openai-failure/)
 
 [**支付宝崩了？双十一整活王又来了**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488632&idx=1&sn=dba2c78f37bb4af2421677e842b57fdd&scene=21#wechat_redirect)
 
@@ -173,10 +169,6 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 
 [**taobao.com证书过期**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487367&idx=1&sn=d6e4abd2b2249d27bd8b8146b591b026&scene=21#wechat_redirect)
 
-[**我们能从腾讯云故障复盘中学到什么？**](/cloud/qcloud/)
-
-[**云SLA是安慰剂还是厕纸合同？**](/cloud/sla/)
-
 [**腾讯云：颜面尽失的草台班子**](/cloud/tencent-disgrace/)
 
 [**【腾讯】云计算史诗级二翻车来了**](/cloud/tencent-epic-fail-2/)
@@ -186,8 +178,6 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 [**从降本增笑到真的降本增效**](/cloud/smile/)
 
 [**阿里云周爆：云数据库管控又挂了**](/cloud/aliyun-weekly-crash/)
-
-[**我们能从阿里云史诗级故障中学到什么**](/cloud/aliyun/)
 
 [**【阿里】云计算史诗级大翻车来了**](/cloud/aliyun/)
 
@@ -205,7 +195,7 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 
 [**垃圾腾讯云CDN：从入门到放弃**](/cloud/cdn/)
 
-[**记一次阿里云 DCDN 加速仅 32 秒就欠了 1600** ](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488466&idx=1&sn=21a77c9076643f723038047b8c14ba59&scene=21#wechat_redirect)
+[**记一次阿里云 DCDN 加速仅 32 秒就欠了 1600**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488466&idx=1&sn=21a77c9076643f723038047b8c14ba59&scene=21#wechat_redirect)
 
 [**云SLA是安慰剂还是厕纸合同？**](/cloud/sla/)
 
@@ -231,10 +221,17 @@ Exchange 断连 → M365 与外部 AI 级联瘫痪
 
 [**单租户时代：SaaS范式转移**](/cloud/single-tenant-saas/)
 
-[**拒绝用复杂度自慰，下云也保稳定运行**](/cloud/uptime/)
-
 [**半年下云省千万：DHH下云FAQ答疑**](/cloud/cloud-exit-faq/)
 
-[**是时候放弃云计算了吗？**](/cloud/odyssey/)
+[**是时候放弃云计算了吗？**](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 
 [**下云奥德赛**](/cloud/odyssey/)
+
+## 推荐阅读
+
+- [**AWS 故障官方复盘报告**](/cloud/aws-postmotem/)
+- [**我们能从腾讯云故障复盘中学到什么？**](/cloud/qcloud/)
+- [**OpenAI全球宕机复盘：K8S循环依赖**](/cloud/openai-failure/)
+- [**我们能从阿里云史诗级故障中学到什么**](/cloud/aliyun/)
+- [**拒绝用复杂度自慰，下云也保稳定运行**](/cloud/uptime/)
+- [**云SLA是安慰剂还是厕纸合同？**](/cloud/sla/)

@@ -6,7 +6,7 @@ summary: >
   The paradigm shift brought by RDS, whether cloud databases are overpriced cafeteria meals. Quality, security, efficiency, and cost analysis, cloud exit database self-building: how to implement in practice!
 tags: [Cloud-Exit, RDS]
 ---
-Are cloud databases overpriced cafeteria meals
+Are cloud databases overpriced cafeteria meals?
 
 The paradigm shift brought by RDS
 
@@ -184,7 +184,7 @@ For important extensions, the situation is worse. Missing extensions from AWS an
 
 **Question: Why can't cloud databases provide these extensions?**
 
-Cloud vendors' official line is: security, stability, but this doesn't make sense. Cloud extensions all use tested rpm/deb packages downloaded from PostgreSQL official repository PGDG. What does cloud vendors need to test? But I think a more important issue is open source licensing, AGPLv3 challenges. Facing cloud vendors' freeloading, open source communities have started collective shifts, more and more open source software uses stricter, cloud-vendor-discriminatory licenses. For example, XXX all use AGPL releases - cloud vendors can't provide them without open-sourcing their cash cow management software.
+Cloud vendors' official line is: security, stability, but this doesn't make sense. Cloud extensions all use tested rpm/deb packages downloaded from PostgreSQL official repository PGDG. What do cloud vendors need to test? But I think a more important issue is open source licensing, AGPLv3 challenges. Facing cloud vendors' freeloading, open source communities have started collective shifts, more and more open source software uses stricter, cloud-vendor-discriminatory licenses. For example, XXX all use AGPL releases - cloud vendors can't provide them without open-sourcing their cash cow management software.
 
 We can discuss this separately in a later episode.
 
@@ -253,11 +253,11 @@ RDS Serverless is marketing deception. Just billing model differences, a terribl
 
 Then according to this definition, all cloud vendor products suddenly become Serverless. Then Serverless word's real meaning gets usurped, becoming mundane boring billing technology. Real good Serverless should look at cyber bodhisattva Cloudflare.
 
-Here I'll mention that Serverless claims to solve ultimate elasticity problems, but elasticity itself isn't that important
+Here I'll mention that Serverless claims to solve ultimate elasticity problems, but elasticity itself isn't that important.
 
 **Question: Why isn't elasticity important? How do traditional enterprises handle elasticity?**
 
-Elastic peaks reaching dozens or hundreds of times normal levels, I think elasticity has value. Otherwise with current physical resource prices, directly over-provisioning 10x doesn't cost much... Cloud vendors' elasticity markup is about ten-plus times. Large clients' thinking is clear: with money for renting, why not over-provision 10x. Small users using serverless is understandable. Elasticity turning point, 40 QPS. Only scenario is those MicroSaaS. But those MicroSaaS can directly use free tiers from Vercel, Neon, Supabase, Cloudflare...
+Elastic peaks reaching dozens or hundreds of times normal levels, I think elasticity has value. Otherwise with current physical resource prices, directly over-provisioning 10x doesn't cost much... Cloud vendors' elasticity markup is about ten-plus times. Large clients' thinking is clear: with money for renting, why not over-provision 10x? Small users using serverless is understandable. Elasticity turning point, 40 QPS. Only scenario is those MicroSaaS. But those MicroSaaS can directly use free tiers from Vercel, Neon, Supabase, Cloudflare...
 
 How do traditional enterprises solve this? We have 15% machine buffer pools. If insufficient, remove a few low-utilization replicas, machines arrive, PG online in 5 minutes. Server to IDC rack installation about two weeks, now IDC installation down to half day/one day.
 

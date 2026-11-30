@@ -95,20 +95,20 @@ Using standard industry models, RedNote's annual IT infrastructure spend could t
 
 > Note: These figures are rough estimates based on publicly available industry data and do not constitute judgments about RedNote's actual financials. Actual numbers are subject to official disclosure.
 
-I've written extensively about this before: [cloud compute typically costs 5-10x self-built](/cloud/ecs), and [storage price differentials can reach 100x](/cloud/ebs).
+I've written extensively about this before: [cloud compute typically costs 5-10x self-built](/en/cloud/ecs/), and [storage price differentials can reach 100x](/en/cloud/ebs/).
 
-- [The Real Cost of Alibaba Cloud Compute](/cloud/ecs)
-- [Object Storage: From Cost Cutting to Highway Robbery](/cloud/s3)
-- [Are Cloud Block Storage Prices a Scam?](/cloud/ebs)
-- [Is Managed Cloud Database a Tax on the Gullible?](/cloud/rds)
+- [The Real Cost of Alibaba Cloud Compute](/en/cloud/ecs/)
+- [Object Storage: From Cost Cutting to Highway Robbery](/en/cloud/s3/)
+- [Are Cloud Block Storage Prices a Scam?](/en/cloud/ebs/)
+- [Is Managed Cloud Database a Tax on the Gullible?](/en/cloud/rds/)
 
 If six months of rent could buy you the house, who would keep renting? [**Cloud Exit**](/cloud/odyssey/) isn't just RedNote's choice—it's a proven practice among global tech leaders:
 
-- [Ahrefs saved ~$400 million over three years](/cloud/ahrefs-saving/) after leaving cloud—they publicly stated self-hosted costs are 1/10 of cloud.
+- [Ahrefs saved ~$400 million over three years](/en/cloud/ahrefs-saving/) after leaving cloud—they publicly stated self-hosted costs are 1/10 of cloud.
 - [37signals (Basecamp) saved over $10 million across five years](/cloud/cloud-exit-faq/)
 - [Dropbox saved $74.6 million over two years](https://www.trgdatacenters.com/resource/dropbox-left-the-cloud-in-2015-and-never-went-back/), with gross margin jumping from 46% to 70%+.
 
-Beyond the explicit bill, there's the more insidious **"lock-in tax."** When your entire operation lives on someone else's cloud and you lack self-built capabilities as a negotiating chip, [you've lost your bargaining power](/cloud/finops).
+Beyond the explicit bill, there's the more insidious **"lock-in tax."** When your entire operation lives on someone else's cloud and you lack self-built capabilities as a negotiating chip, [you've lost your bargaining power](/en/cloud/finops/).
 
 For a company seeking an IPO or higher valuation, shaving billions in annual costs through architectural optimization flows straight to the bottom line. With typical PE multiples, that translates to tens of billions in market cap. Staying married to public cloud is arguably a dereliction of fiduciary duty to shareholders.
 
@@ -151,7 +151,7 @@ Embrace open source, embrace freedom. Today's open-source ecosystem (Kubernetes,
 
 Of course, the cloud exit journey isn't all smooth sailing. RedNote undoubtedly faces challenges:
 
-**Data gravity**: Compute is easy to move; data is hard. RedNote has massive data lakes and warehouses. If those data workloads were deeply coupled with Alibaba's big data platform (MaxCompute/ODPS, etc.) early on, migrating them back to self-built big data clusters means enormous data transfer costs and compatibility headaches. This is probably why RedNote maintains a "hybrid" posture—[the data layer is far more complex than compute](/cloud/finops).
+**Data gravity**: Compute is easy to move; data is hard. RedNote has massive data lakes and warehouses. If those data workloads were deeply coupled with Alibaba's big data platform (MaxCompute/ODPS, etc.) early on, migrating them back to self-built big data clusters means enormous data transfer costs and compatibility headaches. This is probably why RedNote maintains a "hybrid" posture—[the data layer is far more complex than compute](/en/cloud/finops/).
 
 The path isn't easy. But RedNote's choice proves one thing: **Once you're big enough, you've earned the right to become your own cloud.**
 

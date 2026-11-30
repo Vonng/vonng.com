@@ -49,7 +49,7 @@ Another issue puzzled me: why did over half my bill costs come from the **us-eas
 
 ### Security Issues
 
-Now I understood why my S3 bucket received millions of requests and why I ended up with a huge S3 bill. At the time, I also had an idea. If all these misconfigured systems were trying to backup data to my S3 bucket, what if I set it to "**public write**"? I made the bucket public for less than 30 seconds and collected over 10GB of data in that short time. Of course, I can't reveal who owns this data. But this seemingly harmless configuration error could lead to serious data leaks — shocking!
+Now I understood why my S3 bucket received millions of requests and why I ended up with a huge S3 bill. At the time, I also had an idea. If all these misconfigured systems were trying to back up data to my S3 bucket, what if I set it to "**public write**"? I made the bucket public for less than 30 seconds and collected over 10GB of data in that short time. Of course, I can't reveal who owns this data. But this seemingly harmless configuration error could lead to serious data leaks — shocking!
 
 ## What Did I Learn?
 

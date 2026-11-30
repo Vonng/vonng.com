@@ -6,7 +6,7 @@ summary: >
   A customer experienced an outrageous cascade of failures on cloud database last week: a high-availability PG RDS cluster went down completely - both primary and replica servers - after attempting a simple memory expansion, troubleshooting until dawn. Poor recommendations abounded during the incident, and the postmortem was equally perfunctory. I share this case study here for reference and review.
 tags: [Cloud-Exit, RDS, Alibaba Cloud]
 ---
-In "[Are Cloud Databases an IQ Tax](/cloud/rds)", I evaluated cloud database RDS as: "**selling sky-high pre-made meals at five-star hotel prices**" — but legitimate pre-made meals from industrial kitchens are at least edible and generally won't kill you. However, a recent incident on Alibaba-Cloud has changed my perspective.
+In "[Are Cloud Databases an IQ Tax](/en/cloud/rds/)", I evaluated cloud database RDS as: "**selling sky-high pre-made meals at five-star hotel prices**" — but legitimate pre-made meals from industrial kitchens are at least edible and generally won't kill you. However, a recent incident on Alibaba-Cloud has changed my perspective.
 
 I have a client L who recently vented to me about an outrageous cascade of failures encountered on their cloud database: a high-availability PG RDS cluster completely failed - both primary and replica servers - after attempting a simple memory expansion, causing them to troubleshoot until dawn. Poor recommendations abounded during the incident, and the postmortem provided was quite perfunctory. With client L's consent, I share this case study here for everyone's reference and review.
 
@@ -45,7 +45,7 @@ Post-incident explanations from the vendor made it even more bewildering:
 - The BUG was "allegedly" caused by cloud disk throughput being maxed out
 
 My friend Swedish Ma has consistently advocated that "[cloud databases can replace DBAs](https://mp.weixin.qq.com/s/PqCD80H927s0yJrBr4QQqw)".
-I believe this has theoretical feasibility — cloud vendors could build an expert pool providing [time-shared DBA services](/cloud/dba-vs-rds).
+I believe this has theoretical feasibility — cloud vendors could build an expert pool providing [time-shared DBA services](/en/cloud/dba-vs-rds/).
 
 But the current reality is likely: **cloud vendors lack qualified DBAs, unprofessional engineers may even give you terrible advice, breaking well-running databases, then blame it on insufficient resources and recommend you expand and upgrade to earn more money.**
 
@@ -115,7 +115,7 @@ I had the client submit a ticket to RDS for root cause analysis. RDS eventually 
 
 Alibaba-Cloud's database team isn't without PostgreSQL DBA experts - Digoal working at Alibaba-Cloud is absolutely a PostgreSQL DBA master. However, it seems that in RDS product design, not much domain knowledge and experience from DBA masters has been distilled; and the professional competence demonstrated by RDS after-sales engineers is far inferior to that of a qualified PG DBA, or even a GPT4 bot.
 
-I often see RDS users encounter problems that aren't resolved through official tickets, having to bypass tickets and directly seek help from Digoal in the PG community to [solve problems](/cloud/drop-rds/) — which is indeed quite dependent on luck and connections.
+I often see RDS users encounter problems that aren't resolved through official tickets, having to bypass tickets and directly seek help from Digoal in the PG community to [solve problems](/en/cloud/drop-rds/) — which is indeed quite dependent on luck and connections.
 
 ## Disk Expansion: Revenue Generation Tactics
 
@@ -123,7 +123,7 @@ After resolving the cascade of issues including "memory alerts," "replica failur
 
 In the post-incident review, the engineer mentioned the cause of WAL archive failures was "**RDS upload component BUG**". Looking back, if the client had really followed the recommendation to upgrade cloud disks, it would have been wasted money.
 
-In "[Are Cloud Disks Pig-Slaughtering Scams](/cloud/ebs)" we analyzed that the most ruthlessly overpriced basic resource in cloud is ESSD cloud disks. According to numbers in "[Alibaba-Cloud Storage and Computing Cost Analysis](/en/cloud/ebs/#what-a-scam)": client's 5TB ESSD PL1 cloud disk monthly price is **1 ¥/GB**, so annual cloud disk costs alone would be **120,000**.
+In "[Are Cloud Disks Pig-Slaughtering Scams](/en/cloud/ebs/)" we analyzed that the most ruthlessly overpriced basic resource in cloud is ESSD cloud disks. According to numbers in "[Alibaba-Cloud Storage and Computing Cost Analysis](/en/cloud/ebs/#what-a-scam)": client's 5TB ESSD PL1 cloud disk monthly price is **1 ¥/GB**, so annual cloud disk costs alone would be **120,000**.
 
 | Unit Price: ¥/GiB·month | IOPS | Bandwidth    | Capacity  | On-Demand Price | Monthly Price | Annual Price | 3-Year Prepaid+ |
 |:-----------------------:|:----:|-------------|:---------:|:---------------:|:------------:|:------------:|:---------------:|
@@ -142,7 +142,7 @@ I can't judge whether the practice of recommending memory expansion / disk expan
 
 ## Compensation Agreement: Hush Money Pills
 
-In "[Are Cloud SLAs Placebos](/cloud/sla/)" I already warned users: cloud service SLAs aren't commitments to service quality at all. **In the best case they're placebos providing emotional value, and in the worst case they're bitter pills you have to swallow without recourse.**
+In "[Are Cloud SLAs Placebos](/en/cloud/sla/)" I already warned users: cloud service SLAs aren't commitments to service quality at all. **In the best case they're placebos providing emotional value, and in the worst case they're bitter pills you have to swallow without recourse.**
 
 In this incident, client L received a compensation offer of **1000** yuan in vouchers, which for their scale would let this RDS system run a few more days. From the user's perspective, this is basically naked humiliation.
 
@@ -174,7 +174,7 @@ As DHH said in "[Cloud-Exit Odyssey: Time to Give Up on Cloud Computing](/cloud/
 
 > "We spend money wisely: In several key examples, cloud costs are extremely high — whether it's **large physical machine databases, large NVMe storage, or just the latest fastest computing** power. The money spent renting the production team's donkey is so high that a few months' rent equals the price of buying it outright. In this case, you should just buy that donkey directly! We'll spend our money on our own hardware and our own people, everything else will be compressed."
 
-For client L, the benefits of cloud exit are immediate: just a **one-time investment** of a few months' RDS costs is enough for hardware resources over-provisioned by several to ten-fold, reclaiming [hardware development dividends](/cloud/bonus/), [achieving stunning cost reduction and efficiency improvement](/cloud/finops) — **you no longer need to penny-pinch over bills, nor worry about insufficient resources**. This is indeed a question worth pondering: if cloud-off resource unit prices become one-tenth or even a few percent, how much meaning does the elasticity touted by cloud still have? And what would prevent cloud users from exiting to self-build?
+For client L, the benefits of cloud exit are immediate: just a **one-time investment** of a few months' RDS costs is enough for hardware resources over-provisioned by several to ten-fold, reclaiming [hardware development dividends](/en/cloud/bonus/), [achieving stunning cost reduction and efficiency improvement](/en/cloud/finops/) — **you no longer need to penny-pinch over bills, nor worry about insufficient resources**. This is indeed a question worth pondering: if cloud-off resource unit prices become one-tenth or even a few percent, how much meaning does the elasticity touted by cloud still have? And what would prevent cloud users from exiting to self-build?
 
 **The biggest challenge in cloud exit and self-building RDS services is actually people and skills**. Client L already has a technically solid team but indeed lacks professional knowledge and experience with PostgreSQL. This is also a core reason why client L was willing to pay high premiums for RDS. But the professional competence RDS demonstrated in several incidents was even inferior to the client's own technical team, making continued cloud presence meaningless.
 
@@ -188,19 +188,15 @@ So I provide clearly priced [**expert consulting services**](https://pigsty.cc/d
 
 I believe **consulting** is a dignified mode of earning money while standing upright: I have no motivation to sell memory and cloud disks, or talk nonsense peddling my own products (because the products are open source and free!). So I can completely stand on the client's side and give recommendations optimal for client interests. Neither client nor vendor needs to do the tedious database operations work, because this work has been completely automated by Pigsty, the open-source tool I wrote. I only need to provide expert opinions and decision support at occasional key moments, consuming little energy and time, yet helping clients achieve effects that originally required full-time employment of top DBA experts, ultimately achieving win-win for both parties.
 
-But I must also emphasize that I advocate cloud exit concepts always targeting customers with **certain data scale and technical strength**, like client L here. If your scenario falls within cloud computing's comfort spectrum (like using 1C2G discount MySQL for OA), and you lack technically solid or trustworthy engineers, I would honestly advise against tinkering — 99 yuan/year RDS is still much better than your own yum install, what more could you want? Of course for such use cases, I do suggest considering free tiers from [cyber bodhisattvas](/cloud/cloudflare) like Neon, Supabase, Cloudflare - **might not even cost a yuan**.
+But I must also emphasize that I advocate cloud exit concepts always targeting customers with **certain data scale and technical strength**, like client L here. If your scenario falls within cloud computing's comfort spectrum (like using 1C2G discount MySQL for OA), and you lack technically solid or trustworthy engineers, I would honestly advise against tinkering — 99 yuan/year RDS is still much better than your own yum install, what more could you want? Of course for such use cases, I do suggest considering free tiers from [cyber bodhisattvas](/en/cloud/cloudflare/) like Neon, Supabase, Cloudflare - **might not even cost a yuan**.
 
 For those customers with certain scale who are tied to cloud databases being continuously bled dry, you can indeed consider another option: self-building database services is by no means rocket science — **you just need to find the right tools and the right people**.
 
-## Extended Reading
-
-[Are Cloud Disks Pig-Slaughtering Scams?](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485745&idx=4&sn=93746ecea381afd8e2f9820447b09ec7&chksm=fe4b3ceac93cb5fc44f33ffff226747bc317854acbb3882aeb0d9a7e196eeb5df002d0e77275&scene=21#wechat_redirect)
+## Cloud service costs, outages and migrations {#extended-reading}
 
 ### [**Are Cloud Databases an IQ Tax**](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485745&idx=5&sn=a7d610ea37c3f3fa78ee4ba0ee705962&chksm=fe4b3ceac93cb5fc6f1975f94be04424e7b3690eedd1658951deb8d016f5f19ade8806d86417&scene=21#wechat_redirect)
 
 [Exposing Cloud Object Storage: From Cost Reduction to Pig Slaughtering](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486688&idx=1&sn=bbdee063b65994cb5e15d3e3b7d87523&chksm=fe4b393bc93cb02d76c48f0fbfe3d60c8821b8079b1cfc05f8ccc56c1351b4a7a76b5794019a&scene=21#wechat_redirect)
-
-[**Analyzing Cloud Computing Cost: Did Alibaba-Cloud Really Cut Prices?**](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487089&idx=1&sn=ca16c2e7e534380eadcb3a3870d8e3b4&chksm=fe4b3baac93cb2bc8c4b68c468acf3e8ac5ee124080a3e738262fe99dd1765c3adf9c56ea650&scene=21#wechat_redirect)
 
 [**From Cost Reduction Jokes to Real Cost Reduction and Efficiency**](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486527&idx=1&sn=8e26f644f2b908fd21c83b81d329155d&chksm=fe4b39e4c93cb0f22271127a154a6ac5c45947b2051b06b7667ee5c203d136b5d2e8f6577b10&scene=21#wechat_redirect)
 
@@ -219,8 +215,6 @@ For those customers with certain scale who are tied to cloud databases being con
 [What Can We Learn from Tencent Cloud's Failure Postmortem?](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487348&idx=1&sn=412cf2afcd93c3f0a83d65219c4a28e8&chksm=fe4b3aafc93cb3b900cef33bd0510c7c86367d71877b0ee65d4847da0ae1298e2b1fd88d0b3f&scene=21#wechat_redirect)
 
 [【Tencent】Epic Cloud Computing Disaster Part Two](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487267&idx=1&sn=7d31d44e89560356b5c5a2e7a40bb1e1&chksm=fe4b3af8c93cb3ee9b8000cd90a12a798395f67205d4ba5b0c77b8c5b6ce9ea448d9fc014921&scene=21#wechat_redirect)
-
-[Are Cloud SLAs Placebos or Toilet Paper Contracts?](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487339&idx=1&sn=fce4c0d415d87026013169c737faeacb&chksm=fe4b3ab0c93cb3a61bd2831fcad6dfb36419540e690420b1229053b1de2e3d3533a66f44fb4c&scene=21#wechat_redirect)
 
 [Tencent Cloud: Face-Lost Amateur Hour](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487279&idx=1&sn=95231614887e129f298644ddc194909f&chksm=fe4b3af4c93cb3e29078b4716d3b633246db8e2081acff8b821181c9ae058a0daf91e45a40b9&scene=21#wechat_redirect)
 
@@ -260,4 +254,9 @@ For those customers with certain scale who are tied to cloud databases being con
 
 [RDS Castrated PostgreSQL's Soul](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247487111&idx=1&sn=f02c3a7fc8ba9cc0919518b3c5805675&chksm=fe4b3b5cc93cb24a71d0847bcd7f1655f7466f7f7864457413d3ca80cd79df974b7b9279b9e9&scene=21#wechat_redirect)
 
-[Will DBAs Be Eliminated by Cloud?](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486903&idx=1&sn=01c57499f41e8f51045bb8dd52586595&chksm=fe4b386cc93cb17a2d2fad903e809107162cc1e67e8ad7c8bfdd51de657c97f32f912cabe550&scene=21#wechat_redirect)
+## Related reading
+
+- [**Analyzing Cloud Computing Cost: Did Alibaba-Cloud Really Cut Prices?**](/en/cloud/ecs/)
+- [Are Cloud Disks Pig-Slaughtering Scams?](/en/cloud/ebs/)
+- [Are Cloud SLAs Placebos or Toilet Paper Contracts?](/en/cloud/sla/)
+- [Will DBAs Be Eliminated by Cloud?](/en/cloud/dba-vs-rds/)

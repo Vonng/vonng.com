@@ -54,7 +54,7 @@ PG 社区中涌现出好几个将 DuckDB 整合进 PG 的扩展玩家，而这�
 —— 但你肯定用了 MIT 协议的 `duckdb` 对吧？ **那么 DuckDB 的 Credit 和 License 在哪里呢？**
 
 尽管法律层面最主要的合规点仍是保留版权和许可证文本，但云厂商提供的是在线服务，“交付物”是一个 URL 和文档，而非 RPM / DEB 软件包，所以用户能接触到的材料就是官方文档。
-**如果在说明文档等对外宣传中，有意无意地淡化或隐去所使用的第三方开源项目，使得公众认为“这是完全自研或完全原创”，那么在舆论与道德层面会被质疑为“抄袭”或“剽窃”**
+**如果在说明文档等对外宣传中，有意无意地淡化或隐去所使用的第三方开源项目，使得公众认为“这是完全自研或完全原创”，那么在舆论与道德层面会被质疑为“抄袭”或“剽窃”。**
 
 类似的例子比比皆是，先前“何同学”开源抄袭风波、[抖音美摄案](https://mp.weixin.qq.com/s/72Yp7d6yjIezS9iQZgNw9w)、
 “[高春辉诉阿里云抄袭 IPIP 案](https://mp.weixin.qq.com/s/Qqgkofmy5_jFFEhVZx-6bQ)，” 以及大家耳熟能详的鹅厂。
@@ -73,7 +73,7 @@ PG 社区中涌现出好几个将 DuckDB 整合进 PG 的扩展玩家，而这�
 以及《[开源软件是心怀鬼胎的大骗局 – 开源软件是人类最好的正能量 — 一个人的辩论会](https://mp.weixin.qq.com/s/iTow4Pu8DjDNJl3CnuiLBA)》，体现出对开源软件的偏见。
 
 这种对开源的偏见与攻讦，实在令人费解。要知道，恰恰是因为开源，一系列核心基础软件才得以百花齐放、加速迭代。
-Deepseek 的成功也好，PostgreSQL 越做越大也好，都是脚踏实地站在前人开源巨人的肩膀之上。
+DeepSeek 的成功也好，PostgreSQL 越做越大也好，都是脚踏实地站在前人开源巨人的肩膀之上。
 各大云厂商的“云数据库”大多直接或间接基于开源数据库衍生、优化、深度整合，没了开源，他们的产品根基都将不复存在。
 
 然而时至今日，云厂商从开源社区赚得盆满钵满，却很少进行对等贡献或反馈，导致围绕“[云厂商白嫖开源](/db/redis-oss/)”这个问题，
@@ -102,7 +102,7 @@ Deepseek 的成功也好，PostgreSQL 越做越大也好，都是脚踏实地站
 
 [记一次阿里云 DCDN 加速仅 32 秒就欠了 1600 的问题处理（扯皮）](https://mp.weixin.qq.com/s/0Wnv1B80Tk4J03X3uAm4Ww) 转
 
-[阿里云故障预报：本次事故将持续至 20 年后？](/cloud/aliyun-ha/)
+[阿里云故障预报：本次事故将持续至 20 年后？](https://mp.weixin.qq.com/s/G41IN2y8DrC002FQ_BXtXw)
 
 [阿里云新加坡可用区 C 故障，网传机房着火](https://mp.weixin.qq.com/s/EDRmP7ninfSx-CgNDb8mpg)
 
@@ -122,7 +122,7 @@ Deepseek 的成功也好，PostgreSQL 越做越大也好，都是脚踏实地站
 
 [阿里云周爆：云数据库管控又挂了](/cloud/aliyun-weekly-crash/)
 
-[【阿里】云计算史诗级大翻车来了](/cloud/aliyun/)
+[【阿里】云计算史诗级大翻车来了](https://mp.weixin.qq.com/s/cTge3xOlIQCALQc8Mi-P8w)
 
 [云厂商眼中的客户：又穷又闲又缺爱](https://mp.weixin.qq.com/s/y9IradwxTxOsUGcOHia1XQ) 马工
 

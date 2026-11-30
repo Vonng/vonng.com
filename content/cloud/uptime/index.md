@@ -57,12 +57,14 @@ DHH指出了维护良好可用性的最佳实践 —— **在冗余硬件上运�
 
 因此当我们在进行架构设计与评审时，不妨用复杂性的视角来进行额外的审视。更多关于复杂度的讨论，请参考下列文章：
 
-[数据库应该放入K8S里吗？](https://mp.weixin.qq.com/s/4a8Qy4O80xqsnytC4l9lRg)
+## 推荐阅读
 
-[从降本增笑到真的降本增效](https://mp.weixin.qq.com/s/FIOB_Oqefx1oez1iu7AGGg)
+[数据库应该放入K8S里吗？](/db/db-in-k8s/)
 
-[把数据库放入Docker是一个好主意吗？](https://mp.weixin.qq.com/s/kFftay1IokBDqyMuArqOpg)
+[从降本增笑到真的降本增效](/cloud/smile/)
 
-[微服务是不是个蠢主意？](https://mp.weixin.qq.com/s/mEmz8pviahEAWy1-SA8vcg)
+[把数据库放入Docker是一个好主意吗？](/db/pg-in-docker/)
 
-[分布式数据库是伪需求吗？](https://mp.weixin.qq.com/s/-eaCoZR9Z5srQ-1YZm1QJA)
+[微服务是不是个蠢主意？](/db/microservice-bad-idea/)
+
+[分布式数据库是伪需求吗？](/db/distributive-bullshit/)

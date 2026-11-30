@@ -38,7 +38,7 @@ Slack 客服的回复模板确认了这一点：“我们已提前通知了工�
 
 所谓“迁移到阿里云”的出路，也远没有听起来那么通畅。
 
-4 月 1 日流出的 Slack 支持模板显示：通过阿里云 reseller 续购的路径仅适用于部分香港付费客户；对大陆和澳门用户，模板原文写着 “Slack via Alibaba Cloud is not available in China and Macau”。([yage.ai 分析文引用了完整模板](https://yage.ai/share/slack-china-workspace-exit-en-20260402.html))
+4 月 1 日流出的 Slack 支持模板显示：通过阿里云 reseller 续购的路径仅适用于部分香港付费客户；对大陆和澳门用户，模板原文写着“Slack via Alibaba Cloud is not available in China and Macau”。([yage.ai 分析文引用了完整模板](https://yage.ai/share/slack-china-workspace-exit-en-20260402.html))
 
 换句话说，如果你是大陆或澳门的用户，“阿里云迁移”从一开始就不是为你准备的。如果你是小团队，不管你在哪里，你连这个选项都看不到。
 

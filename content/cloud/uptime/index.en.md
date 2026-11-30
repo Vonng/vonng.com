@@ -56,12 +56,14 @@ Using my personal experience as an example, during Tantan's early-to-mid stages 
 
 Therefore, when we conduct architectural design and reviews, we might use the complexity perspective for additional scrutiny. For more discussion on complexity, please refer to the following articles:
 
+## Related reading
+
 [Should Databases Go into K8S?](/en/db/db-in-k8s/)
 
 [From Cost-Reduction Jokes to Real Cost Reduction](/en/cloud/smile/)
 
 [Is Putting Databases in Docker a Good Idea?](/en/db/pg-in-docker/)
 
-[Are Microservices a Stupid Idea?](/db/microservice-bad-idea/)
+[Are Microservices a Stupid Idea?](/db/microservice-bad-idea/) (in Chinese)
 
 [Are Distributed Databases False Needs?](/en/db/distributive-bullshit/)

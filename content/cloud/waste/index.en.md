@@ -146,7 +146,7 @@ The sticker price appears on the bill. The hidden cost does not. From the day yo
 
 Most of the time, this causes no problem at all. It is often quite comfortable. The problem appears only on the day you genuinely need to make a judgment: during technology selection, capacity expansion, an outage, a price increase, or a migration. On that day, you discover that you cannot make the call. Not because you lack data, but because you lack a map.
 
-A few days ago, I discussed *[The People Who Left the Cloud Made a Killing](/cloud/cloud-exit-2026/)* on Twitter. Someone replied that whether a company moves onto or off the cloud makes no difference to rank-and-file employees and means nothing to them. It is the boss’s concern; leaving the cloud is merely the boss trying to save money.
+A few days ago, I discussed *[The People Who Left the Cloud Made a Killing](/en/cloud/cloud-exit-2026/)* on Twitter. Someone replied that whether a company moves onto or off the cloud makes no difference to rank-and-file employees and means nothing to them. It is the boss’s concern; leaving the cloud is merely the boss trying to save money.
 
 That response proves the point. It did not even occur to him that this might have something to do with his own capabilities. When outsourcing becomes thorough enough, the missing piece no longer feels like an absence.
 

@@ -8,7 +8,7 @@ tags: [Cloud-Exit, RDS, PG Admin]
 ---
 > *Guo Degang has a comedy routine: "Say I tell a rocket scientist, your rocket is no good, the fuel is wrong. I think it should burn wood, better yet coal, and it has to be premium coal, not washed coal. If that scientist takes me seriously, he loses."*
 
-But regardless, Ma is still a respectable Swedish R&D engineer. Having never worked as a DBA yet daring to make sweeping generalizations and inflammatory statements takes considerable courage. We've crossed swords before in "[Why Are You Still Hiring DBAs](https://mp.weixin.qq.com/s/PqCD80H927s0yJrBr4QQqw)" and my response "[Are Cloud Databases an IQ Tax](/cloud/rds)".
+But regardless, Ma is still a respectable Swedish R&D engineer. Having never worked as a DBA yet daring to make sweeping generalizations and inflammatory statements takes considerable courage. We've crossed swords before in "[Why Are You Still Hiring DBAs](https://mp.weixin.qq.com/s/PqCD80H927s0yJrBr4QQqw)" and my response "[Are Cloud Databases an IQ Tax](/en/cloud/rds/)".
 
 When someone throws mud at everyone in this profession, someone needs to stand up and speak out. Therefore, I'm writing today to refute Ma's fallacious arguments in "[Why You Still Shouldn't Hire a DBA](https://mp.weixin.qq.com/s/CMRrqI2yBWlNbACHpNgL1g)".
 

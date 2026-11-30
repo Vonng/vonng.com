@@ -26,7 +26,7 @@ Supabase 是一个开箱即用的 BaaS，在 PostgreSQL 基础上提供了数据
 
 ![rds-supabase-banner.jpg](rds-supabase-banner.jpg)
 
-如此一来，阿里云相当于将 Supabase 正式纳入了自家数据库产品线的一部分。
+如此一来，阿里云相当于将 Supabase 正式纳入了自家数据库产品线。
 **对于国内用户而言**，由于 Supabase 官方云服务主要面向海外且访问不便，阿里云提供本地化的 Supabase 服务在 **使用层面** 确实降低了门槛。
 但对于 Supabase 这个原作者 创业公司来说，这无疑是 “噩梦成真”，“**如果巨头下场做你在做的事怎么办？**”
 或者更进一步，因为你开了源，云厂商直接拿去包装成自己的云服务卖跟你竞争，你怎么办？ ——眼下这个案例就是一个活生生的例子。
@@ -60,7 +60,7 @@ Apache 2.0 是最宽松的开源许可证之一，其核心条款明确允许商
 
 然而，Apache 2.0 许可证的唯一的实质性限制是 **商标保护**。
 许可证第 6 条明确规定："本许可证不授予使用许可方的商号、商标、服务标志或产品名称的权限"，仅允许在描述作品来源时的合理和惯例使用。
-这意味着阿里云可以使用 Supabase 的代码，但理论上不能使用 "Supabase" 这个名称
+这意味着阿里云可以使用 Supabase 的代码，但理论上不能使用 "Supabase" 这个名称。
 
 之前 AWS 在这件事上已经翻过车了 —— 觉得 ElasticSearch 开源嘛，就拉到云上包装成云服务卖，结果因为 ElasticSearch 这个商标的名字翻了大车，最后不得不用了个 OpenSearch 的名字。
 同理还有 DocumentDB 和 Valkey，阿里云显然是没有吸取这个教训，大大咧咧地用着 RDS Supabase，PolarDB Supabase，AnalyticDB Supabase 这样的名称提供服务。
@@ -113,25 +113,21 @@ Apache 2.0 是最宽松的开源许可证之一，其核心条款明确允许商
 阿里云之前在开源生态上其实是有一定的口碑的，一些开源产品也是通过合作的方式共赢共建的，包括 Qwen 系列开源模型也为阿里云上了大分。
 所以老冯也希望阿里云能爱惜自己的羽毛，毕竟口碑一旦臭了，就真的很难再救回来了 —— 等到阿里云也变成 “阿里高管空降山姆被全网疯狂抵制”，那就太晚了。
 
-## 参考阅读
+## Supabase、云服务与开源案例索引
 
 ### Supabase
 
 [别争了，AI 时代数据库已经尘埃落定](/db/db-for-ai/)
 
-[数据库茶水间：OpenAI 拟收购 Supabase？](/db/openai-supabase-rumor/)
 
 [PG 生态赢得资本市场青睐：Databricks 收购 Neon，Supabase 融资两亿美元，微软财报点名 PG](/pg/pg-capital-market/)
 
-[PG 系创业公司 Supabase：$80M C 轮融资](/pg/supabase-series-c/)
 
-[创业出海神器 Supabase 自建指南](/db/supabase/)
 
-[PG 系创业公司 Supabase：$80M C 轮融资](/pg/supabase-series-c/)
 
 [OrioleDB 奥利奥数据库来了！](/pg/orioledb-is-coming/)
 
-#### 阿里云
+### 阿里云
 
 [草台互殴，赔三千万？阿里大战小旺神](/misc/alibaba-vs-wangshen/)
 
@@ -183,13 +179,16 @@ Apache 2.0 是最宽松的开源许可证之一，其核心条款明确允许商
 
 [云厂商眼中的客户：又穷又闲又缺爱](https://mp.weixin.qq.com/s/y9IradwxTxOsUGcOHia1XQ) 马工
 
-#### 云与开源
+### 云与开源
 
-[ElasticSearch 又重新开源了？？？](/db/elasticsearch-reopen/)
+## 参考阅读
 
-[Redis 不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
-
-[范式转移：从云到本地优先](/cloud/paradigm/)
+- [创业出海神器 Supabase 自建指南](/db/supabase/)
+- [数据库茶水间：OpenAI 拟收购 Supabase？](/db/openai-supabase-rumor/)
+- [PG 系创业公司 Supabase：$80M C 轮融资](/pg/supabase-series-c/)
+- [Redis 不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
+- [ElasticSearch 又重新开源了？？？](/db/elasticsearch-reopen/)
+- [范式转移：从云到本地优先](/cloud/paradigm/)
 
 ---
 

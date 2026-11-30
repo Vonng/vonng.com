@@ -59,7 +59,7 @@ Normally, if you want to sell something bearing someone else’s mark, you get p
 
 Legality aside, this is just tacky. A giant cloud vendor hijacking a startup’s mark to boost its own SKU screams “brand squatting.” Unsuspecting users might think Supabase officially partnered with Alicloud. Worse, once Alicloud dominates the domestic market under that name, the original Supabase brand is diluted before it even enters the country.
 
-From a contribution standpoint, Alicloud is free-riding years of Supabase R&D, dodging all the zero-to-one cost, yet offering zero code contributions, sponsorship, or community investment in return. It’s the classic “raise someone else’s kid, then snatch them away” play. No wonder people call this “eating the orphaned household”—take everything, leave nothing.
+From a contribution standpoint, Alicloud is free-riding on years of Supabase R&D, dodging all the zero-to-one cost, yet offering zero code contributions, sponsorship, or community investment in return. It’s the classic “raise someone else’s kid, then snatch them away” play. No wonder people call this “eating the orphaned household”—take everything, leave nothing.
 
 This mindset nukes ecosystems. Domestic clouds love to run monopoly plays: build everything themselves, starve out independent software vendors, and then wonder why the ecosystem stays barren. Alicloud’s Supabase land grab is just another data point.
 
@@ -71,7 +71,7 @@ Western hyperscalers get plenty of flak too, but AWS/Azure/GCP at least maintain
 
 ## Collateral damage to the ecosystem
 
-This isn’t just one company’s overreach; it’s a sign of how fragile innovation becomes when a platform giant decides to harvest it. Chinese founders joke about the “soul question”: what if Alibaba/Tencent/Bytedance clones your product? Supabase is the hottest BaaS startup on the planet. It bet on open source, community, and transparency. Now that openness is being turned against it to block an entire market. **Loose licenses became a liability once hyperscalers realized they could monetize without sharing.**
+This isn’t just one company’s overreach; it’s a sign of how fragile innovation becomes when a platform giant decides to harvest it. Chinese founders joke about the “soul question”: what if Alibaba/Tencent/ByteDance clones your product? Supabase is the hottest BaaS startup on the planet. It bet on open source, community, and transparency. Now that openness is being turned against it to block an entire market. **Loose licenses became a liability once hyperscalers realized they could monetize without sharing.**
 
 Will this push more founders away from permissive licenses? Will we see even more projects adopt SSPL-style clauses or go fully commercial? That’s already happening: [Redis](https://mp.weixin.qq.com/s/W5kOLxeJCIHjnWbIHc1Pzw), [Elasticsearch](https://mp.weixin.qq.com/s/NdeeYn10qQ0xBPL-67IXdQ), [MongoDB](https://mp.weixin.qq.com/s/I3ug7Qv9jz3-uD3x_N1jKw), Grafana, MinIO—they’ve all tightened licenses or gone source-available to block exactly this behavior. Open source is turning into a salt flat because clouds keep draining the water table.
 

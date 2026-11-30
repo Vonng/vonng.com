@@ -30,7 +30,7 @@ Venmo 收到 8000 份故障报告，用户的数字钱包瞬间"消失"。在现
 Epic Games 的 Fortnite、任天堂的 Pokémon GO、育碧的彩虹六号集体失声。
 对这些依赖用户粘性的平台而言，每小时的宕机都可能意味着永久的用户流失。
 
-英国的政府网站，税务，海关，银行系统受到影响，多家航空公司内部系统受损导致部分航班运营混乱。
+英国的政府网站、税务、海关、银行系统受到影响，多家航空公司内部系统受损，导致部分航班运营混乱。
 更讽刺的是，Amazon 自家产品全线翻车 —— 购物网站、Alexa、Ring 门铃、Prime Video，甚至 AWS 自己的工单系统都未能幸免。
 这充分说明：**即使是 AWS 的创造者，也无法避免对 us-east-1 的单点依赖**。
 
@@ -73,16 +73,16 @@ us-east-1 的特殊地位源于历史 —— 作为 AWS 的第一个区域，19 
 | **触发因素** | 人为错误 (胖手指)                 | 扩容 (线程限制)                                            | DNS 解析失败 (原因未披露)                                        |
 | **核心服务** | S3                         | Kinesis                                              | DynamoDB                                               |
 | **持续时间** | ~4 小时                       | 17 小时                                                 | 16 小时                                                   |
-| **级联机制** | S3 → EC2 → EBS → Lambda    | Kinesis → EventBridge → ECS/EKS → CloudWatch→Cognito | DNS → DynamoDB → IAM → EC2 → NLB → Lambda / CloudWatch |
+| **级联机制** | S3 → EC2 → EBS → Lambda    | Kinesis → EventBridge → ECS/EKS → CloudWatch → Cognito | DNS → DynamoDB → IAM → EC2 → NLB → Lambda / CloudWatch |
 | **恢复挑战** | 大规模子系统重启                   | 渐进式服务器重启，路由映射重建                                      | 重试风暴，积压处理，NLB 健康检查恢复                                    |
-| **监控失明** | Service Health Dashboard 宕机 | CloudWatch 降级                                        | CloudWatch 和 服务健康看板受影响                                 |
-| **全局影响** | US-EAST-1，但影响依赖服务          | US-EAST-1 区域                                          | 全球(IAM、全局表依赖)                                          |
+| **监控失明** | Service Health Dashboard 宕机 | CloudWatch 降级                                        | CloudWatch 和服务健康看板受影响                                 |
+| **全局影响** | US-EAST-1，但影响依赖服务          | US-EAST-1 区域                                          | 全球（IAM、全局表依赖）                                          |
 | **经济影响** | $1.5 亿(S&P 500 公司)           | 未公开估计                                                | 数十亿～数千亿美元                                              |
 {.wide .expand}
 
 ### 循环依赖的死亡螺旋
 
-: AWS 各项基础服务深度耦合，各项基础服务（IAM，EC2 管理，ELB）依赖 DynamoDB，DynamoDB 又依赖这些服务 —— 这种循环依赖会导致架构复杂度指数增长，
+: AWS 各项基础服务深度耦合，各项基础服务（IAM、EC2 管理、ELB）依赖 DynamoDB，DynamoDB 又依赖这些服务 —— 这种循环依赖会导致架构复杂度指数增长，
 系统复杂度被隐藏在微服务的层层抽象之下，极大拉高故障分析定位，处理解决的难度与时长。平时岁月静好，故障时却成为死亡陷阱。
 我们已经在 [阿里云](/cloud/aliyun/)，[OpenAI](/cloud/openai-failure/)，[滴滴](/cloud/smile/) 这些公司的翻车案例中见过太多类似的例子了。
 
@@ -96,7 +96,7 @@ us-east-1 的特殊地位源于历史 —— 作为 AWS 的第一个区域，19 
 #### 监控系统的自我失明
 
 : 最荒谬的是，AWS 自己的监控工具也依赖被监控的服务。当故障发生时，监控系统也随之失明。这创造了一个悖论：最需要监控数据的时候，恰恰是监控系统最不可用的时候。
-外部监控平台如 Datadog 同样托管在 AWS 上，形成了"自己监控自己"的闭环。故障发生 75 分钟后，AWS 状态页面仍然是 “万里江山一片绿” —— 也许不是他们在撒谎，而是监控系统自己也瘫痪了。
+外部监控平台如 Datadog 同样托管在 AWS 上，形成了"自己监控自己"的闭环。故障发生 75 分钟后，AWS 状态页面仍然是“万里江山一片绿” —— 也许不是他们在撒谎，而是监控系统自己也瘫痪了。
 
 #### 断路器的集体缺席
 
@@ -109,7 +109,7 @@ AWS 最终被迫手动介入，通过人工限流来控制局面 —— 这种�
 在运维圈里有句名言 —— “***It’s always DNS***”。任何经验丰富的 SRE 遇到这种事都会优先检查 DNS。
 但 AWS 团队却在黑暗中摸索了两个多小时，然后又在断路限流的路上挣扎了五个小时。精锐尽失的团队难堪大任，这无疑是草台班子理论的又一例证。
 
-2022-2025 年间，亚马逊裁员超过 27000 人。内部文件显示，各个级别 "不希望流失的人才" （Regretted Attrition）的流失率高达 69-81%。
+2022–2025 年间，亚马逊裁员超过 27000 人。内部文件显示，各个级别 "不希望流失的人才" （Regretted Attrition）的流失率高达 69–81%。
 强制返回办公室政策进一步推动高级人才离职。[Justin Garrison 在 2023 年离职时就预言会有更多大规模故障](https://justingarrison.com/blog/2023-12-30-amazons-silent-sacking/) —— 事实证明他还是太乐观。
 
 > Regretted Attrition：**即企业本不希望他们离职、但他们仍主动离开的员工**。即在所有离职员工中，有 69–81% 属于公司不希望失去的人。
@@ -133,7 +133,7 @@ AWS 最终被迫手动介入，通过人工限流来控制局面 —— 这种�
 在云服务商的营销话术中，“99.99% 可用性”、“全球多活冗余”、“企业级可靠性”是标配承诺。
 但将 AWS、Azure、Google Cloud 近年的实际故障记录摆在一起，云可靠性的神话开始动摇。
 [Cherry Servers 在 2025 年发布的研究](https://www.cherryservers.com/blog/cloud-outages) 揭示了残酷的数据：
-过去一年 AWS 发生了 38 次故障，平均恢复时间 1.5 小时；Google Cloud 发生了 78 次，平均 5.8 小时；Azure 虽仅 9 次，但平均时长高达 14.6 小时
+过去一年 AWS 发生了 38 次故障，平均恢复时间 1.5 小时；Google Cloud 发生了 78 次，平均 5.8 小时；Azure 虽仅 9 次，但平均时长高达 14.6 小时。
 
 | Cloud Provider  | Incidents (2024.08 – 2025.08)     | Average Duration |
 |:----------------|:----------------------------------|:-----------------|
@@ -279,25 +279,20 @@ US‑EAST‑1 区域新建 EC2 实例启动问题的恢复取得进展，现已�
 - [知乎挂了：证书问题还是 CDN 翻车？](/cloud/zhihu-outage/)
 - [阿里云故障，CDN 挂了，记得申请 SLA 赔付](/cloud/aliyun-cdn-sla/)
 - [Apple,Google,FB,TG 160 亿登录信息泄露](/cloud/16b-credentials-leak/)
-- [带瘫全球互联网，Google 云/Cloudflare 全球故障](/cloud/gcp-cf-outage/)
 - [大故障：阿里云核心域名被拖走了](/cloud/aliyun-domain-seized/)
 - [深度分析：迪奥数据泄露事件，云配置失当的锅？](/cloud/dior-leak/)
 - [10 万用户的软件，因腾讯云欠费 2 元灰飞烟灭？](/cloud/tencent-2yuan/)
-- [AWS 东京可用区故障：影响 13 项服务](/cloud/aws-tokyo-outage/)
 - [Shopify：愚人节真的翻车了](https://mp.weixin.qq.com/s/9352Km9U-mnv8dmsHhSdMg)
 - [Oracle 云大翻车：6 百万用户认证数据泄漏](/cloud/oracle-cloud-leak/)
-- [OpenAI 全球宕机复盘：K8S 循环依赖](/cloud/openai-failure/)
 - [支付宝崩了？双十一整活王又来了](https://mp.weixin.qq.com/s/D2XmL2YYN2kqHtwFN4FVGQ)
 - [草台回旋镖：Apple Music 证书过期服务中断](/cloud/apple-music-cert/)
-- [阿里云：高可用容灾神话的破灭](/cloud/aliyun-ha/)
-- [阿里云故障预报：本次事故将持续至 20 年后？](/cloud/aliyun-ha/)
+- [阿里云故障预报：本次事故将持续至 20 年后？](https://mp.weixin.qq.com/s/G41IN2y8DrC002FQ_BXtXw)
 - [阿里云盘灾难级 BUG：能看别人照片？](/cloud/aliyun-drive-bug/)
 - [阿里云新加坡可用区 C 故障，网传机房着火](https://mp.weixin.qq.com/s/EDRmP7ninfSx-CgNDb8mpg)
 - [这次轮到 WPS 崩了](https://mp.weixin.qq.com/s/BLHaiMYGpUTjMhP7msGHhA)
 - [草台班子唱大戏，阿里云 RDS 翻车记](/cloud/rds-failure/)
 - [我们能从网易云音乐故障中学到什么？](/cloud/netease/)
 - [GitHub 全站故障，又是数据库上翻的车？](/cloud/github-outage/)
-- [全球 Windows 蓝屏：甲乙双方都是草台班子](/cloud/bsod-friday/)
 - [阿里云又挂了，这次是光缆被挖断了？](/cloud/aliyun-fiber-cut/)
 - [删库：Google 云爆破了大基金的整个云账户](/cloud/gcp-unisuper/)
 - [云上黑暗森林：打爆云账单，只需要 S3 桶名](/cloud/s3-scam/)
@@ -309,7 +304,6 @@ US‑EAST‑1 区域新建 EC2 实例启动问题的恢复取得进展，现已�
 - [互联网故障背后的草台班子们](https://mp.weixin.qq.com/s/OxhhJ4U1P43di_eaE1uGPw) 马工
 - [从降本增笑到真的降本增效](/cloud/smile/)
 - [阿里云周爆：云数据库管控又挂了](/cloud/aliyun-weekly-crash/)
-- [我们能从阿里云史诗级故障中学到什么](/cloud/aliyun/)
 - [【阿里】云计算史诗级大翻车来了](/cloud/aliyun/)
 
 ### **云资源**
@@ -332,13 +326,22 @@ US‑EAST‑1 区域新建 EC2 实例启动问题的恢复取得进展，现已�
 - [花钱买罪受的大冤种：逃离云计算妙瓦底](/cloud/patsy/)
 - [草台班子唱大戏，阿里云 RDS 翻车记](/cloud/rds-failure/)
 - [DHH 下云：S3 晚搬一天，就多花四万](/cloud/dhh-s3-migration/)
-- [DHH：下云超预期，能省一个亿](/cloud/odyssey-done/)
 - [先优化碳基 BIO 核，再优化硅基 CPU 核](/db/bio-core-cpu-core/)
 - [单租户时代：SaaS 范式转移](/cloud/single-tenant-saas/)
 - [拒绝用复杂度自慰，下云也保稳定运行](/cloud/uptime/)
 - [半年下云省千万：DHH 下云 FAQ 答疑](/cloud/cloud-exit-faq/)
-- [是时候放弃云计算了吗？](/cloud/odyssey/)
+- [是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 - [下云奥德赛](/cloud/odyssey/)
+
+## 推荐阅读
+
+- [带瘫全球互联网，Google 云/Cloudflare 全球故障](/cloud/gcp-cf-outage/)
+- [OpenAI 全球宕机复盘：K8S 循环依赖](/cloud/openai-failure/)
+- [我们能从阿里云史诗级故障中学到什么](/cloud/aliyun/)
+- [AWS 东京可用区故障：影响 13 项服务](/cloud/aws-tokyo-outage/)
+- [阿里云：高可用容灾神话的破灭](/cloud/aliyun-ha/)
+- [全球 Windows 蓝屏：甲乙双方都是草台班子](/cloud/bsod-friday/)
+- [DHH：下云超预期，能省一个亿](/cloud/odyssey-done/)
 
 ---
 

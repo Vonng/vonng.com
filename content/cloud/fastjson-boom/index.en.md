@@ -98,15 +98,15 @@ Success turns a shortcut into experience. Organizations confuse sequence with ca
 
 A description becomes a prescription, then a performance system and muscle memory. One project's emergency plan—run first, patch later—becomes reusable engineering wisdom.
 
-MySQL presents a larger bill. [Jepsen's analysis of MySQL 8.0.34](https://jepsen.io/analyses/mysql-8.0.34) found lost updates, internal-consistency violations, and non-monotonic views under default `Repeatable Read`. That behavior satisfies neither PL-2.99 repeatable read nor snapshot isolation and is only somewhat stronger than `Read Committed`. I discuss the result in [“Is MySQL's Correctness Really This Bad?”](/db/bad-mysql/).
+MySQL presents a larger bill. [Jepsen's analysis of MySQL 8.0.34](https://jepsen.io/analyses/mysql-8.0.34) found lost updates, internal-consistency violations, and non-monotonic views under default `Repeatable Read`. That behavior satisfies neither PL-2.99 repeatable read nor snapshot isolation and is only somewhat stronger than `Read Committed`. I discuss the result in [“Is MySQL's Correctness Really This Bad?”](/en/db/bad-mysql/).
 
-When one server was insufficient, Cobar, TDDL, DRDS, and MyCat built an ecosystem around sharding. Discarded transactions then prompted GTS and Seata; skew, cross-shard joins, global IDs, and resharding produced specialist roles; finally came OceanBase and PolarDB. One shortcut's assumptions propagated until sunk cost pointed only further in.
+When one server was insufficient, Cobar, TDDL, DRDS, and MyCat built an ecosystem around sharding. The loss of cross-shard transaction guarantees then prompted GTS and Seata; skew, cross-shard joins, global IDs, and resharding produced specialist roles; finally came OceanBase and PolarDB. One shortcut's assumptions propagated until sunk cost pointed only further in.
 
 ## 5. Who Signs, Who Gets Promoted, Who Pays
 
 No company says correctness is unimportant. Incentives say it more effectively. Releases must happen this quarter; the backlog reaches next year. Features have dates and enter weekly reports; security debt does neither. Three quiet years maintaining a library make a weak promotion story. A new system built in three months writes its own headline.
 
-In a [2019 interview](https://gitee.com/gitee-stars/18), FastJSON author Shaojin Wen said he maintained FastJSON and Druid in his spare time: attention to one reduced attention to the other. He also said Alibaba backed some critical open-source projects, so this is not evidence that Alibaba never funded open source. It asks something narrower: did a massively deployed parser on a high-risk boundary receive governance proportional to its blast radius?
+In a [2019 interview](https://gitee.com/gitee-stars/18), FastJSON author Shaojin Wen said he maintained FastJSON and Druid in his spare time: attention to one reduced attention to the other. He also said Alibaba backed some critical open-source projects, so this is not evidence that Alibaba never funded open source. His account raises a narrower question. Did a massively deployed parser on a high-risk boundary receive governance proportional to its blast radius?
 
 ![Interview with FastJSON author Shaojin Wen](fastjson-maintainer.webp)
 
@@ -140,7 +140,7 @@ The boundary is reappearing in AI agents. `AutoType` lets external type data inf
 
 This case is harder. `AutoType` can be removed; prompt injection cannot, because instructions and data both reach language models as natural language. OpenAI calls it an evolving [frontier security challenge](https://openai.com/index/prompt-injections/). Defenses assume the model will eventually be deceived and limit the consequences through least privilege, isolation, sandboxes, confirmation for sensitive actions, and deterministic authorization. There is no universal model-level `SafeMode`; the surrounding system must provide one.
 
-Deployment still starts by connecting production, attaching an MCP server, and granting write access for a better demo. Previously, difficulty imposed a brake: years spent learning consistency, recovery, concurrency, durability, and compatibility acted as tuition and a qualifying exam.
+Deployment still starts by connecting to the production database, attaching an MCP server, and granting write access for a better demo. Previously, difficulty imposed a brake: years spent learning consistency, recovery, concurrency, durability, and compatibility acted as tuition and a qualifying exam.
 
 That filter is disappearing. A friend used Codex to produce and put online Rust rewrites of Kafka, Neo4j, and DuckDB in two weeks, complete with APIs, READMEs, architecture diagrams, benchmarks, and manifestos. They may be toys, but their creator may lack the knowledge to recognize them as toys. Ignorance no longer prevents a convincing imitation.
 

@@ -71,7 +71,7 @@ Translated into plain English: once Tencent moved 13,000 skills onto its own ser
 
 That logic is like opening a clone store across the street from someone else's shop and then saying, "Look, your foot traffic is down. I reduced your operating pressure."
 
-Andy Stewart (@manateelazycat) called out the absurdity on X: Tencent was criticized for pushing the upstream bill higher, yet its answer was not apology or sponsorship, but a calculator.
+Andy Stewart (@manateelazycat) called out the absurdity on X: Tencent was criticized for pushing the upstream bill higher, yet its answer was not an apology or sponsorship, but a calculator.
 
 > [!SOCIAL] Andy Stewart `@manateelazycat`
 >

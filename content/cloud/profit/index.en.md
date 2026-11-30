@@ -22,7 +22,7 @@ tags: [Cloud-Exit, Business]
 
 ## Public Cloud Margins Worse Than Sand Mining
 
-In "[Are Cloud Disks Pig-Butchering Schemes](/cloud/ebs/)," "[Are Cloud Databases Intelligence Tax](/cloud/rds/)," and "[Are Cloud SLAs Placebo or Toilet Paper Contracts](/cloud/sla/)," we've studied the true costs of key cloud services. Enterprise-scale cloud servers cost 5-10x self-building per core·month, cloud databases can reach over 10x, cloud disks can be 100x+ higher. With this pricing model, cloud margins of 80-90% wouldn't be surprising.
+In "[Are Cloud Disks Pig-Butchering Schemes](/en/cloud/ebs/)," "[Are Cloud Databases Intelligence Tax](/en/cloud/rds/)," and "[Are Cloud SLAs Placebo or Toilet Paper Contracts](/en/cloud/sla/)," we've studied the true costs of key cloud services. Enterprise-scale cloud servers cost 5-10x self-building per core·month, cloud databases can reach over 10x, cloud disks can be 100x+ higher. With this pricing model, cloud margins of 80-90% wouldn't be surprising.
 
 Industry benchmarks AWS and Azure easily achieve 60% and 70% margins. Looking at domestic cloud computing, margins generally hover between single digits to **15%**. Top dog Alibaba-Cloud at most gives a "projected long-term overall margin of 40%." As for cloud vendors like Kingsoft Cloud, margins directly drop to **2.1%**—worse than working sand mining jobs.
 
@@ -82,7 +82,7 @@ So, **who will eat cloud**? **Cloud native movement** is open source community's
 
 Actually, truly responsible for cloud services' daily, high-frequency, operational core work is often not experts themselves, but **management software**—**meta-software precipitating expert experience**. Once these cloud management software have open source alternatives, open source software breaking commercial software monopolies will replay.
 
-This time, [**local-first**](/cloud/paradigm/) management software overturns cloud management software. PaaS losing **monopoly degree** will make cloud vendors lose partial **pricing power**, then **profits suffer**. But what truly hurts cloud is **fundamental IaaS resource business losing barriers, forced to directly face pure resource vendor price wars.**
+This time, [**local-first**](/en/cloud/paradigm/) management software overturns cloud management software. PaaS losing **monopoly degree** will make cloud vendors lose partial **pricing power**, then **profits suffer**. But what truly hurts cloud is **fundamental IaaS resource business losing barriers, forced to directly face pure resource vendor price wars.**
 
 ## Service Competitiveness Gradually Neutralized
 

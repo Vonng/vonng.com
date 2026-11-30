@@ -41,7 +41,7 @@ tags: [下云, 翻译]
 
 以下是 DHH 下云过程的完整记录与答疑。
 
-- [是时候放弃云计算了吗？](/cloud/odyssey/)
+- [是时候放弃云计算了吗？](https://mp.weixin.qq.com/s/CicctyvV1xk5B-AsKfzPjw)
 - [下云奥德赛](/cloud/odyssey/)
 - [半年下云省千万：DHH 下云 FAQ 答疑](/cloud/cloud-exit-faq/)
 - [先优化碳基 BIO 核，再优化硅基 CPU 核](/db/bio-core-cpu-core/)
@@ -102,7 +102,7 @@ tags: [下云, 翻译]
 
 ![hetzner.png](hetzner.png)
 
-之前阻止用户这样做的主要阻碍是数据库，k8s 这样的[**PaaS 自建太难**](/cloud/finops)，但现在已经有无数的 PaaS 专门店供应商能比云厂商提供更好的解决方案了。（比如 MinIO 之于 S3，[**Pigsty**](https://pigsty.io) 之于 RDS，SealOS 之于 K8S，AutoMQ 之于 Kafka，…… ）
+之前阻止用户这样做的主要阻碍是数据库，k8s 这样的[**PaaS 自建太难**](/cloud/finops/)，但现在已经有无数的 PaaS 专门店供应商能比云厂商提供更好的解决方案了。（比如 MinIO 之于 S3，[**Pigsty**](https://pigsty.io) 之于 RDS，SealOS 之于 K8S，AutoMQ 之于 Kafka，…… ）
 
 实际上，越来越多的云厂商也开始意识到这一点，例如 DigitalOcean，Hentzer，Linode，Cloudflare 都开始推出 “诚实定价”，物美价廉的云服务产品。
 用户可以在享受到云上各种便利的前提下，使用几十分之一的成本直接从这些 “平价云” 购买相应的资源。
