@@ -8,7 +8,7 @@ tags: [PostgreSQL, MongoDB, PG生态, 扩展]
 ---
 **MongoDB** 曾经是一项令人惊叹的技术，让开发者能够抛开关系型数据库的“模式束缚”，快速构建应用程序。然而随着时间推移，MongoDB 放弃了它的开源本质，这使得许多开源项目和早期商业项目无法使用它。
 
-大多数 MongoDB 用户其实并不需要 MongoDB 提供的高级功能，但他们确实需要一个易于使用的 **开源** 文档数据库解决方案。PostgreSQL 的 JSON 功能支持已经足够完善了：二进制存储 JSONB，GIN 任意字段索引 ，各种 JSON 处理函数，JSON PATH 和 JSON Schema，PG早已是一个功能完备，性能强大的文档数据库了。但是提供替代的功能，和 **直接仿真** 还是不一样的。
+大多数 MongoDB 用户其实并不需要 MongoDB 提供的高级功能，但他们确实需要一个易于使用的 **开源** 文档数据库解决方案。PostgreSQL 的 JSON 功能支持已经足够完善了：二进制存储 JSONB，GIN 任意字段索引，各种 JSON 处理函数，JSON PATH 和 JSON Schema。PG 早已是一个功能完备、性能强大的文档数据库了。但是提供替代的功能和 **直接仿真** 还是不一样的。
 
 为了填补这个空白，**FerretDB** 应运而生，旨在提供一个 **真正开源** 的 **MongoDB** 替代。这是一个非常有趣的项目，之前的名字叫 “**MangoDB**”，因为有碰瓷 "**MongoDB**" 的嫌疑（芒果DB vs 蒙古DB），所以在 1.0 版本改成了现在的名字 FerretDB。FerretDB 可以为使用 MongoDB 驱动的应用提供一个丝滑迁移到 PostgreSQL 的过渡方案。
 
@@ -71,7 +71,7 @@ ferret-ha:
 
 ### 安装MongoSH
 
-您可以使用 MongoSH 作为客户端工具访问 FerretDB 集群
+您可以使用 MongoSH 作为客户端工具访问 FerretDB 集群。
 
 ```bash
 cat > /etc/yum.repos.d/mongo.repo <<EOF

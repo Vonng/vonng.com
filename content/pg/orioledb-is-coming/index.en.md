@@ -54,7 +54,7 @@ CREATE TABLE blog_post
 
 Currently, OrioleDB is a storage engine PG extension plugin. However, because some storage engine API patches needed haven't entered the PG mainline yet, it currently requires a patched PG kernel to run. If things go smoothly, when these patches are merged into the mainline in PostgreSQL 18, a modified kernel won't be needed anymore.
 
-| Name | Link                                                              | Version                                                                                      |               |
+|      | Name                                                              | Link                                                                                         | Version       |
 |------|-------------------------------------------------------------------|----------------------------------------------------------------------------------------------|---------------|
 | ✅    | Add missing inequality searches to rbtree                         | [Link](https://github.com/postgres/postgres/commit/e57519a4637a8d88ae993ac1273d2b59d03a0f75) | PostgreSQL 16 |
 | ✅    | Document the ability to specify TableAM for pgbench               | [Link](https://github.com/postgres/postgres/commit/f77ff083350eb5a2625a4dbfca61d15b66c4918b) | PostgreSQL 16 |
@@ -88,7 +88,7 @@ OrioleDB recently changed its slogan from "high-performance OLTP storage engine"
 
 > [Oriole joins Supabase](https://supabase.com/blog/supabase-acquires-oriole)
 
-As a "cloud database service provider," putting users' cold data on ["cheap" object storage](/cloud/s3/) instead of [expensive "EBS" cloud block storage](/cloud/ebs/) is obviously very profitable. Plus this makes databases stateless "cattle" that can be destroyed, created, and scaled at will in K8S. So I completely understand their motivation.
+As a "cloud database service provider," putting users' cold data on ["cheap" object storage](/en/cloud/s3/) instead of [expensive "EBS" cloud block storage](/en/cloud/ebs/) is obviously very profitable. Plus this makes databases stateless "cattle" that can be destroyed, created, and scaled at will in K8S. So I completely understand their motivation.
 
 So when OrioleDB not only provides a new storage engine but also supports putting data on object storage, I'm quite happy. PG over S3 projects aren't new, but this is the first one that's mature enough, doesn't deviate from mainline, and is open source.
 

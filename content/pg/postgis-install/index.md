@@ -6,15 +6,15 @@ summary: >
   PostGIS是PG的杀手锏插件，但编译安装可不容易。
 tags: [PostgreSQL, PG管理, 扩展]
 ---
-强烈建议使用使用 yum / apt 命令从 PostgreSQL 官方二进制仓库安装 PostGIS。
+强烈建议使用 yum / apt 命令从 PostgreSQL 官方二进制仓库安装 PostGIS。
 
 > 参考<http://www.postgresonline.com/journal/archives/362-An-almost-idiots-guide-to-install-PostgreSQL-9.5,-PostGIS-2.2-and-pgRouting-2.1.0-with-Yum.html>
 
 ## 1. 安装环境
 
 - CentOS 7
-- PostgreSQL10
-- PostGIS2.4
+- PostgreSQL 10
+- PostGIS 2.4
 - PGROUTING2.5.2
 
 ## 2. PostgreSQL10安装
@@ -115,7 +115,7 @@ SELECT postgis_full_version();
 此类工具一般系统都自带。
 
 * GCC与G++，版本至少为 `4.x`。
-* GNU Make，CMake， Autotools
+* GNU Make、CMake、Autotools
 * Git
 
 CentOS下直接通过 `sudo yum install gcc gcc-c++ git autoconf automake libtool m4` 安装。
@@ -145,7 +145,7 @@ cd ..
 
 ### Proj
 
-为PostGIS提供坐标投影支持，目前最新版本为4.9.3 ：[下载](http://proj4.org/download.html)
+为 PostGIS 提供坐标投影支持，目前最新版本为 4.9.3：[下载](http://proj4.org/download.html)
 
 ```bash
 # 此URL有可能过期，检查这里http://proj4.org/download.html

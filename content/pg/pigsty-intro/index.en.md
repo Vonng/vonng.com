@@ -12,7 +12,7 @@ tags: [PostgreSQL, Pigsty, RDS]
 
 ![Ready-to-Use PostgreSQL Distribution: Pigsty — What is Pigsty (figure 1)](pigsty-v09-1.jpg)
 
-A **distribution** refers to a complete database solution consisting of a database kernel and its suite of software packages. For example, Linux is an **operating system kernel**, while RedHat, Debian, and SUSE are **operating system distributions** based on this kernel. PostgreSQL is a **database kernel**, while **Pigsty**, BigSQL, Percona, various cloud RDS services, and rebranded databases are **database distributions** based on this kernel.
+A **distribution** refers to a complete database solution consisting of a database kernel and its suite of software packages. For example, Linux is an **operating system kernel**, while Red Hat, Debian, and SUSE are **operating system distributions** based on this kernel. PostgreSQL is a **database kernel**, while **Pigsty**, BigSQL, Percona, various cloud RDS services, and rebranded databases are **database distributions** based on this kernel.
 
 Pigsty differs from other database distributions with five core features:
 
@@ -26,7 +26,7 @@ These five characteristics make Pigsty truly a **ready-to-use** PostgreSQL distr
 
 ### Who Would Be Interested?
 
-Pigsty's target user groups include: DBAs, architects, OPS personnel, software vendors, cloud vendors, business developers, kernel developers, data developers; people interested in data analysis and data visualization; students, novice programmers, and users interested in trying databases.
+Pigsty's target user groups include DBAs, architects, OPS personnel, software vendors, cloud vendors, business developers, kernel developers, data developers; people interested in data analysis and data visualization; students, novice programmers, and users interested in trying databases.
 
 For professional users like DBAs and architects, Pigsty provides a unique **professional-grade** PostgreSQL monitoring system, offering irreplaceable value for database management. Additionally, Pigsty comes with a **stable and reliable**, battle-tested production-grade PostgreSQL deployment solution that can automatically deploy PostgreSQL database clusters with monitoring and alerting, log collection, service discovery, connection pooling, load balancing, VIP, and high availability in production environments.
 
@@ -88,7 +88,7 @@ Pigsty aims to lower PostgreSQL's usage barrier, so extensive work has been done
 
 Pigsty deployment consists of three steps: download source code, configure environment, execute installation, all can be completed with one command. It follows the classic software installation pattern and provides a configuration wizard. All you need to prepare is a CentOS7.8 machine and root privileges. When managing new nodes, Pigsty uses Ansible to initiate management via ssh without requiring agent installation, making it easy even for novices to complete deployment.
 
-Pigsty can manage hundreds of high-spec production nodes in production environments, and can also run independently on local 1-core 1GB virtual machines as ready-to-use database instances. When used on local computers, Pigsty provides a **sandbox** based on Vagrant and Virtualbox. It can spin up database environments identical to production with one command, for learning, development, testing, data analysis, data visualization, and other scenarios.
+Pigsty can manage hundreds of high-spec production nodes in production environments, and can also run independently on local 1-core 1GB virtual machines as ready-to-use database instances. When used on local computers, Pigsty provides a **sandbox** based on Vagrant and VirtualBox. It can spin up database environments identical to production with one command, for learning, development, testing, data analysis, data visualization, and other scenarios.
 
 ![Ready-to-Use PostgreSQL Distribution: Pigsty — Installation Deployment (figure 7)](pigsty-v09-7.jpg)
 
@@ -106,7 +106,7 @@ For management and usage, Pigsty provides different levels of user interfaces to
 
 ## Flexible Open Extension Mechanism
 
-PostgreSQL's **extensibility** has always been praised, with various extension plugins making PostgreSQL the most advanced open-source relational database. Pigsty also respects this value, providing an extension mechanism called "Datalet" that allows users and developers to further customize Pigsty for "unexpected" use cases, such as: data analysis and visualization.
+PostgreSQL's **extensibility** has always been praised, with various extension plugins making PostgreSQL the most advanced open-source relational database. Pigsty also respects this value, providing an extension mechanism called "Datalet" that allows users and developers to further customize Pigsty for "unexpected" use cases, such as data analysis and visualization.
 
 ![Ready-to-Use PostgreSQL Distribution: Pigsty — Flexible Open Extension Mechanism (figure 9)](pigsty-v09-9.jpg)
 
@@ -141,7 +141,7 @@ Pigsty is built around the open-source database PostgreSQL. PostgreSQL is the wo
 
 Initially, Pigsty didn't have such grand goals. Because I couldn't find any monitoring system on the market that met my needs, I had to roll up my sleeves and make one myself. Unexpectedly, it worked exceptionally well, and quite a few external organizations and PG users hoped to use it. Subsequently, deployment and delivery of the monitoring system became a problem, so the database deployment management part was added; after production environment application, developers wanted local sandbox environments for testing, so local sandboxes were added; users complained that ansible wasn't user-friendly, so the `pigsty-cli` command-line tool wrapper was created; users wanted to edit configuration files through UI, so Pigsty GUI was born. Like this, needs grew and features became richer, Pigsty became more complete through long-term polishing, far exceeding initial expectations.
 
-Doing this is itself a challenge — making a distribution is somewhat like making a RedHat, making a SUSE, making an "RDS product." Usually only professional companies and teams of a certain scale would attempt this. But I just wanted to try: is it possible for one person? Actually, besides being slower, there's nothing impossible. Switching between product manager, developer, and end-user roles is a very interesting experience, and the biggest benefit of "eating dog food" is that you're both developer and user — you know what you need and won't slack off on your own requirements.
+Doing this is itself a challenge — making a distribution is somewhat like making a Red Hat, making a SUSE, making an "RDS product." Usually only professional companies and teams of a certain scale would attempt this. But I just wanted to try: is it possible for one person? Actually, besides being slower, there's nothing impossible. Switching between product manager, developer, and end-user roles is a very interesting experience, and the biggest benefit of "eating dog food" is that you're both developer and user — you know what you need and won't slack off on your own requirements.
 
 However, as Knuth said: "A system with too strong a personal touch cannot succeed." To make Pigsty a project with vigorous vitality, it must be open-sourced and used by more people. "When the initial design is complete and stable enough, the real challenge begins when various users use it in their own ways."
 

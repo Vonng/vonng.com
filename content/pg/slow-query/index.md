@@ -10,7 +10,7 @@ tags: [PostgreSQL, PG管理, 性能]
 
 慢查询是在线业务数据库的大敌，如何诊断定位慢查询是DBA的必修课题。
 
-本文介绍了使用监控系统 —— Pigsty诊断慢查询的一般方法论。
+本文介绍了使用监控系统 Pigsty 诊断慢查询的一般方法论。
 
 ## 慢查询：危害
 
@@ -18,7 +18,7 @@ tags: [PostgreSQL, PG管理, 性能]
 
 * 慢查询挤占数据库连接，导致普通查询无连接可用，堆积并导致数据库雪崩。
 * 慢查询长时间锁住了主库已经清理掉的旧版本元组，导致流复制重放进程锁死，导致主从复制延迟。
-* 查询越慢，查询间相互踩踏的几率越高，越容易产生死锁、锁等待，事务冲突等问题。
+* 查询越慢，查询间相互踩踏的几率越高，越容易产生死锁、锁等待、事务冲突等问题。
 * 慢查询浪费系统资源，拉高系统水位。
 
 因此，一个合格的DBA必须知道如何及时定位并处理慢查询。
@@ -39,7 +39,7 @@ tags: [PostgreSQL, PG管理, 性能]
 
 一种简单的方式当然是观察 `mean_time/max_time` 这类指标，从系统的Catalog中，您的确可以知道某类查询有 **史以来平均的响应时间**。对于定位慢查询来说，也许这样也算得上基本够用了。但是像这样的指标，只是系统在当前时刻的一个 **静态快照**，所以能够回答的问题是有限的。譬如说，您想看一看某个查询在加上新索引之后的性能表现是不是有所改善，用这种方式可能就会非常繁琐。
 
-`pg_stat_statements` 需要在 `shared_preload_library` 中指定，并在数据库中通过 `CREATE EXTENSION pg_stat_statements` 显式创建。创建扩展后即可通过视图 `pg_stat_statements` 访问查询统计信息
+`pg_stat_statements` 需要在 `shared_preload_library` 中指定，并在数据库中通过 `CREATE EXTENSION pg_stat_statements` 显式创建。创建扩展后即可通过视图 `pg_stat_statements` 访问查询统计信息。
 
 ### 慢查询的定义
 
@@ -63,7 +63,7 @@ tags: [PostgreSQL, PG管理, 性能]
 
 用户可以利用监控系统提供的 **洞察** 迅速定位数据库中的慢查询，定位问题，提出猜想。更重要的是，用户可以 **即时地** 在不同层次审视表与查询的详细指标，应用解决方案并获取 **实时反馈**，这对于紧急故障处理是非常有帮助的。
 
-有时监控系统的用途不仅仅在于提供数据与反馈，它还可以作为一种安抚情绪的良药：设想一个慢查询把生产数据库打雪崩了，如果老板或客户没有一个地方可以透明地知道当前的处理状态，难免会焦急地催问，进一步影响问题解决的速度。监控系统也可以做作为精确管理的依据。您可以有理有据地用监控指标的变化和老板与客户吹牛逼。
+有时监控系统的用途不仅仅在于提供数据与反馈，它还可以作为一种安抚情绪的良药：设想一个慢查询把生产数据库打雪崩了，如果老板或客户没有一个地方可以透明地知道当前的处理状态，难免会焦急地催问，进一步影响问题解决的速度。监控系统也可以作为精确管理的依据。您可以有理有据地用监控指标的变化和老板与客户吹牛逼。
 
 ## 一个模拟的慢查询案例
 
@@ -75,7 +75,7 @@ tags: [PostgreSQL, PG管理, 性能]
 
 因为没有实际的业务系统，这里我们以一种简单快捷的方式模拟系统中的慢查询。即 `pgbench` 自带的类 `tpc-b` 场景。
 
-通过 `make ri / make ro / make rw`，在 `pg-test` 集群上初始化 pgbench 用例，并对集群施加读写负载
+通过 `make ri / make ro / make rw`，在 `pg-test` 集群上初始化 pgbench 用例，并对集群施加读写负载：
 
 ```bash
 # 50TPS 写入负载
@@ -116,7 +116,7 @@ ALTER TABLE pgbench_accounts DROP CONSTRAINT pgbench_accounts_pkey ;
 该查询表现出：
 
 * 响应时间显著上升： 17us 升至 280ms
-* QPS 显著下降：       从500下降到 7
+* QPS 显著下降：从 500 下降到 7
 * 花费在该查询上的时间占比显著增加
 
 可以确定，就是这个查询变慢了！
@@ -143,7 +143,7 @@ SELECT abalance FROM pgbench_accounts WHERE aid = $1
 
 第一步，使用[PG Table Catalog](https://pigsty.cc/docs/pgsql/dashboard)，我们可以检视表的详情，例如表上建立的索引。
 
-第二步，查阅 [PG Table Detail](https://pigsty.cc/docs/pgsql/dashboard) 面板，检查 `pgbench_accounts` 表上的访问，来验证我们的猜想
+第二步，查阅 [PG Table Detail](https://pigsty.cc/docs/pgsql/dashboard) 面板，检查 `pgbench_accounts` 表上的访问，来验证我们的猜想。
 
 ![PG慢查询诊断方法论：慢查询：猜想（图 7）](slow-query-5.png)
 > 图5： `pgbench_accounts` 表上的访问情况

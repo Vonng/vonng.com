@@ -10,7 +10,7 @@ PostgreSQL 并不是一个简单的关系型数据库，而是一个数据管理
 
 ## OLAP 领域迎来踢馆者
 
-在 2016 年的一次数据库沙龙里，我提出了一个观点：现在 PostgreSQL 生态的一个主要遗憾是，缺少一个 **足够好** 的列式存储分析插件来做 OLAP 分析。尽管 PostgreSQL 本身提供了很强大的分析功能集，应付常规的分析任务绰绰有余。但在较大数据量下全量分析的 **性能**，相比专用的实时数仓仍然有些不够看。
+在 2016 年的一次数据库沙龙里，我提出了一个观点：现在 PostgreSQL 生态的一个主要遗憾是，缺少一个 **足够好** 的列式存储分析插件来做 OLAP 分析。尽管 PostgreSQL 本身提供了很强大的分析功能集，应付常规的分析任务绰绰有余，但在较大数据量下全量分析的 **性能**，相比专用的实时数仓仍然有些不够看。
 
 以分析领域的权威评测 [**ClickBench**](https://benchmark.clickhouse.com/) 为例，我们在其中标注出了 PostgreSQL 与生态扩展插件以及兼容衍生数据库在其中的性能表现。原生未经过调优的 PostgreSQL 表现较为拉垮（**x1050**），但经过调优后可以达到（**x47**）；此外还有三个与分析有关系的扩展：列存 **Hydra**（**x42**），时序扩展 **TimescaleDB**（**x103**），以及分布式扩展 **Citus**（**x262**）。
 
@@ -38,7 +38,7 @@ ParadeDB 与 DuckDB 的出现让 PostgreSQL 的分析性能来到了 OLAP 的第
 
 > 设计数据密集型应用，Martin Kleppmann，[第三章](http://ddia.vonng.com/#/ch3)
 
-与许多 “专用数据库” 一样，专业的 OLAP 组件的优势往往在于 **性能** —— 相比原生 PG、MySQL 上有 1～3 个数量级的提升；而代价则是数据冗余、大量不必要的数据搬运工作、分布式组件之间缺乏一致性、额外的专业技能带来的复杂度成本、学习成本、以及人力成本、额外的软件许可费用、极其有限的查询语言能力、可编程性、可扩展性、有限的工具链、以及与 OLTP 数据库相比更差的数据完整性和可用性 —— **但这是一个合理的利弊权衡**。
+与许多 “专用数据库” 一样，专业的 OLAP 组件的优势往往在于 **性能** —— 相比原生 PG、MySQL 有 1～3 个数量级的提升；而代价则是数据冗余、大量不必要的数据搬运工作、分布式组件之间缺乏一致性、额外的专业技能带来的复杂度成本、学习成本、以及人力成本、额外的软件许可费用、极其有限的查询语言能力、可编程性、可扩展性、有限的工具链、以及与 OLTP 数据库相比更差的数据完整性和可用性 —— **但这是一个合理的利弊权衡**。
 
 然而天下大势，**分久必合，合久必分**。[硬件遵循摩尔定律又发展了三十年](/cloud/bonus/)，性能翻了几个数量级，成本下降了几个数量级。在 2024 年的当下，x86 单机可以达到几百核 (512 vCPU [EPYC 9754](https://www.amd.com/zh-hans/products/cpu/amd-epyc-9754)x2)，几个 TB 的内存，单卡 NVMe SSD 可达 64TB，全闪单机柜 2PB；S3 这样对象存储更是能实现几乎没有上限的存储。
 
@@ -56,7 +56,7 @@ ParadeDB 与 DuckDB 的出现让 PostgreSQL 的分析性能来到了 OLAP 的第
 
 数据库领域有许多“细分领域”：时序数据库，地理空间数据库，文档数据库，搜索数据库，图数据库，向量数据库，消息队列，对象数据库。而 PostgreSQL 在任何一个领域都不会缺席。
 
-一个 PostGIS 插件，成为了地理空间事实标准；一个 TimescaleDB 扩展，让一堆“通用”时序数据库尴尬的说不出话来；一个向量扩展 [**PGVector**](/pg/llm-and-pgvector/) 插件，更是让整个 [**专用向量数据库细分领域**](/db/svdb-is-dead) 变成笑话。
+一个 PostGIS 插件，成为了地理空间事实标准；一个 TimescaleDB 扩展，让一堆“通用”时序数据库尴尬的说不出话来；一个向量扩展 [**PGVector**](/pg/llm-and-pgvector/) 插件，更是让整个 [**专用向量数据库细分领域**](/db/svdb-is-dead/) 变成笑话。
 
 同样的事情已经发生过很多次，而现在，我们将在拆分最早，地盘最大的一个子领域 OLAP 分析中再次见证这一点。但 PostgreSQL 要替代的可不仅仅是 OLAP 数仓，它的野望是整个数据库世界！
 
@@ -76,7 +76,7 @@ PostgreSQL 允许用户开发功能模块，复用数据库公共基础设施，
 
 为什么？因为 PGVECTOR 作者不需要操心数据库的通用额外复杂度：事务 ACID，故障恢复，备份 PITR，高可用，访问控制，监控，部署，三方生态工具，客户端驱动这些需要成百上千万行代码才能解决好的问题，只需要关注自己所需问题的本质复杂度即可。
 
-[![vectordbs](vectordbs.jpg)](/db/svdb-is-dead)
+[![vectordbs](vectordbs.jpg)](/db/svdb-is-dead/)
 
 > 向量数据库哪家强？
 
@@ -132,7 +132,7 @@ PostgreSQL 对于绝大多数场景都已经是一个足够完美的数据库内
 
 PostgreSQL 生态中的一个困境就是，许多扩展插件，生态工具都是独立演进，各自为战的，没有一个整合者能将他们凝聚起来形成合力。例如，提供分析的 Hydra 会打一个包一个 Docker 镜像，PostgresML 也会打自己的包和镜像，各家只发行加装了自己扩展的 Postgres 镜像。而这些朴素的镜像与包也距离 RDS 这样完整的数据库服务相距甚远。
 
-即使是类似于 AWS RDS 这样的服务提供商与生态整合者，在诸多扩展面前也依然力有所不逮，只能提供其中的少数。更多的强力扩展出于各种原因（AGPLv3 协议，多租户租赁带来的安全挑战）而无法使用。从而难以发挥 PostgreSQL 生态扩展的协同增幅作用。
+即使是类似于 AWS RDS 这样的服务提供商与生态整合者，在诸多扩展面前也依然力有所不逮，只能提供其中的少数。更多的强力扩展出于各种原因（AGPLv3 协议，多租户租赁带来的安全挑战）而无法使用，从而难以发挥 PostgreSQL 生态扩展的协同增幅作用。
 
 > 这里列出了一些重要扩展，对比基于最新的 PostgreSQL 16 主干版本进行，截止至 2024-02-28
 >
@@ -209,7 +209,7 @@ Pigsty 六点价值主张的首字母合起来，则为 Pigsty 提供了另外�
 - [**Citus**](https://www.citusdata.com/)：将经典的主从 PG 集群原地改造为水平分片的分布式数据库集群。
 - [**Hydra**](https://github.com/hydradatabase/hydra)：添加列式存储与分析能力，提供比肩 ClickHouse 的强力分析能力。
 - [**ParadeDB**](https://www.paradedb.com/)：添加 ElasticSearch 水准的全文搜索能力与混合检索的能力。（& [**zhparser**](https://github.com/amutu/zhparser) 中文分词）
-- [**Apache AGE**](https://age.apache.org/)：图数据库扩展，为 PostgreSQL 添加类 Neo4J 的 OpenCypher 查询支持，
+- [**Apache AGE**](https://age.apache.org/)：图数据库扩展，为 PostgreSQL 添加类 Neo4J 的 OpenCypher 查询支持。
 - [**PG GraphQL**](https://github.com/supabase/pg_graphql)：为 PostgreSQL 添加原生内建的 GraphQL 查询语言支持。
 - [**DuckDB FDW**](https://github.com/alitrack/duckdb_fdw)：允许您通过 PostgreSQL 直接读写强力的嵌入式分析数据库 [**DuckDB**](https://duckdb.org/) 文件 （& DuckDB CLI 本体）。
 - [**Supabase**](https://github.com/Vonng/pigsty/tree/master/app/supabase)：基于 PostgreSQL 的开源的 Firebase 替代，提供完整的应用开发存储解决方案。
@@ -224,17 +224,10 @@ Pigsty 六点价值主张的首字母合起来，则为 Pigsty 提供了另外�
 
 > [Medium 英文版](https://medium.com/@fengruohang/postgres-is-eating-the-database-world-157c204dcfc4) | [GitHub 仓库：Pigsty](https://github.com/Vonng/pigsty)
 
-## 参考阅读
-
-[Pigsty v2.6：PostgreSQL 踢馆 OLAP](/pigsty/v2.6/)
-
-[技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)
-
-[PG 生态新玩家 ParadeDB](/pg/paradedb/)
+## PostgreSQL 专题索引
 
 [DBA 会被云淘汰吗？](/cloud/dba-vs-rds/)
 
-[令人惊叹的 PostgreSQL 可伸缩性](/pg/pg-scalability/)
 
 [中国对 PostgreSQL 的贡献约等于零吗？](/pg/china-pg-contribution/)
 
@@ -244,7 +237,6 @@ Pigsty 六点价值主张的首字母合起来，则为 Pigsty 提供了另外�
 
 [MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
 
-[向量数据库凉了吗？](/db/svdb-is-dead/)
 
 [重新拿回计算机硬件的红利](/cloud/bonus/)
 
@@ -252,7 +244,6 @@ Pigsty 六点价值主张的首字母合起来，则为 Pigsty 提供了另外�
 
 [PG 查询优化：观宏之道](/pg/pgss/)
 
-[FerretDB：假扮成 MongoDB 的 PostgreSQL](/pg/ferretdb/)
 
 [如何用 pg_filedump 抢救数据？](/pg/pg-filedump/)
 
@@ -266,7 +257,6 @@ Pigsty 六点价值主张的首字母合起来，则为 Pigsty 提供了另外�
 
 [ISD 数据集：分析全球 120 年气候变化](/misc/isd/)
 
-[AI 大模型与向量数据库 PGVECTOR](/pg/llm-and-pgvector/)
 
 [更好的开源 RDS 替代：Pigsty](/pigsty/better-rds-alternative/)
 
@@ -315,6 +305,16 @@ Pigsty 六点价值主张的首字母合起来，则为 Pigsty 提供了另外�
 [IP 归属地查询的高效实现](/pg/geoip/)
 
 [PostGIS 高效解决行政区划归属查询问题](/pg/adcode-geodecode/)
+
+## 参考阅读
+
+- [Pigsty v2.6：PostgreSQL 踢馆 OLAP](/pigsty/v2.6/)
+- [技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)
+- [PG 生态新玩家 ParadeDB](/pg/paradedb/)
+- [令人惊叹的 PostgreSQL 可伸缩性](/pg/pg-scalability/)
+- [向量数据库凉了吗？](/db/svdb-is-dead/)
+- [FerretDB：假扮成 MongoDB 的 PostgreSQL](/pg/ferretdb/)
+- [AI 大模型与向量数据库 PGVECTOR](/pg/llm-and-pgvector/)
 
 ---
 

@@ -31,7 +31,7 @@ tags: [PostgreSQL, PG生态, 商业]
 
 Andy Pavlo 把这一轮比作 2000 年代末的 OLAP 收购潮：Aster Data、Greenplum、DATAllegro 被买走后，只剩 Vertica 在车站等车。
 
-他年初列的独立 PG DBaaS 名单是 Supabase、YugabyteDB、TigerData、PlanetScale、Xata、pgEdge、Nile。十个月后，Xata 上了车，Supabase 估值超过 100 亿美元、自己当起了买家。还在站台上的已经不多：TigerData、pgEdge、Nile、ParadeDB、……
+他年初列的独立 PG DBaaS 名单是 Supabase、YugabyteDB、TigerData、PlanetScale、Xata、pgEdge、Nile。十个月后，Xata 上了车，Supabase 估值超过 100 亿美元、自己当起了买家。还在站台上的已经不多：TigerData、pgEdge、Nile、ParadeDB……
 
 行情火到什么程度？连老冯这个 PG 发行版一人公司，都有 1.2 个的估值。
 
@@ -70,7 +70,7 @@ PG 也一样：你用 Pigsty 还是 RDS，用 EDB 还是 Percona，用 Supabase�
 
 ![PostgreSQL 发行版与生态项目](distros.png)
 
-因为 Postgres 社区独特的治理结构，这轮收购不会让任何一家“拥有” Postgres。PG 内核属于社区，宽松许可，谁也买不走；
+因为 Postgres 社区独特的治理结构，这轮收购不会让任何一家“拥有” Postgres。PG 内核属于社区，宽松许可，谁也买不走。
 
 但内核/代码仓库层面无法控制，PG 之上的托管服务、开发者入口和团队是可以控制的。结果是独立的 PG 服务商迅速减少，锁定从数据库层上移到目录、治理和账单层。
 

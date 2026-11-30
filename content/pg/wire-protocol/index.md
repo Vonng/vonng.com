@@ -6,13 +6,13 @@ summary: >
   了解PostgreSQL服务器与客户端通信使用的TCP协议，并使用Go语言打印消息。
 tags: [PostgreSQL, PG开发, PG内核]
 ---
-了解PostgreSQL服务器与客户端通信使用的TCP协议
+了解 PostgreSQL 服务器与客户端通信使用的 TCP 协议。
 
 ## 启动阶段
 
 启动阶段的基本流程如下所示：
 
-* 客户端发送一条 `StartupMessage (F)` 向服务端发起连接请求
+* 客户端发送一条 `StartupMessage (F)`，向服务端发起连接请求。
 
   载荷包括 `0x30000` 的Int32版本号魔数，以及一系列kv结构的运行时参数（NULL0分割，必须参数为 `user`），
 
@@ -101,7 +101,7 @@ func main() {
 
 ## 连接代理
 
- 可以在 `jackc/pgx/pgproto3` 的基础上，很轻松地编写一些中间件。例如下面的代码就是一个非常简单的“连接代理”：
+可以在 `jackc/pgx/pgproto3` 的基础上，很轻松地编写一些中间件。例如下面的代码就是一个非常简单的“连接代理”：
 
 ```sql
 package main

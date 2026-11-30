@@ -25,7 +25,7 @@ Today we'll discuss the former. **Macro optimization** has three main goals and 
 
 The key to achieving these goals lies in **data support**. But where does the data come from?
 
-—— **pg_stat_statements**！
+**pg_stat_statements**!
 
 ![pgss-1.png](pgss-1.png)
 
@@ -295,7 +295,7 @@ You can instrument on the client side, collecting statement execution times and 
 
 Unlike throughput metrics like QPS, **RT has horizontal comparability**: for example, if a query group's RT is usually within 1 millisecond, then events exceeding 10ms should be considered serious deviations for analysis.
 
-When failures occur, RT views are also helpful for pinpointing causes: if all queries' overall RT slows down, it's most likely related to resource insufficiency. If only specific query groups' RT changes, it's more likely caused by slow queries and should be investigated further. If RT changes coincide with application deployments, consider whether to rollback those deployments.
+When failures occur, RT views are also helpful for pinpointing causes: if all queries' overall RT slows down, it's most likely related to resource insufficiency. If only specific query groups' RT changes, it's more likely caused by slow queries and should be investigated further. If RT changes coincide with application deployments, consider whether to roll back those deployments.
 
 Additionally, in performance analysis, stress testing, and benchmarking, **RT is also the most important metric**. You can evaluate system performance by comparing typical queries' latency performance in different environments (e.g., different PG major versions, different hardware, different configuration parameters) and continuously adjust and improve system performance based on this.
 

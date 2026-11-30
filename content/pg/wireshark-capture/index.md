@@ -45,7 +45,7 @@ Wireshark内建了对PGSQL的解码，允许我们方便地查看PostgreSQL协�
 
 启动阶段，客户端向服务端发送了一条 `StartupMessage (F)`，而服务端回送了一系列消息，包括 `AuthenticationOK(R)`， `ParameterStatus(S)`, `BackendKeyData(K)` , `ReadyForQuery(Z)`。这里这几条消息都打包在同一个TCP报文中发送给客户端。
 
-简单查询阶段，客户端发送了一条 `Query (F)` 消息，将SQL语句 `SELECT 1 AS a, 2 AS b;` 直接作为内容发送给服务器。服务器依次返回了 `RowDescription(T)`,`DataRow(D)`,`CommandComplete(C)`,`ReadyForQuery(Z)`.
+简单查询阶段，客户端发送了一条 `Query (F)` 消息，将SQL语句 `SELECT 1 AS a, 2 AS b;` 直接作为内容发送给服务器。服务器依次返回了 `RowDescription(T)`、`DataRow(D)`、`CommandComplete(C)`、`ReadyForQuery(Z)`。
 
 终止阶段，客户端发送了一条 `Terminate(X)` 消息，终止连接。
 

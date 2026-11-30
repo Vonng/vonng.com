@@ -60,7 +60,7 @@ From PG 12 to current PG 17, the PG community added 48 new functionality feature
 
 > https://smalldatum.blogspot.com/2024/09/postgres-17rc1-vs-sysbench-on-small.html
 
-I previously conducted comprehensive [**performance evaluation**](/pg/pg-performence) of PostgreSQL 14, but that was three years ago, so I plan to conduct a fresh evaluation targeting the latest PostgreSQL 17.1.
+I previously conducted comprehensive [**performance evaluation**](/en/pg/pg-performence/) of PostgreSQL 14, but that was three years ago, so I plan to conduct a fresh evaluation targeting the latest PostgreSQL 17.1.
 
 Recently I got an incredibly powerful physical machine: 128C 256G, with four 3.2T Gen4 NVMe SSDs plus one hardware NVMe RAID acceleration card. I'm preparing to see what performance PostgreSQL, pgvector, and a series of OLAP extension plugins can deliver on this performance monster. Results coming soon.
 
@@ -143,7 +143,7 @@ PostgreSQL is undoubtedly about to become the Linux kernel of the database field
 Incidentally, we added PG kernel replacement capability in Pigsty v3, allowing you to use derivative PG kernels to obtain unique capabilities and features:
 
 - Microsoft SQL Server compatible [Babelfish](https://pigsty.cc/docs/pgsql/kernel/babelfish/) kernel support
-- Oracle compatible [IvorySQL](https://pigsty.cc/docs/pgsql/kernel/ivorysql/) 3.4 kernel support\
+- Oracle compatible [IvorySQL](https://pigsty.cc/docs/pgsql/kernel/ivorysql/) 3.4 kernel support
 - Alibaba-Cloud [PolarDB](https://pigsty.cc/docs/pgsql/kernel/polardb/) for PostgreSQL/Oracle domestic innovation kernel support
 - Allows users to more conveniently self-build [Supabase](https://pigsty.cc/docs/app/supabase/) - open-source Firebase, one-stop backend platform
 

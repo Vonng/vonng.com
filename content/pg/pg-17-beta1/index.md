@@ -31,7 +31,7 @@ PostgreSQL 17 还新增了配置参数，可控制 [事务、子事务和 multix
 
 PostgreSQL 17 现在可以同时利用 Planner 的统计信息与 [公共表表达式 CTE](https://www.postgresql.org/docs/17/queries-with.html)（即 [`WITH` 查询](https://www.postgresql.org/docs/17/queries-with.html)）结果中的排序顺序，进一步优化这些查询的速度。
 此外，这个版本显著提高了带有 `IN` 子句的查询，在使用 [B-tree 索引](https://www.postgresql.org/docs/17/indexes-types.html#INDEXES-TYPES-BTREE) 时的查询执行时间。
-从这个版本开始，对于那些带有 `NOT NULL` 约束的列，如果查询中带有冗余的 `IS NOT NULL` 语句，PostgreSQL 会直接把它优化掉，同理，那些带有 `IS NULL` 的查询也会直接优化掉，PostgreSQL 17 还支持并行构建 [BRIN](https://www.postgresql.org/docs/17/brin.html) 索引。
+从这个版本开始，对于那些带有 `NOT NULL` 约束的列，如果查询中带有冗余的 `IS NOT NULL` 语句，PostgreSQL 会直接把它优化掉。同理，那些带有 `IS NULL` 的查询也会直接优化掉。PostgreSQL 17 还支持并行构建 [BRIN](https://www.postgresql.org/docs/17/brin.html) 索引。
 
 高并发写入类的工作负载，可以显著受益于 PostgreSQL 17 的预写日志（[WAL](https://www.postgresql.org/docs/17/wal-intro.html)）锁管理改进，测试显示，性能提升 **最多高达两倍**。
 
@@ -39,7 +39,7 @@ PostgreSQL 17 现在可以同时利用 Planner 的统计信息与 [公共表表�
 
 ### 分区和分布式工作负载增强
 
-PostgreSQL 17  的分区管理更为灵活，新增了 **拆分** 与 **合并** 分区的能力，并允许分区表使用 **身份列（Identity Column）** 和 **排它约束**（Exclude Constraints）。
+PostgreSQL 17 的分区管理更为灵活，新增了 **拆分** 与 **合并** 分区的能力，并允许分区表使用 **身份列（Identity Column）** 和 **排它约束**（Exclude Constraints）。
 此外，[PostgreSQL 外部数据包装器](https://www.postgresql.org/docs/17/postgres-fdw.html)（[`postgres_fdw`](https://www.postgresql.org/docs/17/postgres-fdw.html)）现在可以将 `EXISTS` 和 `IN` 子查询下推到远端服务器，从而提升性能。
 
 PostgreSQL 17 为逻辑复制添加了新功能，使其在高可用架构和大版本升级中更加易用。
@@ -68,7 +68,7 @@ PostgreSQL 17 新增了一个新的连接参数 `sslnegotation`，允许 Postgre
 这个版本引入了新的 EventTrigger 事件 —— 当用户认证时触发。并且在 libpq 中提供了一个新的名为 `PQchangePassword` 的 API，可以在客户端侧自动对密码取哈希，以防止在服务器中意外记录下明文密码。
 
 PostgreSQL 17 增加了一个新的 [预定义角色](https://www.postgresql.org/docs/17/predefined-roles.html)，名为 `pg_maintain`，赋予用户执行 `VACUUM`、`ANALYZE`、`CLUSTER`、`REFRESH MATERIALIZED VIEW`、`REINDEX` 和 `LOCK TABLE` 的权限，
-并确保  `search_path` 对于 `VACUUM`、`ANALYZE`、`CLUSTER`、`REFRESH MATERIALIZED VIEW` 和 `INDEX` 等维护操作是安全的。
+并确保 `search_path` 对于 `VACUUM`、`ANALYZE`、`CLUSTER`、`REFRESH MATERIALIZED VIEW` 和 `INDEX` 等维护操作是安全的。
 最后，用户现在可以使用 `ALTER SYSTEM` 来设置系统无法识别的未定义配置参数了。
 
 ### 备份与导出管理
@@ -101,7 +101,7 @@ https://www.postgresql.org/account/submitbug/
 
 ## Beta 时间表
 
-这是 PostgreSQL 17 的第一个 Beta 版本。PostgreSQL 项目将根据测试需要发布更多的 Beta 版本，随后是一或多个 RC 版本，最终版本大约会在 2024 年 9 月或 10 月发布。详细信息请参阅 [Beta 测试](https://www.postgresql.org/developer/beta/) 页面。
+这是 PostgreSQL 17 的第一个 Beta 版本。PostgreSQL 项目将根据测试需要发布更多的 Beta 版本，随后是一个或多个 RC 版本，最终版本大约会在 2024 年 9 月或 10 月发布。详细信息请参阅 [Beta 测试](https://www.postgresql.org/developer/beta/) 页面。
 
 ## 链接
 

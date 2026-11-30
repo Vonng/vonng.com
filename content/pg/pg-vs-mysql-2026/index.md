@@ -100,7 +100,7 @@ DB-Engines 是基于搜索、招聘、社交等多信号的综合热度排名。
 
 ### PostgreSQL
 
-**OpenAI**， [**当前全球最具标志性的 PG 案例**](/pg/openai-postgres/)。2026 年 1 月官方博客披露：一个 Azure PG 主库 + 近 50 个跨地域只读副本，服务 8 亿用户，百万级 QPS，p99 低两位数毫秒，五个九可用性。不分片。OpenAI 基础设施工程师 Bohan Zhang 在 PGConf.Dev 2025 的原话："PostgreSQL 可以在大规模读负载下优雅扩展。"
+**OpenAI**，[**当前全球最具标志性的 PG 案例**](/pg/openai-postgres/)。2026 年 1 月官方博客披露：一个 Azure PG 主库 + 近 50 个跨地域只读副本，服务 8 亿用户，百万级 QPS，p99 低两位数毫秒，五个九可用性。不分片。OpenAI 基础设施工程师 Bohan Zhang 在 PGConf.Dev 2025 的原话："PostgreSQL 可以在大规模读负载下优雅扩展。"
 
 **Instagram**，PG 在社交产品的先驱。早期即以 PG 为核心，应用层分片扩展至全球顶级规模。
 
@@ -183,19 +183,13 @@ PostgreSQL 赢了增量世界：新项目、新开发者、新平台、AI Agent 
 | 阿里云 MySQL:PG              | 业内口径            | ★★☆☆☆ |
 {.wide .expand}
 
-## 延伸阅读
+## 数据库调查、选型与技术讨论索引
 
 - [MySQL 赢了 2000s，PostgreSQL 赢得 2020s，谁将赢得 AI 时代？](/ai/db-choice-ai-era/)
 - [MySQL：互联网行业的服从测试](/db/mysql-baijiu/)
-- [2025 年：MySQL vs PostgreSQL](/db/mysql-vs-pgsql/)
-- [MySQL 安魂九霄，PostgreSQL 驶向云外](/db/mysql-is-dead/)
 - [PG 被黑慢 MySQL 360 倍，这次我真忍不了](/pg/pg-360x-slower/)
-- [PostgreSQL 取得对 MySQL 的压倒性优势](/pg/pg-beats-mysql/)
-- [MySQL 新版恶性 Bug，表太多就崩给你看！](/db/mysql-is-dead/)
-- [用 PG 的开发者，年薪比 MySQL 多赚四成？](/pg/pg-dev-salary/)
 - [Oracle 最终还是杀死了 MySQL！](/db/oracle-kill-mysql/)
 - [MySQL 性能越来越差，Sakila 将何去何从？](/db/sakila-where-are-you-going/)
-- [MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
 - [如何看待 MySQL vs PGSQL 直播闹剧](/pg/mysql-pg-live-drama/)
 - [驳《MySQL：这个星球最成功的数据库》](/pg/rebut-mysql-best/)
 - [PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)
@@ -204,11 +198,19 @@ PostgreSQL 赢了增量世界：新项目、新开发者、新平台、AI Agent 
 - [StackOverflow 2024 调研](/pg/pg-is-no1-again/)
 - [为什么 PostgreSQL 是未来数据的基石？](/pg/pg-for-everything/)
 - [技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)
-- [2023 年度数据库：PostgreSQL (DB-Engine)](/pg/dbengines-2023/)
 - [PostgreSQL 到底有多强？](/pg/pg-performence/)
 - [为什么 PostgreSQL 是最成功的数据库？](/pg/pg-is-best/)
-- [StackOverflow 2022 数据库年度调查](/db/so2022-db/)
 - [为什么说 PostgreSQL 前途无量？](/pg/pg-is-great/)
+
+## 延伸阅读
+
+- [2025 年：MySQL vs PostgreSQL](/db/mysql-vs-pgsql/)
+- [MySQL 安魂九霄，PostgreSQL 驶向云外](/db/mysql-is-dead/)
+- [MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
+- [PostgreSQL 取得对 MySQL 的压倒性优势](/pg/pg-beats-mysql/)
+- [用 PG 的开发者，年薪比 MySQL 多赚四成？](/pg/pg-dev-salary/)
+- [StackOverflow 2022 数据库年度调查](/db/so2022-db/)
+- [2023 年度数据库：PostgreSQL (DB-Engine)](/pg/dbengines-2023/)
 
 ---
 

@@ -6,11 +6,11 @@ summary: >
   昨晚，开源中国举办了一场 《MySQL 和 PostgreSQL，谁是世界第一？》的主题辩论活动。我作为 P
 tags: [PostgreSQL, MySQL, 技术评论]
 ---
-8 月 9 号晚，开源中国举办了一场 《MySQL 和 PostgreSQL，谁是世界第一？》的主题辩论活动。我作为 PostgreSQL 方的代表参与。本来我准备了一些数据与资料，想着来一场建设性的交流，擦出点思想火花。却不想这场直播在姜某人的胡搅蛮缠下，变成了一场闹剧与笑话，我感到遗憾 —— 对不起观众们的时间。
+8 月 9 号晚，开源中国举办了一场《MySQL 和 PostgreSQL，谁是世界第一？》的主题辩论活动。我作为 PostgreSQL 方的代表参与。本来我准备了一些数据与资料，想着来一场建设性的交流，擦出点思想火花。却不想这场直播在姜某人的胡搅蛮缠下，变成了一场闹剧与笑话，我感到遗憾 —— 对不起观众们的时间。
 
 回放地址：<https://www.modb.pro/video/8261?slink>
 
-这场辩论的缘由要追溯到上个月我写的这篇文章：《[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)》。姜某人立即针锋相对的回应了一篇《[MySQL：这个星球最成功的数据库](https://mp.weixin.qq.com/s/rqziG1oP87REwhe33OAmlw)》。可惜文中充斥着大量事实性错误，谎言与诡辩，扣大帽子和人身攻讦。
+这场辩论的缘由要追溯到上个月我写的这篇文章：《[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)》。姜某人立即针锋相对地回应了一篇《[MySQL：这个星球最成功的数据库](https://mp.weixin.qq.com/s/rqziG1oP87REwhe33OAmlw)》。可惜文中充斥着大量事实性错误，谎言与诡辩，扣大帽子和人身攻讦。
 
 其人在直播中更是变本加厉：在事实数据和技术理论都辩不过的情况下，使出了无赖一般的撒泼手段。在技术讨论中，对于数据上的挑战视而不见，把我的个人简历搜出来诘问，诉诸人身，口吐芬芳，扣大帽子，实在难绷。侮辱了活动嘉宾，浪费了观众时间，更是中国互联网行业与 MySQL 社区的耻辱。
 
@@ -44,7 +44,7 @@ tags: [PostgreSQL, MySQL, 技术评论]
 
 无论是在阿里，探探，还是苹果，我的工作始终紧密围绕着 PostgreSQL。而现在，我更是选择成为 PostgreSQL 方向的创业者，为全球 PostgreSQL 用户与中国的数据库事业做出自己的贡献。我为 PostgreSQL 生态贡献了一个最强开源监控系统 Pigsty，在 OSSRank 中 PostgreSQL 生态项目中排名第 39；我为社区维护打造了一个开源免费，开箱即用的 PostgreSQL 数据库发行版，一次性用户在解决使用 PostgreSQL 会遇到的各种问题。我们的商业模式就是帮助用户用好 PostgreSQL，提供专业的支持、咨询与服务。并不是姜所说：因为我卖 PostgreSQL 服务，所以我说 PostgreSQL 好，恰恰相反，是因为 PostgreSQL 好，所以我才会全身心投入到这个领域中。
 
-除此之外，我还是一名独立开源贡献者，在 Github Star Ranking 上，以 21951 总 Star 在全球开发者中排名 526。我翻译过 《设计数据密集型应用》 与 《PostgreSQL 指南：内幕探索》 两本书，前者是互联网应用开发的经典名著，后着是数据库内核原理剖析，我也在各种大会与论坛上分享了大量原创新颖的 PostgreSQL 相关案例。
+除此之外，我还是一名独立开源贡献者，在 Github Star Ranking 上，以 21951 总 Star 在全球开发者中排名 526。我翻译过 《设计数据密集型应用》 与 《PostgreSQL 指南：内幕探索》 两本书，前者是互联网应用开发的经典名著，后者是数据库内核原理剖析，我也在各种大会与论坛上分享了大量原创新颖的 PostgreSQL 相关案例。
 
 我本人是 PostgreSQL 中文社区的开源技术委员，经过社区主席与委员们的支持与同意，代表 PostgreSQL 中文社区参加本次活动。反观姜，直播一上来就自己不代表公司与 MySQL 社区只代表个人。既然它不能代表 MySQL 社区，又来参加这个活动作甚，反而还倒打一耙质疑我能不能代表 PostgreSQL 社区？这就是以己度人了。
 
@@ -163,7 +163,7 @@ StackOverflow 2017 - 2023 调研数据整理
 
 过去 7 年 SO 调研数据展示地址：Public Demo \| Github Repo：dbrank
 
-流行度代表过去，喜爱度代表现在，需求度代表将来，这三个指标很好地反映了一项技术的生命力。存量与增量，时与势都站在 PostgreSQL 一侧，恐怕在几年内恐怕都不会有任何能挑战 PostgreSQL 地位的竞争对手。
+流行度代表过去，喜爱度代表现在，需求度代表将来，这三个指标很好地反映了一项技术的生命力。存量与增量，时与势都站在 PostgreSQL 一侧，恐怕在几年内都不会有任何能挑战 PostgreSQL 地位的竞争对手。
 
 关于 StackOverflow 问卷数据的解析，还请参考拙作：《PostgreSQL：世界上最成功的数据库》
 
@@ -233,7 +233,7 @@ StackOverflow 在 Developer Profile 中完整给出了参与调查人口的画�
 
 SO Survey Developer Profile
 
-对于数据库调研，Stacok Overflow 还给出了一个有趣维度：专家与初学者。总体中，专业开发者占 94.4%，菜鸟占 5.6%。我们可以清楚看出 PostgreSQL 更受专家欢迎（使用率：49.1% vs 40.6%），而菜鸟会更偏爱 MySQL （使用率：58.4% vs 25.5%）。
+对于数据库调研，Stack Overflow 还给出了一个有趣维度：专家与初学者。总体中，专业开发者占 94.4%，菜鸟占 5.6%。我们可以清楚看出 PostgreSQL 更受专家欢迎（使用率：49.1% vs 40.6%），而菜鸟会更偏爱 MySQL （使用率：58.4% vs 25.5%）。
 
 ![图片](16.webp)
 
@@ -253,7 +253,7 @@ PostgreSQL vs MySQL：专家与初学者使用率
 
 ![图片](18.webp)
 
-所谓 “最权威” 的数据库排行榜 DB-Engine 属于综合性热搜指数，将 Google，Bing，Google Trends，StackOverflow，DBA Stack Exchange，Indeed，Simply Hired，LinkdedIn，Twitter 上的间接数据合成了一个热搜指数。
+所谓 “最权威” 的数据库排行榜 DB-Engine 属于综合性热搜指数，将 Google，Bing，Google Trends，StackOverflow，DBA Stack Exchange，Indeed，Simply Hired，LinkedIn，Twitter 上的间接数据合成了一个热搜指数。
 
 在统计分析中有许多种数据收集方法，不同的方法有不同的可信度与说服力。当你没有其他数据可以参考时，DB-Engine 可以作为一个参考。但想要推翻问卷调查的结论，必须使用具有更高可信度/说服力的数据，而不是一种可信度/说服力更低的数据。
 
@@ -267,7 +267,7 @@ StackOverflow 作为全球开发者密集的大本营，已经连续进行了 7 
 
 根据最近三年的热搜分数进行线性回归
 
-搜索引擎热搜数据具有一些局限性：首先：指数可以比较准确地揭示一个关键词本身的流行度趋势变化，但横向可比较性没有那么强。其次：你无法区分用户搜索的目的，究竟是因为喜爱支持，还是遇到了糟心的问题需要解决，最后：PostgreSQL 至少具有 5 种变体名称：pg，psql，pgsql，postgres，postgresql，在 SEO 上相比 MySQL 天生处于劣势。
+搜索引擎热搜数据具有一些局限性：首先，指数可以比较准确地揭示一个关键词本身的流行度趋势变化，但横向可比较性没有那么强。其次，你无法区分用户搜索的目的，究竟是因为喜爱支持，还是遇到了糟心的问题需要解决。最后，PostgreSQL 至少具有 5 种变体名称：pg，psql，pgsql，postgres，postgresql，在 SEO 上相比 MySQL 天生处于劣势。
 
 尽管如此，我们依然能够从 DB-Engine 中看出 PostgreSQL 流行度持续上升，MySQL 流行度持续下降的趋势。实际上，排行榜 Top10 的数据库除了 PostgreSQL，热度全都在下降。而 Top20 的数据库热度再抛除两个大数据分析产品 Snowflake 与 Databricks 也全都在下降。可以说 PostgreSQL 是数据库领域一枝独秀的存在！
 
@@ -345,7 +345,7 @@ Yandex 最近 30 天关键词统计：PostgreSQL 是 MySQL 热度的 1.5 倍
 
 ![图片](32.webp)
 
-越是发达国家，PostgreSQL 的搜索热度就越高；虽然相关未必因果，但不禁让人对着里面的原因感兴趣。这可倒真是应了 PostgreSQL Slogan 那句：世界上最先进的开源关系型数据库。
+越是发达国家，PostgreSQL 的搜索热度就越高；虽然相关未必因果，但不禁让人对这里面的原因感兴趣。这可倒真是应了 PostgreSQL Slogan 那句：世界上最先进的开源关系型数据库。
 
 ## 中国特色
 
@@ -359,7 +359,7 @@ Yandex 最近 30 天关键词统计：PostgreSQL 是 MySQL 热度的 1.5 倍
 
 当年苏联点错了科技树，走了真空管计算机而不是晶体管集成电路的路线，错过了信息时代浪潮，当引以为戒。押宝过时的数据库技术虽然不至于像点错芯片科技树那样伤筋动骨，但也是巨大的人力物力财力智力浪费，不可不察也。
 
-华为作为民族企业标杆，战略眼光是没得说的。在 10 年前就很明智的选择基于 PostgreSQL 9.2 进行分叉，打造自己“自主可控” 的 openGauss 数据库，不带正眼瞧 MySQL 一眼，就已经很能说明许多问题了。
+华为作为民族企业标杆，战略眼光是没得说的。在 10 年前就很明智地选择基于 PostgreSQL 9.2 进行分叉，打造自己“自主可控” 的 openGauss 数据库，不带正眼瞧 MySQL 一眼，就已经很能说明许多问题了。
 
 ## MySQL 的用户都流失到哪儿去了？
 
@@ -381,7 +381,7 @@ Yandex 最近 30 天关键词统计：PostgreSQL 是 MySQL 热度的 1.5 倍
 
 ## MySQL 百花齐放？
 
-作者认为 MySQL 流行度下降是因为百花齐放导致的。
+作者认为 MySQL 流行度下降是因为百花齐放。
 
 ![图片](38.webp)
 
@@ -413,7 +413,7 @@ MySQL 跟其他数据库比较的时候，也许可以提一提这个事，唯�
 
 根据 AWS RDS 团队给出的数据，他们全球 PostgreSQL 与 MySQL 的实例数量目前是 1:1，考虑到 MySQL 小型实例偏多，PostgreSQL 在营收上还占优势。中国公有云行业可以参考标杆阿里云 RDS 的数据：PostgreSQL 与 MySQL 的营收比例约为 1:5，基本与 Google 中国地区指数与百度指数相吻合。关于公有云 RDS PostgreSQL vs MySQL 的份额并没有公开披露，都属于内部数据，但欢迎大家向相关团队求证。
 
-原作者在腾讯数据库团队任过职，可能会有关于腾讯云数据库的内部信息。因此，如果他给出一个 10:1 ~ 3:1 之的数据，我可能会采信。但 1000:1 和 1000:3 的营收比例数字显然是荒谬的。当然我们并不排除这种可能性：这家云厂商实在是不懂 PostgreSQL，以至于做的 RDS 太烂根本卖不动。
+原作者在腾讯数据库团队任过职，可能会有关于腾讯云数据库的内部信息。因此，如果他给出一个 10:1 ~ 3:1 之间的数据，我可能会采信。但 1000:1 和 1000:3 的营收比例数字显然是荒谬的。当然我们并不排除这种可能性：这家云厂商实在是不懂 PostgreSQL，以至于做的 RDS 太烂根本卖不动。
 
 大型互联网/科技公司使用 PostgreSQL 或衍生发行版承载核心业务实在是太多了。例如我所任职的阿里，探探，苹果。其他知名企业包括：去哪儿网，平安银行，邮储银行，12306，Momenta，高德，菜鸟，丰田，NEC…… 等等等等，航天/部队/警务/水利/国土等与地理信息密切相关的组织更是 PostgreSQL 的基本盘。
 
@@ -443,11 +443,11 @@ MySQL 跟其他数据库比较的时候，也许可以提一提这个事，唯�
 
 《[驳《MySQL：这个星球最成功的数据库》](/pg/rebut-mysql-best/)》
 
-《[直播预告：MySQL vs PostgreSQL](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485873&idx=1&sn=731322e649c212eefc3e382efb31ae99&chksm=fe4b3c6ac93cb57c712471ed8cd54c3603937d0793bfd2518221749861a40140b64edb17550d&scene=21#wechat_redirect)》\
+《[直播预告：MySQL vs PostgreSQL](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485873&idx=1&sn=731322e649c212eefc3e382efb31ae99&chksm=fe4b3c6ac93cb57c712471ed8cd54c3603937d0793bfd2518221749861a40140b64edb17550d&scene=21#wechat_redirect)》
 
-《[向量是 PG 中新的 JSON](/pg/vector-json-pg/)》\
+《[向量是 PG 中新的 JSON](/pg/vector-json-pg/)》
 
-《[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)》\
+《[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)》
 
 《[PostgreSQL 到底有多强？](/pg/pg-performence/)》
 
@@ -455,7 +455,7 @@ MySQL 跟其他数据库比较的时候，也许可以提一提这个事，唯�
 
 《[StackOverflow 2022 数据库年度调查](/db/so2022-db/)》
 
-《[Why PostgreSQL Rocks!](/pg/pg-is-great/)》
+《[Why PostgreSQL Rocks!](https://mp.weixin.qq.com/s/MQeGp05CFn5w4JEY2VQU3g)》
 
 《[为什么说 PostgreSQL 前途无量？](/pg/pg-is-great/)》
 
@@ -467,7 +467,7 @@ MySQL 跟其他数据库比较的时候，也许可以提一提这个事，唯�
 
 <http://demo.pigsty.cc/ui/d/sf-survey/stackoverflow-survey>
 
-### References
+## References
 
 - `[1]` MySQL 和 PostgreSQL，谁是世界第一？: <https://www.modb.pro/video/8261?slink>
 - `[2]` [PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)
@@ -502,7 +502,7 @@ MySQL 跟其他数据库比较的时候，也许可以提一提这个事，唯�
 - `[31]` [PostgreSQL 到底有多强？](/pg/pg-performence/)
 - `[32]` [为什么 PostgreSQL 是最成功的数据库？](/pg/pg-is-best/)
 - `[33]` [StackOverflow 2022 数据库年度调查](/db/so2022-db/)
-- `[34]` [Why PostgreSQL Rocks!](/pg/pg-is-great/)
+- `[34]` [Why PostgreSQL Rocks!](https://mp.weixin.qq.com/s/MQeGp05CFn5w4JEY2VQU3g)
 - `[35]` [为什么说 PostgreSQL 前途无量？](/pg/pg-is-great/)
 - `[36]` [PostgreSQL 好处都有啥？](/pg/pg-is-good/)
 - `[37]` [更好的开源 RDS 替代：Pigsty](/pigsty/better-rds-alternative/)

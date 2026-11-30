@@ -33,7 +33,7 @@ So Chinese documentation isn't a nice-to-have — it's foundational infrastructu
 
 ## How Bad Is the Current Situation?
 
-PostgreSQL's official docs were once translated by the Chinese community, with volunteers and university students producing several versions over the years. But this human-powered model has an inherent problem: **it can't keep up**. After each major release, translations lag by six months or more. As of now, the [community-maintained Chinese docs](https://github.com/postgres-cn/pgdoc-cn) appear stuck at version 15.7 — more than three years behind, with no one organizing follow-up. (Though I think I spotted a 18.0 version somewhere.)
+PostgreSQL's official docs were once translated by the Chinese community, with volunteers and university students producing several versions over the years. But this human-powered model has an inherent problem: **it can't keep up**. After each major release, translations lag by six months or more. As of now, the [community-maintained Chinese docs](https://github.com/postgres-cn/pgdoc-cn) appear stuck at version 15.7 — more than three years behind, with no one organizing follow-up. (Though I think I spotted an 18.0 version somewhere.)
 
 As for Chinese docs for PgBouncer, Patroni, and pgBackRest? Virtually nonexistent. The scattered translations that do exist are frozen in time — Patroni's Chinese docs are stuck at version 2.1.1, PgBouncer's at 1.7.2, offering almost no reference value. pgBackRest has nothing at all — the only thing you can dig up is a first-edition translation I did seven or eight years ago.
 

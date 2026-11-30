@@ -35,7 +35,7 @@ FROM pg_cast c
 where c.castmethod = 'b';
 ```
 
-刨除PostgreSQL内部的类型，二进制兼容的类型转换如下所示
+刨除PostgreSQL内部的类型，二进制兼容的类型转换如下所示：
 
 ```text
 text     → varchar 

@@ -56,7 +56,7 @@ CREATE TABLE blog_post
 
 目前 OrioleDB 是一个存储引擎 PG 扩展插件，不过因为一些存储引擎需要的 API 补丁还没有进入 PG 主干，所以目前需要一个打过补丁的 PG 内核才可以运行，如果顺利，在 PostgreSQL 18 这些补丁合入主干就不再需要魔改内核了。
 
-| Name | Link                                                              | Version                                                                                      |               |
+|      | Name                                                              | Link                                                                                         | Version       |
 |------|-------------------------------------------------------------------|----------------------------------------------------------------------------------------------|---------------|
 | ✅    | Add missing inequality searches to rbtree                         | [Link](https://github.com/postgres/postgres/commit/e57519a4637a8d88ae993ac1273d2b59d03a0f75) | PostgreSQL 16 |
 | ✅    | Document the ability to specify TableAM for pgbench               | [Link](https://github.com/postgres/postgres/commit/f77ff083350eb5a2625a4dbfca61d15b66c4918b) | PostgreSQL 16 |
@@ -106,7 +106,7 @@ OrioleDB 最近把自己的 Slogan 从 “高性能 OLTP 存储引擎” 修改�
 
 所以呢，在 4月1 号 OrioleDB 发布最新的 beta10 的时候，我准备把它收录进来。正好刚做完 OpenHalo 的 RPM 包，都已经打包一个 MySQL 兼容的 PG 内核了，也不差再加双筷子，我就制作了补丁版 PG 内核 oriolepg_17 ，以及扩展插件 orioledb_17 的 RPM 包，在 EL8 / EL9 ，x86 / ARM64 上可用。
 
-更重要的是，我在 Pigsty 中添加了 [对 OrioleDB 的原生支持](https://pigsty.cc/docs/pgsql/kernel/orioledb/)，这意味着 OrioleDB 也可以享受到 PG 生态组件的完整合力 —— 你可以使用 Patroni 做 HA，使用 pgBackRest 做备份，pg_exporter 做监控，pgbouncer 做链接池，而 Pigsty 替你将所有这些串成可以一键拉起的生产级 RDS 服务：
+更重要的是，我在 Pigsty 中添加了 [对 OrioleDB 的原生支持](https://pigsty.cc/docs/pgsql/kernel/orioledb/)，这意味着 OrioleDB 也可以享受到 PG 生态组件的完整合力 —— 你可以使用 Patroni 做 HA，使用 pgBackRest 做备份，pg_exporter 做监控，pgbouncer 做连接池，而 Pigsty 替你将所有这些串成可以一键拉起的生产级 RDS 服务：
 
 在清明节，我刚发布了 Pigsty [**v3.4.1**](https://pigsty.cc/docs/about/release/#v340) ，已经内置了对 [OrioleDB](https://pigsty.cc/docs/pgsql/kernel/orioledb/) 和 [**OpenHalo**](https://pigsty.cc/docs/pgsql/kernel/openhalo/) 内核的支持，想要拉 OrioleDB 内核，和拉起普通 PostgreSQL 数据库集群也并没有多少区别：
 
@@ -131,7 +131,7 @@ all:
 
 ![forks.png](forks.png)
 
- 另外，我的朋友 Yurii ，Omnigres 的创始人正在给 PostgreSQL 套上 ETCD 协议支持， 估计不远的将来，你还可以把 PG 当成一个性能/可靠性更好的 etcd 给 Kubernetes / Patroni 去使用。
+另外，我的朋友 Yurii（Omnigres 的创始人）正在给 PostgreSQL 套上 ETCD 协议支持，估计不远的将来，你还可以把 PG 当成一个性能/可靠性更好的 etcd 给 Kubernetes / Patroni 去使用。
 
 ![kernels.png](kernels.png)
 

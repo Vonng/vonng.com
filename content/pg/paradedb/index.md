@@ -10,13 +10,13 @@ tags: [PostgreSQL, PG生态, 扩展]
 
 ## PG生态新玩家ParadeDB
 
-YC S23 投了一个新项目 [ParadeDB](https://www.paradedb.com/)， 非常有意思。他们的 Slogan 是 “Postgres for Search & Analytics —— Modern Elasticsearch Alternative built on Postgres”。就是用于搜索和分析的 PostgreSQL，旨在成为 Elasticsearch 的替代。
+YC S23 投了一个新项目 [ParadeDB](https://www.paradedb.com/)，非常有意思。他们的 Slogan 是 “Postgres for Search & Analytics —— Modern Elasticsearch Alternative built on Postgres”。就是用于搜索和分析的 PostgreSQL，旨在成为 Elasticsearch 的替代。
 
 PostgreSQL 的生态确实越来越繁荣了，在基于 PG 的扩展与衍生中，我们已经有了基于 MongoDB 开源替代 —— FerretDB，SQL Server 开源替代 Babelfish，Firebase 开源替代 Supabase，AirTable 开源替代 NocoDB，现在又多了 ElasticSearch 开源替代 —— ParadeDB。
 
 ParadeDB 实际上是由三个 PostgreSQL 扩展组成：`pg_bm25`，`pg_analytics`，以及 `pg_sparse`。这三个扩展都可以独立使用了。我已经将这几个扩展打好包（v0.5.6），并将会在 Pigsty 的下个 Release 中默认收录，让用户能够开箱即用。
 
-我翻译了 ParadeDB 的官网介绍与四篇博客文章，为您介绍这个 PostgreSQL 生态的新星。 今天是第一篇 —— 概览
+我翻译了 ParadeDB 的官网介绍与四篇博客文章，为您介绍这个 PostgreSQL 生态的新星。今天是第一篇 —— 概览。
 
 ![PG生态新玩家：ParadeDB：PG生态新玩家ParadeDB（图 1）](paradedb-rank.webp)
 

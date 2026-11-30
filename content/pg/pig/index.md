@@ -19,7 +19,7 @@ tags: [PostgreSQL, 工具]
 
 ![小猪骑大象：PG内核与扩展包管理神器（图 2）](https://pigsty.io/img/pigsty/ecosystem.jpg)
 
-为什么插件对 PG 至关重要？请参阅《[PostgreSQL正在吞噬数据库世界](/pg/pg-eat-db-world)》
+为什么插件对 PG 至关重要？请参阅《[PostgreSQL正在吞噬数据库世界](/pg/pg-eat-db-world/)》
 
 ## 快速上手
 
@@ -30,7 +30,7 @@ curl -fsSL https://repo.pigsty.io/pig | bash     # cloudflare 全球仓库（默
 curl -fsSL https://repo.pigsty.cc/pig | bash     # 中国大陆墙内镜像仓库
 ```
 
-使用 pig 分两个步骤，首先，使用 `repo` 子命令添加上游仓库
+使用 pig 分两个步骤。首先，使用 `repo` 子命令添加上游仓库。
 
 ```bash
 $ pig repo add pigsty pgdg -u  # 添加 pgdg & pigsty 仓库并更新缓存（比较礼貌的做法）
@@ -175,7 +175,7 @@ pig 只是一个小工具，真正重要的是这个工具背后的 Pigsty 扩�
 
 ## 为什么叫 pig 这个名字？
 
-我有一个开源的 PostgreSQL 发行版叫 Pigsty （猪圈），那么 pig 是作为 Pigsty 的管理命令行工具而存在的。猪圈里的动物是什么，自然是猪（pig）。当然，即使你不使用 Pigsty 这个 PG 发行版，你也可以独立使用 pig 这个命令行工具来安装，管理 PostgreSQL 与 扩展。
+我有一个开源的 PostgreSQL 发行版叫 Pigsty （猪圈），那么 pig 是作为 Pigsty 的管理命令行工具而存在的。猪圈里的动物是什么，自然是猪（pig）。当然，即使你不使用 Pigsty 这个 PG 发行版，你也可以独立使用 pig 这个命令行工具来安装、管理 PostgreSQL 与扩展。
 
 ![apache-pig.jpeg](apache-pig.jpeg)
 
@@ -193,6 +193,6 @@ pig 只是一个小工具，真正重要的是这个工具背后的 Pigsty 扩�
 
 ## 最后
 
-希望 pig 这个工具，可以帮助你享受 PostgreSQL 和扩展插件的乐趣～。
+希望 pig 这个工具可以帮助你享受 PostgreSQL 和扩展插件的乐趣～
 
 ![elephant.jpg](elephant.jpg)

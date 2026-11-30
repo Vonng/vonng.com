@@ -40,7 +40,7 @@ It just creates a new set of metadata pointers pointing to the same physical dis
 
 ## Copy-on-Write: Why No Extra Space?
 
-After cloning, the source and new databases share all physical storage. Only when either side modifies a data page does the filesystem copy that page out for separate storage:
+After cloning, the source and new databases share all physical storage. Only when either side modifies a data page does the filesystem copy that page out for separate storage.
 
 This means: **storage overhead = actual changes**, not a full copy.
 

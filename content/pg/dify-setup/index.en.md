@@ -10,7 +10,7 @@ aliases: ["/ai/dify-setup/"]
 ---
 [**Dify**](https://dify.ai/) -- The Innovation Engine for GenAI Applications
 
-Dify is an open-source LLM app development platform. Orchestrate LLM apps from agents to complex AI workflows, with an RAG engine.
+Dify is an open-source LLM app development platform. Orchestrate LLM apps from agents to complex AI workflows, with a RAG engine.
 Which claims to be more production-ready than LangChain.
 
 Of course, a workflow orchestration software like this needs a database underneath — Dify uses **PostgreSQL** for meta data storage, as well as Redis for caching and a dedicated vector database.

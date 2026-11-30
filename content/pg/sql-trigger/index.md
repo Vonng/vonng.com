@@ -27,13 +27,13 @@ tags: [PostgreSQL, PG开发]
 
 触发时机：`BEFORE`, `AFTER`, `INSTEAD`
 
-触发事件：`INSERT`, `UPDATE`, `DELETE`,`TRUNCATE`
+触发事件：`INSERT`, `UPDATE`, `DELETE`, `TRUNCATE`
 
 触发范围：语句级，行级
 
 内部创建：用于约束的触发器，用户定义的触发器
 
-触发模式：`origin|local(O)`, `replica(R)`,`disable(D)`
+触发模式：`origin|local(O)`, `replica(R)`, `disable(D)`
 
 ## 触发器操作
 

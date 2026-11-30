@@ -14,7 +14,7 @@ tags: [PostgreSQL, PG Development]
 - [0x01 Query Convention](#0x03-query-convention)
 - [0x01 Admin Convention](#0x04-administration-convention)
 
-> Roughly translated from [PostgreSQL Convention 2024](/pg/pg-convention/) with Google.
+> Roughly translated from [PostgreSQL Convention 2024](/en/pg/pg-convention/) with Google.
 
 ## 0x00 Background
 
@@ -93,7 +93,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 - The first priority for relationship naming is to have clear meaning. Do not use ambiguous abbreviations or be too lengthy. Follow general naming rules.
 - Table names should use **plural nouns** and be consistent with historical conventions. Words with irregular plural forms should be avoided as much as possible.
-- Views use `v_`as the naming prefix, materialized views use `mv_`as the naming prefix, temporary tables use `tmp_`as the naming prefix.
+- Views use `v_` as the naming prefix, materialized views use `mv_` as the naming prefix, temporary tables use `tmp_` as the naming prefix.
 - Inherited or partitioned tables should be prefixed by the parent table name and suffixed by the child table attributes (rules, shard ranges, etc.).
 - The time range partition uses the starting interval as the naming suffix. If the first partition has no upper bound, the R&D will specify a far enough time point: grade partition: `tbl_2023`, month-level partition `tbl_202304`, day-level partition `tbl_20230405`, hour-level partition `tbl_2023040518`. The default partition `_default`ends with .
 - The hash partition is named with the remainder as the suffix of the partition table name, and the list partition is manually specified by the R&D team with a reasonable partition table name corresponding to the list item.
@@ -145,7 +145,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **Partition table considerations**
 
-- If a single table exceeds hundreds of TB, or the monthly incremental data exceeds more than ten GB, you can consider table partitioning.
+- If a single table exceeds hundreds of TB, or the monthly incremental data exceeds ten GB, you can consider table partitioning.
 - A guideline for partitioning is to keep the size of each partition within the comfortable range of 1GB to 64GB.
 - Tables that are conditionally partitioned by time range are first partitioned by time range. Commonly used granularities include: decade, year, month, day, and hour. The partitions required in the future should be created at least three months in advance.
 - For extremely skewed data distributions, different time granularities can be combined, for example: 1900 - 2000 as one large partition, 2000 - 2020 as year partitions, and after 2020 as month partitions. When using time partitioning, the table name uses the value of the lower limit of the partition (if infinity, use a value that is far enough back).
@@ -158,7 +158,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **Primary key considerations**
 
-- Every table **must** have **an identity column** , and in principle it must have a primary key. The minimum requirement is to have **a non-null unique constraint** .
+- Every table **must** have **an identity column**, and in principle it must have a primary key. The minimum requirement is to have **a non-null unique constraint**.
 - The identity column is used to uniquely identify any tuple in the table, and logical replication and many third-party tools depend on it.
 - If the primary key contains multiple columns, it should be specified using a single column after creating the field list of the table DDL `PRIMARY KEY(a,b,...)`.
 - In principle, it is recommended to use integer `UUID`types for primary keys, which can be used with caution and text types with limited length. Using other types requires explicit explanation and evaluation.
@@ -176,7 +176,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **Null/Default Value Considerations**
 
-- If there is no distinction between zero and null values in the field semantics, null values are not allowed and `NOT NULL`constraints must be configured for the column.
+- If there is no distinction between zero and null values in the field semantics, null values are not allowed and `NOT NULL` constraints must be configured for the column.
 - If a field has a default value semantically, `DEFAULT`the default value should be configured.
 
 **Numeric type considerations**
@@ -196,7 +196,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **Time type considerations**
 
-- There are only two ways to store time: with time zone `TIMESTAMPTZ`and without time zone `TIMESTAMP`.
+- There are only two ways to store time: with time zone `TIMESTAMPTZ` and without time zone `TIMESTAMP`.
 - It is recommended to use one with time zone `TIMESTAMPTZ`. If you use `TIMESTAMP`storage, you must use 0 time zone standard time.
 - Please use it to generate 0 time zone time `now() AT TIME ZONE 'UTC'`. You cannot truncate the time zone directly `now()::TIMESTAMP`.
 - Uniformly use ISO-8601 format input and output time type: `2006-01-02 15:04:05`to avoid DMY and MDY problems.
@@ -215,7 +215,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **JSON type considerations**
 
-- Unless there is a special reason, always use the binary storage `JSONB`type and related functions instead of the text version `JSON`.
+- Unless there is a special reason, always use the binary storage `JSONB` type and related functions instead of the text version `JSON`.
 - Note the subtle differences between atomic types in JSON and their PostgreSQL counterparts: the zero character `text`is not allowed in the type corresponding to a JSON string `\u0000`, and the and `numeric`is not allowed in the type corresponding to a JSON numeric type . Boolean values only accept lowercase and literal values.`NaN``infinity``true``false`
 - Please note that objects in the JSON standard `null`and null values in the SQL standard `NULL` are not the same concept.
 
@@ -244,7 +244,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 - Replaced functions and stored procedures that are no longer in use should be taken offline in a timely manner to avoid conflicts with future functions.
 
-- Use a unified syntax format for function creation. The signature occupies a separate line (function name and parameters), the return value starts on a separate line, and the language is the first label. Be sure to mark the function volatility level: `IMMUTABLE`, `STABLE`, `VOLATILE`. Add attribute tags, such as: `RETURNS NULL ON NULL INPUT`, `PARALLEL SAFE`, `ROWS 1`etc.
+- Use a unified syntax format for function creation. The signature occupies a separate line (function name and parameters), the return value starts on a separate line, and the language is the first label. Be sure to mark the function volatility level: `IMMUTABLE`, `STABLE`, `VOLATILE`. Add attribute tags, such as: `RETURNS NULL ON NULL INPUT`, `PARALLEL SAFE`, `ROWS 1` etc.
 
   ```sql
   CREATE OR REPLACE FUNCTION
@@ -263,7 +263,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 **Use sensible Locale options**
 
 - Used by default `en_US.UTF8`and cannot be changed without special reasons.
-- The default `collate`rule must be `C`, to avoid string indexing problems.
+- The default `collate` rule must be `C`, to avoid string indexing problems.
 - https://mp.weixin.qq.com/s/SEXcyRFmdXNI7rpPUB3Zew
 
 **Use reasonable character encoding and localization configuration**
@@ -285,11 +285,11 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 - `NULLS FIRST`If there is a sorting requirement on a nullable column, it needs to be explicitly specified in the query and index `NULLS LAST`.
 - Note that `DESC`the default rule for sorting is `NULLS FIRST`that null values appear first in the sort, which is generally not desired behavior.
-- The sorting conditions of the index must match the query, such as:`CREATE INDEX ON tbl (id DESC NULLS LAST);`
+- The sorting conditions of the index must match the query, such as: `CREATE INDEX ON tbl (id DESC NULLS LAST);`
 
 **Disable indexing on large fields**
 
-- The size of the indexed field cannot exceed 2KB (1/3 of the page capacity). You need to be careful when creating indexes on text types. The text to be indexed should use `varchar(n)`types with length constraints.
+- The size of the indexed field cannot exceed 2KB (1/3 of the page capacity). You need to be careful when creating indexes on text types. The text to be indexed should use `varchar(n)` types with length constraints.
 - When a text type is used as a primary key, a maximum length must be set. In principle, the length should not exceed 64 characters. In special cases, the evaluation needs to be explicitly stated.
 - If there is a need for large field indexing, you can consider hashing the large field and establishing a function index. Or use another type of index (GIN).
 
@@ -392,7 +392,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 **Things to note when using aggregate functions**
 
 - All `count`aggregate functions except `NULL`But `count(col)`in this case it will be returned `0`as an exception.
-- If returning null from an aggregate function is not expected, use `coalesce`to set a default value.
+- If returning null from an aggregate function is not expected, use `coalesce` to set a default value.
 
 **Handle null values with caution**
 
@@ -411,7 +411,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **Note that the serial number is empty**
 
-- When using `Serial`types, `INSERT`, `UPSERT`and other operations will consume sequence numbers, and this consumption will not be rolled back when the transaction fails.
+- When using `Serial` types, `INSERT`, `UPSERT` and other operations will consume sequence numbers, and this consumption will not be rolled back when the transaction fails.
 - When using an integer `INTEGER`as the primary key and the table has frequent insertion conflicts, you need to pay attention to the problem of integer overflow.
 
 **The cursor must be closed promptly after use**
@@ -423,7 +423,7 @@ The first version of this article is mainly for PostgreSQL 9.4 - PostgreSQL 10. 
 
 **Choose the appropriate transaction isolation level**
 
-- The default isolation level is **read committed** , which is suitable for most simple read and write transactions. For ordinary transactions, choose the lowest isolation level that meets the requirements.
+- The default isolation level is **read committed**, which is suitable for most simple read and write transactions. For ordinary transactions, choose the lowest isolation level that meets the requirements.
 - For write transactions that require transaction-level consistent snapshots, use the **Repeatable Read** isolation level.
 - For write transactions that have strict requirements on correctness (such as money-related), use the **serializable** isolation level.
 - When a concurrency conflict occurs between the RR and SR isolation levels, the application should actively retry depending on the error type.
@@ -441,7 +441,7 @@ rh 09 **Do not use count when judging the existence of a result.**
 
 - When the business has an insert-failure-update sequence of operations, consider using `UPSERT`substitution.
 
-**Use advisory locks to deal with hotspot concurrency** .
+**Use advisory locks to deal with hotspot concurrency**
 
 - For extremely high-frequency concurrent writes (spike) of single-row records, advisory locks should be used to lock the record ID.
 - If high concurrency contention can be resolved at the application level, don't do it at the database level.
@@ -528,7 +528,7 @@ rh 09 **Do not use count when judging the existence of a result.**
 - `yum/apt`When installing a new extension, you must first install the corresponding major version of the extension binary package in all instances of the cluster .
 - Before enabling the extension, you need to confirm whether the extension needs to be added `shared_preload_libraries`. If necessary, a rolling restart should be arranged.
 - Note that `shared_preload_libraries`in order of priority, `citus`, `timescaledb`, `pgml`are usually placed first.
-- `pg_stat_statements`and `auto_explain`are required plugins and must be enabled in all clusters.
+- `pg_stat_statements` and `auto_explain` are required plugins and must be enabled in all clusters.
 - Install extensions uniformly using , and create them `dbsu`in the business database .`CREATE EXTENSION`
 
 **Database XID and age considerations**
@@ -625,7 +625,7 @@ rh 09 **Do not use count when judging the existence of a result.**
 **Data Accidental Deletion/Accidental Update Process**
 
 - After an accident occurs, immediately assess whether it is necessary to stop the operation to stop bleeding, assess the scale of the impact, and decide on treatment methods.
-- If there is a way to recover on the R&D side, priority will be given to the R&D team to make corrections through SQL publishing; otherwise, use `pageinspect`and `pg_dirtyread`to rescue data from the bad table.
+- If there is a way to recover on the R&D side, priority will be given to the R&D team to make corrections through SQL publishing; otherwise, use `pageinspect` and `pg_dirtyread` to rescue data from the bad table.
 - If there is a delayed slave library, extract data from the delayed slave library for repair. First, confirm the time point of accidental deletion, and advance the delay to extract data from the database to the XID.
 - A large area was accidentally deleted and written. After communicating with the business and agreeing, perform an in-place PITR rollback to a specific time.
 
@@ -638,6 +638,6 @@ rh 09 **Do not use count when judging the existence of a result.**
 
 **Things to note when the database connection is full**
 
-- When the connection is full (avalanche), immediately use the kill connection query to cure the symptoms and stop the loss: `pg_cancel_backend`or `pg_terminate_backend`.
+- When the connection is full (avalanche), immediately use the kill connection query to cure the symptoms and stop the loss: `pg_cancel_backend` or `pg_terminate_backend`.
 - Use to `pg_terminate_backend`abort all normal backend processes, `psql` `\watch 1`starting with once per second ( ). And confirm the connection status from the monitoring system. If the accumulation continues, continue to increase the execution frequency of the connection killing query, for example, once every 0.1 seconds until there is no more accumulation.
 - After confirming that the bleeding has stopped from the monitoring system, try to stop the killing connection. If the accumulation reappears, immediately resume the killing connection. Immediately analyze the root cause and perform corresponding processing (upgrade, limit current, add index, etc.)

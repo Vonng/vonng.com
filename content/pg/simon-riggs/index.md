@@ -24,13 +24,13 @@ Simon 还是一位非常活跃的社区参与者与公开演讲者，多年以�
 
 ![图片](05.webp)
 
-如果没有 Simon，[PostgreSQL](/pg/pg-is-no1/) 不会轻易 [取得今天的成就](/pg/pg-eat-db-world/)，PostgreSQL 社区会铭记 Simon 的贡献。作为 PostgreSQL 社区的一员，我对 Simon 的离去感到哀伤，谨致以最诚挚的哀悼，并愿他安息。
+如果没有 Simon，[PostgreSQL](/pg/pg-is-no1/) 不会轻易[取得今天的成就](/pg/pg-eat-db-world/)。PostgreSQL 社区会铭记 Simon 的贡献。作为 PostgreSQL 社区的一员，我对 Simon 的离去感到哀伤，谨致以最诚挚的哀悼，并愿他安息。
 
 ![图片](06.webp)
 
 ---
 
-References\
+References
 
 - `[1]` Simon Riggs 去世： <https://www.postgresql.org/about/news/remembering-simon-riggs-2830/>
 - `[2]` 一位男性在私人飞机坠机事故中丧生： <https://metro.co.uk/2024/03/27/plane-crashes-duxford-imperial-war-museum-20536836/>

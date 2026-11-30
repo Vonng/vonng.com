@@ -31,7 +31,7 @@ tags: [PostgreSQL, PG生态]
 
 ![used-prof-2023-2024.png](used-prof-2023-2024.png)
 
-而其他的的数据库，或多或少都受到了 PostgreSQL 崛起带来的冲击。
+而其他数据库，或多或少都受到了 PostgreSQL 崛起带来的冲击。
 
 ## 喜爱度与需求度
 
@@ -53,7 +53,7 @@ tags: [PostgreSQL, PG生态]
 
 ![loved-2023-2024.png](loved-2023-2024.png)
 
-在这一项上，PostgreSQL 是第三年蝉联榜首了，而且以惊人的优势与后来者拉开距离。也许是最近两年因为受到向量数据库需求的拉动，PostgreSQL 的需求量出现了一个非常惊人的激增，从 2022 年的 19% 飙升至 2024 年的 47%。而 MySQL 的需求度，则甚至被 SQLite 反超，从2023年的第二名跌落至第三。
+在这一项上，PostgreSQL 是第三年蝉联榜首了，而且以惊人的优势与后来者拉开距离。也许是最近两年因为受到向量数据库需求的拉动，PostgreSQL 的需求量出现了一个非常惊人的激增，从 2022 年的 19% 飙升至 2024 年的 47%。而 MySQL 的需求度，则甚至被 SQLite 反超，从 2023 年的第二名跌落至第三。
 
 ![trend-wanted.png](trend-wanted.png)
 

@@ -8,7 +8,7 @@ tags: [PostgreSQL, PG Ecosystem]
 ---
 The [2025 StackOverflow Global Developer Survey results](https://survey.stackoverflow.co/2025/technology#2-databases) are fresh out, with high-quality questionnaire feedback from 50,000 developers across 177 countries and regions. As a database veteran, I'm most interested in the "Database" section of this survey. Today, let's decode this data and examine the latest trends in the database field.
 
-Simply put, PostgreSQL has achieved a three-peat as the undisputed champion across all three database metrics for the third consecutive year, and it continues to maintain its high-speed momentum. If we said "[PostgreSQL is Eating the Database World](/pg/pg-eat-db-world)" two years ago, then from this year's data, PostgreSQL has undoubtedly dominated the database world.
+Simply put, PostgreSQL has achieved a three-peat as the undisputed champion across all three database metrics for the third consecutive year, and it continues to maintain its high-speed momentum. If we said "[PostgreSQL is Eating the Database World](/en/pg/pg-eat-db-world/)" two years ago, then from this year's data, PostgreSQL has undoubtedly dominated the database world.
 
 ## Popularity
 
@@ -30,19 +30,19 @@ Combining the past nine years of survey data and plotting popularity on a scatte
 
 > [Professional developer usage trend chart](https://demo.pigsty.io/ui/d/sf-survey/stackoverflow-survey?orgId=1&from=2016-12-31T00:00:00.000Z&to=2025-01-31T00:00:00.000Z&timezone=browser&viewPanel=panel-10)
 
-Additionally, it's worth noting that Supabase and DuckDB have become the "dark horses" on this list. The embedded analytics newcomer DuckDB achieved explosive exponential growth of 0.59%, 1.3%, 3.3% in the past three years, with a YoY growth rate as high as 146%. DuckDB broadly belongs to the PostgreSQL ecosystem — it uses PostgreSQL's syntax parser and can be used as a PG plugin extension. I've always been very optimistic about DuckDB's development prospects, believing it will complete the top-tier analytics engine missing from the PostgreSQL ecosystem. (See: [Whoever Integrates DuckDB Best Wins the OLAP World](/pg/pg-duckdb))
+Additionally, it's worth noting that Supabase and DuckDB have become the "dark horses" on this list. The embedded analytics newcomer DuckDB achieved explosive exponential growth of 0.59%, 1.3%, 3.3% in the past three years, with a YoY growth rate as high as 146%. DuckDB broadly belongs to the PostgreSQL ecosystem — it uses PostgreSQL's syntax parser and can be used as a PG plugin extension. I've always been very optimistic about DuckDB's development prospects, believing it will complete the top-tier analytics engine missing from the PostgreSQL ecosystem. (See: [Whoever Integrates DuckDB Best Wins the OLAP World](/en/pg/pg-duckdb/))
 
 ![sf-used-delta.png](sf-used-delta.png)
 
 Supabase benefited from the AI wave boom, achieving exponential usage rate growth of 2.6%, 3.8%, 6% in the past three years. Supabase is an open-source Firebase alternative built on top of Postgres, providing a one-stop backend BaaS service. As an open-source alternative to Firebase, Supabase's rise corresponds to Firebase's sharp decline (-16.1%).
 
-The most significant decline occurred with MongoDB. I've harshly criticized MongoDB before ([MongoDB Has No Future: Good Marketing Can't Save a Rotten Mango](/db/bad-mongo)). In this wave of database increment growth driven by AI, MongoDB is the only major database showing negative usage growth (-0.7%). It has become bosom buddies with Firebase in misery.
+The most significant decline occurred with MongoDB. I've harshly criticized MongoDB before ([MongoDB Has No Future: Good Marketing Can't Save a Rotten Mango](/en/db/bad-mongo/)). In this wave of database increment growth driven by AI, MongoDB is the only major database showing negative usage growth (-0.7%). It has become bosom buddies with Firebase in misery.
 
 Oracle and MySQL still had 0.1% ~ 0.2% usage growth this year, but against the backdrop of general database usage growth, they're still getting crushed.
 
 ![sf-used-delta-table.png](sf-used-delta-table.png)
 
-Unfortunately, TiDB, once the most representative domestic database leader, fell out of all three rankings this time. TiDB and Oceanbase chose the distributed + MySQL compatibility route (double wrong bet) (see: [Are Distributed Databases a False Requirement?](/db/distributive-bullshit)). This is quite inappropriate in the current context of [hardware development](/cloud/bonus/) and PG ecosystem prosperity. CockroachDB, which also bet on the distributed route but chose PostgreSQL ecosystem compatibility, achieved 10% relative growth this year and successfully stayed on the list.
+Unfortunately, TiDB, once the most representative domestic database leader, fell out of all three rankings this time. TiDB and Oceanbase chose the distributed + MySQL compatibility route (double wrong bet) (see: [Are Distributed Databases a False Requirement?](/en/db/distributive-bullshit/)). This is quite inappropriate in the current context of [hardware development](/en/cloud/bonus/) and PG ecosystem prosperity. CockroachDB, which also bet on the distributed route but chose PostgreSQL ecosystem compatibility, achieved 10% relative growth this year and successfully stayed on the list.
 
 ## Admiration
 
@@ -56,7 +56,7 @@ In terms of reputation, PostgreSQL won the championship for the fourth consecuti
 
 ![sf-loved-trend.png](sf-loved-trend.png)
 
-We can refer to NPS reputation and use 50% admiration as a threshold (more people like it than dislike it). Databases reaching this threshold include: PostgreSQL (65.5), ValKey (64.7), SQLite (59%), DuckDB (58.8%), Redis (54.9%).
+We can refer to NPS reputation and use 50% admiration as a threshold (more people like it than dislike it). Databases reaching this threshold include: PostgreSQL (65.5), Valkey (64.7), SQLite (59%), DuckDB (58.8%), Redis (54.9%).
 
 ![sf-net-love.png](sf-net-love.png)
 
@@ -92,7 +92,7 @@ PostgreSQL has become the Linux kernel of the database world and the default cho
 
 ![distros.png](distros.png)
 
-PostgreSQL distributions like Amazon RDS, Supabase, EDB, Pigsty, Percona, Crunchy, StackGres will compete for the RedHat, Ubuntu, Debian, SUSE ecological positions in the database world. I'm proud that Pigsty, as an open-source PostgreSQL distribution, has already secured a ticket to this distribution battle royale.
+PostgreSQL distributions like Amazon RDS, Supabase, EDB, Pigsty, Percona, Crunchy, StackGres will compete for the Red Hat, Ubuntu, Debian, SUSE ecological positions in the database world. I'm proud that Pigsty, as an open-source PostgreSQL distribution, has already secured a ticket to this distribution battle royale.
 
 ## Advertisement Time
 

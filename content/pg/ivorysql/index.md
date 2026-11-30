@@ -41,7 +41,7 @@ LINE 1: SELECT SYSDATE;
 Time: 0.249 ms
 ```
 
-而且，你无法通过写扩展来解决这个问题。PostgreSQL 的可扩展性覆盖了绝大多数场景 —— 你可以自定义类型、操作符、索引方法、存储引擎、执行逻辑、甚至外部数据源。**但唯独语法，是不允许通过扩展来定制的。** 这是 PostgreSQL 可定制性上唯一的遗憾。
+而且，你无法通过写扩展来解决这个问题。PostgreSQL 的可扩展性覆盖了绝大多数场景 —— 你可以自定义类型、操作符、索引方法、存储引擎、执行逻辑，甚至外部数据源。**但唯独语法，是不允许通过扩展来定制的。** 这是 PostgreSQL 可定制性上唯一的遗憾。
 
 ![extensibility.webp](extensibility.webp)
 
@@ -103,7 +103,7 @@ vagrant@meta:~$ psql -p 1521 -c 'select version()'
 
 说完 IvorySQL 这个案例，顺便聊聊 Pigsty 最近在内核这块干的几件事。
 
-**Babelfish 内核重建。** 这是 AWS 出品的 SQL Server 兼容内核。之前老粉为了偷懒，用的是 WiltonDB 打包的版本，但那个包比较老，还停留在 PG15，而且只支持 EL8/EL9 和 Ubuntu 22.04/24.04，缺 Debian 和 EL10 的支持，用起来还要用它的专有仓库，总感觉差点意思。
+**Babelfish 内核重建。** 这是 AWS 出品的 SQL Server 兼容内核。之前老冯为了偷懒，用的是 WiltonDB 打包的版本，但那个包比较老，还停留在 PG15，而且只支持 EL8/EL9 和 Ubuntu 22.04/24.04，缺 Debian 和 EL10 的支持，用起来还要用它的专有仓库，总感觉差点意思。
 
 所以这次我一不做二不休，让 Codex 帮我把 Babelfish 的打包流程按 Pigsty 的标准重建了一遍。现在 Babelfish 不再依赖 WiltonDB 的仓库，直接从 Pigsty 自己的仓库安装，全平台通吃了，版本也升级到 PG 17。
 
@@ -113,7 +113,7 @@ vagrant@meta:~$ psql -p 1521 -c 'select version()'
 
 所以我也干脆自己上了，Codex 一把梭，把 EL 8-10，Debian 12/13 ，Ubuntu 22/24 x86_64/ARM64 总共 14 个 Linux 平台上的 RPM/DEB 包都打好了。这其实是个挺复杂的大活儿，但 Codex 在那儿"糊"了半天，跑了各种集成测试和单元测试，还弄了几个 Patch 才在 EL10/Debian13 上跑通，最后总算搞定了。
 
-除此之外，OrioleDB 更新到 Beta 14。Percona PGTDE 更新到 18.1，完整可用内核的数量达到了 12+
+除此之外，OrioleDB 更新到 Beta 14。Percona PGTDE 更新到 18.1，完整可用内核的数量达到了 12+。
 
 |                                内核                                 |       关键特性        | 描述                                 |
 |:-----------------------------------------------------------------:|:-----------------:|:-----------------------------------|

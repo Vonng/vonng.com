@@ -13,7 +13,7 @@ When we say a database is "successful," what exactly do we mean? Is it about fea
 
 Database users are developers, so what about developers' preferences, likes, and choices? StackOverflow has asked over 70,000 developers from 180 countries these three questions for six consecutive years.
 
-Looking at these six years of survey results, it's clear that in 2022, PostgreSQL has won all three categories, becoming literally the "most successful database":
+Looking at these six years of survey results, it's clear that in 2022, PostgreSQL won all three categories, becoming literally the "most successful database":
 
 * PostgreSQL became the **most used** database among professional developers! (Used)
 * PostgreSQL became the **most loved** database among developers! (Loved)

@@ -14,8 +14,9 @@ tags: [PostgreSQL, PG管理, 扩展]
 ## 环境概述
 
 理论上编译这套东西，GCC版本至少为4.1。
-生产环境 (RHEL7.2 + PostgreSQL9.5.3 + GCC 4.8.5)
-本地环境 (Mac OS X 10.11.5 + PostgreSQL9.5.3 + clang-703.0.31)
+
+- 生产环境 (RHEL7.2 + PostgreSQL9.5.3 + GCC 4.8.5)
+- 本地环境 (Mac OS X 10.11.5 + PostgreSQL9.5.3 + clang-703.0.31)
 
 ## `mongo_fdw` 的依赖
 
@@ -29,11 +30,11 @@ tags: [PostgreSQL, PG管理, 扩展]
 
 总的来说，mongo_fdw是使用mongo提供的C驱动程序完成功能的。所以我们需要安装libbson与libmongoc。其中libmongoc就是MongoDB的C语言驱动库，它依赖于libbson。
 所以最后的安装顺序是：
-`libbson` &rarr; `libmongoc` &rarr; `json-c`&rarr; `mongo_fdw`
+`libbson` &rarr; `libmongoc` &rarr; `json-c` &rarr; `mongo_fdw`
 
 ## 间接依赖
 
-默认依赖的GNU Build全家桶，文档是不会告诉你的。下面列出一些比较简单的，可以通过包管理解决的依赖。请一定按照以下顺序安装 `GNU Autotools`
+默认依赖的GNU Build全家桶，文档是不会告诉你的。下面列出一些比较简单的，可以通过包管理解决的依赖。请一定按照以下顺序安装 `GNU Autotools`：
 
 `m4-1.4.17` &rarr; `autoconf-2.69` &rarr; `automake-1.15` &rarr; `libtool-2.4.6` &rarr; `pkg-config-0.29.1`。
 
@@ -66,7 +67,7 @@ make && sudo make install;
 
 #### 安装 `json-c`
 
-首先，我们来解决json-c的问题
+首先，我们来解决json-c的问题。
 
 ```bash
 git clone https://github.com/json-c/json-c;
@@ -75,7 +76,7 @@ git checkout json-c-0.12
 ```
 
 - `./configure` 完了可不要急着Make，这个版本的json-c编译参数有问题。
-- 打开Makefile，找到 `CFLAGS`,在编译参数后面添加 `-fPIC`
+- 打开Makefile，找到 `CFLAGS`，在编译参数后面添加 `-fPIC`。
 - 这样GCC会生成位置无关代码，不这样做的话mongo_fdw链接会报错。
 
 ### 安装 `mongo_fdw`
@@ -88,19 +89,19 @@ git clone https://github.com/EnterpriseDB/mongo_fdw;
 
 好了，如果这时候想当然的运行 `./autogen.sh --with-master`，它就会去重新下一遍上面几个包了……，而且都是从墙外亚马逊的云主机去下。靠谱的方法就是手动一条条的执行autogen里面的命令。
 
-首先把上面的json-c目录复制到mongo_fdw的根目录内。 然后添加libbson和libmongoc的include路径。
+首先把上面的json-c目录复制到mongo_fdw的根目录内。然后添加libbson和libmongoc的include路径。
 
 ```bash
 export C_INCLUDE_PATH="/usr/local/include/libbson-1.0/:/usr/local/include/libmongoc-1.0:$C_INCLUDE_PATH"
 ```
 
-查看 `autogen.sh`，发现里面根据 `--with-legacy` 和 `--with-master` 的不同选项，会有不同的操作。具体来说，当指定 `--with-master` 选项时，它会创建一个config.h,里面定义了一个META_DRIVER的宏变量。当有这个宏变量时，mongo_fdw会使用mongoc.h头文件，也就是所谓的“master”，新版的mongo驱动。当没有时，则会使用"mongo.h"头文件，也就是老版的mongo驱动。这里，我们直接 `vi config.h`，添加一行
+查看 `autogen.sh`，发现里面根据 `--with-legacy` 和 `--with-master` 的不同选项，会有不同的操作。具体来说，当指定 `--with-master` 选项时，它会创建一个config.h，里面定义了一个META_DRIVER的宏变量。当有这个宏变量时，mongo_fdw会使用mongoc.h头文件，也就是所谓的“master”，新版的mongo驱动。当没有时，则会使用"mongo.h"头文件，也就是老版的mongo驱动。这里，我们直接 `vi config.h`，添加一行
 
 ```bash
 #define META_DRIVER
 ```
 
-这时候，基本上才能算万事大吉。 在最终build之前，别忘了执行：`ldconfig`
+这时候，基本上才能算万事大吉。在最终build之前，别忘了执行：`ldconfig`
 
 ```bash
 sudo ldconfig

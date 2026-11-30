@@ -6,8 +6,8 @@ summary: >
   PostgreSQL official repos cut off global mirror sync channels, open-source binaries supply disrupted, revealing the true colors of various database and cloud vendors.
 tags: [PostgreSQL, PG Admin]
 ---
-This month saw a high-profile "open source supply cut" incident — [KubeSphere deleting images and running away](/en/cloud/kubesphere-rugpull),
-but there's another slightly more subtle "chokepoint case" I mentioned last month — ["Chokepoint: PGDG Cuts Mirror Sync Channels"](/en/pg/pg-mirror-break).
+This month saw a high-profile "open source supply cut" incident — [KubeSphere deleting images and running away](/en/cloud/kubesphere-rugpull/),
+but there's another slightly more subtle "chokepoint case" I mentioned last month — ["Chokepoint: PGDG Cuts Mirror Sync Channels"](/en/pg/pg-mirror-break/).
 This "PostgreSQL supply cut" played the role of litmus test, nicely revealing the true colors of various database and cloud vendors.
 
 I'm deeply disappointed and have stopped treating domestic cloud vendors and university mirrors as upstream software supply chain sources, directly building my own up-to-date domestic mirror of PGDG YUM/APT repositories.
@@ -19,7 +19,7 @@ The vast majority of users install PostgreSQL on Linux through PGDG APT/YUM repo
 Unfortunately, PGDG (PostgreSQL Global Development Group) closed their APT/YUM software artifact repository's FTP and rsync sync channels to the outside world in mid-May this year,
 causing almost all global mirror sites to lose sync with upstream repositories, storing months-old software packages.
 
-I covered this in detail in ["Chokepoint: PGDG Cuts Mirror Sync Channels"](/en/pg/pg-mirror-break) on July 7th.
+I covered this in detail in ["Chokepoint: PGDG Cuts Mirror Sync Channels"](/en/pg/pg-mirror-break/) on July 7th.
 At that time, I observed Germany's XTOM actually attempting a manual monthly update strategy, while basically all other mirrors were completely down, stuck at March/April/May status. Yesterday I rechecked and found Russia's YANDEX also manually followed the APT repository, but other mirrors remain the same.
 
 | Provider        | Region  | Sync Timestamp     | URL                                                                   |
@@ -66,7 +66,7 @@ Mirror sync interruption has relatively small impact on most global users, as th
 for well-known reasons, China can't access these CDN nodes! If these mirrors don't update, Chinese users have nothing!
 
 Sure, you can still use it with VPN or whatever. But you can't expect everyone to know this, and even with VPN it's still slow. So domestic mirrors remain crucial for Chinese users using PostgreSQL.
-(Don't mention Docker either, DockerHub is blocked too, and most Docker Postgres images install from APT repositories anyway...)
+(Don't mention Docker either. DockerHub is blocked too, and most Docker Postgres images install from APT repositories anyway...)
 
 From this angle, **Chinese users really got choked** — though essentially shooting ourselves in the foot — they just shut down incremental sync, and you can't use their alternative solution.
 But this is the situation, what matters is how to solve users' problems in this context. Who will solve this?
@@ -122,7 +122,7 @@ curl https://repo.pigsty.io/pig | bash
 pig repo add pgdg  # Add PGDG repository
 ```
 
-This reminds me of past events. Two years ago I wanted to get PG extensions in, but wanted to lazily leverage others. I saw companies like Tembo and pgxman trying to make PG extension package managers,
+This reminds me of past events. Two years ago I wanted to get PG extensions in, but wanted to lazily leverage others. I saw companies like Tembo and pgxman trying to make PG extension package managers.
 I waited and waited for months, finally finding they purely talked without working, so I stopped waiting and did it myself, made pig package manager, pg extension directory and extension repository, now becoming PG ecosystem's largest extension repository.
 Like open source PG distributions/projects like Omnigres and Autobase also use the Pigsty extension repository I maintain to deliver to their customers. My software repository is becoming upstream in others' supply chains.
 

@@ -15,13 +15,13 @@ tags: [PostgreSQL, PG管理]
 
 * **备份（backup）**：最重要的例行工作，生命线。
   * 制作基础备份
-  * 归档增量WAL
+  * 归档增量 WAL
 * **重整（repack）**
   * 重整表与索引能消除其中的膨胀，节约空间，确保查询性能不会劣化。
 * **清理（vacuum）**
-  * 维护表与库的年龄，避免事务ID回卷故障。
+  * 维护表与库的年龄，避免事务 ID 回卷故障。
   * 更新统计数据，生成更好的执行计划。
-  * 回收死元组。节约空间，提高性能。
+  * 回收死元组，节约空间，提高性能。
 
 ## 备份
 
@@ -37,6 +37,6 @@ tags: [PostgreSQL, PG管理]
 
 ## 清理
 
-虽然有AutoVacuum，但手动执行Vacuum仍然有帮助。检查数据库的年龄，当出现老化时及时上报。
+虽然有 AutoVacuum，但手动执行 Vacuum 仍然有帮助。检查数据库的年龄，当出现老化时及时上报。
 
 参考：[`pg-vacuum`](https://github.com/pgsty/pigsty/blob/v1.1/roles/postgres/files/pg/pg-vacuum)

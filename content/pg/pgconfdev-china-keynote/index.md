@@ -32,7 +32,7 @@ Pigsty 从零做到 4.6K GitHub Stars，[PGEXT.CLOUD](/pg/pgext-cloud/) 从一�
 
 2024 年我去温哥华参加第一届 PGConf.dev，全场只有大约 5 个中国人，没有任何演讲者。在 Robert Haas 主持的 "Making PostgreSQL Hacking More Inclusive" 讨论中，提到希望看到更多来自印度和日本的开发者进入核心圈层——**[中国甚至没被提及](/pg/pgcondev-2024/)**。
 
-2025 年第二届的情况好了一些，来自 [OpenAI 的 Bohan Zhang](/db/openai-pg/) 与 CMU 的 William Zhang，以及来自富士通的 Zhijie Hou 都有主题演讲，来自 EDB 的 Richard Guo 参与了 Commiter 闭门会议。出现了中国人的身影，但依然没有来自中国的公司与供应商。2025 年在主会场外，老冯和瀚高的 Grant Zhou 中了两个[闪电演讲](/pg/pgcondev-lightning/)，我自己还在 2025 年社区活动 —— [PGEXT.DAY 上有一个演讲](/pg/pgext-day/)。总归在这一届，实现了一些从零到一的突破。
+2025 年第二届的情况好了一些，来自 [OpenAI 的 Bohan Zhang](/db/openai-pg/) 与 CMU 的 William Zhang，以及来自富士通的 Zhijie Hou 都有主题演讲，来自 EDB 的 Richard Guo 参与了 Committer 闭门会议。出现了中国人的身影，但依然没有来自中国的公司与供应商。2025 年在主会场外，老冯和瀚高的 Grant Zhou 中了两个[闪电演讲](/pg/pgcondev-lightning/)，我自己还在 2025 年社区活动 —— [PGEXT.DAY 上有一个演讲](/pg/pgext-day/)。总归在这一届，实现了一些从零到一的突破。
 
 这一届，老冯投中了一个主题演讲。2026 年的完整议程还没有出炉，所以我也不知道是不是有别的中国厂商中选。不过老冯能保证的是，至少这一届出现了一个 Breakthrough。我不知道这次演讲能改变什么。但至少，当有人再问 “[中国对 PostgreSQL 社区有什么贡献](/pg/china-pg-contribution/)” 时，我们可以多一个答案。
 

@@ -6,7 +6,7 @@ summary: >
   飞总说中国对PG的贡献≈0，所以特意去扫了一遍 PG生态的开源项目，看一看这里中国人或者中国公司作为主要贡献者的到底有多少。
 tags: [PostgreSQL, PG生态, 开源]
 ---
-## 飞总今天发了一篇《[**2023 年，中国对 PostgreSQL 的贡献≈0！！！**](https://mp.weixin.qq.com/s?__biz=MzI5OTM3MjMyNA==&mid=2247497341&idx=1&sn=7df1e74b9bba5af00577c422f8a411c5&scene=21#wechat_redirect "2023年，中国对PostgreSQL的贡献≈0！！！")》，振聋发聩。所以我特意去扫了一遍 PostgreSQL 生态的开源项目，看一看这里中国人或者中国公司作为主导者，或主要贡献者的到底有多少。\
+## 飞总今天发了一篇《[**2023 年，中国对 PostgreSQL 的贡献≈0！！！**](https://mp.weixin.qq.com/s?__biz=MzI5OTM3MjMyNA==&mid=2247497341&idx=1&sn=7df1e74b9bba5af00577c422f8a411c5&scene=21#wechat_redirect "2023年，中国对PostgreSQL的贡献≈0！！！")》，振聋发聩。所以我特意去扫了一遍 PostgreSQL 生态的开源项目，看一看这里中国人或者中国公司作为主导者，或主要贡献者的到底有多少。
 
 ## 内核贡献者
 
@@ -46,7 +46,7 @@ OSSRank 是一个收录开源项目的网站，其中收录了 188 个 PostgreSQ
 
 ## 活动与社区发展
 
-那么 PostgreSQL 的社区建设与活动又如何呢？相比国际同行，PostgreSQL 在中国的使用率是严重偏低的。例如在 2023 年全球开发者调研中，PostgreSQL 已经超越 MySQL 成为[**最流行的数据库**](/pg/pg-is-no1/)了（ 45.6% vs 41.1%，专业开发者中更是达到 **49.1%**）。但是在中国，MySQL 的用户群/实例数/流行度约是 PostgreSQL 的五倍，与全球水平严重脱节，说一句社区失职并不为过。
+那么 PostgreSQL 的社区建设与活动又如何呢？相比国际同行，PostgreSQL 在中国的使用率是严重偏低的。例如在 2023 年全球开发者调研中，PostgreSQL 已经超越 MySQL 成为[**最流行的数据库**](/pg/pg-is-no1/)了（45.6% vs 41.1%，专业开发者中更是达到 **49.1%**）。但是在中国，MySQL 的用户群/实例数/流行度约是 PostgreSQL 的五倍，与全球水平严重脱节，说一句社区失职并不为过。
 
 ![图片](04.webp)
 

@@ -38,7 +38,7 @@ Each relation may actually contain 1-3 forks: `main` (always exists), `fsm`, `vm
 
 ## Getting Table's Associated Relations
 
-Use the following query to list all fork oids:
+Use the following query to list all fork OIDs:
 
 ```sql
 select

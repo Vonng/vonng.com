@@ -15,7 +15,7 @@ Then a migration task slightly changed my mind.
 
 A Fortune 500 auto company asked me to upgrade their database.
 They were running EDB (EnterpriseDB) PostgreSQL 9.1 — released September 2011, roughly 15 years ago.
-The system had already caused several production incidents on their cloud platform.
+The system had already caused several production incidents on their cloud platform
 (mainly because of a 22TB DB on 500 IOPS disk, LOL)
 
 Time to move.
@@ -75,14 +75,14 @@ compatible data types and system views. The current release, IvorySQL 5.1, track
 One important nuance: this is **SQL-level** compatibility, not wire-protocol compatibility.
 Clients still connect with standard PostgreSQL drivers.
 IvorySQL exposes a separate Oracle-compatible port (1521 by default) where the parser accepts Oracle idioms.
-The standard PG port (5432) remains vanilla:
+The standard PG port (5432) remains vanilla.
 
 ## But raw RPM is not enough
 
 Of course, IvorySQL deliver their own RPM and DEB packages, but that's just the kernel.
 It does not have the operational capabilities of a full RDS — no HA & PITR, no monitoring nor IaC.
 
-Then I integrated IvorySQL into [Pigsty](https://pigsty.io) - the open-source PG distribution，
+Then I integrated IvorySQL into [Pigsty](https://pigsty.io), the open-source PG distribution,
 so the customer got HA, monitoring, backup, and IaC out of the box
 — same operational surface as any other Pigsty deployment, just with a different kernel underneath.
 
@@ -119,7 +119,7 @@ It is a niche, but clearly not a fake one.
 
 ## Pigsty as a "meta-distribution"
 
-The interesting part is you can not only use the oracle-compatible kernel,
+The interesting part is you can not only use the Oracle-compatible kernel,
 but also switch to other kernels without changing the platform layer.
 
 Here are a few recent kernel-side things around Pigsty.

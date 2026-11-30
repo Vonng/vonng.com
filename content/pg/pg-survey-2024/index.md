@@ -52,7 +52,7 @@ tags: [PostgreSQL, PG生态]
 
 ![图片](06.webp)
 
-诚然 PostgreSQL 先进，但 Oracle 也先进；PostgreSQL 开源，但 MySQL 也开源。PostgreSQL**先进且开源**，这是它与 Oracle / MySQL 竞争的底气，但要说其独一无二的特点，那还得是它的**极致可扩展性，与繁荣的扩展生态**！
+诚然 PostgreSQL 先进，但 Oracle 也先进；PostgreSQL 开源，但 MySQL 也开源。PostgreSQL **先进且开源**，这是它与 Oracle / MySQL 竞争的底气，但要说其独一无二的特点，那还得是它的**极致可扩展性，与繁荣的扩展生态**！
 
 ## 工作
 
@@ -80,11 +80,11 @@ tags: [PostgreSQL, PG生态]
 
 ## 生态系统与工具
 
-大多数调查参与者表示，SQL（57%）是他们首选的语言，其次是 Python（47%）、Shell 脚本（23%）、JavaScript 或 Typescript（22%）和 Go（20%）。与前两年的回复一致，SQL、Python、Java 和 JavaScript/TypeScript 被认为是访问 PostgreSQL 最常用的语言。Shell 脚本是新进入前五名的语言。
+大多数调查参与者表示，SQL（57%）是他们首选的语言，其次是 Python（47%）、Shell 脚本（23%）、JavaScript 或 TypeScript（22%）和 Go（20%）。与前两年的回复一致，SQL、Python、Java 和 JavaScript/TypeScript 被认为是访问 PostgreSQL 最常用的语言。Shell 脚本是新进入前五名的语言。
 
 ![图片](11.webp)
 
-这个问题的答案与 2022 年和 2024 年的结果一致。我们再次看到 psql、pgAdmin 和 DBeaver 都位列前三。Visual Studio Code (13%) 今年超过了 Datagrip (10%) 和 IntelliJ (9%)，特别欢迎 PopSQL (1%)，它新进入前 10 名榜单。
+这个问题的答案与 2022 年和 2024 年的结果一致。我们再次看到 psql、pgAdmin 和 DBeaver 都位列前三。Visual Studio Code (13%) 今年超过了 DataGrip (10%) 和 IntelliJ (9%)，特别欢迎 PopSQL (1%)，它新进入前 10 名榜单。
 
 ## PostgreSQL 与 AI
 

@@ -100,7 +100,7 @@ This article compiles a development specification based on PostgreSQL database p
 
 【Mandatory】 **Don't abuse stored procedures**
 
-* Stored procedures suitable for encapsulating transactions, reducing concurrency conflicts, reducing network round trips, reducing return data volume, executing **small amounts** of custom logic.
+* Stored procedures are suitable for encapsulating transactions, reducing concurrency conflicts, reducing network round trips, reducing return data volume, executing **small amounts** of custom logic.
 * Stored procedures **not suitable** for complex calculations, not suitable for trivial/frequent type conversions and wrapping.
 
 【Mandatory】 **Storage-compute separation**
@@ -348,7 +348,7 @@ $function$;
 * All aggregate functions except `count` ignore null value inputs, so when all input values are null, result is `NULL`. But `count(col)` returns 0 in this case, an exception.
 * If aggregate function returning null is not desired result, use `coalesce` to set default value.
 
-【Mandatory】**Handle null values carefully**
+【Mandatory】 **Handle null values carefully**
 
 - Clearly distinguish zero values from null values, null values use `IS NULL` for equality judgment, zero values use regular `=` operator for equality judgment.
 - When null values serve as function input parameters, should have type modifiers, otherwise overloaded functions cannot identify which to use.
@@ -395,7 +395,7 @@ $function$;
 * For extremely high frequency concurrent writes to single records (flash sales), should use advisory locks to lock record IDs.
 * If high concurrency contention can be solved at application layer, don't put it at database layer.
 
-【Recommended】**Optimize IN operator**
+【Recommended】 **Optimize IN operator**
 
 * Use `EXISTS` clause instead of `IN` operator for better results.
 * Use `=ANY(ARRAY[1,2,3,4])` instead of `IN (1,2,3,4)` for better results.
@@ -417,7 +417,7 @@ $function$;
 * Clear objectives: each step needs to execute what operations on which instances, how to verify results.
 * Rollback plan: any changes need to provide rollback plan, new creations also need cleanup scripts.
 
-【Mandatory】**Release evaluation**
+【Mandatory】 **Release evaluation**
 
 - Online database releases need to go through developer self-testing, supervisor review, (optional QA review), DBA review evaluation stages.
 - Self-testing stage should ensure changes execute correctly in development and pre-production environments.
@@ -452,7 +452,7 @@ $function$;
 
 【Mandatory】 **Follow minimum privilege principle**
 
-【Mandatory】**Create and drop indexes concurrently**
+【Mandatory】 **Create and drop indexes concurrently**
 
 * For production tables, must use `CREATE INDEX CONCURRENTLY` to create indexes concurrently.
 

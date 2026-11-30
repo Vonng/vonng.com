@@ -15,7 +15,7 @@ For the large PostgreSQL user base in China, the language barrier has always bee
 So I did the obvious thing:
 **I forked the entire PostgreSQL website into Chinese.**
 
-The domain is: **[pg.center](https://pg.center/)**.
+The domain is **[pg.center](https://pg.center/)**.
 
 ![PG.center homepage](site-launch.webp)
 

@@ -7,13 +7,13 @@ summary: >
   PostgreSQL can directly replace Oracle, SQL Server, and MongoDB at the kernel level. Of course, the most thorough replacement is SQL Server - AWS's Babelfish provides wire-protocol-level compatibility.
 tags: [PostgreSQL, MySQL, PG Ecosystem]
 ---
-Many people don't have an intuitive impression of how far PostgreSQL's ecosystem has developed. Beyond [devouring the database world](/pg/pg-eat-db-world) and its all-encompassing extension ecosystem, PostgreSQL can directly replace Oracle, SQL Server, and MongoDB at the kernel level. MySQL is naturally even less of a concern.
+Many people don't have an intuitive impression of how far PostgreSQL's ecosystem has developed. Beyond [devouring the database world](/en/pg/pg-eat-db-world/) and its all-encompassing extension ecosystem, PostgreSQL can directly replace Oracle, SQL Server, and MongoDB at the kernel level. MySQL is naturally even less of a concern.
 
 Of course, when talking about which mainstream database faces the highest risk, that's undoubtedly **Microsoft's SQL Server**. MSSQL faces the most thorough replacement - directly at the wire protocol level. And the driving force behind this is AWS, Amazon Web Services.
 
 ## Babelfish
 
-While I've always criticized cloud providers for [**freeloading on open source**](/db/redis-oss/), I acknowledge this strategy is extremely effective. AWS took open-source PostgreSQL and MySQL kernels, swept through the database market, punching Oracle and kicking Microsoft, becoming the undisputed leader in database market share.
+While I've always criticized cloud providers for [**freeloading on open source**](/en/db/redis-oss/), I acknowledge this strategy is extremely effective. AWS took open-source PostgreSQL and MySQL kernels, swept through the database market, punching Oracle and kicking Microsoft, becoming the undisputed leader in database market share.
 
 In recent years, AWS has played an even more devastating move - developing and integrating a BabelfishPG extension plugin that provides "**wire protocol**" level compatibility.
 

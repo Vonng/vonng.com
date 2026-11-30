@@ -71,7 +71,7 @@ To remove a Mongo/FerretDB cluster, run the `mongo.yml` playbook's subtask: `mon
 
 ### Installing MongoSH
 
-You can use MongoSH as a client tool to access FerretDB clusters
+You can use MongoSH as a client tool to access FerretDB clusters.
 
 ```bash
 cat > /etc/yum.repos.d/mongo.repo <<EOF
@@ -180,7 +180,7 @@ You can check FerretDB's supported MongoDB commands, along with some [known diff
 
 ## Playbooks
 
-Pigsty provides a built-in playbook: `mongo.yml`, for installing FerretDB clusters on nodes.
+Pigsty provides a built-in playbook, `mongo.yml`, for installing FerretDB clusters on nodes.
 
 ### `mongo.yml`
 

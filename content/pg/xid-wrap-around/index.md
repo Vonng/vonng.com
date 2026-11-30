@@ -83,7 +83,7 @@ SELECT *, age(datfrozenxid) FROM pg_database;
 
 ### 清理
 
-执行 `VACUUM FREEZE` 可以冻结老旧事务的ID
+执行 `VACUUM FREEZE` 可以冻结老旧事务的ID。
 
 ```sql
 set vacuum_cost_limit = 10000;
@@ -98,7 +98,7 @@ VACUUM FREEZE VERBOSE;
 
 通常来说，PostgreSQL的AutoVacuum机制会自动执行FREEZE操作，冻结老旧事务的ID，从而降低数据库的年龄。因此一旦出现事务ID回卷故障，通常祸不单行，意味着vacuum机制可能被其他的故障挡住了。
 
-目前遇到过三种触发事务ID回卷故障的情况
+目前遇到过三种触发事务ID回卷故障的情况：
 
 ### IDLE IN TRANSACTION
 

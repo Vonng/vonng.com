@@ -13,7 +13,7 @@ A few days ago, I received a request from the Odoo community asking: "Databases 
 
 From a veteran database engineer's perspective, this is both a challenging and exciting question. We all know that for ERP systems like Odoo, the most valuable asset is indeed the core business data stored in a PostgreSQL database.
 
-However, many "enterprise applications" inevitably deal with file operations - uploading attachments, storing images and documents, etc. While these files may not be as "mission-critical" as database data, having them rollback to the same point in time as the database would be excellent from security, data integrity, and convenience perspectives.
+However, many "enterprise applications" inevitably deal with file operations - uploading attachments, storing images and documents, etc. While these files may not be as "mission-critical" as database data, having them roll back to the same point in time as the database would be excellent from security, data integrity, and convenience perspectives.
 
 This led me to an interesting thought: **Is there a way to give filesystems PITR capabilities similar to databases?** Traditional approaches mostly point to expensive and complex CDP (Continuous Data Protection) solutions that require hardware appliances or block-level logging at the storage layer. But I wondered: for "poor folks," could we solve this problem more cleverly using open-source technologies?
 
@@ -83,7 +83,7 @@ min             |            max
  2025-03-21 02:26:00.322397 | 2025-03-21 02:40:45.688779
 ```
 
-When we decide to rollback to, say, one minute ago (`2025-03-21 02:39:00`), we simply execute:
+When we decide to roll back to, say, one minute ago (`2025-03-21 02:39:00`), we simply execute:
 
 ```bash
 pg-pitr --time="2025-03-21 02:39:00"  # Use pgbackrest to rollback to specific time, actual command:

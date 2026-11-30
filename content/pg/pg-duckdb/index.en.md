@@ -17,7 +17,7 @@ Just like the vector database extension race two years ago, the current PostgreS
 
 ## DuckDB: The Rising OLAP Challenger
 
-DuckDB was developed by Mark Raasveldt and Hannes Mühleisen, two database researchers at the National Research Institute for Mathematics and Computer Science (Centrum Wiskunde & Informatica, CWI) in Amsterdam, Netherlands. CWI is not just a research institution — it can be called the driving force and contributor behind analytical database development, pioneering columnar storage engines and vectorized query execution. The various analytical database products you see today — ClickHouse, Snowflake, Databricks — all have CWI's influence behind them. Incidentally, Python's creator Guido van Rossum also created the Python language while at CWI.
+DuckDB was developed by Mark Raasveldt and Hannes Mühleisen, two database researchers at the National Research Institute for Mathematics and Computer Science (Centrum Wiskunde & Informatica, CWI) in Amsterdam, the Netherlands. CWI is not just a research institution — it can be called the driving force and contributor behind analytical database development, pioneering columnar storage engines and vectorized query execution. The various analytical database products you see today — ClickHouse, Snowflake, Databricks — all have CWI's influence behind them. Incidentally, Python's creator Guido van Rossum also created the Python language while at CWI.
 
 However, now these analytical field pioneers have personally entered the analytical database arena themselves, choosing an excellent timing and ecological niche to create **DuckDB**.
 
@@ -33,7 +33,7 @@ I believe DuckDB's rise is inevitable: a database with top-tier performance whil
 
 ![used-prof-2023-2024.png](used-prof-2023-2024.png)
 
-Meanwhile, DuckDB has also earned excellent reputation among users, with its popularity and favorability among developers (69.2%) second only to PostgreSQL (74.5%) among major databases. If we observe DB-Engine's popularity trends, it's easy to see its soaring growth trend starting mid-2022 — while it can't compare with databases like PostgreSQL, it has already surpassed all NewSQL database products in popularity.
+Meanwhile, DuckDB has also earned an excellent reputation among users, with its popularity and favorability among developers (69.2%) second only to PostgreSQL (74.5%) among major databases. If we observe DB-Engine's popularity trends, it's easy to see its soaring growth trend starting mid-2022 — while it can't compare with databases like PostgreSQL, it has already surpassed all NewSQL database products in popularity.
 
 ![db-engine-duckdb.png](db-engine-duckdb.png)
 

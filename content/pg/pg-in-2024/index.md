@@ -57,7 +57,7 @@ tags: [PostgreSQL, PG生态, 翻译]
 
 另一个有关可用性的领域是 **模式维护操作**（即[DDL](https://en.wikipedia.org/wiki/Data_definition_language)语句）。例如，[`ALTER TABLE`](https://www.postgresql.org/docs/current/sql-altertable.html)的大部分形式会对表施加 [`ACCESS EXCLUSIVE`](https://www.postgresql.org/docs/current/explicit-locking.html#LOCKING-TABLES) 锁，从而阻止对该表的所有并发访问。对于许多用户来说这等同于不可用，即使这只是数据的一个子集。PostgreSQL 缺乏对非阻塞/在线模式维护操作的完整支持，随着其他关系数据库也开始支持这些功能，这方面的不足开始逐渐凸显。
 
-目前虽有多种工具和扩展支持非阻塞模式更新，但如果 PostgreSQL 能原生支持更广泛的非阻塞模式变更，那肯定更方便，而且性能也会更好。从设计上来看，我们已有了开发此功能的基础，但还需要一些时间来实现。尽管我不确定是否有正在进行中的具体实现，但我相信在2024年我们应该在这方面取得更多进展：让用户能够在不阻塞写入的情况下执行大部分（或全部）DDL 命令
+目前虽有多种工具和扩展支持非阻塞模式更新，但如果 PostgreSQL 能原生支持更广泛的非阻塞模式变更，那肯定更方便，而且性能也会更好。从设计上来看，我们已有了开发此功能的基础，但还需要一些时间来实现。尽管我不确定是否有正在进行中的具体实现，但我相信在2024年我们应该在这方面取得更多进展：让用户能够在不阻塞写入的情况下执行大部分（或全部）DDL 命令。
 
 #### 性能
 
@@ -81,7 +81,7 @@ tags: [PostgreSQL, PG生态, 翻译]
 
 话既然说到这儿了，我们应当着力于 PostgreSQL 中那些 **无法通过扩展插件实现的开发者特性**，比如 SQL标准特性。我的建议是集中精力关注那些其他数据库已经具备的功能，比如进一步实现 SQL/JSON 标准（例如： `JSON_TABLE`）、系统层面的版本化表（对于审计、闪回，与在特定时间点进行的时态查询非常有用），以及对模块的支持（对于“打包”存储过程来说尤其重要）。
 
-此外，考虑到之前讨论的可用性和性能问题，我们应继续努力简化用户从其他数据库迁移到 PostgreSQL 的过程。在我的日常工作中，我有机会了解了大量与数据库迁移相关的内容：从商业数据库到 PostgreSQL 的迁移策略。当我们增强 PostgreSQL 功能的同时，也有许多机会可以简化迁移流程。包括引入其他数据库中现有的功能（例如全局临时表、全局分区索引、[自治事务](https://www.postgresql.org/message-id/f7470d5a-3cf1-4919-8404-5c4d91341a9f@tantorlabs.com)），并在 PL/pgSQL 中增加更多功能与性能优化（如批量数据处理函数、[模式变量](https://commitfest.postgresql.org/46/1608/)、[缓存函数元数据](https://commitfest.postgresql.org/46/4684/)）。所有这些都将改善 PostgreSQL 开发者的体验，并让其他关系数据库的用户更容易采纳 PostgreSQL。
+此外，考虑到之前讨论的可用性和性能问题，我们应继续努力简化用户从其他数据库迁移到 PostgreSQL 的过程。在我的日常工作中，我有机会了解了大量与数据库迁移相关的内容：从商业数据库到 PostgreSQL 的迁移策略。当我们增强 PostgreSQL 功能的同时，也有许多机会可以简化迁移流程，包括引入其他数据库中现有的功能（例如全局临时表、全局分区索引、[自治事务](https://www.postgresql.org/message-id/f7470d5a-3cf1-4919-8404-5c4d91341a9f@tantorlabs.com)），并在 PL/pgSQL 中增加更多功能与性能优化（如批量数据处理函数、[模式变量](https://commitfest.postgresql.org/46/1608/)、[缓存函数元数据](https://commitfest.postgresql.org/46/4684/)）。所有这些都将改善 PostgreSQL 开发者的体验，并让其他关系数据库的用户更容易采纳 PostgreSQL。
 
 最后我们需要了解，如何才能持续不断地支持来自 **AI/ML** 数据的新兴负载，特别是向量存储与检索。在2023年的[PGCon](https://www.pgcon.org/)会议上，尽管人们希望在 PostgreSQL 本身中看到原生的向量支持，但大家一致认为，在 [pgvector](https://github.com/pgvector/pgvector)这样的扩展中实现这类功能可以抢占先机，更快地支持这些工作负载（[这一策略似乎已经奏效](https://jkatz05.com/post/postgres/pgvector-overview-0.5.0/)，[在向量数据上性能表现优异](https://aws.amazon.com/blogs/database/accelerate-hnsw-indexing-and-searching-with-pgvector-on-amazon-rds-for-postgresql/)）。[有鉴于向量负载的诸多特征](https://www.postgresql.eu/events/pgconfeu2023/sessions/session/4592/slides/435/pgconfeu2023_vectors.pdf)，我们可以在PostgreSQL中添加一些额外的支持，以便进一步支持它们：其中包括对处理 [活动查询路径中的TOAST数据](https://www.postgresql.org/message-id/ad8a178f-bbe7-d89d-b407-2f0fede93144@postgresql.org)的规划器进行优化，并探索如何更好地支持带有大量过滤条件和 `ORDER BY` 子句的查询。
 
@@ -89,13 +89,13 @@ tags: [PostgreSQL, PG生态, 翻译]
 
 ### 安全性如何？
 
-我想快速过一下 PostgreSQL 的安全特性。众所周知在安全敏感型场景中，PostgreSQL 有着极佳的声誉。但总会有许多能改进的地方。在过去几年中，PostgreSQL社区对引入[透明数据加密](https://wiki.postgresql.org/wiki/Transparent_Data_Encryption)（TDE）的原生支持表现出许多兴趣与关注。然而还有许多其他地方可以搞搞创新，比如支持其他的身份验证方式/机制（主要需求是OIDC），或是探索联邦授权模式的可能性，使PostgreSQL能够继承其他系统的权限设置。尽管这些特性在当下都颇有挑战，我建议先在 “Per-Database” 层面上支持 TDE。这里我不想过多展开，因为已经有在 PostgreSQL 中满足这些特性需求的方法了，但我们还是应该不懈努力，争取实现完整的原生支持。
+我想快速过一下 PostgreSQL 的安全特性。众所周知，在安全敏感型场景中，PostgreSQL 有着极佳的声誉。但总会有许多能改进的地方。在过去几年中，PostgreSQL社区对引入[透明数据加密](https://wiki.postgresql.org/wiki/Transparent_Data_Encryption)（TDE）的原生支持表现出许多兴趣与关注。然而还有许多其他地方可以搞搞创新，比如支持其他的身份验证方式/机制（主要需求是OIDC），或是探索联邦授权模式的可能性，使PostgreSQL能够继承其他系统的权限设置。尽管这些特性在当下都颇有挑战，我建议先在 “Per-Database” 层面上支持 TDE。这里我不想过多展开，因为已经有在 PostgreSQL 中满足这些特性需求的方法了，但我们还是应该不懈努力，争取实现完整的原生支持。
 
 让我们再来看看PostgreSQL能在2024年里发力的其他方向。
 
 ## 扩展
 
-PostgreSQL 的设计是 **高度可扩展的**。您可以为PostgreSQL添加新功能，而无需分叉项目。包括新的数据类型、索引方法、与其他数据库系统协同工作的方法、更易于管理PostgreSQL特性的实用工具、[额外的编程语言支持](https://wiki.postgresql.org/wiki/PL_Matrix)，甚至[编写自己的扩展插件](https://github.com/aws/pg_tle)。人们已经围绕一些特定的 PostgreSQL 扩展（如[PostGIS](https://postgis.net/)）建立了开源社区和公司；PostgreSQL 单一数据库便能支持不同类型的工作负载（地理空间、时间序列、数据分析、人工智能），正是 **扩展** 让这件事变得可能。[数千个可用的PostgreSQL扩展](https://gist.github.com/joelonsql/e5aa27f8cc9bd22b8999b7de8aee9d47)成为了PostgreSQL的 "力量倍增器" —— 它一方面让用户能够快速的为数据库新增功能，另一方面也极大推动了 PostgreSQL 的普及与采用。
+PostgreSQL 的设计是 **高度可扩展的**。您可以为PostgreSQL添加新功能，而无需分叉项目。包括新的数据类型、索引方法、与其他数据库系统协同工作的方法、更易于管理PostgreSQL特性的实用工具、[额外的编程语言支持](https://wiki.postgresql.org/wiki/PL_Matrix)，甚至[编写自己的扩展插件](https://github.com/aws/pg_tle)。人们已经围绕一些特定的 PostgreSQL 扩展（如[PostGIS](https://postgis.net/)）建立了开源社区和公司；PostgreSQL 单一数据库便能支持不同类型的工作负载（地理空间、时间序列、数据分析、人工智能），正是 **扩展** 让这件事变得可能。[数千个可用的PostgreSQL扩展](https://gist.github.com/joelonsql/e5aa27f8cc9bd22b8999b7de8aee9d47)成为了PostgreSQL的 "力量倍增器" —— 它一方面让用户能够快速地为数据库新增功能，另一方面也极大推动了 PostgreSQL 的普及与采用。
 
 然而这也产生了一个副作用，即“**扩展蔓延**”现象。用户如何去选择合适的扩展？扩展的支持程度如何？如何判断某个扩展是否有持续积极的维护？如何为扩展做出自己的贡献？甚至“在哪里可以下载扩展”也成为了一个大问题。postgresql.org 提供了一个[不完整的扩展列表](https://www.postgresql.org/download/products/6-postgresql-extensions/)，社区也维护了一些[扩展包](https://www.postgresql.org/download/)，也有其他几个可供选择的 PostgreSQL 扩展仓库（例如 [PGXN](https://pgxn.org/)、[dbdev](https://database.dev/)、[Trunk](https://pgt.dev/)）和 [pgxman](https://pgxman.com/) 可供选择。
 

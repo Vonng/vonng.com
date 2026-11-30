@@ -51,7 +51,7 @@ MongoDB 转向更严格的许可证模式及厂商主导的云平台之路，与
 
 ![mongo-trend.jpg](mongo-trend.jpg)
 
-> 老冯按：[《StackOverflow 2025 调研》中，MongoDB 成为年度最大输家](/pg/so2025-pg)
+> 老冯按：[《StackOverflow 2025 调研》中，MongoDB 成为年度最大输家](/pg/so2025-pg/)
 
 时至今日，有关 MongoDB 的讨论大多集中在如何迁移离开这个企业平台，而非继续采用它。
 最能体现这一趋势的例子之一，是 Infisical 于 2024 年 12 月发布的一篇博文（Infisical 是一个“一站式平台，用于安全地管理应用程序密钥、证书、SSH 密钥和配置”），
@@ -124,14 +124,14 @@ Percona 提供的是一个完全开源、具备企业级水准的 PostgreSQL 解
 ## 老冯评论
 
 Percona 抛出了一个非常重要的问题。PostgreSQL 日益主宰数据库世界，这个已经基本成为业界共识。但什么样的 PostgreSQL 会成为未来，仍然是一个高度争议性的问题。
-对于这个问题，老冯在《云计算泥石流》专栏里曾多次抨击过云厂商提供的 RDS / 云数据库服务 —— 《[云数据库是不是智商税](/cloud/rds)》 / 《[公有云是不是杀猪盘](/cloud/ebs)》。
+对于这个问题，老冯在《云计算泥石流》专栏里曾多次抨击过云厂商提供的 RDS / 云数据库服务 —— 《[云数据库是不是智商税](/cloud/rds/)》 / 《[公有云是不是杀猪盘](/cloud/ebs/)》。
 
 ### Percona 发行版
 
 Percona 算是比较早一批明确提出 [“PostgreSQL 发行版”](https://docs.percona.com/postgresql/17/third-party.html) 概念的开源厂商，他们有两个非常不错的扩展 ——
 [`pg_stat_monitor`](https://pgext.cloud/e/pg_stat_monitor) 与 [`pg_tde`](https://pgext.cloud/e/pg_tde)，前者提供了 PostgreSQL 中的高级可观测性指标，后者则提供透明加密的功能。
 Percona 也有一个 PMM 监控工具，算是 MySQL 生态做的非常好的监控平台，最近也做了一些 PostgreSQL 的支持。
-当然，因为 pg_tde 所需的补丁一直没有合入 PG 主干，因此 Percona 不得不自己制作了打补丁的 PostgreSQL 内核包，以配合他们的 pg_tde 透明加密扩展使用
+当然，因为 pg_tde 所需的补丁一直没有合入 PG 主干，因此 Percona 不得不自己制作了打补丁的 PostgreSQL 内核包，以配合他们的 pg_tde 透明加密扩展使用。
 
 不过作为同行，老冯觉得如果只是把补丁内核，运行高可用/PITR PG 所需的软件打个包放到 Percona 软件仓库里，这个发行版的价值主张确实有些过于单薄，难以支撑起上面提到的 “反击专有方案” 的使命与大旗。
 毕竟这样的事情，PostgreSQL 全球开发组（PGDG）已经做了，而且做得还相当不错 —— 至少你得把如何部署，交付整个服务的部分给做了吧，丢给客户一些 RPM/DEB 包，显然想跟 RDS 掰手腕是远远不够的。
@@ -193,7 +193,7 @@ curl -fsSL https://repo.pigsty.io/get | bash; cd ~/pigsty;
 
 ## 参考阅读
 
-- [PZ：MySQL还有机会赶上PostgreSQL吗？](/db/can-mysql-catchup)
+- [PZ：MySQL还有机会赶上PostgreSQL吗？](/db/can-mysql-catchup/)
 - [Oracle最终还是杀死了MySQL](/db/oracle-kill-mysql/)
 - [Oracle 还能挽救 MySQL 吗？](/db/can-oracle-save-mysql/)
 - [MySQL性能越来越差，Sakila将何去何从？](/db/sakila-where-are-you-going/)

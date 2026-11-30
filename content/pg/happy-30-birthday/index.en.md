@@ -46,7 +46,7 @@ The only moment in this story that is precise to the second is the first commit 
 Now convert that timestamp to California time, where Postgres95 was born. Berkeley was on Pacific Daylight Time, UTC-7.
 That makes the first commit 1996-07-08 23:22:35, only 37 minutes and 25 seconds before midnight.
 
-So the community birthday, the day the server opened, and the first moment the code landed are separate facts.
+So the community birthday (the day the server opened) and the first moment the code landed are separate facts.
 But in California time, they fall on the same late night. Move east to UTC, and the calendar has just flipped to July 9.
 The "one-day difference" is just those 37 minutes straddling midnight.
 
@@ -66,7 +66,7 @@ Citus gave it horizontal scale. pgvector let it serve as a vector database in th
 Hundreds of extensions mean PostgreSQL is no longer just a database. It is a database platform.
 
 For years, PostgreSQL has stayed near the top of Stack Overflow's "most popular database" rankings.
-It has become the default choice. Or, in in other words: [**PostgreSQL is eating the database world**](/pg/pg-eat-db-world/).
+It has become the default choice. Or, in in other words: [**PostgreSQL is eating the database world**](/en/pg/pg-eat-db-world/).
 
 ## The Next Thirty Years
 
@@ -90,5 +90,5 @@ Happy birthday, PostgreSQL. May your next thirty years remain free, open, and ro
 - [The first PostgreSQL Git commit: `d31084e`](https://github.com/postgres/postgres/commit/d31084e9d1118b25fd16580d9d8c2924b5740dff)
 - [PostgreSQL History: PostgreSQL Documentation](https://www.postgresql.org/docs/current/history.html)
 - [PostgreSQL: Wikipedia](https://en.wikipedia.org/wiki/PostgreSQL)
-- [PostgreSQL is eating the database world](/pg/pg-eat-db-world/)
-- [Stack Overflow 2025: PostgreSQL Has Dominated the Database World](/pg/so2025-pg/)
+- [PostgreSQL is eating the database world](/en/pg/pg-eat-db-world/)
+- [Stack Overflow 2025: PostgreSQL Has Dominated the Database World](/en/pg/so2025-pg/)

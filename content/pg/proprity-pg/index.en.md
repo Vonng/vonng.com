@@ -37,7 +37,7 @@ For organizations lacking internal expertise to manage and scale open-source Pos
 However, IT executives shouldn't focus only on immediate convenience but should consider where this trend is heading. More and more companies that started as open-source are seeking to transition to closed-source models for further monetization.
 For example, Redis recently changed its license to Redis Source Available License (RSALv2) and Server Side Public License (SSPLv1), restricting code usage. In 2023, HashiCorp took similar action, changing most of its projects from Mozilla Public License 2.0 to the more restrictive Business Source License (BSL).
 
-> Author's note: And the fresh case of [KubeSphere Supply Cut Rugpull](/cloud/kubesphere-rugpull/)
+> Author's note: And the fresh case of [KubeSphere Supply Cut Rugpull](/en/cloud/kubesphere-rugpull/)
 
 ## Can MongoDB Tell Us Where PostgreSQL Is Heading?
 
@@ -50,7 +50,7 @@ MongoDB, once an open-source champion, now resembles Oracle more than open sourc
 
 ![mongo-trend.jpg](mongo-trend.jpg)
 
-> Author's note: [In the StackOverflow 2025 Survey, MongoDB became the year's biggest loser](/pg/so2025-pg/)
+> Author's note: [In the StackOverflow 2025 Survey, MongoDB became the year's biggest loser](/en/pg/so2025-pg/)
 
 Today, discussions about MongoDB mostly focus on how to migrate away from this enterprise platform rather than continuing to adopt it.
 One of the most telling examples is a blog post published by Infisical in December 2024 (Infisical is a "one-stop platform for securely managing application secrets, certificates, SSH keys, and configurations") titled "[The Great Migration from MongoDB to PostgreSQL](https://infisical.com/blog/postgresql-migration-technical)."
@@ -121,7 +121,7 @@ without any proprietary constraints or unexpected licensing fees. You still main
 ## Author's Commentary
 
 Percona raises a very important question. PostgreSQL increasingly dominates the database world — this has become industry consensus. But what kind of PostgreSQL will become the future remains a highly contentious question.
-Regarding this issue, I've repeatedly criticized cloud vendors' RDS / cloud database services in my Cloud Computing Mudslide column — [Are Cloud Databases an IQ Tax](/cloud/rds) / [Is Public Cloud a Pig-Slaughtering Scam](/cloud/ebs).
+Regarding this issue, I've repeatedly criticized cloud vendors' RDS / cloud database services in my Cloud Computing Mudslide column — [Are Cloud Databases an IQ Tax](/en/cloud/rds/) / [Is Public Cloud a Pig-Slaughtering Scam](/en/cloud/ebs/).
 
 ### Percona Distribution
 
@@ -184,7 +184,7 @@ With Percona's TDE kernel, we currently support several flavors of PG kernels. I
 {.wide .expand}
 
 Previously, you needed to spend big money on AWS or various DBaaS platforms for such services, and you'd still be constrained with various feature limitations and performance humiliation from budget cloud disks (PlanetScale just mocked this too).
-If you wanted to self-build, experienced PostgreSQL DBAs are so scarce that even [top unicorns like OpenAI pay high failure costs to train their own people](/db/openai-pg/).
+If you wanted to self-build, experienced PostgreSQL DBAs are so scarce that even [top unicorns like OpenAI pay high failure costs to train their own people](/en/db/openai-pg/).
 
 Freedom is the most expensive luxury — I deeply understand the beauty of software freedom and its costly price.
 But I hope more people can have the opportunity to enjoy it — letting everyone easily afford reliable, stable, worry-free enterprise-grade PostgreSQL services and enjoy the fun of the PostgreSQL ecosystem.
@@ -192,14 +192,14 @@ This is what Pigsty does — a truly open-source PostgreSQL distribution represe
 
 ## Further Reading
 
-- [PZ: Can MySQL Still Catch Up with PostgreSQL?](/db/can-mysql-catchup)
-- [Oracle Finally Killed MySQL](/db/oracle-kill-mysql/)
-- [Can Oracle Still Save MySQL?](/db/can-oracle-save-mysql/)
-- [MySQL Performance Getting Worse, Where Is Sakila Going?](/db/sakila-where-are-you-going/)
-- [Will PostgreSQL Change Its Open-Source License?](/pg/pg-license/)
-- [Amateur Hour Opera: Alibaba-Cloud PostgreSQL Disaster Chronicle](/cloud/rds-failure/)
-- [KubeSphere: Trust Crisis Behind Open-Source Supply Cut](/cloud/kubesphere-rugpull/)
-- [WordPress Community Civil War: On Community Boundary Demarcation](/cloud/wordpress-drama/)
-- [MongoDB Has No Future: Good Marketing Can't Save a Rotten Mango](/db/bad-mongo/)
-- [Redis Going Non-Open-Source is a Disgrace to 'Open-Source' and Public Cloud](/db/redis-oss/)
-- [Paradigm Shift: From Cloud to Local-First](/cloud/paradigm/)
+- [PZ: Can MySQL Still Catch Up with PostgreSQL?](/db/can-mysql-catchup/) (in Chinese)
+- [Oracle Finally Killed MySQL](/db/oracle-kill-mysql/) (in Chinese)
+- [Can Oracle Still Save MySQL?](/db/can-oracle-save-mysql/) (in Chinese)
+- [MySQL Performance Getting Worse, Where Is Sakila Going?](/db/sakila-where-are-you-going/) (in Chinese)
+- [Will PostgreSQL Change Its Open-Source License?](/pg/pg-license/) (in Chinese)
+- [Amateur Hour Opera: Alibaba-Cloud PostgreSQL Disaster Chronicle](/en/cloud/rds-failure/)
+- [KubeSphere: Trust Crisis Behind Open-Source Supply Cut](/en/cloud/kubesphere-rugpull/)
+- [WordPress Community Civil War: On Community Boundary Demarcation](/en/cloud/wordpress-drama/)
+- [MongoDB Has No Future: Good Marketing Can't Save a Rotten Mango](/en/db/bad-mongo/)
+- [Redis Going Non-Open-Source is a Disgrace to 'Open-Source' and Public Cloud](/en/db/redis-oss/)
+- [Paradigm Shift: From Cloud to Local-First](/en/cloud/paradigm/)

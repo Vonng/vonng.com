@@ -8,7 +8,7 @@ tags: [PostgreSQL, PG Admin]
 ---
 ## Logical Replication
 
-**Logical Replication** is a method of replicating data objects and their changes based on their [**replica identity**](/pg/replica-identity/) (usually the primary key).
+**Logical Replication** is a method of replicating data objects and their changes based on their [**replica identity**](/en/pg/replica-identity/) (usually the primary key).
 
 The term **logical replication** contrasts with **physical replication**. Physical replication uses exact block addresses and byte-for-byte copying, while logical replication allows fine-grained control over the replication process.
 
@@ -17,7 +17,7 @@ Logical replication is based on a **publication** and **subscription** model:
 * A **publisher** can have multiple **publications**, and a **subscriber** can have multiple **subscriptions**.
 * A publication can be subscribed to by multiple subscribers, but a subscription can only subscribe to one **publisher**, though it can subscribe to multiple different publications from the same publisher.
 
-Logical replication for a table typically works as follows: the subscriber gets a snapshot of the publisher database and copies the existing data in the table. Once data copying is complete, **changes** (insert, update, delete, truncate) from the publisher are sent to the subscriber in real-time. The subscriber applies these changes in the same order, ensuring transactional consistency for logical replication. This method is sometimes called **transactional replication**.
+Logical replication for a table typically works as follows: the subscriber gets a snapshot of the publisher database and copies the existing data in the table. Once data copying is complete, **changes** (insert, update, delete, truncate) from the publisher are sent to the subscriber in real time. The subscriber applies these changes in the same order, ensuring transactional consistency for logical replication. This method is sometimes called **transactional replication**.
 
 Typical uses of logical replication include:
 
@@ -45,7 +45,7 @@ Publications can filter the types of changes needed: any combination of `INSERT`
 
 ### Replica Identity
 
-> [Replica Identity](/pg/replica-identity)
+> [Replica Identity](/en/pg/replica-identity/)
 
 A table included in a publication must have a **replica identity** so that rows needing updates can be located on the subscriber side to complete `UPDATE` and `DELETE` operation replication.
 
@@ -53,7 +53,7 @@ By default, the **primary key** is the table's replica identity. **Unique indexe
 
 If there's no replica identity, you can set the replica identity to `FULL`, meaning the entire row serves as the replica identity. (An interesting case: multiple completely identical records in a table can be handled correctly, see subsequent examples.) Using `FULL` mode replica identity is inefficient (because every row modification requires a full table scan on the subscriber, easily overwhelming the subscriber), so this configuration can only be a fallback. Using `FULL` mode replica identity has another limitation: columns included in the replica identity on the subscriber side must either match the publisher or be fewer than the publisher.
 
-`INSERT` operations can always proceed regardless of replica identity (because inserting a new record doesn't require locating any existing records on the subscriber; while delete and update operations need the **replica identity** to locate records to operate on). If a table without replica identity is added to a publication with `UPDATE` and `DELETE`, subsequent `UPDATE` and `DELETE` operations will cause errors on the publisher.
+`INSERT` operations can always proceed regardless of replica identity (because inserting a new record doesn't require locating any existing records on the subscriber, while delete and update operations need the **replica identity** to locate records to operate on). If a table without replica identity is added to a publication with `UPDATE` and `DELETE`, subsequent `UPDATE` and `DELETE` operations will cause errors on the publisher.
 
 The table's replica identity mode can be queried from `pg_class.relreplident` and modified via `ALTER TABLE`.
 
@@ -356,7 +356,7 @@ Logical replication currently has the following limitations or missing functiona
 
 ## Architecture
 
-Logical replication begins by taking a snapshot of the publisher database and copying existing data in tables based on this snapshot. Once copying is complete, **changes** (insert, update, delete, etc.) from the publisher are sent to the subscriber in real-time.
+Logical replication begins by taking a snapshot of the publisher database and copying existing data in tables based on this snapshot. Once copying is complete, **changes** (insert, update, delete, etc.) from the publisher are sent to the subscriber in real time.
 
 Logical replication uses an architecture similar to physical replication, implemented through `walsender` and `apply` processes. The publisher's `walsender` process loads logical decoding plugins (`pgoutput`) and begins logical decoding of WAL logs. **Logical decoding plugins** read changes from WAL, filter changes according to **publication** definitions, transform changes into specific forms, and transmit them via logical replication protocol. Data is transmitted to the subscriber's `apply` process via streaming replication protocol. This process maps changes to local tables upon receiving them and reapplies these changes in transaction order.
 

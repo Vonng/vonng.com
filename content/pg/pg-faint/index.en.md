@@ -51,7 +51,7 @@ Moreover, this approach can also achieve "autonomous and controllable" requireme
 
 For example, when 17.1 was recently released, RedHat updated the default LLVM version from 17 to 18 two days earlier, and coincidentally only updated EL8 without updating EL9. If users choose to install from upstream internet at this time, it will directly fail. After I reported this issue to Devrim, he spent two hours fixing it, adding LLVM-18 to the EL9-specific patch Fix repository.
 
-PS: If you don't know about this independent repository, you'll probably continue encountering failures after the fix until RedHat fixes this issue themselves, but Pigsty will handle all these dirty details for you.
+PS: If you don't know about this independent repository, you'll probably continue encountering failures after the fix until Red Hat fixes this issue themselves, but Pigsty will handle all these dirty details for you.
 
 Some say I can also solve such version problems with Docker, which is indeed correct. However, [running databases with Docker has other problems](https://mp.weixin.qq.com/s/kFftay1IokBDqyMuArqOpg), and these Docker image containers essentially also use the OS package manager in the Dockerfile to download RPM/DEB packages from official software sources for installation. In the end, someone has to do this work...
 

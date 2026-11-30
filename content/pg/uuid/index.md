@@ -33,7 +33,7 @@ tags: [PostgreSQL, PG开发, 架构]
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
 
-SnowflakeID可以说基本满足了这四个需求，首先，通过不同的时间戳(精确到毫秒)，节点ID(工作机器ID)，以及毫秒内的序列号，某种意义上确实可以做到唯一。一个比较讨喜的特性是所有ID是依时序递增的，所以索引起来或者拉取数据会非常方便，长整形的索引和存储效率也很高，生成效率也没得说。
+SnowflakeID可以说基本满足了这四个需求，首先，通过不同的时间戳(精确到毫秒)，节点ID(工作机器ID)，以及毫秒内的序列号，某种意义上确实可以做到唯一。一个比较讨喜的特性是所有ID是依时序递增的，所以索引起来或者拉取数据会非常方便，长整型的索引和存储效率也很高，生成效率也没得说。
 
 但我认为SnowflakeId存在两个致命问题：
 
@@ -42,7 +42,7 @@ SnowflakeID可以说基本满足了这四个需求，首先，通过不同的时
 
 ## UUID  (Universally Unique IDentifier)
 
-其实这种问题早就有经典的解决方案了，譬如：[UUID by RFC 4122](https://tools.ietf.org/html/rfc4122)  。著名的IDFA就是一种UUID
+其实这种问题早就有经典的解决方案了，譬如：[UUID by RFC 4122](https://tools.ietf.org/html/rfc4122)。著名的IDFA就是一种UUID。
 
 UUID是一种格式，共有5个版本，最后我选择了v1作为最终方案。下面详细简单介绍一下UUID v1的性质。
 
@@ -124,7 +124,7 @@ $ python -c 'import uuid;print(uuid.uuid4())'
 
       反应在字面值上就是：一个合法的UUID v1第三个分组的第一个 `hex` 一定是 `1`:
 
-  * *6b54058a-a413-***1***1e6-b501-a0999b048337*
+  * _6b54058a-a413-**1**1e6-b501-a0999b048337_
 
   当然，如果这个值是 `2,3,4,5`，也代表着这就是一个版本 `2,3,4,5` 的UUID。
 
@@ -132,7 +132,7 @@ $ python -c 'import uuid;print(uuid.uuid4())'
 
       反应在字面值上，一个合法的UUID v1第四个分组的第一个 `hex` 一定是 `8,9,A,B` 之一：
 
-  * *6b54058a-a413-11e6-***b***501-a0999b048337*
+  * _6b54058a-a413-11e6-**b**501-a0999b048337_
 
 * `timestamp` 由系统时钟获得，形式为60bit的整数，内容是：*Coordinated Universal Time (UTC) as a count of 100-   nanosecond intervals since 00:00:00.00, 15 October 1582 (the date of   Gregorian reform to the Christian calendar).*
 

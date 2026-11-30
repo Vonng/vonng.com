@@ -13,7 +13,7 @@ tags: [PostgreSQL, PG Development, GIS]
 
 In application development, we often need to solve this problem: **determining administrative regions based on user coordinates.**
 
-We collect coordinates like `28°00'00"N 100°00'00.000"E`, but what we actually care about is the administrative division this point belongs to: (People's Republic of China, Yunnan Province, Diqing Tibetan Autonomous Prefecture, Shangri-La City). This operation of mapping geographic coordinates to a record is called **geocoding**. Efficiently implementing geocoding is an interesting problem.
+We collect coordinates like `28°00'00"N 100°00'00.000"E`, but what we actually care about is the administrative division this point belongs to (People's Republic of China, Yunnan Province, Diqing Tibetan Autonomous Prefecture, Shangri-La City). This operation of mapping geographic coordinates to a record is called **geocoding**. Efficiently implementing geocoding is an interesting problem.
 
 This article introduces the solution and optimization approaches for this problem: ensuring correctness while using just a few megabytes of space and completing geocoding in 110μs.
 
@@ -180,7 +180,7 @@ Amap's national administrative division data is about 100M, while Ministry of Ci
 
 ### Primary Key Design
 
-Administrative divisions have inherent hierarchical relationships - countries contain provinces, provinces contain cities, cities contain districts/counties, districts/counties contain townships, townships contain villages/streets. China's [administrative division codes](/misc/cn-admin-division/) well reflect these hierarchical relationships. The twelve-digit urban-rural division code contains rich information:
+Administrative divisions have inherent hierarchical relationships - countries contain provinces, provinces contain cities, cities contain districts/counties, districts/counties contain townships, townships contain villages/streets. China's [administrative division codes](/en/misc/cn-admin-division/) well reflect these hierarchical relationships. The twelve-digit urban-rural division code contains rich information:
 
 - Digits 1-2: provincial code
 - Digits 3-4: prefecture code  

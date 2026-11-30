@@ -147,7 +147,7 @@ The more people run infrastructure software across heterogeneous environments, t
 
 Even when the economics work out, maintaining open source still requires genuine care for the craft.
 
-As I wrote in *[AI Software Engineering: Choose Problems You Care About](/en/ai/ikigai/)*, the personal cost of maintaining an open-source project is much lower today than it used to be—provided you shift how you work. When you had to roll up your sleeves and write every patch by hand, personal bandwidth ran out fast. Once your day-to-day role shifts to triaging feedback, making architectural calls, and enforcing verification gates, the personal overhead of maintaining ten projects is not drastically different from maintaining one.
+As I wrote in *[AI Software Engineering: Choose Problems You Care About](/en/ai/ikigai/)*, the personal cost of maintaining an open-source project is much lower today than it used to be—provided you shift how you work. When you had to roll up your sleeves and write every patch by hand, personal bandwidth ran out fast. Once your day-to-day role shifts to triaging feedback, making architectural calls, and enforcing verification gates, the personal overhead of maintaining ten projects is not drastically different from that of maintaining one.
 
 Even so, maintaining a fork is much harder than simply clicking the Fork button. Take MinIO: after upstream locked down the project, more than a dozen forks popped up—OpenMaxIO and plenty of others. Why did [Silo](https://github.com/pgsty/silo) end up being one that gained steady traction and held its ground? Looking back, it came down to having four pieces in place at the same time:
 
@@ -178,14 +178,10 @@ Yet that is also the best thing about open source: **as long as the code is out 
 - Official Documentation: [vchord.pgsty.com](https://vchord.pgsty.com)
 - PostgreSQL Extension Catalog: [pgext.cloud](https://pgext.cloud)
 
-## Read More
+## Extension maintenance and software supply chains
 
-- [Taking Over Another PostgreSQL Extension: vchord Yesterday, pg_mooncake Today](/en/pg/fork-pg-mooncake/)
-- [PostgreSQL Ecosystem Update: The AI Bug-Hunting Crunch](/en/pg/eco-update-202611/)
-- [MinIO's One-Year Memorial: How to Revive a Dead Open-Source Project](/en/db/minio-silo-1year/)
 - [MinIO Is Dead, Long Live MinIO](/en/db/minio-resurrect/)
 - [Reviving MinIO in Two Hours — And Then My Website Blew Up](/en/db/minio-revive-hn/)
-- [Two months into maintaining a MinIO fork](/en/db/minio-promise-kept/)
 - [Silo: A Maintained, MinIO-Compatible Object Store](/en/db/long-live-silo/)
 - [MinIO Nuked Its Docker Hub Repos—Your Object Storage Doesn't Have to Go Down With It](/en/db/silo-is-coming/)
 - [AI Software Engineering: Choose Problems You Care About](/en/ai/ikigai/)
@@ -193,10 +189,17 @@ Yet that is also the best thing about open source: **as long as the code is out 
 - [Documentation-Driven Development: The First Secret to AI Software Engineering](/en/ai/sdd/)
 - [When the Cloud Gets Riddled with Holes](/en/cloud/blackwall/)
 - [The Internet Is Getting Shot Full of Holes](/en/cloud/net-attack/)
-- [The Karma of Open Source: When Code Is Worthless, Where Does Trust Come From?](/en/ai/oss-karma/)
-- [Extensions for Everyone](/en/pg/extensions-for-everyone/)
 - [504 Extensions: Expand the PostgreSQL Landscape](/en/pg/extension-504/)
 - [What Is a PostgreSQL Distribution?](/en/pg/what-is-pg-distro/)
 - [Pigsty Hits 5,000 GitHub Stars: A One-Man PostgreSQL Distribution](/en/pigsty/star-5000/)
 - [Oink: Build Modern Websites with Markdown](/en/ai/oink-intro/)
 - [Cloudflare - The Cyber Buddha That Destroys Public Cloud](/en/cloud/cloudflare/)
+
+## Read More
+
+- [Taking Over Another PostgreSQL Extension: vchord Yesterday, pg_mooncake Today](/en/pg/fork-pg-mooncake/)
+- [PostgreSQL Ecosystem Update: The AI Bug-Hunting Crunch](/en/pg/eco-update-202611/)
+- [MinIO's One-Year Memorial: How to Revive a Dead Open-Source Project](/en/db/minio-silo-1year/)
+- [Two months into maintaining a MinIO fork](/en/db/minio-promise-kept/)
+- [The Karma of Open Source: When Code Is Worthless, Where Does Trust Come From?](/en/ai/oss-karma/)
+- [Extensions for Everyone](/en/pg/extensions-for-everyone/)

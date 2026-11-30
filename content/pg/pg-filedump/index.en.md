@@ -50,10 +50,10 @@ As you can see, each row of data starts with `COPY`. Here we found the target da
 
 Knowing the directory of data files to recover, the next step is to extract the data dictionary. There are four important tables to focus on:
 
-• **`pg_class`**: Contains important metadata for all tables
-• `pg_namespace`: Contains schema metadata
-• `pg_attribute`: Contains all column definitions
-• `pg_type`: Contains type names
+- **`pg_class`**: Contains important metadata for all tables
+- `pg_namespace`: Contains schema metadata
+- `pg_attribute`: Contains all column definitions
+- `pg_type`: Contains type names
 
 Among these, **`pg_class`** is the most important and indispensable table. The other system views are "nice to have" — they can make our work simpler. So we first try to recover this table.
 

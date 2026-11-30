@@ -169,7 +169,7 @@ CREATE FOREIGN TABLE IF NOT EXISTS monitor.pg_log_sun() INHERITS (monitor.pg_log
 
 ## 加工日志
 
-可以使用以下存储过程从日志消息中进一步提取语句的执行时间
+可以使用以下存储过程从日志消息中进一步提取语句的执行时间：
 
 ```sql
 CREATE OR REPLACE FUNCTION extract_duration(statement TEXT)

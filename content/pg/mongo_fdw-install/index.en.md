@@ -65,7 +65,7 @@ Why must we use version 1.3.1? There's a reason for this. Because mongo_fdw uses
 
 #### Installing `json-c`
 
-First, let's solve the json-c problem
+First, let's solve the json-c problem.
 
 ```bash
 git clone https://github.com/json-c/json-c;

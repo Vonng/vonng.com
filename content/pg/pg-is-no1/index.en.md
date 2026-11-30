@@ -166,11 +166,11 @@ For instance, PostGIS for geospatial databases, TimescaleDB for time-series, Cit
 
 Within a significant scale, PostgreSQL can play multiple roles with a single component, greatly reducing project complexity and cost. Remember, designing for unneeded scale is futile and an example of **premature optimization**. If one technology can meet all needs, it's the best choice rather than reimplementing it with multiple components.
 
-Taking Tantan as an example, with **250 million TPS** and **200 TB** of unique TP data, **a single PostgreSQL selection** remains stable and reliable, covering a wide range of functions beyond its primary OLTP role, including caching, OLAP, batch processing, and even message queuing. However, as the user base approaches **tens of millions daily active users**, these additional functions will eventually need to be handled by dedicated components.
+Taking Tantan as an example, with **250 million TPS** and **200 TB** of unique TP data, **a single PostgreSQL selection** remains stable and reliable, covering a wide range of functions beyond its primary OLTP role, including caching, OLAP, batch processing, and even message queuing. However, as the user base approaches **tens of millions of daily active users**, these additional functions will eventually need to be handled by dedicated components.
 
 ![PostgreSQL transaction architecture across multiple workloads (figure 15)](pg-is-no1-15.png)
 
-PostgreSQL's advancement is also evident in its thriving ecosystem. Centered around the database kernel, there are specialized variants and "higher-level databases" built on it, like Greenplum, Supabase (an open-source alternative to Firebase), and the specialized graph database edgedb, among others. There are various open-source/commercial/cloud/ distributions integrating tools, like different RDS versions and the plug-and-play Pigsty; horizontally, there are even powerful mimetic components/versions emulating other databases without changing client drivers, like babelfish for SQL Server, FerretDB for MongoDB, and EnterpriseDB/IvorySQL for Oracle compatibility.
+PostgreSQL's advancement is also evident in its thriving ecosystem. Centered around the database kernel, there are specialized variants and "higher-level databases" built on it, like Greenplum, Supabase (an open-source alternative to Firebase), and the specialized graph database edgedb, among others. There are various open-source/commercial/cloud distributions integrating tools, like different RDS versions and the plug-and-play Pigsty; horizontally, there are even powerful mimetic components/versions emulating other databases without changing client drivers, like babelfish for SQL Server, FerretDB for MongoDB, and EnterpriseDB/IvorySQL for Oracle compatibility.
 
 ![PostgreSQL ecosystem and extension capabilities (figure 16)](pg-is-no1-16.png)
 
@@ -206,7 +206,7 @@ This is why we created **[Pigsty](https://pigsty.io/)** — to develop an batter
 
 2022-07 《[为什么PostgreSQL是最成功的数据库？](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485216&idx=1&sn=1b59c7dda5f347145c2f39d2679a274d&chksm=fe4b32fbc93cbbed574358a3bcf127dd2e4f458638b46efaee1a885a5702a66a5d9ca18e3f90&scene=21#wechat_redirect)》
 
-2022-06 《[StackOverflow 2022数据库年度调查](/db/so2022-db/)》
+2022-06 《[StackOverflow 2022数据库年度调查](/db/so2022-db/) (in Chinese)》
 
 2021-05 《[Why PostgreSQL Rocks!](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247484604&idx=1&sn=357b3381e7636709fa9e5e06894b7273&chksm=fe4b3167c93cb8719b7c6b048fd300a7773c73319ba0c119359f4f8a6684cd969434c5abbdfd&scene=21#wechat_redirect)》
 
@@ -214,7 +214,7 @@ This is why we created **[Pigsty](https://pigsty.io/)** — to develop an batter
 
 2018 《[PostgreSQL 好处都有啥？](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247483706&idx=1&sn=b842684b41ac6dde8310448ae0a81a76&chksm=fe4b34e1c93cbdf7dcfcdae5f3ddc38bc422989421266dcda957fa2b596e361815624c92b3ec&scene=21#wechat_redirect)》
 
-2023 《[更好的开源RDS替代：Pigsty](/pigsty/better-rds-alternative/)》
+2023 《[更好的开源RDS替代：Pigsty](/pigsty/better-rds-alternative/) (in Chinese)》
 
 2023 《[StackOverflow 7年调研数据跟踪](https://demo.pigsty.cc/ui/d/sf-survey)》
 

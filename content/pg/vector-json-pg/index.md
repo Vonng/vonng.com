@@ -127,7 +127,7 @@ PostgreSQL 在过去十年间有着持续稳定的高速增长，从一个"相�
 
 > PostgreSQL 获得数据库三项大满贯冠军，且势头一往无前
 
-拥有了 JSON 特性的 PostgreSQL 等于 **MongoDB** 与 **MySQL** 合二为一，恰到好处地赶上了互联网下半场的风口。从 DB-Engine 热度趋势上也能看出，PostgreSQL 开始起飞的时间正是在 2014 年 发布 PostgreSQL 9.4 之后。2013 ～ 2023 这十年可以说是 PG 的黄金十年，无数强大的新功能与各式扩展插件喷涌而出，奠定了 PG 现今不可撼动的地位。
+拥有了 JSON 特性的 PostgreSQL 等于 **MongoDB** 与 **MySQL** 合二为一，恰到好处地赶上了互联网下半场的风口。从 DB-Engine 热度趋势上也能看出，PostgreSQL 开始起飞的时间正是在 2014 年发布 PostgreSQL 9.4 之后。2013 ～ 2023 这十年可以说是 PG 的黄金十年，无数强大的新功能与各式扩展插件喷涌而出，奠定了 PG 现今不可撼动的地位。
 
 ![向量是新的 JSON：译者评论（图 13）](vector-new-json-13.png)
 

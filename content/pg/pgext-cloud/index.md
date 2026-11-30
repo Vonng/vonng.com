@@ -9,20 +9,20 @@ tags: [PostgreSQL, 扩展]
 > [微信公众号链接](https://mp.weixin.qq.com/s/oHHzhbbt5suSxnJhyxTwQQ)
 
 PostgreSQL 拥有极为强大的扩展插件体系。
-在 《[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)》中， 老冯已经阐述过  **可扩展性** 是 PostgreSQL 成功的核心要素。
+在《[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)》中，老冯已经阐述过 **可扩展性** 是 PostgreSQL 成功的核心要素。
 举例来说，PG 有 GIS 领域的事实标准 PostGIS，向量数据库的瑞士军刀 pgvector，还有可以替代 ElasticSearch 的 pg_search，
 以及使用 DuckDB 在 PG 内进行分析的 pg_duckdb / pg_mooncake 等等，这些扩展为 PostgreSQL 赋予了超乎想象的能力。
 只有加装了这些扩展，PG 才能称得上是 “全盛完全体”。
 
-[![ecosystem.gif](ecosystem.gif)](/pg/pg-eat-db-world)
+[![ecosystem.gif](ecosystem.gif)](/pg/pg-eat-db-world/)
 
 然而，要在生产环境中可靠地编译、安装这些扩展插件并非易事，会有许许多的挑战。绝大多数扩展仅仅交付源代码，需要自己去摸索编译。
 对于严肃的生产环境来说，源码编译和 [Docker 镜像](/db/pg-in-docker/) 往往也不是一个可行选项 ——
 当你需要组合使用多个不同扩展，在不同服务器上精确安装相同版本，或者根本不想使用容器时，就会有各种问题。
-还有一些非技术的挑战需要克服 —— [官方镜像站停止更新](/pg/pg-mirror-pigsty/) ，以及国内网络环境受限导致无法下载。
+还有一些非技术的挑战需要克服 —— [官方镜像站停止更新](/pg/pg-mirror-pigsty/)，以及国内网络环境受限导致无法下载。
 
 不过，这些问题都被老冯一一攻克了！经过最近两三年无数日夜的努力，我很自豪地向大家介绍 [PGEXT.CLOUD](https://pgext.cloud) —— PG扩展云，
-一次性， 一条龙，一步到位解决用户安装扩展，开发者分发扩展，厂商交付扩展的难题。
+一次性、一条龙、一步到位解决用户安装扩展、开发者分发扩展、厂商交付扩展的难题。
 
 ## PGEXT.CLOUD
 
@@ -49,7 +49,7 @@ pig install -y -v 18 pgsql postgis timescaledb pgvector pg_duckdb
 
 PostgreSQL 生态中拥有数量庞大的扩展，总数可能超过 1000 个。然而在官方 PGDG 仓库中，目前只提供了其中约 135 个扩展。
 诚然，一些耳熟能详的插件（如 PostGIS、pgvector 等）包含在官方仓库里，但还有许多强大的扩展并未被收录 ——
-例如近期炙手可热的 DuckDB-PG 融合扩展 pg_duckdb 和 pg_mooncake。老牌的 Plv8，还有 Supabase 自建所需的一系列 Rust 扩展。
+例如近期炙手可热的 DuckDB-PG 融合扩展 pg_duckdb 和 pg_mooncake、老牌的 Plv8，还有 Supabase 自建所需的一系列 Rust 扩展。
 
 官方仓库不收录这些扩展有许许多多的原因 —— 比如 YUM 仓库的维护者 Devrim 就表示，绝对不会让 Rust 写的 PG 扩展进入仓库中。
 而像 plv8，pg_duckdb 这样一编译一个小时的扩展巨无霸，毫无疑问也会显著拉高仓库维护的成本，所以老冯也完全能理解。
@@ -90,7 +90,7 @@ Opus 4.1 干这个可真是一把好手，通常我只要念出正确的咒语�
 首先需要维护一个 APT 仓库和一个 YUM 仓库，确保不同系统的用户都能方便获取软件包。
 PGEXT.CLOUD 默认通过 Cloudflare 提供全球 CDN 加速，但 Cloudflare 在中国大陆访问缓慢，因此我们专门搭建了位于国内的镜像站来提供高速下载。
 
-虽然，[打包构建是一项相对冷门稀缺的技能](https://mp.weixin.qq.com/s/LaDBTaBKI1ZLdgfFdlWgyA)，但建立自有仓库镜像并不是最棘手的问题。
+虽然[打包构建是一项相对冷门稀缺的技能](https://mp.weixin.qq.com/s/LaDBTaBKI1ZLdgfFdlWgyA)，但建立自有仓库镜像并不是最棘手的问题。
 更大的难题在于：除了 Pigsty 自己的扩展仓库镜像，俺还需要维护 PostgreSQL 官方 PGDG 仓库的国内镜像！
 
 在我之前的文章 [从PG“断供”看软件供应链中的信任问题](https://mp.weixin.qq.com/s/SBVcO8fi5mK1Qnb3AWbqxQ) 和 [卡脖子：PostgreSQL切断镜像站同步通道](https://mp.weixin.qq.com/s/yOIXbXXNH7okk_OjRW91EQ) 中，
@@ -171,7 +171,7 @@ RUN apt update && apt install -y ca-certificates vim ncdu wget curl rsync unzip 
     pig build spec && pig build rust && pig build pgrx
 ```
 
-是的就是这么简单，比如你想要编译 timescaledb，这条命令会自动下载源代码，安装依赖，然后生成 deb 和 rpm 包：
+是的，就是这么简单。比如你想要编译 timescaledb，这条命令会自动下载源代码，安装依赖，然后生成 deb 和 rpm 包：
 
 ```bash
 docker build -t d13:latest .
@@ -185,10 +185,10 @@ docker run -it d13:latest /bin/bash
 ## 目前的进展
 
 PGEXT.CLOUD 其实并不算是 “新项目”，这套仓库基础设施已经运转五年了，包管理器和扩展目录有两年了。
-这个新版本的网站目录倒确实是最近一个月新搞出来了的。所以从成熟度上来说，是已经“久经考验”，没啥问题的。
+这个新版本的网站目录倒确实是最近一个月新搞出来的。所以从成熟度上来说，是已经“久经考验”，没啥问题的。
 
 目前，这个仓库完全开源并免费向公众提供服务。托赛博佛祖 Cloudflare 慷慨免费套餐的福，最大的流量开销得以减免；
-至于国内服务器托管，每月几百块的流量费，这点钱老冯还是掏的起的，哈哈。
+至于国内服务器托管，每月几百块的流量费，这点钱老冯还是掏得起的，哈哈。
 
 老冯承诺会长期维护这个仓库。毕竟，这本来就是 Pigsty PostgreSQL 发行版自身需要的一部分，我也乐于将这份成果回馈社区。
 我注意到，不少用户乃至业内同行其实只想方便地安装 PG 和各种扩展，所以我选择将 pig 工具和 PGEXT.CLOUD 仓库从 Pigsty 项目中抽离出来，

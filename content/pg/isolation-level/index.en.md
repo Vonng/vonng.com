@@ -6,17 +6,17 @@ summary: >
   PostgreSQL actually has only two transaction isolation levels: Read Committed and Serializable.
 tags: [PostgreSQL, PG Development]
 ---
-PostgreSQL actually has only two transaction isolation levels: **Read Committed** and **Serializable**
+PostgreSQL actually has only two transaction isolation levels: **Read Committed** and **Serializable**.
 
 ## Basics
 
-The SQL standard defines four isolation levels, but PostgreSQL actually has only two transaction isolation levels: **Read Committed** and **Serializable**
+The SQL standard defines four isolation levels, but PostgreSQL actually has only two transaction isolation levels: **Read Committed** and **Serializable**.
 
-The SQL standard defines four isolation levels, but actually this is a rather crude classification. For details, please refer to [Concurrency Anomalies](/db/concurrent-control/).
+The SQL standard defines four isolation levels, but actually this is a rather crude classification. For details, please refer to [Concurrency Anomalies](/en/db/concurrent-control/).
 
 ## Viewing/Setting Transaction Isolation Levels
 
-You can view the current transaction isolation level by executing: `SELECT current_setting('transaction_isolation');`
+You can view the current transaction isolation level by executing `SELECT current_setting('transaction_isolation');`.
 
 Set the transaction isolation level by executing `SET TRANSACTION ISOLATION LEVEL { SERIALIZABLE | REPEATABLE READ | READ COMMITTED | READ UNCOMMITTED }` at the top of a transaction block.
 
@@ -26,8 +26,8 @@ Or set the transaction isolation level for the current session lifetime:
 
 | Actual isolation level     | P4 | G-single | G2-item | G2 |
 |----------------------------|----|----------|---------|----|
-| RC（monotonic atomic views） | -  | -        | -       | -  |
-| RR（snapshot isolation）     | ✓  | ✓        | -       | -  |
+| RC (monotonic atomic views) | -  | -        | -       | -  |
+| RR (snapshot isolation)     | ✓  | ✓        | -       | -  |
 | Serializable               | ✓  | ✓        | ✓       | ✓  |
 {.wide .expand}
 

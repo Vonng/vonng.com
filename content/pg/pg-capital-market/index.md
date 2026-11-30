@@ -8,13 +8,13 @@ tags: [PostgreSQL, PG生态, 商业]
 ---
 最近 PostgreSQL 生态的公司备受市场青睐，刚刚 Databricks 拟以 10 亿美金估值收购 Neon，与此同时，Supabase 则在短短半年时间融到了 D 轮整整 2 亿美金。
 
-与此同时，微软 CEO 纳德拉在昨天的财报会议上多次提到了 PostgreSQL 的惊人表现：《[纳德拉财报点名 Postgres，助微软夺回市值第一](https://mp.weixin.qq.com/s?__biz=MzkzMjI2MDY5OQ==&mid=2247509936&idx=1&sn=e8afb1ff7203529f0550fb4b83707775&scene=21#wechat_redirect)》，PostgreSQL 赢得了资本市场的青睐。PG 生态的公司几乎拿完了数据库领域的钱
+与此同时，微软 CEO 纳德拉在昨天的财报会议上多次提到了 PostgreSQL 的惊人表现：《[纳德拉财报点名 Postgres，助微软夺回市值第一](https://mp.weixin.qq.com/s?__biz=MzkzMjI2MDY5OQ==&mid=2247509936&idx=1&sn=e8afb1ff7203529f0550fb4b83707775&scene=21#wechat_redirect)》，PostgreSQL 赢得了资本市场的青睐。PG 生态的公司几乎拿完了数据库领域的钱。
 
 ![图片](01.webp)
 
-在 PostgreSQL 生态中，老冯一直特别看好 Neon，Supabase 这两家公司。前者提供了 Serverless Postgres 托管服务，后者则将 Postgres 与各种扩展，生态组件封装为后端一条龙托管服务。这两个团队都体现出敏锐的技术前沿洞察力，并解决了 PostgreSQL 生态中的一些重要问题。
+在 PostgreSQL 生态中，老冯一直特别看好 Neon、Supabase 这两家公司。前者提供了 Serverless Postgres 托管服务，后者则将 Postgres 与各种扩展、生态组件封装为后端一条龙托管服务。这两个团队都体现出敏锐的技术前沿洞察力，并解决了 PostgreSQL 生态中的一些重要问题。
 
-现在创业起步最佳实践基本上就是把前端托管在 Cloudflare 和 Vercel 上，然后数据库配一个 Neon 或者 Supabase —— 当然也有其他选择，比如 Prisma Vercel 也都在搞托管 PG，然后各家云厂商也都有 PG RDS。当然 Pigsty 也可以在各种云服务器上自建 PG RDS 与 Supabase 甚至是 Neon。
+现在创业起步最佳实践基本上就是把前端托管在 Cloudflare 和 Vercel 上，然后数据库配一个 Neon 或者 Supabase —— 当然也有其他选择，比如 Prisma、Vercel 也都在搞托管 PG，然后各家云厂商也都有 PG RDS。当然 Pigsty 也可以在各种云服务器上自建 PG RDS 与 Supabase 甚至是 Neon。
 
 而现在，Neon 已经到了收获的时刻。Upstarts 透露，Databricks 拟以 1B 的估值洽谈收购 Neon。
 
@@ -30,7 +30,7 @@ tags: [PostgreSQL, PG生态, 商业]
 
 ![图片](05.webp)
 
-纳德拉说 PostgreSQL 的使用量连续第三个季度加速增长，现在已被近 60% 的《财富》500 强公司使用，包括宝马和 BNY Mellon 等公司。详情请看 Bytebase 发表的《[纳德拉财报点名 Postgres，助微软夺回市值第一](https://mp.weixin.qq.com/s?__biz=MzkzMjI2MDY5OQ==&mid=2247509936&idx=1&sn=e8afb1ff7203529f0550fb4b83707775&scene=21#wechat_redirect)》，
+纳德拉说 PostgreSQL 的使用量连续第三个季度加速增长，现在已被近 60% 的《财富》500 强公司使用，包括宝马和 BNY Mellon 等公司。详情请看 Bytebase 发表的《[纳德拉财报点名 Postgres，助微软夺回市值第一](https://mp.weixin.qq.com/s?__biz=MzkzMjI2MDY5OQ==&mid=2247509936&idx=1&sn=e8afb1ff7203529f0550fb4b83707775&scene=21#wechat_redirect)》。
 
 而 AWS 就更不用说了，RDS 的头都是 PostgreSQL 社区核心组成员，投入了大量的资源在 PostgreSQL，还有 pgvector 上。新出的 Aurora DSQL 干脆就是只有 PostgreSQL 兼容版了。
 

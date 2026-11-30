@@ -74,7 +74,7 @@ PostgreSQL 发版当天，[**Pigsty v4.6.0**](https://github.com/pgsty/pigsty/tr
 
 从现在起，PG 服务端和命令行工具吐出来的提示与报错，总算能说一口利索的中国话了。前因后果可以看《[PostgreSQL 中文版来了](/pg/pg-nls/)》和《[为什么要做 PostgreSQL 汉化？](/pg/pg-zh-tw/)》。
 
-老冯的名字 Ruohang Feng，也写进了 PostgreSQL 19 发行说明的致谢名单（Acknowledgments）。11 月 11 日上游合入了 [Add translators to release notes credits](https://github.com/postgres/postgres/commit/8f8e68b62bd253b959ee3f47b5919bc4963dd005)，把包括老冯在内的一批译者加了进去。
+老冯的名字 Ruohang Feng 也写进了 PostgreSQL 19 发行说明的致谢名单（Acknowledgments）。11 月 11 日上游合入了 [Add translators to release notes credits](https://github.com/postgres/postgres/commit/8f8e68b62bd253b959ee3f47b5919bc4963dd005)，把包括老冯在内的一批译者加了进去。
 
 ![PostgreSQL 19 发行说明致谢名单新增译者 Ruohang Feng](pg19-credits.webp)
 
@@ -90,9 +90,8 @@ PostgreSQL 发版当天，[**Pigsty v4.6.0**](https://github.com/pgsty/pigsty/tr
 
 外头风急，但也不用慌。别焦虑，别侥幸，把该升的版本升了，把自家的底座看住就行。
 
-## 延伸阅读
+## PostgreSQL 发布与生态动态索引
 
-- 2026-11-06：[渡劫期的 PostgreSQL 生态大更新](/pg/eco-update-202611/)
 - 2026-11-05：[开源接盘侠又来了：昨天 vchord，今天吃月饼](/pg/fork-pg-mooncake/)
 - 2026-11-04：[老冯又接盘新开源项目了](/pg/maintain-vchord/)
 - 2026-10-31：[工业流水线：一天翻译完 30 本 PG 书籍](/pg/translate-30-books/)
@@ -100,11 +99,15 @@ PostgreSQL 发版当天，[**Pigsty v4.6.0**](https://github.com/pgsty/pigsty/tr
 - 2026-10-21：[当云被打成筛子](/cloud/blackwall/)
 - 2026-10-12：[复兴 PostgreSQL 中文社区](/pg/revive-pg-cn-community/)
 - 2026-10-10：[为什么要做 PostgreSQL 汉化？](/pg/pg-zh-tw/)
-- 2026-09-25：[PostgreSQL 19 Beta 4 发布：特性大砍](/pg/pg19b4-release/)
 - 2026-09-19：[PostgreSQL 中文版来了](/pg/pg-nls/)
 - 2026-09-10：[PG 中文文档发布：11 个大版本，一个不落](/pg/pgsql-cc-online/)
+- 2026-05-05：[pgBackRest 续命战与开源世界的逼定价](/pg/pgbackrest-resume/)
+
+## 延伸阅读
+
+- 2026-11-06：[渡劫期的 PostgreSQL 生态大更新](/pg/eco-update-202611/)
 - 2026-08-14：[井喷：修了 28 个 CVE、110 个 BUG，PG 最新小版本发布](/pg/pg-186-cve/)
 - 2026-05-15：[PostgreSQL 18.4、17.10、16.14、15.18 与 14.23 发布](/pg/pg-184-release/)
-- 2026-05-05：[pgBackRest 续命战与开源世界的逼定价](/pg/pgbackrest-resume/)
 - 2026-02-26：[PostgreSQL 号外紧急补丁版本发布！](/pg/pg-emergency-patch/)
 - 2026-02-19：[号外：暂缓 PG 最新小版本安装与升级](/pg/pg-out-of-sync-202602/)
+- 2026-09-25：[PostgreSQL 19 Beta 4 发布：特性大砍](/pg/pg19b4-release/)

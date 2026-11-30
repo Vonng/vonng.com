@@ -21,13 +21,13 @@ tags: [PostgreSQL, MySQL, 技术评论]
 
 当然，在去年 PGCon.Dev 上我也特意问了 AWS 的人，他们没说具体的比例，但告诉我无论是按实例数量算还是按 CPU 数量算，PostgreSQL 都已经比 MySQL 更多了。特别是 PostgreSQL 实例的平均规格要比 MySQL 大，所以如果按照 CPU 核数来算的话，PostgreSQL 就比 MySQL 多更多了。
 
-其实从 AWS 的产品发布与技术投入路线来看，不难看出全球云计算一哥已经把重注都下在了 PostgreSQL 上，首先整个 RDS （MySQL + PGSQL）的产品经理就是 PostgreSQL 社区核心组成员 Jonathan Katz，近两年 PG/PGVECTOR 在向量数据库领域嘎嘎乱杀，背后的主要推手和贡献者就是 AWS。
+其实从 AWS 的产品发布与技术投入路线来看，不难看出全球云计算一哥已经把重注都下在了 PostgreSQL 上，首先整个 RDS（MySQL + PGSQL）的产品经理就是 PostgreSQL 社区核心组成员 Jonathan Katz，近两年 PG/PGVECTOR 在向量数据库领域嘎嘎乱杀，背后的主要推手和贡献者就是 AWS。
 
 然后最近的 Aurora 新品分布式 DSQL 只有 PostgreSQL 兼容，没搞 MySQL 的，放在以前这种事从来都是 MySQL 先上的。
 
 ![图片](03.webp)
 
-与此同时，其他公司也继续在 PostgreSQL 发力。除了先前持续维护的分布式扩展 Citus 之外，最近微软还开源了 DocumentDB，一款将 PostgreSQL 转换为 MongoDB 的扩展 —— 而且支持与 Citus 深度融合，提供分布式文档数据库的能力。
+与此同时，其他公司也继续在 PostgreSQL 上发力。除了先前持续维护的分布式扩展 Citus 之外，最近微软还开源了 DocumentDB，一款将 PostgreSQL 转换为 MongoDB 的扩展 —— 而且支持与 Citus 深度融合，提供分布式文档数据库的能力。
 
 ![图片](04.webp)
 
@@ -49,21 +49,13 @@ tags: [PostgreSQL, MySQL, 技术评论]
 
 ![图片](06.webp)
 
-而 MySQL 因为 Oracle 的不作为与躺平摆烂，还还将继续错过 OLAP 领域的 [DuckDB 缝合大赛](/pg/pg-duckdb/)，以及全文检索领域的 Tantivy 缝合大赛，未来与 PostgreSQL 的差距还会越拉越大。
+而 MySQL 因为 Oracle 的不作为与躺平摆烂，还将继续错过 OLAP 领域的 [DuckDB 缝合大赛](/pg/pg-duckdb/)，以及全文检索领域的 Tantivy 缝合大赛，未来与 PostgreSQL 的差距还会越拉越大。
 
-按照现在的发展趋势，我认为大概会在几年内看到 PostgreSQL 正式成为数据库领域的 Linux 内核，而 MySQL 会变为 PHP 现在的状态 —— “PHP 是世界上最好的语言”，然而世界早已被 Javascript 吞噬。
+按照现在的发展趋势，我认为大概会在几年内看到 PostgreSQL 正式成为数据库领域的 Linux 内核，而 MySQL 会变为 PHP 现在的状态 —— “PHP 是世界上最好的语言”，然而世界早已被 JavaScript 吞噬。
 
-[**PostgreSQL 正在吞噬数据库世界**](/pg/pg-eat-db-world/)
+## 调查与选型资料
 
-[**MySQL 安魂九霄，PostgreSQL 驶向云外**](/db/mysql-is-dead/)
-
-[PostgreSQL is eating the database world](/db/mongo-powered-by-pg/)
-
-[谁整合好 DuckDB，谁赢得 OLAP 数据库世界](/pg/pg-duckdb/)
-
-[向量数据库凉了吗？](/db/svdb-is-dead/)
-
-[StackOverflow 2024 调研：PostgreSQL 已经超神了](/cloud/bonus/)
+[PostgreSQL is eating the database world](https://mp.weixin.qq.com/s/AMQ8eMR8ivpbhAelaJgXEQ)
 
 [PostgreSQL 会修改开源许可证吗？](/pg/pg-license/)
 
@@ -81,7 +73,7 @@ tags: [PostgreSQL, MySQL, 技术评论]
 
 [为什么说 PostgreSQL 前途无量？](/pg/pg-is-great/)
 
-[MySQL 新版恶性 Bug，表太多就崩给你看！](/db/mysql-is-dead/)
+[MySQL 新版恶性 Bug，表太多就崩给你看！](https://mp.weixin.qq.com/s/LTlR65SY7ZOpPFGH0kUsVg)
 
 [用 PG 的开发者，年薪比 MySQL 多赚四成？](/pg/pg-dev-salary/)
 
@@ -89,11 +81,17 @@ tags: [PostgreSQL, MySQL, 技术评论]
 
 [MySQL 性能越来越差，Sakila 将何去何从？](/db/sakila-where-are-you-going/)
 
-[MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
-
-[如何看待 MySQL vs PGSQL 直播闹剧](/pg/mysql-pg-live-drama/)
-
 [驳《MySQL：这个星球最成功的数据库》](/pg/rebut-mysql-best/)
+
+## 推荐阅读
+
+- [**PostgreSQL 正在吞噬数据库世界**](/pg/pg-eat-db-world/)
+- [**MySQL 安魂九霄，PostgreSQL 驶向云外**](/db/mysql-is-dead/)
+- [谁整合好 DuckDB，谁赢得 OLAP 数据库世界](/pg/pg-duckdb/)
+- [向量数据库凉了吗？](/db/svdb-is-dead/)
+- [StackOverflow 2024 调研：PostgreSQL 已经超神了](/pg/pg-is-no1-again/)
+- [MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
+- [如何看待 MySQL vs PGSQL 直播闹剧](/pg/mysql-pg-live-drama/)
 
 ---
 

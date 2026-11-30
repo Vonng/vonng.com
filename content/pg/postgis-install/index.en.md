@@ -12,8 +12,8 @@ Strongly recommend using yum / apt commands to install PostGIS from official Pos
 ## 1. Installation Environment
 
 - CentOS 7
-- PostgreSQL10
-- PostGIS2.4
+- PostgreSQL 10
+- PostGIS 2.4
 - PGROUTING2.5.2
 
 ## 2. PostgreSQL10 Installation

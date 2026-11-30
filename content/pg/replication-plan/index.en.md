@@ -13,7 +13,7 @@ Replication is one of the core issues in system architecture.
 Suppose we use a standard 4-unit configuration: primary, synchronous replica, delayed backup, and remote replica, identified by letters M, S, O, R respectively.
 
 - **M**: **M**aster, **M**ain, Primary, Leader - the primary database, authoritative data source.
-- **S**: **S**lave, **S**econdary, **S**tandby, **S**ync Replica - synchronous replica that must be directly attached to the primary
+- **S**: **S**lave, **S**econdary, **S**tandby, **S**ync Replica - synchronous replica that must be directly attached to the primary.
 - **R**: **R**emote **R**eplica, **R**eport instance - remote replica that can be attached to primary or synchronous replica
 - **O**: **O**ffline - offline delayed backup that can be attached to primary, synchronous replica, or remote replica.
 

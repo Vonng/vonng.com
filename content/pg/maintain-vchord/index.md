@@ -166,14 +166,10 @@ tags: [PostgreSQL, PG生态, 开源]
 - 官方文档站点：[vchord.pgsty.com](https://vchord.pgsty.com)
 - PG 扩展目录：[pgext.cloud](https://pgext.cloud)
 
-## 扩展阅读
+## 扩展维护与软件供应链资料
 
-- [开源接盘侠又来了：昨天 vchord，今天吃月饼](/pg/fork-pg-mooncake/)
-- [渡劫期的 PostgreSQL 生态大更新](/pg/eco-update-202611/)
-- [MinIO 周年祭：如何让死掉的开源项目重生](/db/minio-silo-1year/)
 - [MinIO 已死，MinIO 复生](/db/minio-resurrect/)
 - [两小时复活 MinIO，然后网站炸了](/db/minio-revive-hn/)
-- [续命 MinIO：承诺兑现](/db/minio-promise-kept/)
 - [Silo 发布：兼容 S3/MinIO 的开源对象存储](/db/long-live-silo/)
 - [MinIO 把 Docker Hub 仓库删了——但你的对象存储不必陪葬](/db/silo-is-coming/)
 - [AI 软件工程：愿力驱动选题](/ai/ikigai/)
@@ -181,10 +177,17 @@ tags: [PostgreSQL, PG生态, 开源]
 - [文档驱动：AI 软件工程的第一秘籍](/ai/sdd/)
 - [当云被打成筛子](/cloud/blackwall/)
 - [当互联网真被打成筛子](/cloud/net-attack/)
-- [开源的业力：当代码一文不值，信用从哪里来](/ai/oss-karma/)
-- [人人可用的 PG 扩展](/pg/extensions-for-everyone/)
 - [504 个扩展，PG 生态的天花板在哪？](/pg/extension-504/)
 - [什么是 PostgreSQL 发行版？](/pg/what-is-pg-distro/)
 - [Pigsty Star 破 5000，一个人的 PG 发行版](/pigsty/star-5000/)
 - [Oink：用 Markdown 快速创建美观的现代网站](/ai/oink-intro/)
 - [吊打公有云的赛博佛祖 Cloudflare](/cloud/cloudflare/)
+
+## 扩展阅读
+
+- [开源接盘侠又来了：昨天 vchord，今天吃月饼](/pg/fork-pg-mooncake/)
+- [渡劫期的 PostgreSQL 生态大更新](/pg/eco-update-202611/)
+- [MinIO 周年祭：如何让死掉的开源项目重生](/db/minio-silo-1year/)
+- [续命 MinIO：承诺兑现](/db/minio-promise-kept/)
+- [开源的业力：当代码一文不值，信用从哪里来](/ai/oss-karma/)
+- [人人可用的 PG 扩展](/pg/extensions-for-everyone/)

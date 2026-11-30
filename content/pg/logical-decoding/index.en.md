@@ -178,7 +178,7 @@ SELECT * FROM  pg_logical_slot_get_changes('test_slot', NULL, NULL);
 SELECT pg_drop_replication_slot('test_slot');
 ```
 
-Here, we can see a series of triggered events, where the beginning and commit of each transaction trigger an event. Because the current logical decoding mechanism doesn't support DDL changes, `CREATE TABLE` and `DROP TABLE` don't appear in the event stream - we can only see empty `BEGIN+COMMIT`. Another point to note is that **only successfully committed transactions produce logical decoding change events**. That is, users don't need to worry about receiving and processing many row change messages only to find out the transaction was rolled back and then worry about how to notify consumers to rollback changes.
+Here, we can see a series of triggered events, where the beginning and commit of each transaction trigger an event. Because the current logical decoding mechanism doesn't support DDL changes, `CREATE TABLE` and `DROP TABLE` don't appear in the event stream - we can only see empty `BEGIN+COMMIT`. Another point to note is that **only successfully committed transactions produce logical decoding change events**. That is, users don't need to worry about receiving and processing many row change messages only to find out the transaction was rolled back and then worry about how to notify consumers to roll back changes.
 
 Through the SQL interface, users can already pull the latest changes. This also means any language with PostgreSQL drivers can capture the latest changes from databases this way. Of course, this method is frankly quite primitive. A better approach is to use PostgreSQL's replication protocol to directly subscribe to change data streams from databases. Of course, this requires more work compared to using SQL interfaces.
 
@@ -571,7 +571,7 @@ One thing to note is that **some output plugins ignore `Begin` and `Commit` mess
 
 ### Failover
 
-Ideals are beautiful, reality is harsh. When everything is normal, CDC workflows work well. But when databases fail or failover occurs, things become more complicated.
+Ideals are beautiful, but reality is harsh. When everything is normal, CDC workflows work well. But when databases fail or failover occurs, things become more complicated.
 
 **Exactly-Once Guarantee**
 
@@ -585,7 +585,7 @@ The solution is: logical replication consumers also need to record their own con
 
 For current PostgreSQL CDC, Failover Slot is the biggest difficulty and pain point. Logical replication depends on replication slots because replication slots hold consumer state, recording consumer consumption progress, so databases won't clean up messages consumers haven't processed yet.
 
-But with current implementation, replication slots can only be used on **master databases**, and **replication slots themselves are not replicated to replica databases**. Therefore, when master databases failover, consumer offsets are lost. If logical replication slots are not recreated on new master databases before they accept any writes, some data might be lost. For very strict scenarios, this functionality should be used cautiously.
+But with current implementation, replication slots can only be used on **master databases**, and **replication slots themselves are not replicated to replica databases**. Therefore, when master databases fail over, consumer offsets are lost. If logical replication slots are not recreated on new master databases before they accept any writes, some data might be lost. For very strict scenarios, this functionality should be used cautiously.
 
 This issue is planned to be resolved in the next major version (13). Failover Slot [Patch](https://commitfest.postgresql.org/23/1961/) is planned to be merged into mainline version 13 (2020).
 

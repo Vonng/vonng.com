@@ -62,7 +62,7 @@ StackOverflow 在 Developer Profile 中完整给出了参与调查人口的画�
 
 ![图片](08.webp)
 
-Stacok Overflow 还给出了一项有趣的维度分析：专家与初学者。其中菜鸟占总体比例 5.6%。但是我们可以清楚看出 PostgreSQL 更受专家欢迎（**49.1** vs **40.6**），而 MySQL 才是新手密集地（**58.4%** vs **25.5%**）。
+Stack Overflow 还给出了一项有趣的维度分析：专家与初学者。其中菜鸟占总体比例 5.6%。但是我们可以清楚看出 PostgreSQL 更受专家欢迎（**49.1** vs **40.6**），而 MySQL 才是新手密集地（**58.4%** vs **25.5%**）。
 
 ![图片](09.webp)
 
@@ -82,15 +82,15 @@ Stacok Overflow 还给出了一项有趣的维度分析：专家与初学者。�
 
 StackOverflow 年度问卷调研已经连续进行了 7 年，覆盖 185 个国家与地区，2023 年参与者达到 9 万，是一个非常惊人的样本数量。（作为对比，Github 的 Octoverse 年度调研只有 1 万出头的参与者）堪称最为权威的全球开发者问卷调研。不管怎么样，Stack Overflow 作为一种问卷调研/样本调研的第一手数据收集方式，在可信度与说服力上是**显著强于**搜索引擎趋势分析的。
 
-搜索引擎热搜数据具有很大**局限性**：首先：无法区分用户搜索的目的究竟是因为喜爱支持，还是遇到了糟心的问题需要解决，其次，MySQL 在 SEO 上天生相比 PostgreSQL 占据优势：PostgreSQL 至少具有 5 种名称变体：pg，psql，pgsql，postgres，postgresql。
+搜索引擎热搜数据具有很大**局限性**：首先，无法区分用户搜索的目的究竟是因为喜爱支持，还是遇到了糟心的问题需要解决。其次，MySQL 在 SEO 上天生相比 PostgreSQL 占据优势：PostgreSQL 至少具有 5 种名称变体：pg，psql，pgsql，postgres，postgresql。
 
-所谓 “最权威” 的数据库排行榜 DB-Engine 也属于这一类，综合来自 Google，Bing，Google Trends，StackOverflow，DBA Stack Exchange，Indeed，Simply Hired，LinkdedIn，Twitter 上的二手间接数据，打造了一个热搜指数。在没有更强的数据时，这是一种不错的参考补充。**但想要推翻问卷调查的结论，必须使用具有更高可信度/说服力的数据，而不是一种可信度/说服力更低的数据**。
+所谓 “最权威” 的数据库排行榜 DB-Engine 也属于这一类，综合来自 Google，Bing，Google Trends，StackOverflow，DBA Stack Exchange，Indeed，Simply Hired，LinkedIn，Twitter 上的二手间接数据，打造了一个热搜指数。在没有更强的数据时，这是一种不错的参考补充。**但想要推翻问卷调查的结论，必须使用具有更高可信度/说服力的数据，而不是一种可信度/说服力更低的数据**。
 
 尽管如此，我们还是可以看一下，搜索引擎热度数据到底真的能**推翻，还是支持** StackOverflow 问卷调研的数据呢？
 
 ## 搜索引擎趋势上的洞察
 
-首先，我们来看作者推崇的 DB-Engine 排行榜，从该排行榜上不难看出，MySQL 热度 位列第二，PostgreSQL 热度位列第四。但这个图恰恰印证了 StackOverflow 流行度数据的趋势： **MySQL 热度在下降，而 PostgreSQL 热度在上升**。
+首先，我们来看作者推崇的 DB-Engine 排行榜，从该排行榜上不难看出，MySQL 热度位列第二，PostgreSQL 热度位列第四。但这个图恰恰印证了 StackOverflow 流行度数据的趋势： **MySQL 热度在下降，而 PostgreSQL 热度在上升**。
 
 ![图片](13.webp)
 
@@ -116,7 +116,7 @@ StackOverflow 年度问卷调研已经连续进行了 7 年，覆盖 185 个国�
 
 ![图片](18.webp)
 
-如果我们定量分析，PG - MySQL 热度差值与**发达国家**这个变量之间的相关性，会发现两者的相关系数高达 **r = 0.6**，踩在了强相关的门槛上。
+如果我们定量分析 PG - MySQL 热度差值与**发达国家**这个变量之间的相关性，会发现两者的相关系数高达 **r = 0.6**，踩在了强相关的门槛上。
 
 ![图片](19.webp)
 
@@ -180,7 +180,7 @@ MySQL 的用户都流失到哪儿去了？
 
 作为 MySQL 的大本营，中国阿里云的参考数据大概在 5:1，基本与 Google 中国地区指数与百度指数相吻合。出于对原作者在腾讯云数据库团队任职的职业经历，如果他给出一个 1:10 ~ 1:3 之的数，我可能会采信。但 1000:1 和 1000:3  的数字明显没有经过任何严肃的思考。当然我们并不排除这种可能性：某家云厂商实在是不懂 PostgreSQL，做的产品太烂根本卖不动。考虑到这家云的[过往历史](/cloud/cdn/)，并不是没有这种可能性。
 
-关于公有云 RDS PostgreSQL vs MySQL 的份额并没有公开披露，内部数据，欢迎大家向相关团队验证，在评论区留言。\
+关于公有云 RDS PostgreSQL vs MySQL 的份额并没有公开披露，内部数据，欢迎大家向相关团队验证，在评论区留言。
 
 关于大型互联网/科技公司核心业务，使用 PostgreSQL 或衍生发行版承载核心业务的互联网/科技公司并不少，例如我所任职的探探、苹果；还有去哪儿网，探探，平安银行，邮储银行，12306，Momenta，高德菜鸟，丰田，NEC 等等等等，航天/部队/水利/国土等与地理信息密切相关的组织更是 PostgreSQL 的基本盘。
 
@@ -192,7 +192,7 @@ MySQL 的用户都流失到哪儿去了？
 
 这里有一些基本的事实错误，例如 PostgreSQL 使用的并非是 BSD 协议，而是专门的 PostgreSQL 协议，只是类似于 BSD 协议，这是其一。第二，BSD 协议仍需要尊重代码作者的著作权，需要包含版权声明。作者恐怕是对开源协议有什么误解。
 
-不同于 MySQL，Owned by Oracle，PostgreSQL  是社区驱动的开源项目，并没有一个商业公司控制，也并没有哪一个国家可以控制它；而且，它的全球总部在加拿大不在美国。即使是来自被制裁的俄罗斯 Postgres Pro，也依然活跃在 PG 社区中。“由美国公司控制的开源数据库” 属于无稽之谈 —— 例如国内，就有华为基于 PostgreSQL 9.2 与 PostgreSQL XL/XC 打造的 openGauss 与 GaussDB，用于满足一些自主可控特定需求。倒是作者的 这个 “**也**” 字，用的非常好，指出了 MySQL 其实是一家由美国公司所控制的开源数据库。\
+不同于 MySQL，Owned by Oracle，PostgreSQL  是社区驱动的开源项目，并没有一个商业公司控制，也并没有哪一个国家可以控制它；而且，它的全球总部在加拿大不在美国。即使是来自被制裁的俄罗斯 Postgres Pro，也依然活跃在 PG 社区中。“由美国公司控制的开源数据库” 属于无稽之谈 —— 例如国内，就有华为基于 PostgreSQL 9.2 与 PostgreSQL XL/XC 打造的 openGauss 与 GaussDB，用于满足一些自主可控特定需求。倒是作者的 这个 “**也**” 字，用的非常好，指出了 MySQL 其实是一家由美国公司所控制的开源数据库。
 
 ## Fin
 
@@ -204,11 +204,11 @@ MySQL 的用户都流失到哪儿去了？
 
 ## 参考阅读
 
-《[直播预告：MySQL vs PostgreSQL](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485873&idx=1&sn=731322e649c212eefc3e382efb31ae99&chksm=fe4b3c6ac93cb57c712471ed8cd54c3603937d0793bfd2518221749861a40140b64edb17550d&scene=21#wechat_redirect)》\
+《[直播预告：MySQL vs PostgreSQL](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247485873&idx=1&sn=731322e649c212eefc3e382efb31ae99&chksm=fe4b3c6ac93cb57c712471ed8cd54c3603937d0793bfd2518221749861a40140b64edb17550d&scene=21#wechat_redirect)》
 
-《[向量是 PG 中新的 JSON](/pg/vector-json-pg/)》\
+《[向量是 PG 中新的 JSON](/pg/vector-json-pg/)》
 
-《[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)》\
+《[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)》
 
 《[PostgreSQL 到底有多强？](/pg/pg-performence/)》
 
@@ -216,7 +216,7 @@ MySQL 的用户都流失到哪儿去了？
 
 《[StackOverflow 2022 数据库年度调查](/db/so2022-db/)》
 
-《[Why PostgreSQL Rocks!](/pg/pg-is-great/)》
+《[Why PostgreSQL Rocks!](https://mp.weixin.qq.com/s/MQeGp05CFn5w4JEY2VQU3g)》
 
 《[为什么说 PostgreSQL 前途无量？](/pg/pg-is-great/)》
 

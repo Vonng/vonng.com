@@ -12,7 +12,7 @@ tags: [PostgreSQL, PG管理]
 
 理想的情况是全部通过公私钥认证，从本地免密码直接连接所有数据库机器。最好不要使用密码认证。
 
-首先，使用 `ssh-keygen` 生成公私钥对
+首先，使用 `ssh-keygen` 生成公私钥对：
 
 ```bash
 ssh-keygen -t rsa
@@ -57,7 +57,7 @@ Host *
 ssh-copy-id <target_ip>
 ```
 
-每次执行此命令都会要求输入密码，非常繁琐无聊，可以通过expect 脚本进行自动化，或者使用 `sshpass`
+每次执行此命令都会要求输入密码，非常繁琐无聊。可以通过 expect 脚本进行自动化，或者使用 `sshpass`。
 
 ## 使用expect自动化
 

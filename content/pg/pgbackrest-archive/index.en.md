@@ -139,14 +139,14 @@ More importantly, there is no true peer to migrate to: **no tool currently offer
   Version 3.18 added block-level incremental backup to cloud storage, but that capability is still relatively new
   and remains some distance from pgBackRest's maturity and cohesive experience
 - **WAL-G** is a highly practical tool for cloud archiving and recovery, especially common in Kubernetes and cloud-native environments,
-  but its scope does not fully overlap with pgBackRest's comprehensive backup-repository management
+  but its scope does not fully overlap with pgBackRest's comprehensive backup-repository management.
 - **pg_probackup** (from Postgres Professional) was once the only rival that could stand alongside pgBackRest on features,
   with an even more aggressive PTRACK-based block-level incremental backup.
   But the company behind it has a Russian background, and circumstances have been complicated since 2022.
   Worse, the project has a history of serious issue reports involving post-restore data loss and invalid pages
   (for example, [#474](https://github.com/postgrespro/pg_probackup/issues/474) and
   [#249](https://github.com/postgrespro/pg_probackup/issues/249)).
-  For a backup tool, that is a nearly fatal blemish, and it makes me personally very reluctant to recommend it
+  For a backup tool, that is a nearly fatal blemish, and it makes me personally very reluctant to recommend it.
 
 ![feat.webp](feat.webp)
 

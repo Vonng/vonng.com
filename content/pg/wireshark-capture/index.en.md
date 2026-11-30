@@ -17,9 +17,9 @@ Assuming debugging local PostgreSQL instance: 127.0.0.1:5432
 1. Download and install Wireshark: [Download link](https://www.wireshark.org/download.html)
 2. Select the network interface for packet capture. For local testing, select `lo0`.
 3. Add capture filter. If PostgreSQL uses default settings, use `port 5432`.
-4. Start packet capture
+4. Start packet capture.
 5. Add display filter `pgsql` to filter out irrelevant TCP protocol packets.
-6. Then you can perform some operations to observe and analyze the protocol
+6. Then you can perform some operations to observe and analyze the protocol.
 
 ![Wireshark Packet Capture Protocol Analysis — Quick Start (figure 1)](wireshark-capture.png)
 

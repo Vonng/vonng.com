@@ -142,11 +142,11 @@ Process section displays some key information by default:
 - **SHR**: Shared memory used by the process
 - **S**: Process state. It has different values:
 
-- D - Uninterruptible sleep state
-- R – Running state  
-- S – Sleep state
-- T – Trace or Stop
-- Z – Zombie state
+  - D - Uninterruptible sleep state
+  - R – Running state
+  - S – Sleep state
+  - T – Trace or Stop
+  - Z – Zombie state
 
 - **%CPU**: Percentage of CPU time used by task since last update
 - **%MEM**: Percentage of available physical memory used by the process

@@ -230,7 +230,7 @@ I’ve personally fixed several extensions and ensured they support the latest P
 
 Back to the point: **my goal with this repo is to establish a standard for PostgreSQL extension installation and distribution, solving the distribution challenges that have long troubled users**.
 
-A recent milestone is that, the popular open-source PostgreSQL HA cluster project [**postgresql_cluster**](https://autobase.tech/docs/extensions/list), has made this extension repository the default upstream for PG extension installation.
+A recent milestone is that the popular open-source PostgreSQL HA cluster project [**postgresql_cluster**](https://autobase.tech/docs/extensions/list) has made this extension repository the default upstream for PG extension installation.
 
 Currently, this repository (repo.pigsty.io) is hosted on Cloudflare. In the past month, the repo and its mirrors have served about **300GB** of downloads.
 Given that most extensions are just a few KB to a few MB, that amounts to nearly **a million downloads per month**.

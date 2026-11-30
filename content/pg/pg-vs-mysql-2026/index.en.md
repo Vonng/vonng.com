@@ -189,7 +189,7 @@ But that "installed-base advantage" is historical inertia. It does not generate 
 - [MySQL Won the 2000s. PostgreSQL Won the 2020s. Who Will Win the AI Era?](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247490783&idx=2&sn=056d9144511a054d0430ae6b83bef2b3&scene=21#wechat_redirect)
 - [MySQL and Baijiu: The Internet's Obedience Test](/en/db/mysql-baijiu/)
 - [MySQL vs. PostgreSQL in 2025](/en/db/mysql-vs-pgsql/)
-- [MySQL Is Dead, Long Live PostgreSQL](/db/mysql-is-dead/)
+- [MySQL Is Dead, Long Live PostgreSQL](/db/mysql-is-dead/) (in Chinese)
 - [PostgreSQL Is Claimed to Be 360x Slower Than MySQL—I've Had Enough](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247489496&idx=1&sn=ee3acab3c57931f80c79998216284b1c&scene=21#wechat_redirect)
 - [PostgreSQL Has Achieved an Overwhelming Advantage over MySQL](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247489241&idx=1&sn=cdee3e224c1ad79f99ce8aff1bbae5ef&scene=21#wechat_redirect)
 - [A Nasty Bug in the New MySQL Release: Too Many Tables and It Crashes](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247488014&idx=1&sn=727b1e3e9077af728a243854ea1c2cb3&scene=21#wechat_redirect)

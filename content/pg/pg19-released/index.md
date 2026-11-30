@@ -129,9 +129,8 @@ PostgreSQL 是世界上最先进的开源数据库，拥有由数千名用户、
 
 ![桌上的 PostgreSQL 小象与社区纪念徽章](slonik.webp)
 
-## 延伸阅读
+## 历次发布与生态动态索引
 
-- 2026-11-06：[渡劫期的 PostgreSQL 生态大更新](/pg/eco-update-202611/)
 - 2026-11-05：[开源接盘侠又来了：昨天 vchord，今天吃月饼](/pg/fork-pg-mooncake/)
 - 2026-11-04：[老冯又接盘新开源项目了](/pg/maintain-vchord/)
 - 2026-10-31：[工业流水线：一天翻译完 30 本 PG 书籍](/pg/translate-30-books/)
@@ -139,11 +138,15 @@ PostgreSQL 是世界上最先进的开源数据库，拥有由数千名用户、
 - 2026-10-21：[当云被打成筛子](/cloud/blackwall/)
 - 2026-10-12：[复兴 PostgreSQL 中文社区](/pg/revive-pg-cn-community/)
 - 2026-10-10：[为什么要做 PostgreSQL 汉化？](/pg/pg-zh-tw/)
-- 2026-09-25：[PostgreSQL 19 Beta 4 发布：特性大砍](/pg/pg19b4-release/)
-- 2026-09-19：[PostgreSQL 中文版来了](/pg/pg-nls/)
 - 2026-09-10：[PG 中文文档发布：11 个大版本，一个不落](/pg/pgsql-cc-online/)
-- 2026-08-14：[井喷：修了 28 个 CVE、110 个 BUG，PG 最新小版本发布](/pg/pg-186-cve/)
-- 2026-05-15：[PostgreSQL 18.4、17.10、16.14、15.18 与 14.23 发布](/pg/pg-184-release/)
 - 2026-05-05：[pgBackRest 续命战与开源世界的逼定价](/pg/pgbackrest-resume/)
 - 2026-02-26：[PostgreSQL 号外紧急补丁版本发布！](/pg/pg-emergency-patch/)
+
+## 延伸阅读
+
+- 2026-09-25：[PostgreSQL 19 Beta 4 发布：特性大砍](/pg/pg19b4-release/)
+- 2026-11-06：[渡劫期的 PostgreSQL 生态大更新](/pg/eco-update-202611/)
+- 2026-08-14：[井喷：修了 28 个 CVE、110 个 BUG，PG 最新小版本发布](/pg/pg-186-cve/)
+- 2026-05-15：[PostgreSQL 18.4、17.10、16.14、15.18 与 14.23 发布](/pg/pg-184-release/)
 - 2026-02-19：[号外：暂缓 PG 最新小版本安装与升级](/pg/pg-out-of-sync-202602/)
+- 2026-09-19：[PostgreSQL 中文版来了](/pg/pg-nls/)

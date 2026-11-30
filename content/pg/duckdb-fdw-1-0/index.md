@@ -40,7 +40,7 @@ DuckDB 自称是 OLAP 版本的 SQLite，并且封装了 sqlite3_api_wrapper，�
 
 DuckDB 推出了 v1.0.0 版本，推动我更新了 duckdb_fdw，并在冯总的建议下，确定 duckdb_fdw 跟随 DuckDB 的版本。于是，第一个正式版本面世了。
 
-下面是 macOS 下编译 duckdb_fdw 的例子，
+下面是 macOS 下编译 duckdb_fdw 的例子：
 
     DUCKDB_VERSION=1.0.0
     PG_VERSION=16

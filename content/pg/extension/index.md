@@ -36,7 +36,7 @@ ALTER ROLE postgres SET session_preload_libraries = pg_hint_plan;
 
 ## 于是……
 
-无法建立到数据库的连接，那么常规手段就都失效了……，只能Dirty hack了。
+无法建立到数据库的连接，那么常规手段就都失效了……只能 Dirty hack 了。
 
 如果我们从二进制层面把用户和数据库级别的配置项给抹掉，那么就可以连接到数据库，把扩展给清理掉了。
 
@@ -70,5 +70,5 @@ psql postgres postgres -c 'ALTER ROLE postgres SET session_preload_libraries = p
 
 ## 教训……
 
-1. 安装扩展后，一定要先验证扩展本身可以正常工作，再 **启用** 扩展
+1. 安装扩展后，一定要先验证扩展本身可以正常工作，再 **启用** 扩展。
 2. 凡事留一线，日后好相见：一个紧急备用的纯洁的su，或者一个无污染的可连接数据库，都不至于这么麻烦。

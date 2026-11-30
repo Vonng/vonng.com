@@ -47,7 +47,7 @@ Legally? AGPL has limited teeth here. This consulting/professional-services mode
 
 ![featured.webp](featured.webp)
 
-In practice, AGPL often scares away legitimate users without blocking the scenarios you actually worried about. The data backs this up: after switching to AGPL, Pigsty's adoption growth visibly slowed — exponential became linear.
+In practice, AGPL often scares away legitimate users without blocking the scenarios you're actually worried about. The data backs this up: after switching to AGPL, Pigsty's adoption growth visibly slowed — exponential became linear.
 
 Martin Kleppmann (author of *DDIA*) [made a similar point](https://martin.kleppmann.com/2021/04/14/goodbye-gpl.html) years ago: GPL/AGPL don't solve cloud-era value distribution. If you want to restrict cloud vendors, you need source-available licenses (ELv2, SSPL, BSL) or product strategy (local-first, ecosystem lock-in) — not GPL hoping to deliver justice.
 
@@ -73,7 +73,7 @@ Debian didn't win by restricting users. It won through openness, reusability, di
 
 ## The Debian of Databases
 
-As I discussed in "[Forging a PostgreSQL Distribution](/en/pg/forge-a-pg-distro)": Pigsty's goal is to become the Debian of the PostgreSQL world — globally useful, freely distributable, endlessly customizable.
+As I discussed in "[Forging a PostgreSQL Distribution](/en/pg/forge-a-pg-distro/)": Pigsty's goal is to become the Debian of the PostgreSQL world — globally useful, freely distributable, endlessly customizable.
 
 My read: the next two years are a window of significant change. AI, agents, infrastructure shifts — these will reshuffle who becomes the default choice.
 
@@ -146,7 +146,7 @@ Started a company for enterprise support, kept some modules enterprise-only. No 
 Pigsty has a commercial edition — same codebase, but supports more operating systems and legacy PG versions. Includes CLI tooling, DBA agent, SOPs, and a non-open-source test suite with failure scenarios — similar to SQLite's approach.
 
 But the commercial edition isn't the point. Enterprises don't pay for what you've open-sourced — they pay for delivered value:
-taking production from "works well" to "bulletproof" That includes warranties, SLAs, troubleshooting, and operational know-how from running Postgres at scale
+taking production from "works well" to "bulletproof". That includes warranties, SLAs, troubleshooting, and operational know-how from running Postgres at scale
 — things that won't appear in AI training dataset. So I'm not selling the product — that's free. **Pigsty is free; while the consulting isn't.**
 
 AI Agent has been a force multiplier. Most of my time now goes to asking the right questions and validating outputs. Scales quiet well.
@@ -173,4 +173,4 @@ Going from AGPL to Apache 2.0 isn't going soft. It's not naive.
 
 It's strategic: **Pigsty aims to be the Debian of databases.** Openness and inclusivity aren't slogans — they're engineering requirements. Reduce friction, expand distribution, build ecosystem.
 
-Pigsty v4.0 is out. I hope it helps more people to enjoy PostgreSQL
+Pigsty v4.0 is out. I hope it helps more people to enjoy PostgreSQL.

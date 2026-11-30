@@ -90,9 +90,8 @@ I'm writing this from a hotel room on a work trip, the night before giving a tal
 
 It's rough weather out there right now, but there's no reason to panic. Skip the anxiety, don't press your luck, upgrade what needs upgrading, and keep your own stack in order.
 
-## Further Reading
+## PostgreSQL releases and ecosystem reports
 
-- 2026-11-06: [PostgreSQL Ecosystem Update: The AI Bug-Hunting Crunch](/en/pg/eco-update-202611/)
 - 2026-11-05: [Taking Over Another PostgreSQL Extension: vchord Yesterday, pg_mooncake Today](/en/pg/fork-pg-mooncake/)
 - 2026-11-04: [Why I'm Maintaining a VectorChord Fork](/en/pg/maintain-vchord/)
 - 2026-10-31: [Industrial Pipeline: Translating 30 PostgreSQL Books in a Single Day](/pg/translate-30-books/)
@@ -100,11 +99,15 @@ It's rough weather out there right now, but there's no reason to panic. Skip the
 - 2026-10-21: [When the Cloud Gets Riddled with Holes](/en/cloud/blackwall/)
 - 2026-10-12: [Reviving the Chinese-Speaking PostgreSQL Community](/en/pg/revive-pg-cn-community/)
 - 2026-10-10: [Why Localize PostgreSQL into Chinese?](/en/pg/pg-zh-tw/)
-- 2026-09-25: [PostgreSQL 19 Beta 4: Five Major Features Reverted](/en/pg/pg19b4-release/)
 - 2026-09-19: [PostgreSQL's Chinese Translations Went Seven Years Untended. I Fixed Them in Seven Days.](/en/pg/pg-nls/)
 - 2026-09-10: [Chinese PostgreSQL Docs Are Live: All 11 Major Versions](/en/pg/pgsql-cc-online/)
-- 2026-08-14: [PostgreSQL Minor Releases Patch 28 CVEs and 110+ Bugs](/pg/pg-186-cve/)
-- 2026-05-15: [PostgreSQL 18.4, 17.10, 16.14, 15.18, and 14.23 Released](/pg/pg-184-release/)
 - 2026-05-05: [The pgBackRest Rescue and Open Source's Forced Price Discovery](/en/pg/pgbackrest-resume/)
+
+## Further Reading
+
+- 2026-11-06: [PostgreSQL Ecosystem Update: The AI Bug-Hunting Crunch](/en/pg/eco-update-202611/)
+- 2026-08-14: [PostgreSQL Minor Releases Patch 28 CVEs and 110+ Bugs](/pg/pg-186-cve/) (in Chinese)
+- 2026-05-15: [PostgreSQL 18.4, 17.10, 16.14, 15.18, and 14.23 Released](/pg/pg-184-release/) (in Chinese)
 - 2026-02-26: [PostgreSQL Out-of-Cycle Emergency Minor Releases Are Out](/en/pg/pg-emergency-patch/)
 - 2026-02-19: [Urgent Advisory: Pause PostgreSQL Minor-Release Installs and Upgrades](/en/pg/pg-out-of-sync-202602/)
+- 2026-09-25: [PostgreSQL 19 Beta 4: Five Major Features Reverted](/en/pg/pg19b4-release/)

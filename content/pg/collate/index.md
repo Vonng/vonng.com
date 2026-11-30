@@ -6,7 +6,7 @@ summary: >
   什么？不知道COLLATTION是什么，那记住一件事，用C COLLATE准没错！
 tags: [PostgreSQL, PG管理]
 ---
-为什么Pigsty在初始化Postgres数据库时默认指定了 `locale=C` 与 `encoding=UTF8`
+为什么Pigsty在初始化Postgres数据库时默认指定了 `locale=C` 与 `encoding=UTF8`？
 
 答案其实很简单，**除非真的明确知道自己会用到LOCALE相关功能，否则就根本不应该配置 `C.UTF8` 之外的任何字符编码与本地化排序规则选项**。
 
@@ -23,7 +23,7 @@ tags: [PostgreSQL, PG管理]
 ## 太长；不看
 
 * 强制使用 `UTF8` 字符编码，强制数据库使用 `C` 的本地化规则。
-* 使用非C本地化规则，可能导致涉及字符串比较的操作开销增大几倍到几十倍，**对性能产生显著负面影响**
+* 使用非C本地化规则，可能导致涉及字符串比较的操作开销增大几倍到几十倍，**对性能产生显著负面影响**。
 * 使用非C本地化规则，会导致 `LIKE` 查询无法使用普通索引，容易踩坑雪崩。
 * 使用非C本地化规则的实例，可以通过 `text_ops COLLATE "C"` 或 `text_pattern_ops` 建立索引，支持 `LIKE` 查询。
 
@@ -42,7 +42,7 @@ tags: [PostgreSQL, PG管理]
 | `LC_TIME`     | 日期和时间的格式                    |
 | ……            | 其他……                        |
 
-一个LOCALE就是一组规则，LOCALE通常会用语言代码 + 国家代码的方式来命名。例如中国大陆使用的LOCALE `zh_CN` 就分为两个部分：`zh` 是 语言代码，`CN` 是国家代码。现实世界中，一种语言可能有多个国家在用，一个国家内也可能存在多种语言。还是以中文和中国为例：
+一个LOCALE就是一组规则，LOCALE通常会用语言代码 + 国家代码的方式来命名。例如中国大陆使用的LOCALE `zh_CN` 就分为两个部分：`zh` 是语言代码，`CN` 是国家代码。现实世界中，一种语言可能有多个国家在用，一个国家内也可能存在多种语言。还是以中文和中国为例：
 
 中国（`COUNTRY=CN`）相关的语言 `LOCALE` 有：
 
@@ -141,7 +141,7 @@ INSERT INTO some_chinese VALUES
 SELECT * FROM some_chinese ORDER BY name;
 ```
 
-执行以下SQL，按照默认的 `C` 排序规则对表中的记录排序。可以看到，这里实际上是按照字符的 `ascii|unicode` [**码位**](/db/character-encoding#编码字符集-ccs) 进行排序的。
+执行以下SQL，按照默认的 `C` 排序规则对表中的记录排序。可以看到，这里实际上是按照字符的 `ascii|unicode` [**码位**](/db/character-encoding/#编码字符集-ccs) 进行排序的。
 
 ```bash
 vonng=# SELECT name, ascii(name) FROM some_chinese ORDER BY name COLLATE "C";
@@ -156,7 +156,7 @@ vonng=# SELECT name, ascii(name) FROM some_chinese ORDER BY name COLLATE "C";
  饿   | 39295
 ```
 
-但这样基于码位的排序对于中国人来说可能没有任何意义。例如新华字典在收录汉字时，就不会使用这种 **排序方式**。而是采用 `zh_CN` 所使用的 **拼音排序** 规则，按照拼音比大小。如下所示：
+但这样基于码位的排序对于中国人来说可能没有任何意义。例如新华字典在收录汉字时，就不会使用这种 **排序方式**，而是采用 `zh_CN` 所使用的 **拼音排序** 规则，按照拼音比大小。如下所示：
 
 ```sql
  SELECT * FROM some_chinese ORDER BY name COLLATE "zh_CN";
@@ -185,7 +185,7 @@ PostgreSQL中使用非 `C` 或非 `POSIX` LOCALE的最大负面影响是：
 
 ## 性能损失
 
-接下来让我们考虑一个使用LOCALE排序规则的例子， 我们有Apple Store 150万款应用的名称，现在希望按照不同的区域规则进行排序。
+接下来让我们考虑一个使用LOCALE排序规则的例子。我们有Apple Store 150万款应用的名称，现在希望按照不同的区域规则进行排序。
 
 ```sql
 -- 创建一张应用名称表，里面有中文也有英文。
@@ -339,7 +339,7 @@ Index Only Scan using app_name_idx on app  (cost=0.43..1.45 rows=151 width=25) (
 2. 任何依赖特定LOCALE排序规则的查询，例如依赖拼音排序作为结果排序依据。
 3. 使用 **大小写转换相关功能** 的查询，函数 `upper`、`lower` 和 `initcap`
 4. `to_char` 函数家族，涉及到格式化为本地时间时。
-5. 正则表达式中的 **大小写不敏感匹配** 模式（`SIMILAR TO` ,`~`）。
+5. 正则表达式中的 **大小写不敏感匹配** 模式（`SIMILAR TO`、`~`）。
 
 如果不放心，可以通过 `pg_stat_statements` 列出所有涉及到以下关键词的查询语句进行手工排查：
 

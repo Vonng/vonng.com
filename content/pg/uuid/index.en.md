@@ -124,7 +124,7 @@ In UUID:
 
     Reflected in literal value: the first `hex` of the third group in a valid UUID v1 must be `1`:
 
-  * *6b54058a-a413-***1***1e6-b501-a0999b048337*
+  * _6b54058a-a413-**1**1e6-b501-a0999b048337_
 
   Of course, if this value is `2,3,4,5`, it represents UUID version `2,3,4,5`.
 
@@ -132,7 +132,7 @@ In UUID:
 
     Reflected in literal value, the first `hex` of the fourth group in a valid UUID v1 must be one of `8,9,A,B`:
 
-  * *6b54058a-a413-11e6-***b***501-a0999b048337*
+  * _6b54058a-a413-11e6-**b**501-a0999b048337_
 
 * `timestamp` is obtained from system clock, as a 60-bit integer: *Coordinated Universal Time (UTC) as a count of 100-nanosecond intervals since 00:00:00.00, 15 October 1582 (the date of Gregorian reform to the Christian calendar).*
 

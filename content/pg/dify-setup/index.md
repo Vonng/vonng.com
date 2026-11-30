@@ -53,7 +53,7 @@ redis-dify:
   vars: { redis_cluster: redis-dify ,redis_password: 'redis.dify' ,redis_max_memory: 64MB }
 ```
 
-这里出于演示目的，我们全部使用单实例配置，你可以参考 Pigsty 文档部署 [高可用](https://pigsty.cc/docs/concept/ha) 的 PG 集群与 Redis 集群。总之，在定义完成后，使用以下命令创建 PG 和 Redis 。
+这里出于演示目的，我们全部使用单实例配置，你可以参考 Pigsty 文档部署 [高可用](https://pigsty.cc/docs/concept/ha) 的 PG 集群与 Redis 集群。总之，在定义完成后，使用以下命令创建 PG 和 Redis。
 
 ```bash
 bin/pgsql-add  pg-meta                # create the dify database cluster
@@ -84,7 +84,7 @@ redis-cli -u redis://redis.dify@10.10.10.10:6379/0 ping
 
 如果您已经了解如何配置使用 Pigsty，可以略过本节。
 
-[从零安装](https://pigsty.cc/docs/setup/install/) Pigsty 需要 [准备](https://pigsty.cc/docs/deploy/prepare/) 一台符合要求的机器节点： Linux / x86_64，静态 IP，使用带有免密 `sudo` 权限的用户，执行以下命令：
+[从零安装](https://pigsty.cc/docs/setup/install/) Pigsty 需要 [准备](https://pigsty.cc/docs/deploy/prepare/) 一台符合要求的机器节点： Linux / x86_64，静态 IP。使用带有免密 `sudo` 权限的用户，执行以下命令：
 
 ```bash
 curl -fsSL https://repo.pigsty.cc/get | bash
@@ -193,7 +193,7 @@ cd pigsty/app/dify && make up
 
 ## 使用Nginx暴露Web服务
 
-Dify 的 Docker Compose 模板里面已经包含了一个 Nginx Server，占据了宿主机的 80 端口。如果你的这台机器就是拿来专门跑 Dify 的那没问题。如果你用的是 Pigsty 单机安装，那么这台宿主机上的 80 端口已经被 Pigsty 部署的 Nginx Web Portal 占据了。
+Dify 的 Docker Compose 模板里面已经包含了一个 Nginx Server，占据了宿主机的 80 端口。如果你的这台机器就是拿来专门跑 Dify 的，那没问题。如果你用的是 Pigsty 单机安装，那么这台宿主机上的 80 端口已经被 Pigsty 部署的 Nginx Web Portal 占据了。
 
 所以，Pigsty 提供的模板中，`DIFY_PORT` 默认使用了 `8001`，并通过宿主机上 Pigsty 部署的 Nginx 转发至此端口。当然我们也提供选项B，你也可以直接在 `/etc/nginx/conf.d/dify.conf` 里使用样例配置，直接指向 Dify 的 `web` 与 `api` 端口。
 

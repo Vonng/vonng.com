@@ -48,7 +48,7 @@ WHERE start_ip <= target_ip AND target_ip <= stop_ip;
 
 ## 0x01 网络地址类型
 
-PostgreSQL提供用于存储 IPv4、IPv6 和 MAC 地址的数据类型。包括 `cidr`，`inet` 以及 `macaddr`，并且提供了很多常见的操作函数，不需要再在程序中去实现一些繁琐重复的功能。
+PostgreSQL提供用于存储 IPv4、IPv6 和 MAC 地址的数据类型，包括 `cidr`，`inet` 以及 `macaddr`，并且提供了很多常见的操作函数，不需要再在程序中去实现一些繁琐重复的功能。
 
 最常见的网络地址就是IPv4地址，对应着PostgreSQL内建的 `inet` 类型，inet类型可以用来存储IPv4，IPv6地址，或者带上一个可选的子网。当然这些细节操作都可以[参阅文档](http://www.postgres.cn/docs/9.6/datatype-net-types.html)，在此不详细展开。
 
@@ -217,4 +217,4 @@ create table geoips
 
 本文介绍了如何使用PostgreSQL特性高效而优雅地解决IP归属地查询的问题。性能表现优异，600w记录0.3ms定位；复杂度低到发指：只要一张表DDL，连索引都不用显式创建就解决了这一问题；数据完整性有充分的保证：百行代码才能解决的问题现在只要添加约束即可，从根本上保证数据完整性。
 
- PostgreSQL这么棒棒，快快学起来用起来吧~。 什么？你问我数据哪里找？搜索MaxMind有真相，在隐秘的小角落能够找到不要钱的GeoIP数据。
+PostgreSQL这么棒棒，快快学起来用起来吧~ 什么？你问我数据哪里找？搜索MaxMind有真相，在隐秘的小角落能够找到不要钱的GeoIP数据。

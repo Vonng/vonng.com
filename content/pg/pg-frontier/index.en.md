@@ -54,7 +54,7 @@ Pigsty officially provides mooncake 0.1 version binaries in v3.2.2. Please note 
 
 Finally, from this extension's name (mooncake), it's not hard to see this is a Chinese-led team. More and more Chinese people appearing and being active in the PostgreSQL ecosystem is truly delightful.
 
-> Blog: ClickBench says Postgres is a great analytical database https://www.mooncake.dev/blog/clickbench-v0.1
+> Blog: ClickBench says Postgres is a great analytical database [https://www.mooncake.dev/blog/clickbench-v0.1](https://mooncake.pgsty.com/blog/clickbench-v0.1/)
 
 ## ParadeDB
 

@@ -18,7 +18,7 @@ David Steele 在 [GitHub README](https://github.com/pgbackrest/pgbackrest) 上�
 
 他预计在本周结束前给出更明确公告。从归档到反转，七天。
 
-这事有意思的地方不在于 “开源社区真有爱”。这种话太轻飘了。真正有意思的是：一个关键开源基础设施被维护者按到死亡线之后，市场终于开始出价了。
+这事有意思的地方不在于“开源社区真有爱”。这种话太轻飘了。真正有意思的是：一个关键开源基础设施被维护者按到死亡线之后，市场终于开始出价了。
 
 这是一次非常干净的开源公地逼定价。
 
@@ -134,7 +134,7 @@ PG 社区的肌肉记忆确实强。二十多年协作下来，PG 圈的人互�
 
 [Patroni](https://github.com/patroni/patroni) 如果哪天出事，大概也有人救，因为它算是 HA 领域的事实标准，太关键。
 
-连接池 [PgBouncer](https://github.com/pgbouncer/pgbouncer) 大概也会有这个待遇、那其他项目呢？[PostgREST](https://github.com/PostgREST/postgrest)、[pgBadger](https://github.com/darold/pgbadger) 呢？
+连接池 [PgBouncer](https://github.com/pgbouncer/pgbouncer) 大概也会有这个待遇。那其他项目呢？[PostgREST](https://github.com/PostgREST/postgrest)、[pgBadger](https://github.com/darold/pgbadger) 呢？
 这些项目背后都有各自的维护压力，但未必都有 pgBackRest 这么强的商业救援条件。
 
 其次，临时赞助联盟不是长期治理结构。多家公司出钱，比单一公司养维护者稳。
@@ -151,12 +151,12 @@ Crunchy Data 被 Snowflake 收购后，原先支撑 David 维护 pgBackRest 的�
 ## 给用户的建议
 
 对于 pgbackrest 的用户来说，不用换，不用折腾。
-老冯用了这么久，我的评价是 —— pgBackRest 是 PG 生态中最成熟稳定可靠，功能最丰富的开源备份/恢复工具。不折腾，才是最好的。
+老冯用了这么久，我的评价是 —— pgBackRest 是 PG 生态中最成熟、稳定、可靠，功能最丰富的开源备份/恢复工具。不折腾，才是最好的。
 
 它最大的问题是，配置学习起来会有些复杂。但一旦配置好，它会是你数据库武器中的最终兜底级杀手锏。
 Pigsty 中已经替用户配置好开箱即用的 pgBackRest 了，其实你也不需要去手工折腾这些。
 
-如果你正在用 pgBackRest，继续用。[v2.58.0](https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.58.0) 没毛病
+如果你正在用 pgBackRest，继续用。[v2.58.0](https://github.com/pgbackrest/pgbackrest/releases/tag/release/2.58.0) 没毛病。
 之前归档也只是说未来时间长了，缺少维护才可能会有影响，现在继续维护了，当然就更没毛病了。
 
 ## 最后

@@ -6,7 +6,7 @@ summary: >
   PostgreSQL's slogan is "The World's Most Advanced Open-Source Relational Database," but I think the most vivid characterization should be: The Full-Stack Database That Does It All - one tool to rule them all.
 tags: [PostgreSQL, PG Ecosystem]
 ---
-PostgreSQL's slogan is "**The world's most advanced open source relational database**", but I think this slogan isn't catchy enough, and it looks like it's targeting MySQL's "**The world's most popular open source relational database**" slogan, which seems like riding on coattails. I think the most vivid slogan that captures PostgreSQL's characteristics should be: **A versatile full-stack database**, one trick that eats everywhere.
+PostgreSQL's slogan is "**The world's most advanced open source relational database**", but I think this slogan isn't catchy enough, and it looks like it's targeting MySQL's "**The world's most popular open source relational database**" slogan, which seems like riding on coattails. I think the most vivid slogan that captures PostgreSQL's characteristics should be: **A versatile full-stack database**, one trick that works everywhere.
 
 ![pggood](pg-is-good-1.png)
 
@@ -62,7 +62,7 @@ In Tantan's old architecture, the entire system was designed around PostgreSQL. 
 
 Therefore, within a considerable scale, PostgreSQL can play the role of a multi-talented player, using one component as multiple components. **Although it might not match specialized components in certain areas**, at least it does reasonably well in all of them. **Single data component selection can greatly reduce additional project complexity, which means saving a lot of costs. It makes something that would take ten people into something one person can handle.**
 
-Designing for unnecessary scale is a waste of effort, which is actually a form of premature optimization. Only when no single software can meet all your needs does the trade-off between **separation** and **integration** exist. Integrating multiple heterogeneous technologies is quite tricky work. If there really is such a technology that can meet all your needs, then using that technology is the best choice, rather than trying to reimplement it with multiple components.
+Designing for unnecessary scale is a waste of effort, which is actually a form of premature optimization. Only when no single piece of software can meet all your needs does the trade-off between **separation** and **integration** exist. Integrating multiple heterogeneous technologies is quite tricky work. If there really is such a technology that can meet all your needs, then using that technology is the best choice, rather than trying to reimplement it with multiple components.
 
 When business scale grows to a certain level, you might have to use microservice/bus-based architectures, separating database functions into multiple components. But PostgreSQL's existence greatly delays the threshold where this trade-off arrives, and it can continue to play an important role even after separation.
 
@@ -137,7 +137,7 @@ In my first job, I deeply tasted the benefits of using PostgreSQL - one person's
 
 - Need Redis functionality? Go directly with PostgreSQL, simulating regular functionality is no problem, cache is also saved. Pub/Sub using Notify/Listen/Trigger implementation, very convenient for broadcasting configuration changes and doing some control.
 
-- Need to do analysis? Window functions, complex JOINs, CUBE, GROUPING, custom aggregates, custom languages - amazing to use. If you think the scale is large and want to scale out, you can use [citus](https://www.citusdata.com/) extension (or switch to Greenplum); compared to data warehouses, missing column storage might be regrettable, but everything else that should be there is there.
+- Need to do analysis? Window functions, complex JOINs, CUBE, GROUPING, custom aggregates, custom languages - amazing to use. If you think the scale is large and want to scale out, you can use the [citus](https://www.citusdata.com/) extension (or switch to Greenplum); compared to data warehouses, missing column storage might be regrettable, but everything else that should be there is there.
 
 - Using geographic-related functionality? PostGIS is a divine tool - complex geographic requirements that would take thousands of lines of code [can be solved with one line of SQL efficiently](https://github.com/Vonng/pg/blob/master/app/knn-optimize.md).
 

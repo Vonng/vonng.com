@@ -7,7 +7,7 @@ summary: >
   正如两年前开展的向量数据库扩展插件赛马一样，当下PG生态进行的扩展竞赛已经开始围绕DuckDB进行，MotherDuck官方亲自下场标志着竞争进入白热化。
 tags: [PostgreSQL, PG生态]
 ---
-在 《PostgreSQL正在吞噬世界中》 一文中，我曾经抛出过这个问题：**谁会最终统一数据库世界？**。我认为是 PostgreSQL 生态与各种各样的扩展插件 —— 而我的判断是，要想征服 OLAP 这个最大也是最显著的数据库独立王国，这个分析扩展一定与 **DuckDB** 有关。
+在《PostgreSQL正在吞噬世界中》一文中，我曾经抛出过这个问题：**谁会最终统一数据库世界？** 我认为是 PostgreSQL 生态与各种各样的扩展插件 —— 而我的判断是，要想征服 OLAP 这个最大也是最显著的数据库独立王国，这个分析扩展一定与 **DuckDB** 有关。
 
 PostgreSQL 一直以来都是我最喜欢的数据库，然而我第二喜欢的数据库在这两年中从 Redis 变为了 DuckDB。DuckDB 是一个非常小巧且强大的 **嵌入式** OLAP 分析数据库，在分析性能、易用性上都做到了极致水平，并且在所有数据库中有着仅次于 PostgreSQL 的可扩展性。
 
@@ -54,7 +54,7 @@ DuckDB 是一个可以独立使用的数据库，但更是一个嵌入式的分�
 
 那么，谁会成为 PG OLAP 生态的 PGVECTOR 呢？我个人的判断还是原厂吊打同人，尽管 `pg_duckdb` 才刚刚新鲜出炉，甚至连 v0.0.1 版本都还没发布。但从其架构设计上，已经不难判断，它大概率会是最后的赢家。实际上这个生态赛道才刚刚展开，就立即有收敛的趋势了：
 
-原本 Fork Citus 列存扩展的 Hydra （YC W22），在尝试构建 `pg_quack` 感受到 DuckDB 震撼后，立刻抛弃原有的引擎和 MotherDuck 合作，搞出来了 `pg_duckdb`。融合了 PG 生态经验的 Hydra 与 DuckDB 原厂弄的扩展，可以直接在数据库内丝滑地读取 PG 数据表，并使用 DuckDB 引擎进行计算，并且可以直接从文件系统/S3 上读取 Parquet / IceBerg 格式的文件，实现湖仓的效果。
+原本 Fork Citus 列存扩展的 Hydra （YC W22），在尝试构建 `pg_quack` 感受到 DuckDB 震撼后，立刻抛弃原有的引擎，和 MotherDuck 合作，搞出来了 `pg_duckdb`。融合了 PG 生态经验的 Hydra 与 DuckDB 原厂弄的扩展，可以直接在数据库内丝滑地读取 PG 数据表，并使用 DuckDB 引擎进行计算，并且可以直接从文件系统/S3 上读取 Parquet / IceBerg 格式的文件，实现湖仓的效果。
 
 > [!SOCIAL] Hydra `@hydradatabase`
 >

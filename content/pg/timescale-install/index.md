@@ -81,9 +81,9 @@ TimescaleDB使用“宽表”数据模型，这在关系数据库中是非常普
 设想一个由1,000个IoT设备组成的分布式组，旨在以不同的时间间隔收集环境数据。这些数据可能包括：
 
 - **标识符：** `device_id`，`timestamp`
-- **元数据：** `location_id`，，，`dev_type``firmware_version``customer_id`
-- **设备指标：** `cpu_1m_avg`，，，，，`free_mem``used_mem``net_rssi``net_loss``battery`
-- **传感器指标：** `temperature`，，，，，`humidity``pressure``CO``NO2``PM10`
+- **元数据：** `location_id`，`dev_type`，`firmware_version`，`customer_id`
+- **设备指标：** `cpu_1m_avg`，`free_mem`，`used_mem`，`net_rssi`，`net_loss`，`battery`
+- **传感器指标：** `temperature`，`humidity`，`pressure`，`CO`，`NO2`，`PM10`
 
 例如，您的传入数据可能如下所示：
 
@@ -452,7 +452,7 @@ HINT:  You might need to increase max_locks_per_transaction.
 max_locks_per_transaction = 2 * num_chunks
 ```
 
-`num_chunks` 是在 **超级表（HyperTable)** 中可能存在的 **块（chunk）** 数量上限。
+`num_chunks` 是在 **超级表（HyperTable）** 中可能存在的 **块（chunk）** 数量上限。
 
 这种配置是考虑到对超级表查询可能申请锁的数量粗略等于超级表中的块数量，如果使用索引的话还要翻倍。
 

@@ -9,7 +9,7 @@ tags: [PostgreSQL, PG管理, 故障复盘]
 ---
 摘要：机器因为故障重启，NTP服务在PG启动后修复了PG的时间，导致 Patroni 无法启动。
 
-Patroni中的故障信息如下所示：
+Patroni 中的故障信息如下所示：
 
 ```text
 Process %s is not postmaster, too much difference between PID file start time %s and process start time %s

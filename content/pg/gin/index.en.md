@@ -12,7 +12,7 @@ Here is the detail of why that query have O(N^2) inside GIN implementation.
 
 ## Details
 
-Inspect the index `example_keys_idx`
+Inspect the index `example_keys_idx`.
 
 ```bash
 postgres=# select oid,* from pg_class where relname = 'example_keys_idx';

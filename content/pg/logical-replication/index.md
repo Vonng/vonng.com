@@ -8,7 +8,7 @@ tags: [PostgreSQL, PG管理]
 ---
 ## 逻辑复制
 
-**逻辑复制（Logical Replication）**，是一种根据数据对象的 [**复制标识**](/pg/replica-identity/)（Replica Identity）（通常是主键）复制数据对象及其变化的方法。
+**逻辑复制（Logical Replication）**，是一种根据数据对象的 [**复制标识**](/pg/replica-identity/)（Replica Identity，通常是主键）复制数据对象及其变化的方法。
 
 **逻辑复制** 这个术语与 **物理复制** 相对应，物理复制使用精确的块地址与逐字节复制，而逻辑复制则允许对复制过程进行精细的控制。
 
@@ -17,7 +17,7 @@ tags: [PostgreSQL, PG管理]
 * 一个 **发布者（Publisher）** 上可以有多个 **发布**，一个 **订阅者（Subscriber）** 上可以有多个 **订阅** 。
 * 一个发布可被多个订阅者订阅，一个订阅只能订阅一个 **发布者**，但可订阅同发布者上的多个不同发布。
 
-针对一张表的逻辑复制通常是这样的：订阅者获取发布者数据库上的一个快照，并拷贝表中的存量数据。一旦完成数据拷贝，发布者上的 **变更**（增删改清）就会实时发送到订阅者上。订阅者会按照相同的顺序应用这些变更，因此可以保证逻辑复制的事务一致性。这种方式有时候又称为 **事务性复制（transactional  replication）**。
+针对一张表的逻辑复制通常是这样的：订阅者获取发布者数据库上的一个快照，并拷贝表中的存量数据。一旦完成数据拷贝，发布者上的 **变更**（增删改清）就会实时发送到订阅者上。订阅者会按照相同的顺序应用这些变更，因此可以保证逻辑复制的事务一致性。这种方式有时候又称为 **事务性复制（transactional replication）**。
 
 逻辑复制的典型用途是：
 
@@ -45,7 +45,7 @@ tags: [PostgreSQL, PG管理]
 
 ### 复制标识
 
-> [复制标识](/pg/replica-identity)
+> [复制标识](/pg/replica-identity/)
 
 一个被纳入发布中的表，必须带有 **复制标识（Replica Identity）**，只有这样才可以在订阅者一侧定位到需要更新的行，完成 `UPDATE` 与 `DELETE` 操作的复制。
 
@@ -53,7 +53,7 @@ tags: [PostgreSQL, PG管理]
 
 如果没有任何复制标识，可以将复制标识设置为 `FULL`，也就是把整个行当作复制标识。（一种有趣的情况，表中存在多条完全相同的记录，也可以被正确处理，见后续案例）使用 `FULL` 模式的复制标识效率很低（因为每一行修改都需要在订阅者上执行全表扫描，很容易把订阅者拖垮），所以这种配置只能是保底方案。使用 `FULL` 模式的复制标识还有一个限制，订阅端的表上的复制身份所包含的列，要么与发布者一致，要么比发布者更少。
 
-`INSERT` 操作总是可以无视 复制标识 直接进行（因为插入一条新记录，在订阅者上并不需要定位任何现有记录；而删除和更新则需要通过 **复制标识** 定位到需要操作的记录）。如果一个没有 复制标识 的表被加入到带有 `UPDATE` 和 `DELETE` 的发布中，后续的 `UPDATE` 和 `DELETE` 会导致发布者上报错。
+`INSERT` 操作总是可以无视复制标识直接进行（因为插入一条新记录，在订阅者上并不需要定位任何现有记录；而删除和更新则需要通过 **复制标识** 定位到需要操作的记录）。如果一个没有复制标识的表被加入到带有 `UPDATE` 和 `DELETE` 的发布中，后续的 `UPDATE` 和 `DELETE` 会导致发布者上报错。
 
 表的复制标识模式可以查阅 `pg_class.relreplident` 获取，可以通过 `ALTER TABLE` 进行修改。
 
@@ -236,7 +236,7 @@ DROP SUBSCRIPTION [ IF EXISTS ] name;
 
 ### 管理复制槽
 
-每个活跃的订阅都会通过 **复制槽** 从远程发布者接受变更。
+每个活跃的订阅都会通过 **复制槽** 从远程发布者接收变更。
 
 通常这个远端的 **复制槽** 是自动管理的，在 `CREATE SUBSCRIPTION` 时自动创建，在 `DROP SUBSCRIPTION` 时自动删除。
 
@@ -300,10 +300,10 @@ subpublications | {pg_meta_pub}
 当一个新的订阅创建时，会依次执行以下操作：
 
 * 将发布的信息存入 `pg_subscription` 目录中，包括连接信息，复制槽，发布名称，一些配置选项等。
-* 连接至发布者，检查复制权限，（注意这里 **不会检查对应发布是否存在**），
+* 连接至发布者，检查复制权限（注意这里 **不会检查对应发布是否存在**）。
 * 创建逻辑复制槽：`pg_create_logical_replication_slot(name, 'pgoutput')`
 * 将复制集中的表注册到订阅端的 `pg_subscription_rel` 目录中。
-* 执行初始快照同步，注意订阅测表中的原有数据不会被删除。
+* 执行初始快照同步，注意订阅侧表中的原有数据不会被删除。
 
 ## 复制冲突
 
@@ -347,7 +347,7 @@ subpublications | {pg_meta_pub}
 
 **日志行为不同**。即使设置 `log_statement = 'all'`，日志中也不会记录由复制产生的SQL语句。
 
-**双向复制需要极其小心**：互为发布与订阅是可行的，只要两遍的表集合不相交即可。但一旦出现表的交集，就会出现WAL无限循环。
+**双向复制需要极其小心**：互为发布与订阅是可行的，只要两边的表集合不相交即可。但一旦出现表的交集，就会出现WAL无限循环。
 
 **同一实例内的复制**：同一个实例内的逻辑复制需要特别小心，必须 **手工创建逻辑复制槽**，并在创建订阅时使用已有的逻辑复制槽，否则会卡死。
 
@@ -412,7 +412,7 @@ latest_end_time       | 2021-02-22 17:05:06.578574+08
 ```
 
 * `received_lsn` ：最近 **收到** 的日志位置。
-* `lastest_end_lsn`：最后向walsender回报的LSN位置，即主库上的 `confirmed_flush_lsn`。不过这个值更新不太勤快，
+* `lastest_end_lsn`：最后向walsender回报的LSN位置，即主库上的 `confirmed_flush_lsn`。不过这个值更新不太勤快。
 
 通常情况下一个活跃的订阅会有一个apply进程在运行，被禁用的订阅或崩溃的订阅则在此视图中没有记录。在初始同步期间，被同步的表会有额外的工作进程记录。
 
@@ -437,7 +437,7 @@ wal_status          | reserved
 safe_wal_size       | NULL
 ```
 
-复制槽视图中同时包含了逻辑复制槽与物理复制槽。逻辑复制槽点主要特点是：
+复制槽视图中同时包含了逻辑复制槽与物理复制槽。逻辑复制槽的主要特点是：
 
 * `plugin` 字段不为空，标识了使用的逻辑解码插件，逻辑复制默认使用 `pgoutput` 插件。
 * `slot_type = logical`，物理复制的槽类型为 `physical`。
@@ -506,7 +506,7 @@ ERROR: duplicate key value violates unique constraint "pgbench_tellers_pkey","Ke
 
 逻辑复制需要一些配置选项才能正常工作。
 
-在发布者一侧，`wal_level` 必须设置为 `logical`，`max_replication_slots` 最少需要设为 订阅的数量+用于表数据同步的数量。`max_wal_senders` 最少需要设置为 `max_replication_slots` + 为物理复制保留的数量，
+在发布者一侧，`wal_level` 必须设置为 `logical`，`max_replication_slots` 最少需要设为 订阅的数量+用于表数据同步的数量。`max_wal_senders` 最少需要设置为 `max_replication_slots` + 为物理复制保留的数量。
 
 在订阅者一侧，也需要设置 `max_replication_slots`，`max_replication_slots`，最少需要设为订阅数。
 
@@ -559,7 +559,7 @@ host     replicator   replicator     0.0.0.0/0     md5
 CREATE PUBLICATION mypub FOR TABLE <tablename>;
 ```
 
-然后在订阅测数据库中执行：
+然后在订阅侧数据库中执行：
 
 ```sql
 CREATE SUBSCRIPTION mysub CONNECTION 'dbname=<pub_db> host=<pub_host> user=replicator' PUBLICATION mypub;
@@ -623,7 +623,7 @@ stateDiagram-v2
 
 ### 2.4 等待逻辑复制同步
 
-创建订阅后，首先必须监控 发布端与订阅端两侧的数据库日志，**确保没有错误产生**。
+创建订阅后，首先必须监控发布端与订阅端两侧的数据库日志，**确保没有错误产生**。
 
 #### 2.4.1 逻辑复制状态机
 
@@ -633,7 +633,7 @@ stateDiagram-v2
 
 作为参考，1TB的数据库，20张表，包含有250GB的大表，双万兆网卡，在6个数据同步worker的负责下大约需要6~8小时完成复制。
 
-在数据同步过程中，每个表同步任务都会源端库上创建临时的复制槽。请确保逻辑复制初始同步期间不要给源端主库施加过大的不必要写入压力，以免WAL撑爆磁盘。
+在数据同步过程中，每个表同步任务都会在源端库上创建临时的复制槽。请确保逻辑复制初始同步期间不要给源端主库施加过大的不必要写入压力，以免WAL撑爆磁盘。
 
 发布侧的 `pg_stat_replication`，`pg_replication_slots`，订阅端的 `pg_stat_subscription`，`pg_subscription_rel` 提供了逻辑复制状态的相关信息，需要关注。
 
@@ -736,7 +736,7 @@ compare_relation pgbench_history  tid
 compare_relation pgbench_tellers  tid
 ```
 
-更近一步的验证可以通过在发布者上手工创建一条记录，再从订阅者上读取出来。
+进一步的验证可以通过在发布者上手工创建一条记录，再从订阅者上读取出来。
 
 ```bash
 $ psql ${PGPUB} -AXtwc 'INSERT INTO pgbench_accounts(aid,bid,abalance) VALUES (99999999,1,0);'
@@ -794,7 +794,7 @@ ALTER PUBLICATION pg_meta_pub ADD TABLE t_normal;
 
 **订阅端如果列要比发布端更少，会产生复制冲突**。在发布端添加一个新列并不会 **立刻** 导致复制冲突，随后的第一条变更将导致复制冲突。
 
-所以在执行加列DDL变更时，可以先在订阅者上先执行，然后在发布端进行。
+所以在执行加列DDL变更时，可以先在订阅者上执行，然后在发布端进行。
 
 列的 **数据类型不需要完全一致**，只要两个列的 **文本表示** 兼容即可，即数据的文本表示可以转换为目标列的类型。
 

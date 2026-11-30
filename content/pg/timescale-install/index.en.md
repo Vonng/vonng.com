@@ -249,7 +249,7 @@ Specifically, whenever a new row is inserted, the database needs to update the i
 
 TimescaleDB solves this problem by extensively leveraging space-time partitioning, even when running on *single machines*. Therefore, all writes to recent time intervals only apply to tables kept in memory, so updating any secondary indexes is also fast.
 
-Benchmarks show clear advantages of this approach. Database clients insert moderately sized batches of data containing time, device tag sets, and multiple numerical metrics (10 in this case). The following benchmark at 1 billion rows (on single machine) simulates common monitoring scenarios. Here, experiments were performed on a standard Azure VM (DS4 v2, 8 cores) with network-attached SSD storage.
+Benchmarks show clear advantages of this approach. Database clients insert moderately sized batches of data containing time, device tag sets, and multiple numerical metrics (10 in this case). The following benchmark at 1 billion rows (on a single machine) simulates common monitoring scenarios. Here, experiments were performed on a standard Azure VM (DS4 v2, 8 cores) with network-attached SSD storage.
 
 ![img](https://assets.timescale.com/benchmarks/timescale-vs-postgres-insert-1B.jpg)
 
@@ -445,7 +445,7 @@ psql: FATAL:  out of shared memory
 HINT:  You might need to increase max_locks_per_transaction.
 ```
 
-To avoid this problem, it's necessary to modify the default value (usually 64) to increase the maximum number of locks. Since changing this parameter requires database restart, it's recommended to estimate future growth. For most cases, the recommended configuration is:
+To avoid this problem, it's necessary to modify the default value (usually 64) to increase the maximum number of locks. Since changing this parameter requires a database restart, it's recommended to estimate future growth. For most cases, the recommended configuration is:
 
 ```ini
 max_locks_per_transaction = 2 * num_chunks

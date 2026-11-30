@@ -10,7 +10,7 @@ tags: [PostgreSQL, Oracle, 迁移]
 
 ![图片](01.webp)
 
-IvorySQL 是一个开源的“Oracle 兼容” PostgreSQL 内核，由**瀚高**出品，使用 Apache 2.0 许可证。目前 Pigsty 支持在自建本地 RDS 时使用 IvorySQL 内核替代原生的 PostgreSQL 内核，提供和原版一样的监控，备份，高可用，IaC 等能力，并运行 “Oracle 兼容模式”
+IvorySQL 是一个开源的“Oracle 兼容” PostgreSQL 内核，由 **瀚高** 出品，使用 Apache 2.0 许可证。目前 Pigsty 支持在自建本地 RDS 时使用 IvorySQL 内核替代原生的 PostgreSQL 内核，提供和原版一样的监控、备份、高可用、IaC 等能力，并运行“Oracle 兼容模式”。
 
 当然这里的 Oracle 兼容是 Pl/SQL，语法，内置函数、数据类型、系统视图、MERGE 以及 GUC 参数层面上的兼容，不是**Babelfish**，**openHalo**，**FerretDB**那种可以不改客户端驱动的缆协议兼容。
 
@@ -20,15 +20,15 @@ IvorySQL 是一个开源的“Oracle 兼容” PostgreSQL 内核，由**瀚高**
 
 ![How accurate is this meme? \| Work Memes - Blind](03.webp)
 
-目前 IvorySQL 最新版本**4.4**与 PostgreSQL 最新小版本 17.4 保持兼容，并且提供了主流 Linux 上的二进制 RPM/DEB 包。而 Pigsty 提供了在 PG RDS 中将原生 PostgreSQL 替换为 IvorySQL 内核的选项。
+目前 IvorySQL 最新版本 **4.4** 与 PostgreSQL 最新小版本 17.4 保持兼容，并且提供了主流 Linux 上的二进制 RPM/DEB 包。而 Pigsty 提供了在 PG RDS 中将原生 PostgreSQL 替换为 IvorySQL 内核的选项。
 
 ## 快速上手
 
-使用标准流程**安装**Pigsty，并使用`ivory`配置模板：
+使用标准流程 **安装** Pigsty，并使用 `ivory` 配置模板：
 
     curl -fsSL https://repo.pigsty.cc/get | bash; cd ~/pigsty ./bootstrap              # 安装 Pigsty 依赖 ./configure -c ivory     # 使用 IvorySQL 配置模板 ./install.yml            # 使用剧本执行部署
 
-啊是的，就是这么简单，只要使用 IvorySQL 配置模板替代默认的配置模板，你就可以拉起 “Oracle” 兼容的 PG RDS 了。
+啊，是的，就是这么简单，只要使用 IvorySQL 配置模板替代默认的配置模板，你就可以拉起 “Oracle” 兼容的 PG RDS 了。
 
 对于生产环境部署，您应当在执行`./install.yml`进行部署前，编辑自动生成的`pigsty.yml`配置文件，修改密码等参数。
 
@@ -47,11 +47,11 @@ IvorySQL 是一个开源的“Oracle 兼容” PostgreSQL 内核，由**瀚高**
 - `pg_packages： 安装``ivorysql``软件包`
 - `pg_libs：加载 Oracle 语法兼容扩展`
 
-是的就是这么简单，你只需要在配置文件的全局变量中加上这四行，Pigsty 就会使用 IvorySQL 替换原生的 PostgreSQL 内核了
+是的，就是这么简单。你只需要在配置文件的全局变量中加上这四行，Pigsty 就会使用 IvorySQL 替换原生的 PostgreSQL 内核了。
 
     pg_mode: ivory                           # IvorySQL 兼容模式，使用 IvorySQL 的二进制 pg_packages: [ ivorysql, pgsql-common ]  # 安装 ivorysql，替换 pgsql-main 主内核 pg_libs: 'liboracle_parser, pg_stat_statements, auto_explain'  # 加载 Oracle 兼容扩展 repo_extra_packages: [ ivorysql ]        # 下载 ivorysql 软件包
 
-IvorySQL 还提供了一系列新增 GUC 参数变量，可以在`pg_parameters`中指定。
+IvorySQL 还提供了一系列新增 GUC 参数变量，可以在 `pg_parameters` 中指定。
 
 ## 扩展
 
@@ -59,7 +59,7 @@ IvorySQL 还提供了一系列新增 GUC 参数变量，可以在`pg_parameters`
 
 ## 备注说明
 
-- 目前 IvorySQL 的软件包位于`pigsty-infra`仓库，而非`pigsty-pgsql`或`pigsty-ivory`仓库。
+- 目前 IvorySQL 的软件包位于 `pigsty-infra` 仓库，而非 `pigsty-pgsql` 或 `pigsty-ivory` 仓库。
 
 - IvorySQL 4.4 的默认 FHS 发生改变，请从老版本升级上来的用户留意。
 

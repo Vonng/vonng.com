@@ -10,7 +10,7 @@ Why does Pigsty default to `locale=C` and `encoding=UTF8` when initializing Post
 
 The answer is simple: **Unless you explicitly know you need LOCALE-related functionality, you should never configure anything other than `C.UTF8` for character encoding and localization collation rules**.
 
-I've written a dedicated article about [**character encoding**](/db/character-encoding/) before, so I won't elaborate on that here. Today, let's specifically discuss the **LOCALE** (localization) configuration issue.
+I've written a dedicated article about [**character encoding**](/en/db/character-encoding/) before, so I won't elaborate on that here. Today, let's specifically discuss the **LOCALE** (localization) configuration issue.
 
 If server-side character encoding being set to something other than `UTF8` might be understandable for certain reasons, then configuring `LOCALE` to anything other than `C` is simply **inexcusable**. For PostgreSQL, LOCALE doesn't just control trivial things like how dates and currency are displayed—it affects core functionality.
 
@@ -23,7 +23,7 @@ Unfortunately, PostgreSQL's default `locale` and `encoding` configurations depen
 ## TL;DR
 
 * Force the use of `UTF8` character encoding and force the database to use `C` localization rules.
-* Using non-C localization rules can cause operations involving string comparisons to have several times to dozens of times higher overhead, **significantly impacting performance**
+* Using non-C localization rules can cause operations involving string comparisons to have several times to dozens of times higher overhead, **significantly impacting performance**.
 * Using non-C localization rules prevents `LIKE` queries from using regular indexes, easily causing pitfalls and cascading failures.
 * Instances using non-C localization rules can support `LIKE` queries by creating indexes with `text_ops COLLATE "C"` or `text_pattern_ops`.
 

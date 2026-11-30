@@ -8,7 +8,7 @@ tags: [PostgreSQL, PG管理]
 ---
 如何在线修改主键列类型，比如将 `INT` 至 `BIGINT`，同时又不影响业务？
 
-假设在PG中有一个表，在设计的时候拍脑袋使用了 INT 整型主键，现在业务蓬勃发展发现序列号不够用了，想升级到BIGINT类型。这时候该怎么做呢？
+假设在 PG 中有一个表，在设计的时候拍脑袋使用了 INT 整型主键。现在业务蓬勃发展，发现序列号不够用了，想升级到 BIGINT 类型。这时候该怎么做呢？
 
 拍脑袋的方法当然是直接使用DDL修改类型：
 
@@ -16,7 +16,7 @@ tags: [PostgreSQL, PG管理]
 ALTER TABLE pgbench_accounts ALTER COLUMN aid SET DATA TYPE BIGINT;
 ```
 
-但这种方式对于访问频繁的生产大表是不可行的
+但这种方式对于访问频繁的生产大表是不可行的。
 
 ## 太长；不看
 

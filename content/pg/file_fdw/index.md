@@ -88,7 +88,7 @@ FORMAT 'csv', DELIMITER E'\037', HEADER 'TRUE');
 
 ## 其他栗子
 
-诸如此类，实际上后来我发现Facebook貌似有一个类似的产品，叫OSQuery，也是干了差不多的事。通过SQL查询操作系统的指标。但明显PostgreSQL这种方法最简单粗暴高效啦，只要定义表结构，和命令数据源就能轻松对接指标数据，用不了一天就能做出一个功能差不多的东西来。
+诸如此类，实际上后来我发现Facebook貌似有一个类似的产品，叫OSQuery，也是干了差不多的事。通过SQL查询操作系统的指标。但明显PostgreSQL这种方法最简单粗暴高效啦，只要定义表结构和命令数据源就能轻松对接指标数据，用不了一天就能做出一个功能差不多的东西来。
 
 用于读取系统用户列表的DDL：
 
@@ -128,4 +128,4 @@ CREATE FOREIGN TABLE disk_free (
 
 自己编写FDW实现增删改查逻辑也非常简单，例如Multicorn就是使用Python编写FDW的项目。
 
-SQL over everything，让世界变的更简单~
+SQL over everything，让世界变得更简单~

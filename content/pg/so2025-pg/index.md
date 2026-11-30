@@ -7,12 +7,11 @@ summary: >
   2025 年的 SO 全球开发者调研结果新鲜出炉，PostgreSQL 连续第三年成为全球最流行，最受喜爱，需求量最高的数据库。
 tags: [PostgreSQL, PG生态]
 ---
-[2025 年 StackOverflow 全球开发者调研结果](https://survey.stackoverflow.co/2025/technology#2-databases)已经新鲜出炉
-，来自 177 个国家与地区的 5 万名开发者给出了高质量的问卷反馈。
+[2025 年 StackOverflow 全球开发者调研结果](https://survey.stackoverflow.co/2025/technology#2-databases)已经新鲜出炉，来自 177 个国家与地区的 5 万名开发者给出了高质量的问卷反馈。
 作为数据库老司机，我最关注的还是 “数据库” 这一项调研结果，今天就来带大家解读一下这份数据，看看数据库领域的最新趋势。
 
 简单来说，PostgreSQL 已经是连续第三年在数据库全部三项指标上获得三冠王了，并且依然保持着高歌猛进的势头。
-如果说两年前我们说 “[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world)”，那么从今年的数据上来看，PostgreSQL 已经毫无疑问的主宰了数据库世界。
+如果说两年前我们说 “[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)”，那么从今年的数据上来看，PostgreSQL 已经毫无疑问的主宰了数据库世界。
 
 ## 流行度
 
@@ -23,7 +22,7 @@ tags: [PostgreSQL, PG生态]
 ![sf-used.png](sf-used.png)
 
 在使用率上，**PostgreSQL 加速上升**：在 2024 年已有 48.7% 的开发者使用 PostgreSQL，2025 年这一比例飙升至 **55.6%**。
-一年增幅接近 7 个百分点，扩张幅度为历年之最。这使得PostgreSQL与第二名 MySQL 拉开了15个百分点的差距，确立了断层式领先的地位。
+一年增幅接近 7 个百分点，扩张幅度为历年之最。这使得 PostgreSQL 与第二名 MySQL 拉开了 15 个百分点的差距，确立了断层式领先的地位。
 
 让我们考虑更能体现“企业场景”的“专业开发者”群体，那么PG的使用率数值进一步提升至 **58.2%** ，拉开第二名 MYSQL 18.6 个百分点，
 而两者差距从去年的 12.5 个百分点的优势，提高了将近 50%！PostgreSQL 凭借遥遥领先的使用率，成为了毫无争议的数据库之王。
@@ -39,7 +38,7 @@ tags: [PostgreSQL, PG生态]
 此外，值得一提的是 Supabase 与 DuckDB 成为这一榜单上的 “黑马”。
 嵌入式分析新秀 DuckDB 则在最近三年实现了 0.59%, 1.3%, 3.3% 的狂暴指数增长。YoY 增长率高达 146%。
 DuckDB 广义上属于 PostgreSQL 生态 —— 它使用 PostgreSQL 的语法解析器，并且可以作为 PG 的插件扩展使用。
-老冯一直非常看好 DuckDB 的发展前景，我认为他会补完 PostgreSQL 生态缺失的顶级分析引擎。（参见：[谁整合好DuckDB，谁赢得OLAP世界](/pg/pg-duckdb)）
+老冯一直非常看好 DuckDB 的发展前景，我认为他会补完 PostgreSQL 生态缺失的顶级分析引擎。（参见：[谁整合好DuckDB，谁赢得OLAP世界](/pg/pg-duckdb/)）
 
 ![sf-used-delta.png](sf-used-delta.png)
 
@@ -47,14 +46,14 @@ Supabase 则吃到了 AI 浪潮的红利，在最近三年实现了 2.6%, 3.8%, 
 Supabase 是在 Postgres 之上构建的开源 Firebase 替代品，提供了后端 BaaS 一条龙服务。
 而作为 Firebase 的开源替代，Supabase 的崛起也对应着 Firebase 的大幅滑落（-16.1%）。
 
-最显著的衰落发生在 MongoDB 上，老冯狠狠吐槽过 MongoDB。（[MongoDB没有未来：好营销救不了烂芒果](/db/bad-mongo)）
-在 AI 带动的这一波数据库增量普涨中，MongoDB 是主要数据库中唯一出现使用率负增长（-0.7%）的数据库。和 Firebase 成了难兄难弟。
+最显著的衰落发生在 MongoDB 上，老冯狠狠吐槽过 MongoDB。（[MongoDB没有未来：好营销救不了烂芒果](/db/bad-mongo/)）
+在 AI 带动的这一波数据库增量普涨中，MongoDB 是主要数据库中唯一出现使用率负增长（-0.7%）的数据库，和 Firebase 成了难兄难弟。
 
 Oracle 和 MySQL 今年的使用率还有 0.1% ~ 0.2% 的增长，不过在数据库使用率普涨的大背景下，依然是输麻了。
 
 ![sf-used-delta-table.png](sf-used-delta-table.png)
 
-很遗憾的是，曾经最具代表性的国产数据库头部玩家 TiDB 在这一次跌出了三个榜单。TiDB 以及 Oceanbase 选择了分布式 + MYSQL 兼容的路线（双重押错宝）（参见：[分布式数据库是伪需求吗？](/db/distributive-bullshit)）。
+很遗憾的是，曾经最具代表性的国产数据库头部玩家 TiDB 在这一次跌出了三个榜单。TiDB 以及 Oceanbase 选择了分布式 + MYSQL 兼容的路线（双重押错宝）（参见：[分布式数据库是伪需求吗？](/db/distributive-bullshit/)）。
 在当下 [硬件发展](/cloud/bonus/) 与 PG生态繁荣的大背景下相当不合时宜。同样押宝分布式路线，但选择兼容 PostgreSQL 生态的 CockroachDB 就在今年取得了10%相对增长，成功留在了榜单里。
 
 ## 喜爱度
@@ -67,7 +66,7 @@ Oracle 和 MySQL 今年的使用率还有 0.1% ~ 0.2% 的增长，不过在数�
 这是一个年度的“留存率”指标，可以反映用户对一项技术的看法与评价，代表了未来的增长空间。
 
 在口碑上，PostgreSQL 以 **65.5%** 的喜爱比例第四年蝉联榜首，不过值得注意的是，今年所有数据库的喜爱度都出现了明显下滑。
-参照去年的喜爱度数据，不难发现 PostgreSQL ，DuckDB， Redis 以及 SQLite 的喜爱度都成功兑现成为今年的高使用率。
+参照去年的喜爱度数据，不难发现 PostgreSQL、DuckDB、Redis 以及 SQLite 的喜爱度都成功兑现成为今年的高使用率。
 而 TiDB 去年喜爱度的惊人下滑（64.33% 到 48.8%）也反映为今年流行度的衰落，与全面跌出三榜的结果。
 
 ![sf-loved-trend.png](sf-loved-trend.png)
@@ -81,7 +80,7 @@ PostgreSQL（65.5），ValKey （64.7），SQLite （59%），DuckDB（58.8%）�
 
 Supabase 的喜爱度已经在去年兑现，今年掉落到 **47.2%** 开始出现下滑，而这与老冯观察到的趋势一致 ——
 一些成长起来的 Supabase 用户规模已经超出了云服务的舒适区，已经到了需要自建 Supabase 的阶段了。
-而 Supabase 官方提供的 Docker Compose 玩具自建模版相比他们的云服务来说槽点确实很多。
+而 Supabase 官方提供的 Docker Compose 玩具自建模板相比他们的云服务来说槽点确实很多。
 
 ## 需求度
 
@@ -111,7 +110,7 @@ Supabase 的喜爱度已经在去年兑现，今年掉落到 **47.2%** 开始出
 不难看出，PostgreSQL 已经连续第三年以无可争议的碾压性优势，**成为了全世界最流行，最受喜爱，需求量最高的数据库**，而且正在高速挤压其他数据库的生态位。
 数据库世界正在统一与收敛的进程中，根据过去九年的趋势，以及未来一年的需求率数据来看，已经没有什么力量能够撼动这一点了。
 
-在生态上，PostgreSQL 已经成为数据库世界的霸主，曾经最大的竞争对手 Oracle 与 MySQL 已经已经失去了与之抗衡与匹敌的能力。
+在生态上，PostgreSQL 已经成为数据库世界的霸主，曾经最大的竞争对手 Oracle 与 MySQL 已经失去了与之抗衡与匹敌的能力。
 能继续保持增长的数据库要么与 PostgreSQL 错开了生态位（分析，APM，ETL），要么有着千丝万缕的关系（DuckDB），要么干脆就是改头换面或者协议兼容的 PostgreSQL（Supabase）。
 
 PostgreSQL 已经成为数据库世界的 Linux 内核，与数据库世界的默认选项。数据库内核的纷争已经尘埃落定。
@@ -119,7 +118,7 @@ PostgreSQL 已经成为数据库世界的 Linux 内核，与数据库世界的�
 
 ![distros.png](distros.png)
 
-像 Amazon RDS，Supabase，EDB，Pigsty，Percona，Crunchy，StackGres 这样的 PostgreSQL 发行版，将会竞争数据库世界的 RetHat，Ubuntu，Debian，SUSE 生态位。
+像 Amazon RDS，Supabase，EDB，Pigsty，Percona，Crunchy，StackGres 这样的 PostgreSQL 发行版，将会竞争数据库世界的 Red Hat，Ubuntu，Debian，SUSE 生态位。
 值得老冯自豪的是，Pigsty 作为一个开源的 PostgreSQL 发行版，已经在这场发行版大乱斗中取得了一张入场券。
 
 ## 广告时间

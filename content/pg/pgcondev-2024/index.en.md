@@ -51,7 +51,7 @@ In the latter half of the summit, I attended a session led by Yurii Rashkovskii,
 
 Prior to this summit, the PostgreSQL community had held [six mini-summits](https://www.eventbrite.com/e/postgres-extension-ecosystem-mini-summit-tickets-851127263557) discussing these topics intensely, with visions for the extension ecosystem's future development shared by various speakers. Recordings of these sessions are available on [YouTube](https://www.youtube.com/playlist?list=PL11N188AYb_aT6ulbJfrQJJziWb012jG3).
 
-And after the summit, I had a chance to chat with Devrim, the RPM maintainer, about extension packing, which was quite enlightening.
+And after the summit, I had a chance to chat with Devrim, the RPM maintainer, about extension packaging, which was quite enlightening.
 
 > "Keith Fan Group" -- from Devrim on Extension Summit
 
@@ -107,7 +107,7 @@ The first-afternoon session featured [Karen Jex](https://postgresql.life/post/ka
 
 ### PostgreSQL and the AI Ecosystem
 
-The second-afternoon session by [Bruce Momjian](https://postgresql.life/post/bruce_momjian/), co-founder of the PGDG and a core committee member from the start, was unexpectedly about using PostgreSQL's multi-dimensional arrays and queries to implement [neural network inference and training](https://momjian.us/main/writings/pgsql/AI.pdf).
+The second afternoon session by [Bruce Momjian](https://postgresql.life/post/bruce_momjian/), co-founder of the PGDG and a core committee member from the start, was unexpectedly about using PostgreSQL's multi-dimensional arrays and queries to implement [neural network inference and training](https://momjian.us/main/writings/pgsql/AI.pdf).
 
 ![bruce-ai.jpg](bruce-ai.jpg)
 
@@ -252,7 +252,7 @@ In summary, official PG RPMs might not yet support LoongArch, but APT has a chan
 
 ### Issue: Server-side Chinese Character Encoding
 
-At the recent conference, Jeremy Schneider presented an insightful talk on collation rules that resonated with me. He highlighted the pitfalls of not using C.UTF8 for collation, a practice I've advocated for based on my own [research](/pg/collate/), and which is detailed in his presentation here.
+At the recent conference, Jeremy Schneider presented an insightful talk on collation rules that resonated with me. He highlighted the pitfalls of not using C.UTF8 for collation, a practice I've advocated for based on my own [research](/en/pg/collate/), and which is detailed in his presentation here.
 
 Post-talk, I discussed further with Jeremy and Peter Eisentraut the nuances of character sets in China, especially the challenges posed by the mandatory **GB18030** standard, which PostgreSQL can handle on the client side but not the server side. Also, there are some issues about 20 Chinese characters not working on the `convert_to` + `gb18030` encoding mapping.
 

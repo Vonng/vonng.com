@@ -235,7 +235,7 @@ movielens=# SELECT get_recommendation(11) as res;
 
 最后写个应用把这个存储过程作为OpenAPI开放出去，事就这样成了。
 
-关于这一步可以参考前一篇：[当PostgreSQL遇上GraphQL：Postgraphql](https://www.atatech.org/articles/70532)中的做法，直接由存储过程生成GraphQL API，啥都不用操心了。
+关于这一步可以参考前一篇[当PostgreSQL遇上GraphQL：Postgraphql](https://www.atatech.org/articles/70532)中的做法，直接由存储过程生成GraphQL API，啥都不用操心了。
 
 ### What's more
 

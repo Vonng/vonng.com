@@ -70,7 +70,7 @@ CREATE TRIGGER t_user_notify AFTER INSERT OR UPDATE OR DELETE ON users
 FOR EACH ROW EXECUTE PROCEDURE notify_change();
 ```
 
-创建触发器也很简单，表级触发器对每次表变更执行一次，而行级触发器对每条记录都会执行一次。这样，数据库的里的工作就算全部完成了。
+创建触发器也很简单，表级触发器对每次表变更执行一次，而行级触发器对每条记录都会执行一次。这样，数据库里的工作就算全部完成了。
 
 ## 消息格式
 

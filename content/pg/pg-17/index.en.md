@@ -13,11 +13,11 @@ In this major version release announcement, the PostgreSQL global community has 
 
 [![news.webp](news.webp)](https://www.postgresql.org/about/news/postgresql-17-released-2936/)
 
-In my early-year article "[PostgreSQL is Eating the Database World](/pg/pg-eat-db-world)," I argued that **extensibility** is PostgreSQL's unique core advantage.
-I'm delighted to see that this point became the focus and consensus of the PostgreSQL community in just six months, fully reflected in [PGCon.Dev 2024](/pg/pgcondev-2024/) and this PostgreSQL 17 release.
+In my early-year article "[PostgreSQL is Eating the Database World](/en/pg/pg-eat-db-world/)," I argued that **extensibility** is PostgreSQL's unique core advantage.
+I'm delighted to see that this point became the focus and consensus of the PostgreSQL community in just six months, fully reflected in [PGCon.Dev 2024](/en/pg/pgcondev-2024/) and this PostgreSQL 17 release.
 
-Regarding new features, I previously covered them in "[PostgreSQL 17 Beta1 Released! The Toothpaste Tube Burst!](/pg/pg-17-beta1)," so I won't repeat them here.
-This major version has many new features, but what impressed me most is that PostgreSQL managed to double write throughput again on top of [already formidable performance](/pg/pg-performence) — **simply and powerfully impressive**.
+Regarding new features, I previously covered them in "[PostgreSQL 17 Beta1 Released! The Toothpaste Tube Burst!](/en/pg/pg-17-beta1/)," so I won't repeat them here.
+This major version has many new features, but what impressed me most is that PostgreSQL managed to double write throughput again on top of [already formidable performance](/en/pg/pg-performence/) — **simply and powerfully impressive**.
 
 But beyond specific features, I believe the biggest change in the PostgreSQL community occurred in **mindset and spirit** — in this release announcement, PostgreSQL removed the qualifier "relational" from its original slogan "world's most advanced open-source relational database," directly becoming "world's most advanced open-source database."
 And in the final "About PostgreSQL" section, it states: "PostgreSQL's feature set, advanced capabilities, extensibility, security, and stability now match or exceed top commercial databases." So I think the "open-source" qualifier might soon be dropped as well, becoming "**the world's most advanced database**."

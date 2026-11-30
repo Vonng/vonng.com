@@ -373,7 +373,7 @@ VACUUM "fixed" this page? But unfortunately, VACUUM taking it upon itself to fix
 * Replication and backup are the best methods for dealing with hardware damage.
 * When data page corruption occurs, you can find the corresponding physical page, compare it, and attempt repair.
 * When page corruption prevents queries from proceeding, the parameter `zero_damaged_pages` can be used temporarily to skip errors.
-* The parameter `zero_damaged_pages` is extremely dangerous
+* The parameter `zero_damaged_pages` is extremely dangerous.
 * When zeroing is enabled, corrupted pages are loaded into the memory buffer pool and zeroed, and won't overwrite the original disk pages during checkpoints.
 * Pages zeroed in memory will be attempted to be repaired by VACUUM, and repaired pages will be flushed back to disk by checkpoints, overwriting original pages.
 * Content in zeroed pages is invisible to the database, so constraint violations may occur.

@@ -6,7 +6,7 @@ summary: >
   一个 Issue ，引发扩展马拉松；32 个新扩展告诉你，PostgreSQL 正在变成什么；504 个扩展，PostgreSQL 生态的天花板在哪？
 tags: [PostgreSQL, PG生态, 扩展]
 ---
-一个 Issue ，引发扩展马拉松；32 个新扩展告诉你，PostgreSQL 正在变成什么；504 个扩展，PostgreSQL 生态的天花板在哪？
+一个 Issue，引发扩展马拉松；32 个新扩展告诉你，PostgreSQL 正在变成什么；504 个扩展，PostgreSQL 生态的天花板在哪？
 
 ## 从一个化学扩展说起
 
@@ -51,7 +51,7 @@ tags: [PostgreSQL, PG生态, 扩展]
 这五百个扩展中，一部分是 PG 自带的扩展（70个），PGDG 官方打包的扩展（150 个），剩下的 330 个都是老冯自己收录，打包，维护构建的第三方扩展。
 基本上，Pigsty 在这个赛道上已经做到了前无古人，后无来者了。
 
-这是啥概念？一般 RDS PG 上也就是几十个扩展。比如最近火爆的 Supabase 上，去掉 PG 自带的的 35 个 Contrib 扩展，实际上也就提供了 30 个不到的第三方 PG 扩展。
+这是啥概念？一般 RDS PG 上也就是几十个扩展。比如最近火爆的 Supabase 上，去掉 PG 自带的 35 个 Contrib 扩展，实际上也就提供了 30 个不到的第三方 PG 扩展。
 
 ## 新扩展
 
@@ -547,7 +547,7 @@ TLE 兼容（纯 PL/pgSQL），可在 Supabase 和 AWS RDS 等沙盒环境使用
 
 > [**`block_copy_command`**](https://pigsty.cc/ext/e/block_copy_command) | [**GitHub**](https://github.com/rustwizard/block_copy_command)
 
-block_copy_command 由 rustwizard 开发（Rust/pgrx），通过 ProcessUtility hook 集群范围内拦截 COPY 命令。在安全敏感环境（PCI-DSS、HIPAA 合规）中防止通过 COPY TO 进行数据外泄或通过 COPY FROM 进行未授权数据导入。
+block_copy_command 由 rustwizard 开发（Rust/pgrx），通过 ProcessUtility hook 在集群范围内拦截 COPY 命令。在安全敏感环境（PCI-DSS、HIPAA 合规）中防止通过 COPY TO 进行数据外泄或通过 COPY FROM 进行未授权数据导入。
 
 它提供基于角色的 blocklist、方向控制（`block_to`/`block_from`），以及对 `COPY ... TO PROGRAM` 的强制阻断（默认对所有用户拦截）。`blocked_roles` 甚至能阻止 superuser。支持审计日志记录。
 
