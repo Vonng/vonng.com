@@ -18,7 +18,7 @@ tags: [随笔]
 
 ![图片](01.webp)
 
-在数量上，32 万字基本上够出两本书了，内容基本都是关于云计算、数据库、以及 PostgreSQL 与 Pigsty 的文章。其中，《[云计算泥石流](/cloud/debris/)》与《[数据库老司机](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486611&idx=1&sn=658ded908f5e8a24d01a7ccc87df5bbc&chksm=fe4b3948c93cb05ee0023eba7687ce91018a3971304229c983eeb22bc52e13128ebce73421a9&scene=21#wechat_redirect)》是今年新开的两个系列，重点关注“下云”，以及自建 PG RDS 这两个主题。
+在数量上，32 万字基本上够出两本书了，内容基本都是关于云计算、数据库以及 PostgreSQL 与 Pigsty 的文章。其中，《[云计算泥石流](/cloud/debris/)》与《[数据库老司机](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486611&idx=1&sn=658ded908f5e8a24d01a7ccc87df5bbc&chksm=fe4b3948c93cb05ee0023eba7687ce91018a3971304229c983eeb22bc52e13128ebce73421a9&scene=21#wechat_redirect)》是今年新开的两个系列，重点关注“下云”，以及自建 PG RDS 这两个主题。
 
 ![图片](02.webp)
 
@@ -76,7 +76,7 @@ tags: [随笔]
 
  *“不要弄些小打小闹的计划，它没有激发人们热血的魔力，本身也可能无法实现。要绘制宏伟蓝图，志存高远，并竭尽所能”。*
 
-以上就是我分享的内容。2023 年的具体文章内容，请参阅《[非法加冯文章导航](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486611&idx=1&sn=658ded908f5e8a24d01a7ccc87df5bbc&chksm=fe4b3948c93cb05ee0023eba7687ce91018a3971304229c983eeb22bc52e13128ebce73421a9&scene=21#wechat_redirect)》与《[云计算泥石流](/cloud/debris/)》。\
+以上就是我分享的内容。2023 年的具体文章内容，请参阅《[非法加冯文章导航](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486611&idx=1&sn=658ded908f5e8a24d01a7ccc87df5bbc&chksm=fe4b3948c93cb05ee0023eba7687ce91018a3971304229c983eeb22bc52e13128ebce73421a9&scene=21#wechat_redirect)》与《[云计算泥石流](/cloud/debris/)》。
 
 ---
 

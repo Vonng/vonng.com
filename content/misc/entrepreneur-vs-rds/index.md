@@ -9,7 +9,7 @@ tags: [随笔]
 
 出品：OSCHINA 开源中国
 
-被访者：冯若航（ Pigsty 创始人）
+被访者：冯若航（Pigsty 创始人）
 
 -------------
 
@@ -58,7 +58,7 @@ tags: [随笔]
 
 > ▲ Pigsty 的 LOGO 其实是个 “鼻子插葱的猪”
 
-就像冯若航所说的那样，最开始写 Pigsty 完全是自用，多少有点 “摸鱼” 的目的在里面。不过 PG 社区正好缺少一个足够好用的PostgreSQL [监控](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247484478&idx=1&sn=ea44675df79b60a12273e78b358bb557&chksm=fe4b31e5c93cb8f325ba1e4389874112bd5441280492c87e259a32aa67e00c7e0028e7dc51eb&scene=21#wechat_redirect) /[高可用方案](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247484546&idx=1&sn=f89c7c3b87b24ee536bfc56b8b51c2d5&chksm=fe4b3159c93cb84f9685da9f8f2a5edc2be7cab3d4ec306c59582a5363c3c6575bfc445eed86&scene=21#wechat_redirect)，所以他就想把这个软件开源出来，回馈社区。
+就像冯若航所说的那样，最开始写 Pigsty 完全是自用，多少有点 “摸鱼” 的目的在里面。不过 PG 社区正好缺少一个足够好用的 PostgreSQL [监控](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247484478&idx=1&sn=ea44675df79b60a12273e78b358bb557&chksm=fe4b31e5c93cb8f325ba1e4389874112bd5441280492c87e259a32aa67e00c7e0028e7dc51eb&scene=21#wechat_redirect) / [高可用方案](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247484546&idx=1&sn=f89c7c3b87b24ee536bfc56b8b51c2d5&chksm=fe4b3159c93cb84f9685da9f8f2a5edc2be7cab3d4ec306c59582a5363c3c6575bfc445eed86&scene=21#wechat_redirect)，所以他就想把这个软件开源出来，回馈社区。
 
 **摸鱼的快乐时光里，冯若航完全没有想过创业**，“我相信很多开源软件作者在最开始的时候可能不会想得那么远，只是做个软件给自己用。” 而奇绩创坛（没错，就是陆奇发起的那个）孵化器发现了它的价值，Pigsty 从 5000 多个项目里脱颖而出，进入了创业孵化。
 

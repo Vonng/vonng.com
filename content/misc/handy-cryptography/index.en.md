@@ -11,7 +11,7 @@ A classic problem in cryptography is how to transmit data securely and reliably 
 
 ## Problem 1
 
-Assume two users Alice (翠花) and Bob (老王) are using Oscar's (马大帅) monopolistic chat software MarcoMessage (宏信) to discuss private matters. For example:
+Assume two users, Alice (翠花) and Bob (老王), are using Oscar's (马大帅) monopolistic chat software MarcoMessage (宏信) to discuss private matters. For example:
 
 ```bash
 Bob  ------->   Want to meet?  --------->  Alice
@@ -44,7 +44,7 @@ Here, you simply need to replace the content to be encrypted and the password wi
 
 ## Problem 2
 
-This time, Alice wants to send a secret photo. Assume it's named **secret.png**
+This time, Alice wants to send a secret photo. Assume it's named **secret.png**.
 
 Alice still uses the password `mimi` to perform magical processing on this image:
 

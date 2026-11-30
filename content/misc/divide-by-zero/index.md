@@ -16,7 +16,7 @@ tags: [随笔]
 
 ## 除0异常
 
-譬如, 在OS X下，使用C语言，Clang编译，引发除零并不会报错，会返回一个垃圾值。
+譬如，在OS X下，使用C语言，Clang编译，引发除零并不会报错，会返回一个垃圾值。
 
 ```bash
 $ echo 'void main(){printf("%d",1/0);}' > a.c && gcc a.c 2> /dev/null && ./a.out
@@ -135,7 +135,7 @@ C和C++是所谓的“中级”语言，由于标准库的功能非常有限，�
 * `BlahblahException` 就是程序或者库定义的普通异常，需要显式在代码中处理。
 
 * `Error` 是JVM运行时产生的致命错误，不允许去处理。不过实际上去catch throwable也是可以的……。
-* `RuntimeException`，又称为 `unchecked Exception`。是 **不推荐** 程序员去捕获的异常。
+* `RuntimeException`，又称为 `unchecked Exception`，是 **不推荐** 程序员去捕获的异常。
 
 事实上我们可以还原出这样对异常分类的设计初衷，如下表所示：
 

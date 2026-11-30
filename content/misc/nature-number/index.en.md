@@ -109,7 +109,7 @@ $4=\{∅，\{∅\}，\{∅，\{∅\}\}，\{∅，\{∅\}，\{∅，\{∅\}\}\} \
 
  etc...
 
-Let's look at what advantages such a definition has
+Let's look at what advantages such a definition has.
 
 0, which is the empty set, has no symbols inside.
 
@@ -159,7 +159,7 @@ The foundation of the entire mathematical edifice is built upon these foundation
 
 In summary, **natural numbers are sets**.
 
-**Not only are natural numbers as a whole a set**, **but more importantly: each natural number is a set.**
+**Not only are natural numbers as a whole a set**, **but more importantly, each natural number is a set.**
 
 How about it? Don't you think this definition given by discrete mathematics set theory is too perfect?
 

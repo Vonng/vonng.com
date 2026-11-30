@@ -11,9 +11,9 @@ tags: [随笔]
 
 ## 行政区划的级别
 
-中国行政区划（administrative division）分为几个级别（government level）：
+中国行政区划（administrative division）分为几个级别（government level）？
 
-宪法规定了三个级别（de jure level），但实际上有五个级别（de facto level/practical level）
+宪法规定了三个级别（de jure level），但实际上有五个级别（de facto level/practical level）。
 
 我国现行的行政层级是“省—地区—县(区)—乡镇” 四级制，算上中央就是五级。
 
@@ -44,7 +44,7 @@ tags: [随笔]
 * 大陆共有地级行政区划单位334个
   * 293个地级市（prefecture-level city）
   * 8个地区（prefecture）
-  * 30个自治州（autonomous prefecture / ）
+  * 30个自治州（autonomous prefecture）
   * 3个盟（league）
 * 县级行政区划单位2851个：
   * 940个市辖区（district）
@@ -59,11 +59,10 @@ tags: [随笔]
   * 8016个街道（subdistrict）
   * 20654个镇（town）
   * 10169个乡（township）/ 苏木（sumu）
-  * 990个民族乡（ethnic township）/民族苏木 ethnic sumu
+  * 990个民族乡（ethnic township）/民族苏木（ethnic sumu）
 * 村级行政区划单位671729个：
   * 99935个居委会（neighborhood committee）
-  * 571794个村委会（village committee），包括行政村（administrative village）
-  * 与自然村（natural village）
+  * 571794个村委会（village committee），包括行政村（administrative village）与自然村（natural village）
 * 城市总计660个：
   * 4个直辖市
   * 293个地级市

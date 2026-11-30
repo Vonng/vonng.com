@@ -7,7 +7,7 @@ tags: [Essay]
 ---
 Computer networks are like a logistics system, with the difference being that logistics systems transmit material entities like mail and packages, while computer networks transmit intangible information.
 
-Computer networks are divided into five layers from bottom to top: physical layer, data link layer, network layer, transport layer, and application layer:
+Computer networks are divided into five layers from bottom to top: physical layer, data link layer, network layer, transport layer, and application layer.
 
 1. Dense networks of roads form the **physical layer**.
 2. Transfer stations and roads together constitute the **data link layer**.
@@ -39,7 +39,7 @@ Counters and mailboxes are **ports**, providing different services for different
 
 ## 2. Transport Layer
 
-When mail arrives at stores, many pieces of mail from the same place are classified by destination and packed into large packages (**TCP/UDP datagrams**)
+When mail arrives at stores, many pieces of mail from the same place are classified by destination and packed into large packages (**TCP/UDP datagrams**).
 
 For regular mail, if lost, the post office is not responsible, but they will try their best (who knows) to deliver. This rule is called **User Datagram Protocol (UDP)**.
 
@@ -55,11 +55,11 @@ This entire three-way handshake process is part of **Transmission Control Protoc
 
 Each mail must have an address written on it indicating where to send it, whether to throw it in the mailbox or leave it with the guard or deliver door-to-door (port number). This address combined with the distribution center's **address (IP address)** is called a **socket**.
 
-Sometimes when logistics pressure is high, the destination store will include notes (window field) in packages sent to this side, saying "slow down your packages, send fewer, we haven't finished processing yet." (**Window control**).
+Sometimes when logistics pressure is high, the destination store will include notes (window field) in packages sent to this side, saying "slow down your packages, send fewer, we haven't finished processing yet." (**Window control**)
 
 Sometimes, letters have feathers inserted (urgent pointer), and when the post office sees such letters, it will immediately stop current delivery activities and deliver this letter to users. (**Urgent data**)
 
-Traffic congestion is always inevitable, or sometimes transport vehicles flip on the road and all mail is destroyed. At this time, as long as this side's post office doesn't receive a response after a period of time, it will resend a package (**timeout retransmission**)
+Traffic congestion is always inevitable, or sometimes transport vehicles flip on the road and all mail is destroyed. At this time, as long as this side's post office doesn't receive a response after a period of time, it will resend a package (**timeout retransmission**).
 
 Regardless, packages received by stores must be submitted (using network layer services) to distribution centers (**routers**) for unified scheduling (routing).
 

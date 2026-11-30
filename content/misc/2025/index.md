@@ -115,7 +115,7 @@ Pigsty 在全球 PG 生态中的影响力，[超过所有大厂重金投入的 P
 
 ![magneto-cert.jpg](magneto-cert.jpg)
 
-不过我最自豪的还是，今年[去全球 PG 开发者社区演讲的经历](/pg/pgcondev-lightning/)，
+不过我最自豪的还是今年[去全球 PG 开发者社区演讲的经历](/pg/pgcondev-lightning/)。
 也让我看到了更广阔的世界，并被更广阔的世界所看见。
 
 当然，生活不只有代码。

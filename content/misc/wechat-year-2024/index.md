@@ -141,7 +141,7 @@ tags: [随笔]
 - 2024-03-28 [PostgreSQL 主要贡献者 Simon Riggs 因坠机去世](/pg/simon-riggs/)
 - 2024-03-26 [Redis 不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
 - 2024-03-24 [PostgreSQL 会修改开源许可证吗？](/pg/pg-license/)
-- 2024-03-16 [PostgreSQL is eating the database world](/db/mongo-powered-by-pg/)
+- 2024-03-16 [PostgreSQL is eating the database world](https://mp.weixin.qq.com/s/AMQ8eMR8ivpbhAelaJgXEQ)
 - 2024-03-14 [RDS 阉掉了 PostgreSQL 的灵魂](/cloud/rds-castrates-pg/)
 - 2024-03-04 [PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)
 - 2024-02-19 [技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)

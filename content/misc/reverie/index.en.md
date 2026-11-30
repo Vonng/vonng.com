@@ -139,4 +139,4 @@ Ignorance is bliss. After knowing these things, some will definitely regret it. 
 
 But I still choose to face life's bleakness directly. After all, as Romain Rolland said: There is only one heroism in the world - recognizing world's truth and still loving it.
 
-Happy New Year everyone!
+Happy New Year, everyone!

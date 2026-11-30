@@ -36,7 +36,7 @@ The sages say: Let there be light!
 
 In an instant, the space on that side of the world is pierced by arcs of wisdom, illuminated by sparks of negative entropy
 
-Those who climb along the paths carved by predecessors
+Those who climb along the paths carved by predecessors,
 
 Whenever witnessing such magnificent and grand sights
 

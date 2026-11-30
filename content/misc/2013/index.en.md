@@ -53,7 +53,7 @@ In 2014, I want to recover every lost grade point.
 
 In 2014, I want to review discrete mathematics and advance into modern algebra and functional analysis.
 
-In 2014, I want to master neural networks and finite state automata.
+In 2014, I want to master neural networks and finite-state automata.
 
 In 2014, I want to master all 23 design patterns.
 
@@ -67,7 +67,7 @@ In 2014, I want to learn Windows kernel programming and driver development.
 
 In 2014, I want to further strengthen my practical application abilities in C# and C++.
 
-In 2014, I want to tackle Introduction to Algorithms.
+In 2014, I want to tackle *Introduction to Algorithms*.
 
 In 2014, I want to master basic Japanese.
 
