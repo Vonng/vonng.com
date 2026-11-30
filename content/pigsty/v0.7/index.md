@@ -71,7 +71,7 @@ pg_default_privilegs -> pg_default_privileges # 很明显这是一个错别字
 
 Pigsty提供了 [**仅监控部署（monly, monitor-only）**](https://pigsty.cc/docs/pgsql/monitor/) 模式，剥离供给方案部分，可用于监控现有PostgreSQL集群。
 
-仅监控模式的部署流程与标准模式大体上保持一致，但省略了很多步骤
+仅监控模式的部署流程与标准模式大体上保持一致，但省略了很多步骤：
 
 - 在 **元节点** 上完成[基础设施初始化](https://pigsty.cc/docs/pgsql/playbook)的部分与标准流程保持一致，仍然通过 `./infra.yml` 完成。
 - 不需要在 **数据库节点** 上完成 **基础设施初始化**。
@@ -116,7 +116,7 @@ pg_databases:
 
 ### 接口变更
 
-* Add new options: `template` , `encoding`, `locale`, `allowconn`, `tablespace`, `connlimit`
+* Add new options: `template`, `encoding`, `locale`, `allowconn`, `tablespace`, `connlimit`
 * Add new option `revokeconn`, which revoke connect privileges from public for this database
 * Add `comment` field for database
 
@@ -178,7 +178,7 @@ pg_users:
 
 * `options` now split into separated configration entries:
 
-  `login`, `superuser`, `createdb`, `createrole`, `inherit`, `replication`,`bypassrls`,`connlimit`
+  `login`, `superuser`, `createdb`, `createrole`, `inherit`, `replication`, `bypassrls`, `connlimit`
 
 * `expire_at` and `expire_in` options
 

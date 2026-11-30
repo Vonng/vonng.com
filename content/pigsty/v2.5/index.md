@@ -40,7 +40,7 @@ tags: [Pigsty]
 
 > 一键安装 Pigsty
 
-在使用体验上，Deb 系 支持的功能集与 EL 系几乎完全相同，唯一的例外是 supabase 及其使用的几个专用扩展还没有完成移植。除此之外，Deb 系还有一些独有的扩展插件，例如化学分子式扩展 `RDKit`，激光雷达点云数据扩展 `pointcloud` / 扩展距离函数包 `pg_similarity` （这两个给力扩展反向移植到 EL 了）。想要完整发挥 PostgresML + CUDA 的实力，更是非 Ubuntu 不可。
+在使用体验上，Deb 系支持的功能集与 EL 系几乎完全相同，唯一的例外是 supabase 及其使用的几个专用扩展还没有完成移植。除此之外，Deb 系还有一些独有的扩展插件，例如化学分子式扩展 `RDKit`，激光雷达点云数据扩展 `pointcloud` / 扩展距离函数包 `pg_similarity` （这两个给力扩展反向移植到 EL 了）。想要完整发挥 PostgresML + CUDA 的实力，更是非 Ubuntu 不可。
 
 Pigsty 在自动配置过程中添加了 Debian / Ubuntu 系统的识别，单机安装时会自动使用对应的配置模板。Deb 系的模板相比 EL 系只有 8 个参数的默认值有区别 —— 因为两种发行版的包名是不一样的，所以像 `xx_packages` 的参数肯定是需要调整的。除此之外需要就只有 上游源 `repo_upstream`，本地源 `node_repo_local_urls`，以及默认的 `pg_dbsu_uid` 了（DEB 包没有分配固定 UID）。
 

@@ -46,12 +46,12 @@ For enterprise users, no more legal battles. ISVs can integrate freely.
 Want to build your own custom PG distro? Fork Pigsty and skip the yak shaving.
 
 For the full rationale, see my separate post:
-[From AGPL to Apache: Thoughts on Pigsty's Relicensing](/pg/pigsty-relicense).
+[From AGPL to Apache: Thoughts on Pigsty's Relicensing](/en/pg/pigsty-relicense/).
 
 ## Observability Overhaul: Victoria Stack FTW {#observability}
 
 The flagship change in v4: replacing Prometheus and Loki with the
-[**Victoria Stack**](/db/victoria-stack), plus adding tracing.
+[**Victoria Stack**](/en/db/victoria-stack/), plus adding tracing.
 
 VictoriaMetrics is the chad replacement for Prometheus.
 We ran it at scale at Tantan years ago —
@@ -148,7 +148,7 @@ Plus 10 brand new extensions:
 We also overhauled default PG param configs.
 Users can now configure the new `io_method` to leverage async I/O,
 and `file_copy_method` = `clone` is enabled for
-"[instant database cloning](/pg/pg-clone)" support.
+"[instant database cloning](/en/pg/pg-clone/)" support.
 Every PG 17/18 param (and legacy ones) got a thorough review with updated best-practice defaults.
 
 Oracle-compatible IvorySQL kernel and TDE-encrypted
@@ -199,7 +199,7 @@ v4's new JUICE module integrates JuiceFS,
 mounting object storage and PostgreSQL as a local filesystem.
 The killer feature: store both data and metadata in the same PG instance
 for **consistent PITR of filesystem and database**.
-Details in [PGFS: Database as Filesystem](/pg/pgfs).
+Details in [PGFS: Database as Filesystem](/en/pg/pgfs/).
 
 This solves a real pain point:
 apps with both filesystem (knowledge base files) and database.
@@ -225,7 +225,7 @@ fast installs, no GFW wrestling.
 
 Best part: turnkey Claude Code environment,
 one command downloads and configures the latest version.
-[One line of config to use CC + domestic GLM 4.7](/db/claude-code-intro),
+[One line of config to use CC + domestic GLM 4.7](/en/ai/claude-code-intro/),
 various convenience shortcuts, Claude Code can YOLO in Sandbox mode.
 Includes a Grafana Dashboard for monitoring Claude Code —
 real-time visibility into what your Agent is doing and thinking.
@@ -285,7 +285,7 @@ More posts coming on this.
 ## HA Optimization: RTO/RPO Deep Dive {#ha}
 
 Beyond AI4PG and PG4AI, v4 also levels up on core database service fundamentals.
-Detailed breakdown in [PostgreSQL HA: The State of the Art](/pg/pg-ha-sota).
+Detailed breakdown in [PostgreSQL HA: The State of the Art](/en/pg/pg-ha-sota/).
 
 Pigsty users have diverse scenarios:
 same-rack deployment, cross-DC disaster recovery,
@@ -318,7 +318,7 @@ Theoretical analysis so users can run Patroni HA with peace of mind.
 ## Instant Clone: Fork DBs & Instances in Milliseconds {#pitr}
 
 HA isn't the only improvement — PITR got significant upgrades too.
-See [Git for Data: Instant Clone PG Databases](/pg/pg-clone).
+See [Git for Data: Instant Clone PG Databases](/en/pg/pg-clone/).
 PostgreSQL 18 brings instant cloning — exactly what AI apps need: fast, cheap clones.
 
 Prod databases can be hundreds of GB or even TB — you can't test directly on them.
@@ -431,7 +431,7 @@ accepting Issues, feature requests, and feedback only, no more PRs.
 
 ## Finished Software: Quality I'm Happy With {#finished}
 
-As mentioned in [From AGPL to Apache: Thoughts on Pigsty's Relicensing](/pg/pigsty-relicense),
+As mentioned in [From AGPL to Apache: Thoughts on Pigsty's Relicensing](/en/pg/pigsty-relicense/),
 I'd give v4.0 a solid 90/100.
 SOTA AI's assessment is basically the same:
 on PostgreSQL service quality, free Pigsty already beats top-tier cloud RDS,
@@ -451,7 +451,7 @@ And my energy can finally shift to that seed planted three years ago.
 
 ## Entering the AI Era: Built for Agents {#ai-era}
 
-Three years ago, I wrote [Database Needs Pyramid](https://vonng.com/db/demand-pyramid/),
+Three years ago, I wrote [Database Needs Pyramid](/en/db/demand-pyramid/),
 listing **Intelligent Autonomous Database** as the ultimate goal.
 Back then it was just a vision. Today, it's becoming real.
 

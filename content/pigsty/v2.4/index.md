@@ -26,7 +26,7 @@ Pigsty v2.4 目前仍为 Beta 状态，可以使用以下命令快速上手。**
 
 **API变化**
 
-•新增参数，`REDIS`.`redis_sentinel_monitor`，用于指定 Sentinel 集群监控的主库列表
+- 新增参数，`REDIS`.`redis_sentinel_monitor`，用于指定 Sentinel 集群监控的主库列表
 
 ## PG16支持
 
@@ -70,7 +70,7 @@ Pigsty v2.4 中，我们提供了一个新的参数 redis_sentinel_monitor ，�
 
 ## 新扩展
 
-Pigsty v2.4 提供了一系列的新扩展插件，包括尚未收录在 PGDG 官方仓库中的重要扩展。例如，图数据库插件 Apache AGE，中文分词全文检索插件 zhparser，HTTP插件pgsql-http，可信扩展打包插件 pg_tle ，位图插件 pg_roaringbitmap，以及向量数据库插件 PGVector 的另一种替代实现 pg_embedding ，等等等等。
+Pigsty v2.4 提供了一系列的新扩展插件，包括尚未收录在 PGDG 官方仓库中的重要扩展。例如，图数据库插件 Apache AGE，中文分词全文检索插件 zhparser，HTTP 插件 pgsql-http，可信扩展打包插件 pg_tle ，位图插件 pg_roaringbitmap，以及向量数据库插件 PGVector 的另一种替代实现 pg_embedding ，等等等等。
 
 所有插件都在 EL7 - EL9 上针对 PostgreSQL 12 至 PostgreSQL 16 进行编译打包，不过 EL7 因为编译器版本问题，尚未支持 pg_tle 与 pg_embedding 。这些 RPM 包将由 Pigsty 维护，并放置于 Pigsty 自己的 Yum 源中。
 
@@ -104,7 +104,7 @@ Pigsty v2.4 提供了一系列的新扩展插件，包括尚未收录在 PGDG �
 
 - PostgreSQL 16 正式发布，Pigsty提供支持。
 - 可以监控云数据库，RDS for PostgreSQL，以及 PolarDB，提供全新的 PGRDS 监控面板
-- 正式提供商业支持与咨询服务。并发布首个 LTS 版本，为订阅客户提供最长5年的支持。
+- 正式提供商业支持与咨询服务，并发布首个 LTS 版本，为订阅客户提供最长5年的支持。
 - 新扩展插件: Apache AGE, openCypher graph query engine on PostgreSQL
 - 新扩展插件: zhparser, full text search for Chinese language
 - 新扩展插件: pg_roaringbitmap, roaring bitmap for PostgreSQL

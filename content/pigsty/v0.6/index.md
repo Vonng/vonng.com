@@ -18,35 +18,35 @@ v0.6 对数据库供给方案进行了修改与调整，根据用户的反馈添
 
 ### BUG修复
 
-* 修复了新版本Patroni重启后会重置PG HBA的问题
-* 修复了PG Overview Dashboard标题中的别字
+* 修复了新版本 Patroni 重启后会重置 PG HBA 的问题
+* 修复了 PG Overview Dashboard 标题中的别字
 * 修复了沙箱集群 `pg-test` 的默认主库，原来为 `pg-test-2`，应当为 `pg-test-1`
 * 修复了过时代码注释
 
 ### 功能改进
 
-* 改造Prometheus与监控供给方式
-  * 允许在无基础设施的情况下对已有PG集群进行监控部署，便于监控系统与其他供给方案集成。[#11](https://github.com/pgsty/pigsty/issues/11)
-  * 基于Inventory渲染所有监控对象的静态列表，用于静态服务发现。[#11](https://github.com/pgsty/pigsty/issues/11)
-  * Prometheus添加了静态对象模式，用于替代动态服务发现，集中进行身份管理[#11](https://github.com/pgsty/pigsty/issues/11)
-  * 监控Exporter现在添加了 `service_registry` 选项，Consul服务注册变为可选项 [#13](https://github.com/Vonng/pigsty/issues/13)
+* 改造 Prometheus 与监控供给方式
+  * 允许在无基础设施的情况下对已有 PG 集群进行监控部署，便于监控系统与其他供给方案集成。[#11](https://github.com/pgsty/pigsty/issues/11)
+  * 基于 Inventory 渲染所有监控对象的静态列表，用于静态服务发现。[#11](https://github.com/pgsty/pigsty/issues/11)
+  * Prometheus 添加了静态对象模式，用于替代动态服务发现，集中进行身份管理。[#11](https://github.com/pgsty/pigsty/issues/11)
+  * 监控 Exporter 现在添加了 `service_registry` 选项，Consul 服务注册变为可选项 [#13](https://github.com/Vonng/pigsty/issues/13)
   * Exporter现在可以通过拷贝二进制的方式直接安装：`exporter_binary_install`，[#14](https://github.com/Vonng/pigsty/issues)
-  * Exporter现在具有 `xxx_enabled` 选项，控制是否启用该组件。
+  * Exporter 现在具有 `xxx_enabled` 选项，控制是否启用该组件。
 * Haproxy供给重构与改进  [#8](https://github.com/Vonng/pigsty/issues/8)
-  * 新增了全局HAProxy管理界面导航，默认域名 `h.pigsty`
+  * 新增了全局 HAProxy 管理界面导航，默认域名 `h.pigsty`
   * 允许将主库加入只读服务集中，当集群中所有从库宕机时自动承接读流量。 [#8](https://github.com/Vonng/pigsty/issues/8)
   * 允许位Haproxy实例管理界面启用认证 `haproxy_admin_auth_enabled`
-  * 允许通过配置项调整每个服务对应后端的流量权重. [#10](https://github.com/Vonng/pigsty/issues/10)
+  * 允许通过配置项调整每个服务对应后端的流量权重。 [#10](https://github.com/Vonng/pigsty/issues/10)
 * 访问控制模型改进。[#7](https://github.com/Vonng/pigsty/issues/7)
   * 添加了默认角色 `dbrole_offline`，用于慢查询，ETL，交互式查询场景。
-  * 修改默认HBA规则，允许 `dbrole_offline` 分组的用户访问 `pg_role == 'offline'` 及 `pg_offline_query == true` 的实例。
+  * 修改默认 HBA 规则，允许 `dbrole_offline` 分组的用户访问 `pg_role == 'offline'` 及 `pg_offline_query == true` 的实例。
 * 软件更新 Release v0.6
   * PostgreSQL 13.2
   * Prometheus 2.25
   * PG Exporter 0.3.2
   * Node Exporter 1.1
   * Consul 1.9.3
-  * 更新默认PG源：PostgreSQL现在默认使用浙江大学的镜像，加速下载安装
+  * 更新默认 PG 源：PostgreSQL 现在默认使用浙江大学的镜像，加速下载安装
 
 ### **接口变更**
 

@@ -170,7 +170,7 @@ v1.1 adds the Promscale package. This interesting component lets you replace Pro
 
 - `nginx_upstream` now has different structure (incompatible)
 - New config entry: `app_list`, navigation entries rendered to homepage
-- New config entry: `docs_enabled`, setup local docs on default server
+- New config entry: `docs_enabled`, set up local docs on default server
 - New config entry: `pev2_enabled`, setup local PEV2 tool
 - New config entry: `pgbadger_enabled`, create log summary/report directory
 - New config entry: `jupyter_enabled`, enable JupyterLab server on meta node

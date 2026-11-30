@@ -43,10 +43,10 @@ I'll be preparing some tutorials on [Supabase self-hosting best practices](https
 
 ## PostgreSQL 17
 
-In "[PG12 EOL, PG17 Rises](/pg/pg12-eol-pg17-up/)", we already detailed PostgreSQL 17's new features and improvements.
+In "[PG12 EOL, PG17 Rises](/en/pg/pg12-eol-pg17-up/)", we already detailed PostgreSQL 17's new features and improvements.
 
 The most gratifying is the free performance improvement: PostgreSQL 17 reportedly has significant write performance gains. I tested it on a physical machine, and it's impressive.
-Compared to the tests against PostgreSQL 14 three years ago in "[How Powerful is PostgreSQL Really](/pg/pg-performence)", write performance has noticeably improved.
+Compared to the tests against PostgreSQL 14 three years ago in "[How Powerful is PostgreSQL Really](/en/pg/pg-performence/)", write performance has noticeably improved.
 
 For example, PG 14 with standard config had WAL write throughput around 110 MB/s — that was a software bottleneck, not hardware.
 Under PG 17, that number reaches 180 MB/s. Of course, turning off all safety switches can multiply performance further, but fair benchmarks don't play those games.
@@ -72,7 +72,7 @@ I'm pleased that a popular open-source cluster deployment project, postgresql-cl
 
 ![PostgreSQL Cluster's extension list includes the Pigsty repository](postgresql-cluster.jpg)
 
-For more details, see "[PostgreSQL Achieves Mastery: The Most Complete Extension Repository](/pg/pg-ext-repo/)".
+For more details, see "[PostgreSQL Achieves Mastery: The Most Complete Extension Repository](/en/pg/pg-ext-repo/)".
 Currently, there are quite a few new projects developing extensions with Rust + pgrx, and Pigsty includes **23** Rust extensions.
 If you have good extension recommendations, let me know — I'll evaluate and test them and add them to the repository ASAP.
 If you're a PostgreSQL extension author, we welcome you to submit your extension to the Pigsty repository — we can help you package and distribute it, solving the last-mile delivery problem.

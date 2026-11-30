@@ -45,11 +45,11 @@ Pigsty v4.0 重新从 AGPLv3 许可证改回了 Apache 2.0 宽松许可证。
 对于用户来说，当你在公司使用时，就不需要再和法务去 Battle 了，ISV 也可以用它放心地集成，作为各类软件与项目的底座。
 如果你想做一个自己的定制 PG 发行版，也完全可以在 Pigsty 的基础上进行，避免重复造轮子。
 
-关于变更的细节，这里就不展开讨论了，老冯专门写了一篇文章讨论这个事。《[从AGPL到Apache：Pigsty 协议变更的思考](/pg/pigsty-relicense)》。
+关于变更的细节，这里就不展开讨论了，老冯专门写了一篇文章讨论这个事。《[从AGPL到Apache：Pigsty 协议变更的思考](/pg/pigsty-relicense/)》。
 
 ## 监控焕新：Victoria 全家桶上位 {#observability}
 
-v4 最标志性的改动是用 [**Victoria 全家桶**](/db/victoria-stack) 替换掉了 Prometheus 和 Loki，并添加了 Tracing 能力。
+v4 最标志性的改动是用 [**Victoria 全家桶**](/db/victoria-stack/) 替换掉了 Prometheus 和 Loki，并添加了 Tracing 能力。
 
 VictoriaMetrics 是 Prometheus 的上位替代品，我们几年前在探探就大规模用过，效果惊人，用几分之一的资源实现了几倍的效果。
 
@@ -113,7 +113,7 @@ Pigsty v4 的一个核心目标，就是确保 PostgreSQL 18 成为生产可用�
 {.wide .expand}
 
 与此同时，我们还进一步优化了 PG 的默认参数配置策略。
-例如，允许用户配置新增的 `io_method` 以充分利用异步 IO 能力，并且启用了 `file_copy_method` = `clone`，以实现对 “[瞬间克隆数据库](/pg/pg-clone)” 的支持。
+例如，允许用户配置新增的 `io_method` 以充分利用异步 IO 能力，并且启用了 `file_copy_method` = `clone`，以实现对 “[瞬间克隆数据库](/pg/pg-clone/)” 的支持。
 PG 17/18 的新增参数和之前的老参数，我们都认真仔细地重新梳理了一遍，并根据更新过的业界最佳实践提供了表现良好的默认值。
 
 同时，提供 Oracle 兼容性的 IvorySQL 内核与 TDE 透明加密的 [Percona](https://pigsty.cc/docs/pgsql/kernel/percona/) 内核都提供了 PG 18 的版本支持。
@@ -147,7 +147,7 @@ Pigsty v4 也在安全方面做了大量工作，对照等保，SOC2 等合规�
 
 v4 新增的 JUICE 模块集成了 JuiceFS，可以把对象存储和 PostgreSQL 挂载成本地文件系统。
 最厉害的玩法是把数据和元数据都放到同一个 PG 里，实现 **文件系统和数据库的一致性 PITR**，
-详见《[PGFS：将数据库作为文件系统](/pg/pgfs)》。
+详见《[PGFS：将数据库作为文件系统](/pg/pgfs/)》。
 
 这解决了一个实际痛点：一个应用既有文件系统（存放知识库文件），又用了数据库。
 回滚时数据库 PITR 容易，文件系统难，两者保持一致更难。
@@ -168,7 +168,7 @@ VIBE 模块为 Vibe Coding 准备，是完全可选的。
 中国区域的部署，还会自动配置 Python/Node 的镜像源，安装速度快，不需要翻墙。
 
 最妙的是，我们还准备好了完整的 Claude Code 环境，可以一键帮你下载并配置好最新版本。
-只需[一行配置就能使用 CC + 国产 GLM 4.7](/db/claude-code-intro) 等，提供了各种便利的快捷方式，可以让 Claude Code 以 Sandbox 模式 YOLO 运行。
+只需[一行配置就能使用 CC + 国产 GLM 4.7](/ai/claude-code-intro/) 等，提供了各种便利的快捷方式，可以让 Claude Code 以 Sandbox 模式 YOLO 运行。
 还提供了一个监控 Claude Code 的 Grafana Dashboard，能让你实时了解你的 Agent 正在干什么、想什么。
 甚至还带了个 happy + tmux，让你能很方便的用手机语音指挥 CC 干活。
 
@@ -204,7 +204,7 @@ Pigsty 从第一天就坚持 **IaC（基础设施即代码）** + **CLI（命令
 ## 高可用优化：RTO/RPO 拆解与权衡 {#ha}
 
 除了 AI4PG 和 PG4AI，Pigsty v4 也在数据库服务的核心基本功上做了很多优化。
-之前也在 《[PostgreSQL 高可用到底怎么做？](/pg/pg-ha-sota)》这篇文章中详细介绍过。
+之前也在 《[PostgreSQL 高可用到底怎么做？](/pg/pg-ha-sota/)》这篇文章中详细介绍过。
 
 Pigsty 用户的场景很广泛：同机柜部署、跨机房容灾、跨大洲架构（延迟 200ms+、高丢包）。
 这些场景对高可用参数的要求完全不同。
@@ -227,7 +227,7 @@ Pigsty 用户的场景很广泛：同机柜部署、跨机房容灾、跨大洲�
 
 ## 瞬间克隆：瞬间复刻数据库与实例 {#pitr}
 
-不仅仅是高可用有改进，在 PITR 上也有了显著的优化 《[Git for Data: 瞬间克隆PG数据库](/pg/pg-clone)》。
+不仅仅是高可用有改进，在 PITR 上也有了显著的优化 《[Git for Data: 瞬间克隆PG数据库](/pg/pg-clone/)》。
 PostgreSQL 18 带来了瞬间克隆能力，这是 AI 应用特别需要的：快速、低成本地 Clone 一个副本。
 
 生产库可能几百 GB 甚至几个 TB，不可能直接在上面做测试。
@@ -275,7 +275,7 @@ PG 有了自己专门的 Crontab 列表，与系统的全局定时任务区别�
 
 ## Vibe 实战：品味与验收是护城河 {#vibe-coding}
 
-最后来聊一下 Pigsty v4 的工程实践吧，Pigsty v4.0 中 九成以上的代码都是 Claude Code 编写的。
+最后来聊一下 Pigsty v4 的工程实践吧。Pigsty v4.0 中九成以上的代码都是 Claude Code 编写的。
 我只负责三件事：提出思路，设计 API，验收结果。方法论分四个阶段：
 
 **设计**：扮演产品经理，与 AI 探讨生成设计文档。API 设计的品位 CC 还不够好，这部分必须亲自操刀。
@@ -307,8 +307,8 @@ Claude Code 有两件事情做得还不太理想：
 
 ## 完工软件：质量达到满意状态 {#finished}
 
-正如《[从AGPL到Apache：Pigsty 协议变更的思考](/pg/pigsty-relicense)》里说过的，我能给 v4.0 这个版本打一个 90 分的水准。
-SOTA AI 给出的结论也基本差不多：在 PostgreSQL 服务质量上，免费的 Pigsty 已经优于头部云 RDS ，在开源方案中也达到了顶尖水准。
+正如《[从AGPL到Apache：Pigsty 协议变更的思考](/pg/pigsty-relicense/)》里说过的，我能给 v4.0 这个版本打一个 90 分的水准。
+SOTA AI 给出的结论也基本差不多：在 PostgreSQL 服务质量上，免费的 Pigsty 已经优于头部云 RDS，在开源方案中也达到了顶尖水准。
 
 所以老冯觉得也差不多了，在文章开头说，Pigsty v4.0 可以称之为 “Finished Software”。
 
@@ -320,7 +320,7 @@ SOTA AI 给出的结论也基本差不多：在 PostgreSQL 服务质量上，免
 
 ## 进入 AI 时代：为 Agent 而生 {#ai-era}
 
-三年前，老冯写下 《[数据库需求金字塔](https://vonng.com/db/demand-pyramid/)》 ，就已经将 **智能自治数据库** 列为终极目标。
+三年前，老冯写下 《[数据库需求金字塔](/db/demand-pyramid/)》 ，就已经将 **智能自治数据库** 列为终极目标。
 彼时这只是愿景，而今天，它真正成为可能。
 
 Pigsty 从第一天起就坚持 IaC + CLI，把 GUI 只用于观测而非管控。很多人不理解：为什么不做个漂亮的控制台？

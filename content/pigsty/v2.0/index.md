@@ -12,7 +12,7 @@ tags: [Pigsty]
 
 [![Pigsty v2.0：开源 RDS PG 替代](featured.jpg)](https://github.com/pgsty/pigsty/releases/tag/v2.0.0)
 
-**2023/02/28**，**Pigsty  v2.0.0 正式发布**，带来了一系列重大的功能更新。
+**2023/02/28**，**Pigsty v2.0.0 正式发布**，带来了一系列重大的功能更新。
 
 现在 **PIGSTY** 是 "**P**ostgreSQL **I**n **G**reat **STY**le"的首字母缩写，即"**全盛状态的 PostgreSQL**"。而 Pigsty 的定位也不再是 “**开箱即用的 PostgreSQL 数据库发行版**”，变成了 “**Me Better** **开源 RDS PG 替代**”。
 
@@ -94,7 +94,7 @@ Pigsty 针对 PostgreSQL 提供了一套开箱即用，简单易用，精炼灵�
 
 Pigsty 提供了 Docker 模块与大量开箱即用的 Compose 模板。您可以使用 Pigsty 管理的高可用 PostgreSQL （以及 Redis 与 MinIO ）作为后端存储，以无状态的模式一键拉起这些软件：Gitlab、Gitea、Wiki.js、Odoo、Jira、Confluence、Habour、Mastodon、Discourse、KeyCloak 等等。如果您的应用需要一个靠谱的 PostgreSQL 数据库，Pigsty 也许是最简单的获取方案。
 
-Pigsty 也提供了与 PostgreSQL 紧密联系的应用开发工具集：PGAdmin4、PGWeb、ByteBase、PostgREST、Kong、以及 EdgeDB、FerretDB、Supabase 这些使用 PostgreSQL 作为存储的"上层数据库"。更奇妙的是，您完全可以基于 Pigsty 内置了的 Grafana 与 Postgres，以低代码的方式快速搭建起一个交互式的数据应用来，甚至还可以使用 Pigsty 内置的 ECharts 面板创造更有表现力的交互可视化作品。
+Pigsty 也提供了与 PostgreSQL 紧密联系的应用开发工具集：PGAdmin4、PGWeb、ByteBase、PostgREST、Kong、以及 EdgeDB、FerretDB、Supabase 这些使用 PostgreSQL 作为存储的"上层数据库"。更奇妙的是，您完全可以基于 Pigsty 内置的 Grafana 与 Postgres，以低代码的方式快速搭建起一个交互式的数据应用来，甚至还可以使用 Pigsty 内置的 ECharts 面板创造更有表现力的交互可视化作品。
 
 ![applications](applications.webp)
 
@@ -206,13 +206,13 @@ curl -L https://github.com/Vonng/pigsty/releases/download/v2.0.0/pigsty-pkg-v2.0
 - 创建用户/修改密码的操作将不再会在日志文件中留下痕迹。
 - Nginx 默认启用 SSL 支持（如需 HTTPS，您需要在系统中信任 `pigsty-ca`，或使用 Chrome `thisisunsafe`）
 - ETCD 全面启用 SSL 加密客户端与服务端对等通信
-- PostgreSQL 添加并默认启用了 SSL 支持，管理链接默认都使用 SSL 访问。
+- PostgreSQL 添加并默认启用了 SSL 支持，管理连接默认都使用 SSL 访问。
 - Pgbouncer 添加了 SSL 支持，出于性能考虑默认不启用。
 - Patroni 添加了 SSL 支持，并默认限制了管理 API 只能从本机与管理节点使用密码认证方可访问。
 - PostgreSQL 的默认密码认证方式由 `md5` 改为 `scram-sha-256`。
 - Pgbouncer 添加了认证查询支持，可以动态管理连接池用户。
 - pgBackRest 使用远端集中备份存储仓库时，默认使用 `AES-256-CBC` 加密备份数据。
-- 提供高安全等级配置模板：强制使用全局 SSL，并要求使用管理员证书登陆。
+- 提供高安全等级配置模板：强制使用全局 SSL，并要求使用管理员证书登录。
 - 所有默认 HBA 规则现在全部在配置文件中显式定义。
 
 ## 可维护性
@@ -381,7 +381,7 @@ MD5 (pigsty-pkg-v2.0.0-rc1.el9.x86_64.tgz) = 1362e2a5680fc1a3a014cc4f304100bd
 - 在 `redis.yml` 中为 Redis 集群加入任务添加 `-a password` 选项。
 - 在 `infra-rm.yml`.`remove infra data` 任务中补充缺失的默认值。
 - 修复 prometheus 监控对象定义文件的属主为 `prometheus` 用户。
-- 使用 管理员用户 而不是 root 去删除 DCS 中的元数据。
+- 使用管理员用户而不是 root 去删除 DCS 中的元数据。
 - 修复了由 grafana 9.4 bug 导致的问题：Meta 数据源缺失。
 
 #### 注意事项

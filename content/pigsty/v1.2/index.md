@@ -26,7 +26,7 @@ PostgreSQL 14 于上月发布，在各方面特别是可观测性上有显著改
 
 ## 仅监控部署模式
 
-第二个重要特性是 **仅监控部署模式**。此前 Pigsty 作为发行版，监控系统与部署方案浑然一体。但很多用户希望只使用 Pigsty 的监控系统来监控已有的数据库实例、云数据库、以及其他 RDS 产品与各类衍生版本。
+第二个重要特性是 **仅监控部署模式**。此前 Pigsty 作为发行版，监控系统与部署方案浑然一体。但很多用户希望只使用 Pigsty 的监控系统来监控已有的数据库实例、云数据库以及其他 RDS 产品与各类衍生版本。
 
 ![monitor-minio](monitor-minio.jpg)
 
@@ -44,7 +44,7 @@ PostgreSQL 14 于上月发布，在各方面特别是可观测性上有显著改
 
 ![monitor-only](monitor-only.jpg)
 
-尽管只有 PostgreSQL 本身的指标，但 Pigsty 监控系统的大部分功能仍可正常工作。经测试，Pigsty 也可直接用于监控 MatrixDB、GreenPlum 等 PostgreSQL 衍生/兼容数据库产品。
+尽管只有 PostgreSQL 本身的指标，但 Pigsty 监控系统的大部分功能仍可正常工作。经测试，Pigsty 也可直接用于监控 MatrixDB、Greenplum 等 PostgreSQL 衍生/兼容数据库产品。
 
 ## 配置模板精简
 

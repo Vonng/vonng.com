@@ -14,13 +14,13 @@ tags: [Pigsty]
 
 ## v0.4.0
 
-第二个公开测试版v0.4现已正式发行
+第二个公开测试版 v0.4 现已正式发行。
 
 Pigsty v0.4 对监控系统进行了整体升级改造，精心挑选了10个面板作为标准的Pigsty开源内容。同时，针对Grafana 7.3的不兼容升级进行了大量适配改造工作。使用升级的 `pg_exporter v0.3.1` 作为默认指标导出器，调整了监控报警规则的监控面板连接。
 
 ### Pigsty开源版
 
-Pigsty开源版选定了以下10个Dashboard作为开源内容。其他Dashboard作为可选的商业支持内容提供。
+Pigsty 开源版选定了以下 10 个 Dashboard 作为开源内容。其他 Dashboard 作为可选的商业支持内容提供。
 
   * PG Overview
   * PG Cluster
@@ -33,11 +33,11 @@ Pigsty开源版选定了以下10个Dashboard作为开源内容。其他Dashboard
   * PG Table Detail
   * Node
 
-尽管进行了少量阉割，这10个监控面板所涵盖的内容仍然可以吊打所有同类软件。
+尽管进行了少量阉割，这 10 个监控面板所涵盖的内容仍然可以吊打所有同类软件。
   
 ### 软件升级
 
-Pigsty v0.4进行了大量软件适配工作，包括：
+Pigsty v0.4 进行了大量软件适配工作，包括：
 
 * Upgrade to PostgreSQL 13.1, Patroni 2.0.1-4, add citus to repo.
 * Upgrade to [`pg_exporter 0.3.1`](https://github.com/Vonng/pg_exporter/releases/tag/v0.3.1)

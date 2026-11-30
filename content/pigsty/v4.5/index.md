@@ -13,7 +13,7 @@ tags: [Pigsty]
 Pigsty v4.5 正式发布。上一版发布的时候说过，5.0 之前可能会有一个 4.5 版本。现在它来了，只是做着做着发现，这个 “过渡版本” 塞得比正经大版本还满。
 
 本来老冯还想放更多的东西进来，但是正好赶上了一个关键时间节点，也就是 PostgreSQL 发布了紧急的号外小版本，修了 28 个 CVE 和 110 个 bug。
-很明显，这个小版本的升级优先级会非常高，所以我们也立刻跟进发布了 Pigsty v4.5
+很明显，这个小版本的升级优先级会非常高，所以我们也立刻跟进发布了 Pigsty v4.5。
 
 先拉个清单，v4.5 里有什么：
 
@@ -35,11 +35,11 @@ Pigsty v4.5 正式发布。上一版发布的时候说过，5.0 之前可能会�
 - **`plruby`**：Ruby 存储过程语言，连带 hstore / jsonb / ltree 三个类型转换子扩展一起打包。PL 语言拼图又补上一块，至于谁会真的用 Ruby 写存储过程，我也很好奇。
 - **`pgmemento`**：纯 SQL 实现的审计与数据变更追踪，给表上加一条完整的时光轴。
 - **`online_advisor`**：根据实际执行的查询在线给出索引建议。
-- **`pg_turbovec`**、**`pgcontext`**、**`pg_tiktoken_c`**：向量与 RAG 方向继续加码，
+- **`pg_turbovec`**、**`pgcontext`**、**`pg_tiktoken_c`**：向量与 RAG 方向继续加码。
 - 做 Agent 记忆的 `pgmnemo` 扩展。
 - 还有 `pgwasm`（WebAssembly）、`postbis`（生物信息序列）、`qdgc`（地理网格，含 PostGIS 子扩展）、`pg_vault_tde`（对接 Vault 的透明加密）这些各有各用处。
 
-除了上新，这一轮还把几乎所有 Rust 扩展迁移到 pgrx 0.19.1 ，整体重新构建了一遍。表面上看很多包版本号没变，背后是整个构建矩阵的重跑。
+除了上新，这一轮还把几乎所有 Rust 扩展迁移到 pgrx 0.19.1，整体重新构建了一遍。表面上看很多包版本号没变，背后是整个构建矩阵的重跑。
 
 移除了两个：`pg_analytics`（上游已归档）和 `spat`（废弃的 alpha 项目）。另外有五个扩展（`emailaddr`、`explain_ui`、`oidc_validator`、`pg_summarize`、`smlar`）因为上游没有提供许可证，从默认安装组里移了出来，软件包都还在，只是从默认安装集里去掉了。
 
@@ -50,7 +50,7 @@ Pigsty v4.5 正式发布。上一版发布的时候说过，5.0 之前可能会�
 
 ## Silo：对象存储换芯
 
-MinIO 的事，老读者都熟：上游把管理界面砍成登录页，社区版接近弃疗，我 fork 了一份续命，修了 CVE，写过《[**MinIO已死**](/db/minio-is-dead)》和《[**续命 MinIO：承诺兑现**](/db/minio-promise-kept)》。
+MinIO 的事，老读者都熟：上游把管理界面砍成登录页，社区版接近弃疗，我 fork 了一份续命，修了 CVE，写过《[**MinIO已死**](/db/minio-is-dead/)》和《[**续命 MinIO：承诺兑现**](/db/minio-promise-kept/)》。
 这个分支后来有了自己的名字：**Silo**，筒仓。猪圈（Pigsty）旁边立一个饲料塔（Silo），再配上包管理器小猪（pig）和仓库工具母猪（sow），一家人整整齐齐。
 
 v4.5 把这件事做到了头：**MINIO 模块现在部署并且只部署 Silo**，`minio_type` 参数目前唯一合法值就是 `silo`。
@@ -72,7 +72,7 @@ v4.5 把这件事做到了头：**MINIO 模块现在部署并且只部署 Silo**
 
 ## Valkey：Redis 之外的选项
 
-Redis 许可证的 Drama 我写过不少，比如《[**Redis不开源是"开源"之耻，更是公有云之耻**](/db/redis-oss)》。
+Redis 许可证的 Drama 我写过不少，比如《[**Redis不开源是"开源"之耻，更是公有云之耻**](/db/redis-oss/)》。
 后来 Redis 8 又回到了 AGPL，但社区分叉出来的 Valkey 已经自成一派：Linux 基金会背书，主流发行版全都收了。总有用户问：Pigsty 能不能用 Valkey？
 
 现在可以了：`redis_type: valkey`，一个参数的事。我没有想好要不要把 Valkey 作为默认的 redis 替代，但这个决定应该在 5.0 落地。
@@ -80,7 +80,7 @@ Redis 许可证的 Drama 我写过不少，比如《[**Redis不开源是"开源"
 设计上我们刻意做成了 "无感切换"：装的是 `valkey-server` / `valkey-cli`，但配置路径、数据目录、服务名、监控 job、模块参数全部沿用 `redis` 命名空间。
 已有的清单、面板、告警规则一行都不用改。注意引擎选择以集群为单位，同一套集群别混着用；存量 Redis 集群要切 Valkey，请先在测试环境演练，数据与复制兼容性自己验证过再动手。
 
-顺便说一句，老冯还在打包 Valkey 的时候挖出了官方上游和 Debian 里的一个 Bug —— 《[**上游没有的 Bug，为什么会出现在官方包里？**](/db/valkey-bug)》。
+顺便说一句，老冯还在打包 Valkey 的时候挖出了官方上游和 Debian 里的一个 Bug —— 《[**上游没有的 Bug，为什么会出现在官方包里？**](/db/valkey-bug/)》。
 
 这次 Redis/Valkey 的 systemd 单元也顺手改成了 `Type=notify`，启动超时放宽到 1800 秒，
 大实例加载数据不会再被 systemd 掐死。拓扑构建、密码处理、移除保护也都加固了一轮。
@@ -107,7 +107,7 @@ Redis 许可证的 Drama 我写过不少，比如《[**Redis不开源是"开源"
 
 ## MySQL：没想到吧
 
-说好的《[**PostgreSQL 正在吞噬数据库世界**](/pg/pg-eat-db-world)》呢？怎么反手就在 Pigsty 里发了个 MySQL 模块？
+说好的《[**PostgreSQL 正在吞噬数据库世界**](/pg/pg-eat-db-world/)》呢？怎么反手就在 Pigsty 里发了个 MySQL 模块？
 
 现实世界里 MySQL 存量巨大，很多用户的处境是新业务上 PG，老业务的 MySQL 还得养着；或者已经下定决心迁移，但迁完之前，这几十套 MySQL 总得有人管。
 与其让用户为了遗留系统再单独搭一套监控、备份、高可用体系，不如让 Pigsty 的底座顺手把它管起来 —— 反正监控告警、备份恢复、集群编排这些基础设施本来就是通用的。
@@ -117,13 +117,13 @@ Redis 许可证的 Drama 我写过不少，比如《[**Redis不开源是"开源"
 v4.5 的 [**MYSQL 模块**](https://pigsty.cc/docs/mysql/)（试点）长这样：
 
 - 锚定 **MySQL 8.4 LTS**，软件包来自官方社区仓库，配 Percona XtraBackup。
-- 支持单机实例，或三节点 **InnoDB Cluster**（组复制），带 MySQL Shell 与 MySQL Router；成员数只接受 1 或 3
+- 支持单机实例，或三节点 **InnoDB Cluster**（组复制），带 MySQL Shell 与 MySQL Router；成员数只接受 1 或 3。
 - 用户与数据库声明式置备（`mysql_users` / `mysql_databases`），XtraBackup 定时全量备份，TLS 默认启用。
 - `mysql_parameters` 可以调参，但复制、TLS 与平台保留参数受保护，想用 `loose_` / `skip_` 这类前缀绕过去是不行的。
 - 监控五个面板：Overview / Cluster / Instance / Replication / Alert，mysqld_exporter 接入统一的服务发现与告警。
 - 移除剧本 `mysql-rm.yml` 是所有模块里最保守的：目标主机没有 MySQL 身份就直接失败退出，绝不 "顺手清理"。
 
-demo 模板：`conf/demo/mysql.yml`。另外，如果你要的其实是 "让 PG 说 MySQL 协议"，Pigsty 里还有 [**OpenHalo**](/pg/openhalo-mysql) 这个选项。
+demo 模板：`conf/demo/mysql.yml`。另外，如果你要的其实是 "让 PG 说 MySQL 协议"，Pigsty 里还有 [**OpenHalo**](/pg/openhalo-mysql/) 这个选项。
 
 ## 零碎清单
 
@@ -131,8 +131,7 @@ demo 模板：`conf/demo/mysql.yml`。另外，如果你要的其实是 "让 PG 
 
 ### FERRET 模块拆分
 
-独立的 FERRET 模块和 `mongo.yml` 剧本移除了。MongoDB 兼容这件事现在拆成两层：PostgreSQL 加 DocumentDB 扩展负责数据层（用 `conf/mongo.yml` 配置模板）
-，FerretDB 作为 Docker 应用负责协议层。原来的 ferretdb systemd 服务、专属监控和面板不再提供。这样职责更清楚：数据的事归数据库，协议翻译的事归容器。
+独立的 FERRET 模块和 `mongo.yml` 剧本移除了。MongoDB 兼容这件事现在拆成两层：PostgreSQL 加 DocumentDB 扩展负责数据层（用 `conf/mongo.yml` 配置模板），FerretDB 作为 Docker 应用负责协议层。原来的 ferretdb systemd 服务、专属监控和面板不再提供。这样职责更清楚：数据的事归数据库，协议翻译的事归容器。
 
 另一个更重要的原因是 FerretDB 看上去已经不再维护了。老冯知道背后的原因是 MongoDB 把 FerretDB 给告了，
 但是它不敢告微软出品的 DocumentDB，所以 FerretDB 现在并入到 DocumentDB 的模板里面了

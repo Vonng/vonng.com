@@ -12,9 +12,9 @@ tags: [Pigsty]
 
 [![Pigsty v2.6：PG 踢馆 OLAP（图 1）](featured.webp)](https://github.com/pgsty/pigsty/releases/tag/v2.6.0)
 
-二月的最后一天里，Pigsty v2.6 正式发布了 🎉。这个版本正式使用 PostgreSQL 16  作为默认的大版本，并引入了一系列全新的扩展，包括 [**ParadeDB**](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486913&idx=1&sn=3b7d8cf3f0e323932aba52c897f3c7a4&chksm=fe4b381ac93cb10cc6175c4c7978b5903946d369fe0084fbae5edf76ab08d84134260f28dffc&scene=21#wechat_redirect) 与 DuckDB ，让 PostgreSQL 的 OLAP 分析能力提高到一个全新的水准，喊一声 HTAP 标杆，数据库全能王当之无愧。
+二月的最后一天里，Pigsty v2.6 正式发布了 🎉。这个版本正式使用 PostgreSQL 16 作为默认的大版本，并引入了一系列全新的扩展，包括 [**ParadeDB**](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486913&idx=1&sn=3b7d8cf3f0e323932aba52c897f3c7a4&chksm=fe4b381ac93cb10cc6175c4c7978b5903946d369fe0084fbae5edf76ab08d84134260f28dffc&scene=21#wechat_redirect) 与 DuckDB，让 PostgreSQL 的 OLAP 分析能力提高到一个全新的水准，喊一声 HTAP 标杆，数据库全能王当之无愧。
 
-此外，我们还全面翻新了 Pigsty 官方网站、文档与博客，提出了更为凝练的六条核心价值主张。在全球范围内，我们使用了由 Cloudflare 支持的全新域名 **pigsty.io** 。作为默认的官方站地址与仓库地址。原有的 pigsty.cc 域名、网站、仓库继续在国内作为镜像提供服务。
+此外，我们还全面翻新了 Pigsty 官方网站、文档与博客，提出了更为凝练的六条核心价值主张。在全球范围内，我们使用了由 Cloudflare 支持的全新域名 **pigsty.io** 作为默认的官方站地址与仓库地址。原有的 pigsty.cc 域名、网站、仓库继续在国内作为镜像提供服务。
 
 最后，我们还正式推出了明码标价的 Pigsty 专业版与服务订阅，为那些需要更强支持力度的用户提供进阶功能与兜底选项。
 
@@ -70,7 +70,7 @@ Pigsty 的六条缩写正好构成 PIGSTY 首字母缩写 —— 除了 **P**ost
 
 ![web1.jpg](web1.jpg)
 
-而真正的内容，都在文档目录里，我们重新梳理设计了文档的目录结构
+而真正的内容，都在文档目录里，我们重新梳理设计了文档的目录结构。
 
 ![web2.jpg](web2.jpg)
 
@@ -82,7 +82,7 @@ Pigsty 的六条缩写正好构成 PIGSTY 首字母缩写 —— 除了 **P**ost
 
 ![web4.jpg](web4.jpg)
 
-与此同时， Pigsty 提供的软件源也有了全球的镜像仓库，由 Cloudflare R2 强力驱动。并托管在 Cloudflare 上，为全球用户都带来丝滑的访问体验（当然国内可以继续使用 pigsty.cc ）。
+与此同时，Pigsty 提供的软件源也有了全球的镜像仓库，由 Cloudflare R2 强力驱动，并托管在 Cloudflare 上，为全球用户都带来丝滑的访问体验（当然国内可以继续使用 pigsty.cc）。
 
 ## PostgreSQL 16 成为默认版本
 

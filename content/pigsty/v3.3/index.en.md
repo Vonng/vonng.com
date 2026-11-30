@@ -20,7 +20,7 @@ This version focuses on three key areas: **extensions**, **website deployment**,
 
 PostgreSQL is renowned for its rich extension mechanism, fostering a vast database ecosystem. Pigsty takes PostgreSQL's extension capabilities to the extreme.
 
-A year ago when "[PostgreSQL is Eating the Database World](/pg/pg-eat-db-world)" was published, Pigsty had about 150 available extensions, primarily from PG built-ins (70) and the official PGDG repository.
+A year ago when "[PostgreSQL is Eating the Database World](/en/pg/pg-eat-db-world/)" was published, Pigsty had about 150 available extensions, primarily from PG built-ins (70) and the official PGDG repository.
 
 ![Pigsty v3.3: 404 Extensions, Turnkey Apps, New Website — 400+ Extensions Available (figure 2)](ext-growth.jpg)
 

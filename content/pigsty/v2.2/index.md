@@ -24,7 +24,7 @@ Pigsty v2.2 发布了 🎉，欢迎大家尝鲜！ 地表最强 PostgreSQL 监�
 
 Pigsty v2.2 中，对监控面板进行了彻底的重制，充分利用 Grafana v10 的新特性，为用户带来耳目一新的可视化体验。
 
-最直观的变化是色彩。Pigsty v2.2 采用了全新的配色方案.以 PGSQL Overview 面板为例，新配色方案降低了饱和度，整体视觉体验比旧版本更加协调美观。
+最直观的变化是色彩。Pigsty v2.2 采用了全新的配色方案。以 PGSQL Overview 面板为例，新配色方案降低了饱和度，整体视觉体验比旧版本更加协调美观。
 
 ![图片](01-pgsql-overview-v20.jpg)
 
@@ -74,7 +74,7 @@ Etcd Overview 则使用 State Timeline 来可视化 DCS 服务的可用性状态
 
 ![图片](09-etcd-overview.jpg)
 
-当 DCS 出现故障时，依赖 ETCD 进行高可用的 PostgreSQL 集群默认会启用 FailSafeMode：在确认所有集群成员可达，不是自身而是DCS故障的前提下，可以避免出现主库降级的故障。而这一点，也会在 PG 的监控中体现出来
+当 DCS 出现故障时，依赖 ETCD 进行高可用的 PostgreSQL 集群默认会启用 FailSafeMode：在确认所有集群成员可达，不是自身而是DCS故障的前提下，可以避免出现主库降级的故障。而这一点，也会在 PG 的监控中体现出来。
 
 ![图片](10-pg-failsafe.jpg)
 
@@ -144,7 +144,7 @@ PGSQL Databases 展示了集群层面的数据库统计指标。例如，在 pg-
 
 ![图片](24-pgsql-table.jpg)
 
-相应地，您也可以获取（具有相同执行计划）的同一类 SQL 的详细信息。
+相应地，您也可以获取具有相同执行计划的同一类 SQL 的详细信息。
 
 ![图片](25-pgsql-query-1.jpg)
 
@@ -184,7 +184,7 @@ Pigsty v2.2 提供了基于 libvirt 的 Vagrantfile 模板，您只需要调整�
 
 **bash -c "$(curl -fsSL http://get.pigsty.cc/latest)"**
 
-一行命令，即可在全新机器上完整安装 Pigsty. 如果您想要尝鲜 beta 版本，将 latest 换为 beta 即可。对于没有互联网访问的特殊环境，您也可以使用以下链接下载 Pigsty，以及打包了所有软件的离线安装包：
+一行命令，即可在全新机器上完整安装 Pigsty。如果您想要尝鲜 beta 版本，将 latest 换为 beta 即可。对于没有互联网访问的特殊环境，您也可以使用以下链接下载 Pigsty，以及打包了所有软件的离线安装包：
 
 ```bash
 http://get.pigsty.cc/v2.2.0/pigsty-v2.2.0.tgz

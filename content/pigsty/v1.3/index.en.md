@@ -132,7 +132,7 @@ Additionally, v1.3 includes improvements to the semi-automated database migratio
 
 **Monitor Deployment**
 
-- Grafana datasources auto-register during monitor-only deployment
+- Grafana data sources auto-register during monitor-only deployment
 
 **Software Upgrades**
 

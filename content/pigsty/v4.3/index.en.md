@@ -21,7 +21,7 @@ Core components such as Supabase, pgEdge, PolarDB, Grafana, and MinIO also get a
 On GitHub, 5,000 stars is a useful line in the sand. It is where an open-source project starts to look "mainstream" rather than merely interesting.
 The most practical perk is surprisingly mundane: you become eligible for free ChatGPT / Claude subscriptions.
 
-Pigsty [recently crossed that line](/pg/extension-504/): it now has 5,066 stars. There are 11,621 GitHub repositories with more stars than that, which puts Pigsty roughly around the top 10,000 repos, or the top 0.005% of GitHub projects.
+Pigsty [recently crossed that line](/en/pg/extension-504/): it now has 5,066 stars. There are 11,621 GitHub repositories with more stars than that, which puts Pigsty roughly around the top 10,000 repos, or the top 0.005% of GitHub projects.
 For a database distribution, that number carries more weight than it would in many trendier categories. By GitHub stars, Pigsty is now the No.3 PostgreSQL distribution overall, and the No.1 Linux-native PostgreSQL distribution.
 
 What surprised me more was the traffic to Pigsty.io. In March, monthly unique visitors were still below 20 million. By the end of April, they had crossed 100 million.
@@ -120,7 +120,7 @@ In v4.2.2, the EL side had already moved to etcd 3.6.10 and Patroni 4.1.1. The D
 
 ## MinIO CVE Fix
 
-I forked MinIO earlier, fixed several CVEs in April, and wrote about the background in [Keeping MinIO Alive, Promise Kept](/en/db/minio-promise-kept). Read that post if you want the details.
+I forked MinIO earlier, fixed several CVEs in April, and wrote about the background in [Keeping MinIO Alive, Promise Kept](/en/db/minio-promise-kept/). Read that post if you want the details.
 Pigsty v4.3 ships the fixed build: `20260417000000`.
 
 The fixes cover OIDC/JWT, LDAP STS login, replication headers, S3 Select, unsigned-trailer signature verification, and a few adjacent paths. For Pigsty users, the important part is not the exploit mechanics. The important part is that the object storage package has moved to a fixed version, and the offline bundles have been refreshed too.

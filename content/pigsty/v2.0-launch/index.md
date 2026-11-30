@@ -52,7 +52,7 @@ PGSQL 已经是足够完美的数据库内核引擎发动**机**，
 
 认为自己开起赛车来，比舒马赫还要牛**逼**。
 
-能干好这件事的，数据库内核原厂没戏
+能干好这件事的，数据库内核原厂没戏，
 
 只能靠资深甲方用户的 DBA 老司**机**。
 
@@ -116,7 +116,7 @@ Pigsty 使用 AGPLv3 完全开源彻底免**费**，
 
 说了这么多引子，终于迎来今天分享的正主。
 
-v2 版本的 Pig**sty**，从 开箱即用的数据库发行版 变为
+v2 版本的 Pig**sty**，从开箱即用的数据库发行版变为
 
 **本地优先的** RDS PG 开源上位替**代**！
 
@@ -126,7 +126,7 @@ v2 版本的 Pig**sty**，从 开箱即用的数据库发行版 变为
 
 HTAP、存算分**离**
 
-Serverless，湖仓一**体**.
+Serverless，湖仓一**体**。
 
 可惜技术名字对用户来说没有意**义**，
 
@@ -134,7 +134,7 @@ Serverless，湖仓一**体**.
 
 Observability & Controllability；Reliability & Extensibility；
 
-Scalability & Maintainability，以及 Simplicity，and Security
+Scalability & Maintainability，以及 Simplicity and Security。
 
 当然有些用户会看 niubili**ty**，
 
@@ -162,7 +162,7 @@ Scalability & Maintainability，以及 Simplicity，and Security
 
 坎卦，水洊至习坎，君子以常德行；Pigsty 可以针对环境自动优化参数，确保 PostgreSQL 的性能可以在现代硬件条件下充分发挥：单机可达数万并发连接/百万级单点查询 QPS/几十万级点写入 TPS。
 
-**可维护性（Maintainability）** 是火；离卦，明两作离，·大人以继明照于四方；Pigsty 允许在线摘除添加实例以扩缩容，Switchover/滚动升级进行升降配，提供基于逻辑复制的不停机蓝绿部署迁移方案，将系统对维护窗口的需求压缩至亚秒级。
+**可维护性（Maintainability）** 是火；离卦，明两作离，·大人以继明照于四方；Pigsty 允许在线摘除、添加实例以扩缩容，Switchover/滚动升级进行升降配，提供基于逻辑复制的不停机蓝绿部署迁移方案，将系统对维护窗口的需求压缩至亚秒级。
 
 **安全性（Security）** 是雷；震卦，洊雷震，君子以恐惧修省；Pigsty 提供了一套遵循最小权限原则的访问控制模型，并带有各种安全特性开关：流复制同步提交防丢失，数据目录校验和防腐败，网络流量 SSL 加密防监听，远程备份 AES-256 防泄漏。让用户不再操心数据库安全性的问题。
 
@@ -170,7 +170,7 @@ Scalability & Maintainability，以及 Simplicity，and Security
 
 **可靠性（Reliability）** 是山；艮卦，兼山艮，君子以思不出其位；Pigsty 提供了故障自愈的高可用架构应对硬件问题，也提供开箱即用的 PITR 时间点恢复为人为删库与软件缺陷兜底，并通过长时间、大规模的生产环境运行与高可用演练验证其可靠性。
 
-**可扩展性（Extensibility）** 是泽：兑卦，丽泽兑，君子以朋友讲习；Pigsty 深度整合 PostgreSQL 生态三大核心扩展 PostGIS、TimescaleDB、Citus、以及大量扩展插件；还有完整的 Prometheus / Grafana 全家桶，以及 MINIO，ETCD，Redis、Greenplum 等组件的监控与高可用部署，来与 PostgreSQL 配合使用；
+**可扩展性（Extensibility）** 是泽：兑卦，丽泽兑，君子以朋友讲习；Pigsty 深度整合 PostgreSQL 生态三大核心扩展 PostGIS、TimescaleDB、Citus 以及大量扩展插件；还有完整的 Prometheus / Grafana 全家桶，以及 MINIO、ETCD、Redis、Greenplum 等组件的监控与高可用部署，来与 PostgreSQL 配合使用。
 
 ---
 
@@ -206,9 +206,9 @@ Pigsty —— 让天下没有难用的数据库。
 
 One is enough to change the ga**me**!
 
-云吃开源，谁来吃云？还看 Cloud Nati**ve**！️
+云吃开源，谁来吃云？还看 Cloud Nati**ve**！
 
-这是从云厂商 夺回软件自由的 伟大运动，
+这是从云厂商夺回软件自由的伟大运动，
 
 而其图景还缺少最后一块拼**图**！
 

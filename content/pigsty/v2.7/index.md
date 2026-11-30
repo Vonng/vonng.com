@@ -26,7 +26,7 @@ tags: [Pigsty]
 
 ## 扩展尽入吾彀中
 
-在《[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world)》一文中，我抛出了一个观点：PostgreSQL 并不是一个简单的关系型数据库，而是一个数据管理的抽象框架，具有囊括一切，吞噬整个数据库世界的力量。
+在《[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)》一文中，我抛出了一个观点：PostgreSQL 并不是一个简单的关系型数据库，而是一个数据管理的抽象框架，具有囊括一切，吞噬整个数据库世界的力量。
 
 而 PG 之所以能做到这一点，除了 **开源**、**先进** 这两点外，真正的秘诀在于 **扩展** —— **极致可扩展性，与繁荣的扩展生态** 是 PostgreSQL 独一无二的特点，也是它从无数数据库中脱颖而出的法宝与秘诀。
 
@@ -105,7 +105,7 @@ select {
 derive db_version = s"version()"
 ```
 
-同时，新加入 Pigsty 的 **plv8** 扩展，允许你使用 Javascript 在 PostgreSQL 中编写存储过程，PostgreSQL 的存储过程语言支持之丰富，实在是让人惊叹！
+同时，新加入 Pigsty 的 **plv8** 扩展，允许你使用 JavaScript 在 PostgreSQL 中编写存储过程，PostgreSQL 的存储过程语言支持之丰富，实在是让人惊叹！
 
 ![pl](pl.jpg)
 
@@ -113,7 +113,7 @@ derive db_version = s"version()"
 
 构建在它基础上的 [**`pg_tier`**](https://web.archive.org/web/2/https://github.com/tembo-io/pg_tier)，更是提供了便利的分级冷存储功能 —— 你可以将 PG 中很少访问的海量冷存储，用 SQL 轻松归档到 S3 / MinIO 上去！
 
-如果您觉得仅仅是 Parquet 太不过瘾，那么由 ParadeDB 提供的 [**`pg_lakehouse`**](https://github.com/paradedb/pg_analytics)，则把这件事拔高到了一个新高度 —— 你现在可以直接将 PG 作为湖仓使用，读取 S3 / MinIO / 本地文件系统上的 Parquet，CSV，JSON，Avro，DeltaLake，以及 后续的 ORC 格式文件，用于湖仓数据分析！
+如果您觉得仅仅是 Parquet 太不过瘾，那么由 ParadeDB 提供的 [**`pg_lakehouse`**](https://github.com/paradedb/pg_analytics)，则把这件事拔高到了一个新高度 —— 你现在可以直接将 PG 作为湖仓使用，读取 S3 / MinIO / 本地文件系统上的 Parquet，CSV，JSON，Avro，DeltaLake，以及后续的 ORC 格式文件，用于湖仓数据分析！
 
 ```sql
 CREATE EXTENSION pg_lakehouse;
@@ -153,7 +153,7 @@ SELECT COUNT(*) FROM trips;
 (1 row)
 ```
 
-当然，同样由 ParadeDB 出品的 **pg_analytics** 与 **pg_search** 扩展也非常值得一提，前者提供了第一梯队的分析性能，而后者提供了 ElasticSearch BM25 全文检索能力的的 PG 替代品。
+当然，同样由 ParadeDB 出品的 **pg_analytics** 与 **pg_search** 扩展也非常值得一提，前者提供了第一梯队的分析性能，而后者提供了 ElasticSearch BM25 全文检索能力的 PG 替代品。
 
 此外，Tembo 也提供了四个使用 Rust 编写的实用 PG 扩展，例如，他们出品的 **pgmq** 就可以在 PG 上提供一个轻量的消息队列 API，类似于 AWS 的 SQS 与 RSMQ，作为 **pgq** 的替代与补充。
 
@@ -219,11 +219,11 @@ SELECT COUNT(*) FROM trips;
 
 这些扩展之间，许多都可以相互组合使用，产生协同效应，产生 1+1 >> 2 的神奇效果。
 
-正如 TimescaleDB CEO Ajay 在 《[为什么 PostgreSQL 是未来数据的基石？](/pg/pg-for-everything)》 一文中所述，**PostgreSQL 正在成为事实上的数据库标准**。
+正如 TimescaleDB CEO Ajay 在 《[为什么 PostgreSQL 是未来数据的基石？](/pg/pg-for-everything/)》 一文中所述，**PostgreSQL 正在成为事实上的数据库标准**。
 
-通过极致可扩展性的魔法，PostgreSQL **集异璧之大成**，做到了守正出奇，实现了主干极致稳定性与功能敏捷性的统一 **。** 扎实的基本盘配上惊人的演进速度，让它成为了数据库世界中的一个异数，彻底改变了数据库世界的游戏规则。
+通过极致可扩展性的魔法，PostgreSQL **集异璧之大成**，做到了守正出奇，实现了主干极致稳定性与功能敏捷性的统一。扎实的基本盘配上惊人的演进速度，让它成为了数据库世界中的一个异数，彻底改变了数据库世界的游戏规则。
 
-时至当下，PostgreSQL 已是不可挡。而 Pigsty 让 PostgreSQL 如虎添翼，插上一对起飞的翅膀。
+时至当下，PostgreSQL 已势不可挡。而 Pigsty 让 PostgreSQL 如虎添翼，插上一对起飞的翅膀。
 
 ## 国产信创数据库？
 
@@ -345,7 +345,7 @@ Pigsty 专业版与开源的区别主要在于兼容性与功能模块，例如 
 - [pg_jsonschema](https://github.com/supabase/pg_jsonschema) v0.3.1：提供 JSON Schema 校验的 PostgreSQL 扩展
 - [wrappers](https://github.com/supabase/wrappers) v0.3.1：由 Supabase 提供的 PostgreSQL 外部数据封装器集合
 - [pgmq](https://github.com/tembo-io/pgmq) v1.5.2：轻量级消息队列，类似于 AWS SQS 和 RSMQ
-- [pg_tier](https://web.archive.org/web/2/https://github.com/tembo-io/pg_tier) v0.0.3：支将将冷数据分级存储到 AWS S3
+- [pg_tier](https://web.archive.org/web/2/https://github.com/tembo-io/pg_tier) v0.0.3：支持将冷数据分级存储到 AWS S3
 - [pg_vectorize](https://github.com/tembo-io/pg_vectorize) v0.15.0: 在 PG 中实现 RAG 向量检索的封装
 - [pg_later](https://github.com/tembo-io/pg_later) v0.1.0：现在执行 SQL，并在稍后获取结果
 - [pg_idkit](https://github.com/VADOSWARE/pg_idkit) v0.2.3：生成多种流行类型的标识符（UUID）
@@ -357,7 +357,7 @@ Pigsty 专业版与开源的区别主要在于兼容性与功能模块，例如 
 当然，也有一些使用原生 C 和 C++ 开发的强力扩展：
 
 - [parquet_s3_fdw](https://github.com/pgspider/parquet_s3_fdw) 1.1.0：从 S3 存取 Parquet 格式文件，作为湖仓之用
-- [plv8](https://github.com/plv8/plv8) 3.2.2：使用 V8 引擎，允许在 PostgreSQL 中使用 Javascript 语言编写存储过程
+- [plv8](https://github.com/plv8/plv8) 3.2.2：使用 V8 引擎，允许在 PostgreSQL 中使用 JavaScript 语言编写存储过程
 - [md5hash](https://github.com/tvondra/md5hash) 1.0.1：用于存储原生 MD5 哈希数据类型，而非文本。
 - [pg_tde](https://github.com/percona/pg_tde) 1.0 alpha：PostgreSQL 的实验性加密存储引擎。
 - [pg_dirtyread](https://github.com/df7cb/pg_dirtyread) 2.6：从 PostgreSQL 表中读取未清理的死元组，用于脏读

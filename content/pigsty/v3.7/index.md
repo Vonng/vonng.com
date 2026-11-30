@@ -124,7 +124,7 @@ curl https://repo.pigsty.cc/get | bash -s v3.7.0
 - 新增 EL10 / Debian 13 操作系统支持，总数达 14 个！
 - 新增 PostgresQL 扩展数量，总数达到 437 个！
 - 支持了 Ansible 2.19 破坏性重构以后的版本！
-- Supabase，PolarDB, IvorySQL, Percona 内核更新至最新版本！
+- Supabase、PolarDB、IvorySQL、Percona 内核更新至最新版本！
 - 优化了 PG 默认参数的设置逻辑，更充分利用资源。
 
 ### 版本更新

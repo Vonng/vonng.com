@@ -20,7 +20,7 @@ Pigsty v2.0 旨在为用户提供一个开源的，更好的云数据库 RDS for
 
 - 支持 EL 7，8，9 及兼容发行版（RHEL，CentOS，Rocky，Oracle，Alma）
 
-- 开箱即用的原地时间点恢复支持 （pgbackrest）
+- 开箱即用的原地时间点恢复支持（pgbackrest）
 
 - 自适配的节点与数据库配置模板，根据机型规格自动调优
 
@@ -38,7 +38,7 @@ Pigsty v2.0 旨在为用户提供一个开源的，更好的云数据库 RDS for
 
 ### META
 
-Pigsty v2 现在添加了新的 `meta_ip` 参数，在配置过程中配置为当前节点的首要 IP 地址，可以在其他变量中引用。例如，当您想使用 备份 Infra 节点时，可以直接通过修改此参数，一次性修改 DNS，NTP，Grafana，Loki 中的引用。
+Pigsty v2 现在添加了新的 `meta_ip` 参数，在配置过程中配置为当前节点的首要 IP 地址，可以在其他变量中引用。例如，当您想使用备份 Infra 节点时，可以直接通过修改此参数，一次性修改 DNS，NTP，Grafana，Loki 中的引用。
 
 v2 在配置时自动检测环境并配置 `region` （也可以手工制定），Pigsty 会根据区域自动设置一些地理相关的变量，例如上游仓库的镜像地址，NTP 服务子区域等。这一功能主要用于在大陆地区避免 GFW 干扰，加快下载速度。
 
@@ -68,7 +68,7 @@ V2 将提供专用的剧本 `etcd.yml` 以部署 ETCD 集群。并提供了专�
 
 新增的 `node_id` 角色，将统一收集节点信息，并配置节点的身份参数。
 
-所有 `nodes` 名称 现在统一收敛至 `node` 单数形式。
+所有 `nodes` 名称现在统一收敛至 `node` 单数形式。
 
 Chrony 将成为默认的 NTP 服务，替代 NTPD。
 
@@ -84,11 +84,11 @@ Tuned 模板中，将自动以 HugePage 的形式分配 26% 的内存专供 Post
 
 修改用户密码的操作记录现在将从 PG 日志中移除，以避免意外泄漏。
 
-新的 `scram-sha-256`  将取代 `md5`，成为 Pigsty 中 PG 默认的密码认证方式，以提高安全性。
+新的 `scram-sha-256` 将取代 `md5`，成为 Pigsty 中 PG 默认的密码认证方式，以提高安全性。
 
 新增的 `monitor.pgbouncer_auth` 函数用于连接池的 Auth Query，仅超级用户可本地访问。
 
-默认模板中创建了`file_fdw`，并添加了一个名为 `fs` 的`foreign server`，基于此提供了几张外部表用于展示 Patroni 集群信息与配置，以及 Pgbackrest 备份信息，仅监控用户可以访问。
+默认模板中创建了 `file_fdw`，并添加了一个名为 `fs` 的 `foreign server`，基于此提供了几张外部表用于展示 Patroni 集群信息与配置，以及 Pgbackrest 备份信息，仅监控用户可以访问。
 
 现在，`/pg/conf` 将收拢 Postgres，Patroni，Pgbouncer，pgbackrest，Haproxy，VipManager 的配置文件，创建快捷软链，便于集中访问与调整。
 
@@ -106,7 +106,7 @@ Patroni 现在可以对 REST API 启用 SSL，默认不启用，因为健康检�
 
 现在，一个专用的 `pg_id` 角色将用于收集数据库节点的基本信息（CPU，内存，磁盘等），Patroni 标签中添加了机器配置规格的信息，可直观浏览集群规格。
 
-现在 Patroni 的配置模板收敛至 `oltp` , `olap`, `crit`, `tiny` 四种，每一种根据经验调优规则，自动适配从 1 核到几百核几百 GB 内存的机型。
+现在 Patroni 的配置模板收敛至 `oltp`、`olap`、`crit`、`tiny` 四种，每一种根据经验调优规则，自动适配从 1 核到几百核几百 GB 内存的机型。
 
 ### Pgbouncer
 

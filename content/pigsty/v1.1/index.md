@@ -8,7 +8,7 @@ summary: >
 series: [Pigsty]
 tags: [Pigsty]
 ---
-好消息，好消息，时隔一月，开箱即用的开源 PostgreSQL 发行版 —— Pigsty  正式发布 v1.1 版本！v1.1 带来了一些非常不错的特性，主要是关于基础设施的（毕竟部署好的数据库没人想去动它）。以下是更新摘要。
+好消息，好消息，时隔一月，开箱即用的开源 PostgreSQL 发行版 —— Pigsty 正式发布 v1.1 版本！v1.1 带来了一些非常不错的特性，主要是关于基础设施的（毕竟部署好的数据库没人想去动它）。以下是更新摘要。
 
 ![图片](wxmp-pigsty-v1-1-01.webp)
 
@@ -22,7 +22,7 @@ tags: [Pigsty]
 
 ### 服务导航
 
-这个主页提供了前往 Pigsty 各个服务组件的导航，包括以前就有的：Consul，Grafana，Prometheus，AlertManager，以及在 1.1 中新引入的 **PGWeb** 与**Jupyter Lab**。您可以直接点击首页正中的组件名称/URL，或通过导航栏右上角的`Service`下拉菜单进入。
+这个主页提供了前往 Pigsty 各个服务组件的导航，包括以前就有的：Consul，Grafana，Prometheus，AlertManager，以及在 1.1 中新引入的 **PGWeb** 与 **Jupyter Lab**。您可以直接点击首页正中的组件名称/URL，或通过导航栏右上角的`Service`下拉菜单进入。
 
 #### 监控导航
 
@@ -36,9 +36,9 @@ tags: [Pigsty]
 
 ![图片](wxmp-pigsty-v1-1-04.webp)
 
-#### 本地文档\
+#### 本地文档
 
-在 Pigsty1.1 中，您可以直接从 Pigsty 首页访问本地离线文档，包括中英双语。
+在 Pigsty 1.1 中，您可以直接从 Pigsty 首页访问本地离线文档，包括中英双语。
 
 ![图片](wxmp-pigsty-v1-1-05.webp)
 
@@ -68,7 +68,7 @@ tags: [Pigsty]
 
 ### PEV2
 
-Pev2 是一个实用的执行计划分析器，可以把 PostgreSQL 查询 EXPLAIN 的结果转换为一颗直观的执行计划树。
+Pev2 是一个实用的执行计划分析器，可以把 PostgreSQL 查询 EXPLAIN 的结果转换为一棵直观的执行计划树。
 
 ![图片](wxmp-pigsty-v1-1-10.webp)
 
@@ -112,7 +112,7 @@ Pigsty 将于 **v1.2** 进行默认 PG 版本升级，将默认数据库版本�
 
 ### 新的剧本：数据库迁移
 
-Pigsty 内置了一个 数据库在线迁移的辅助脚本：`pgsql-migration.yml`，提供了一个开箱即用的基于逻辑复制的不停机数据库迁移方案。
+Pigsty 内置了一个数据库在线迁移的辅助脚本：`pgsql-migration.yml`，提供了一个开箱即用的基于逻辑复制的不停机数据库迁移方案。
 
 填入源集群与宿集群相关信息，该剧本即会自动创建出迁移中所需的脚本，在数据库迁移时只需要依次执行即可，包括：
 
@@ -142,7 +142,7 @@ Enjoy！
 
 ### 其他
 
-此外，还有一些 Bug 与小问题的修复，文档的例行完善等
+此外，还有一些 Bug 与小问题的修复，文档的例行完善等。
 
 ### 变更细节
 

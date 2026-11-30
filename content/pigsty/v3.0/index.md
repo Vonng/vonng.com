@@ -43,11 +43,11 @@ Pigsty v3 提供了史无前例的 [**340**](https://pigsty.cc/docs/pgsql/ext/) 
 **换内核**：
 
 Pigsty v3 允许您更换 PostgreSQL 内核，目前支持了 SQL Server 兼容的 Babelfish （线缆协议级仿真），Oracle 兼容的 IvorySQL，以及 PG 版的 RAC PolarDB；此外，现在自托管 Supabase 也在 Debian 系统中可用。
-您可以让 Pigsty 中带有 HA，IaC，PITR，监控的生产级 PostgreSQL 集群仿真 MSSQL (via WiltonDB)，Oracle via (IvorySQL)，Oracle RAC (via PolarDB), MongoDB（via FerretDB），以及 Firebase （via Supabase）。
+您可以让 Pigsty 中带有 HA，IaC，PITR，监控的生产级 PostgreSQL 集群仿真 MSSQL（via WiltonDB）、Oracle（via IvorySQL）、Oracle RAC（via PolarDB）、MongoDB（via FerretDB）以及 Firebase（via Supabase）。
 
 **企业版**：
 
-我们现在提供 Pigsty Pro [**专业版**](https://pigsty.cc/docs/about/service)，在开源版的功能基础上提供增值服务。专业版提供额外的功能模块：MSSQL，Oracle，Mongo，K8S，Victoria，Kafka，TigerBeetle 等……，并提供更广泛的 PG 大版本、操作系统、芯片架构的支持。
+我们现在提供 Pigsty Pro [**专业版**](https://pigsty.cc/docs/about/service)，在开源版的功能基础上提供增值服务。专业版提供额外的功能模块：MSSQL，Oracle，Mongo，K8S，Victoria，Kafka，TigerBeetle 等，并提供更广泛的 PG 大版本、操作系统、芯片架构的支持。
 提供针对全系操作系统精准小版本定制的离线安装包，以及 EL7，Debian 11，Ubuntu 20.04 等过保老系统的支持；此外，专业版还提供内核可插拔定制服务，并对PolarDB PG/Oracle 的原生部署、监控管控支持以满足“国产化”需要。
 
 使用以下命令[**快速安装**](https://pigsty.cc/docs/setup/install)：

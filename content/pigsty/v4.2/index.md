@@ -340,7 +340,7 @@ c98972fe9226657ac1faa7b72a22498b  pigsty-pkg-v4.2.0.u22.aarch64.tgz
 
 ## v4.2.1
 
-这是一个维护版本，新增了 3 个扩展插件，
+这是一个维护版本，新增了 3 个扩展插件。
 
 ### 主要变更
 
@@ -357,7 +357,7 @@ c98972fe9226657ac1faa7b72a22498b  pigsty-pkg-v4.2.0.u22.aarch64.tgz
 
 PostgreSQL 13 已于 2025-11-13 [到达生命周期终点](https://www.postgresql.org/support/versioning/)。
 PGDG YUM 仓库已经归档移除 [pg13](https://yum.postgresql.org/news/pg13-end-of-life/) / [pg12](https://yum.postgresql.org/news/pg12-end-of-life/) 目录。
-如果您在 EL 系统上安装 Pigsty （即使没有使用 PG 13 版本），也有可能因为仓库访问失败而导致安装或更新失败。
+如果您在 EL 系统上安装 Pigsty（即使没有使用 PG 13 版本），也有可能因为仓库访问失败而导致安装或更新失败。
 
 您可以选择直接使用 Pigsty v4.2.1，或者手工修改 `roles/node_id/vars/` 您对应操作系统 `repo_upstream_default` 变量，移除仓库定义中的 pg13 一行即可。
 
@@ -431,7 +431,15 @@ a5574071bac1955798265f71ad73c3d4  pigsty-pkg-v4.2.1.u24.aarch64.tgz
 
 Pigsty v4.2.2 已正式发布，这是一次例行维护更新，带来了新工具、新扩展、内核升级，以及大量基础设施软件包的版本刷新。
 
-**Insforge 自建模板**：新增 Insforge 2.0.1 自建模板，方便用户快速搭建自定义实例。[InsForge：为 Vibe Coding 而生的 Supabase](/db/insforge/)**PG 新工具**：新增数据恢复工具**pdu** 和连接池**pgdog**，补齐了 PostgreSQL 工具链的关键拼图。pdu 可用于 PostgreSQL 数据恢复，pgdog 则是一个新兴的 Rust 实现的智能连接池。**新增 Infra 软件包**：tigerfs（文件系统融合工具）、pgstream、sql-studio、rainfrog、crush 等新工具加入 Pigsty 基础设施家族。**IvorySQL 内核升级**：IvorySQL 从 5.1 升级至 5.3，保持与上游同步。**MinIO / MCLI 更新**：更新至 Pigsty 最新维护的 20260321 版本，进一步恢复了更多控制台功能，包括 Site Replication、Tiering 等特性。
+**Insforge 自建模板**：新增 Insforge 2.0.1 自建模板，方便用户快速搭建自定义实例。[InsForge：为 Vibe Coding 而生的 Supabase](/db/insforge/)
+
+**PG 新工具**：新增数据恢复工具 **pdu** 和连接池 **pgdog**，补齐了 PostgreSQL 工具链的关键拼图。pdu 可用于 PostgreSQL 数据恢复，pgdog 则是一个新兴的 Rust 实现的智能连接池。
+
+**新增 Infra 软件包**：tigerfs（文件系统融合工具）、pgstream、sql-studio、rainfrog、crush 等新工具加入 Pigsty 基础设施家族。
+
+**IvorySQL 内核升级**：IvorySQL 从 5.1 升级至 5.3，保持与上游同步。
+
+**MinIO / MCLI 更新**：更新至 Pigsty 最新维护的 20260321 版本，进一步恢复了更多控制台功能，包括 Site Replication、Tiering 等特性。
 
 ![图片](v4.2.2-01.webp)
 
@@ -447,7 +455,15 @@ Pigsty v4.2.2 已正式发布，这是一次例行维护更新，带来了新工
 
 本次更新涉及大量 Infra 组件，以下列出部分重点更新：
 
-**监控与可观测**：Grafana 12.4.1、VictoriaMetrics 全家桶升级至 1.138.0 / 1.48.0、pg_exporter 1.2.1、pgbackrest_exporter 0.23.0**开发工具**：DuckDB 1.5.0、PostgREST 14.7、code-server 4.112.0、OpenCode 1.2.27、Codex 0.116.0、Claude 2.1.81**存储与网络**：SeaweedFS 4.17、RustFS 1.0.0-alpha.89、Rclone 1.73.2、Caddy 2.11.2、Vector 0.54.0**新增工具**：sql-studio 0.1.51、rainfrog 0.3.17、crush 0.51.2、tigerfs 0.5.0、pgstream 1.0.1**其他更新**：Hugo 0.158.0、uv 0.10.12、Pig CLI 1.3.2、TigerBeetle 0.16.77 等
+**监控与可观测**：Grafana 12.4.1、VictoriaMetrics 全家桶升级至 1.138.0 / 1.48.0、pg_exporter 1.2.1、pgbackrest_exporter 0.23.0
+
+**开发工具**：DuckDB 1.5.0、PostgREST 14.7、code-server 4.112.0、OpenCode 1.2.27、Codex 0.116.0、Claude 2.1.81
+
+**存储与网络**：SeaweedFS 4.17、RustFS 1.0.0-alpha.89、Rclone 1.73.2、Caddy 2.11.2、Vector 0.54.0
+
+**新增工具**：sql-studio 0.1.51、rainfrog 0.3.17、crush 0.51.2、tigerfs 0.5.0、pgstream 1.0.1
+
+**其他更新**：Hugo 0.158.0、uv 0.10.12、Pig CLI 1.3.2、TigerBeetle 0.16.77 等
 
 特别注意：etcd 3.6.9 版本引入不兼容变更，member list API 现在需要认证。目前 Pigsty 锁死在 3.6.8 版本。
 

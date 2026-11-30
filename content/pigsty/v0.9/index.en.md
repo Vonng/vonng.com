@@ -24,7 +24,7 @@ tags: [Pigsty]
 - Patroni logs now carry readable timestamps (no more millisecond fragments) and explicit time zones.
 - Monitoring queries run by `dbuser_monitor` log only when slower than 1s.
 - Grafana role refactor keeps the API stable, but uses CDN-hosted plugin bundles for faster installs.
-- Pgbouncer user creation now handles md5 passwords properly.
+- PgBouncer user creation now handles md5 passwords properly.
 - Hardened SQL templates for DB/user creation, fixed DNS orchestration edge cases, and tidied Makefile typos.
 
 ## Knob Changes

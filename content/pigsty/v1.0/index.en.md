@@ -44,7 +44,7 @@ Deployment environments and hardware examples from the 2021 slide.
 
 ## Distribution
 
-A distribution is a **complete solution** built from a database kernel plus a curated set of software packages. Linux is an OS kernel; RedHat, Debian, and SUSE are distributions built on top of it. PostgreSQL is a database kernel; Pigsty, BigSQL, Percona, and various cloud RDS offerings are distributions built on top of it.
+A distribution is a **complete solution** built from a database kernel plus a curated set of software packages. Linux is an OS kernel; Red Hat, Debian, and SUSE are distributions built on top of it. PostgreSQL is a database kernel; Pigsty, BigSQL, Percona, and various cloud RDS offerings are distributions built on top of it.
 
 ![distro](distro.jpg)
 
@@ -72,7 +72,7 @@ Pigsty pushes **deployment** and **monitoring** to the extreme, turning the hist
 
 Pigsty ships with a professional-grade PostgreSQL monitoring system designed for large-scale database fleet management. It includes ~1200 metric types, 20+ dashboards, and thousands of panels, covering everything from fleet-wide overviews down to individual object details. Compared to alternatives, it leads by a wide margin in metric coverage and dashboard richness — delivering irreplaceable value for professionals.
 
-A typical Pigsty deployment can manage hundreds of database clusters, collect thousands of metric types, handle millions of time series, and organize them into thousands of panels across dozens of dashboards in real-time. From global fleet overviews to per-object details (tables, queries, indexes, functions), it's like having a real-time MRI/CT scanner for your database — everything laid bare.
+A typical Pigsty deployment can manage hundreds of database clusters, collect thousands of metric types, handle millions of time series, and organize them into thousands of panels across dozens of dashboards in real time. From global fleet overviews to per-object details (tables, queries, indexes, functions), it's like having a real-time MRI/CT scanner for your database — everything laid bare.
 
 ![dashboards](dashboards.jpg)
 
@@ -136,7 +136,7 @@ For power users, Pigsty provides 160+ configurable parameters, allowing fine-gra
 
 ## High Availability Clusters
 
-Pigsty creates distributed, highly-available database clusters. In practice, as long as any instance in the cluster survives, the cluster can provide full read-write and read-only services.
+Pigsty creates distributed, highly available database clusters. In practice, as long as any instance in the cluster survives, the cluster can provide full read-write and read-only services.
 
 Every database instance in the cluster is functionally equivalent — any instance can serve full read-write traffic through the built-in load balancer. **Clusters automatically detect failures and perform primary-replica failover; typical failures self-heal in seconds to tens of seconds, with read-only traffic unaffected during the process.**
 

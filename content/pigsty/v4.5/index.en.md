@@ -43,7 +43,7 @@ Routine upgrades continued as well: Citus 14.2, TimescaleDB 2.29.1, pgvector 0.8
 
 ## Silo: A New Engine for Object Storage
 
-Long-time readers know the MinIO story. Upstream reduced its admin console to little more than a login page, the community edition was effectively abandoned, and I forked it to keep it alive and patch CVEs. I wrote about that in [**MinIO Is Dead**](/db/minio-is-dead) and [**Two Months into Maintaining a MinIO Fork**](/db/minio-promise-kept). That fork eventually got its own name: **Silo**. Put a grain silo beside the Pigsty, add the `pig` package manager and the `sow` repository tool, and the whole family is together.
+Long-time readers know the MinIO story. Upstream reduced its admin console to little more than a login page, the community edition was effectively abandoned, and I forked it to keep it alive and patch CVEs. I wrote about that in [**MinIO Is Dead**](/en/db/minio-is-dead/) and [**Two Months into Maintaining a MinIO Fork**](/en/db/minio-promise-kept/). That fork eventually got its own name: **Silo**. Put a grain silo beside the Pigsty, add the `pig` package manager and the `sow` repository tool, and the whole family is together.
 
 v4.5 takes that transition to its conclusion: **the MINIO module now deploys Silo, and only Silo**. The only valid value for `minio_type` is currently `silo`. Compatibility should not be a concern: the S3 and Admin APIs, `/minio/*` routes, `MINIO_*` environment variables, and on-disk data format all remain unchanged. Only the package, binary, and systemd service names have changed. For existing users, this is closer to swapping in an engine with a new badge while leaving the chassis and controls untouched.
 
@@ -60,11 +60,11 @@ What about RustFS? We did implement a RustFS backend during this development cyc
 
 ## Valkey: An Alternative to Redis
 
-I have written plenty about the Redis licensing drama, including [**Redis Going Non-Open-Source Is a Disgrace to "Open Source" and Public Clouds**](/db/redis-oss). Redis 8 later returned under the AGPL, but the community fork Valkey has developed into an ecosystem of its own, backed by the Linux Foundation and packaged by every major distribution. Users kept asking whether Pigsty could run Valkey.
+I have written plenty about the Redis licensing drama, including [**Redis Going Non-Open-Source Is a Disgrace to "Open Source" and Public Clouds**](/en/db/redis-oss/). Redis 8 later returned under the AGPL, but the community fork Valkey has developed into an ecosystem of its own, backed by the Linux Foundation and packaged by every major distribution. Users kept asking whether Pigsty could run Valkey.
 
 Now it can: set `redis_type: valkey`. That is all it takes.
 
-We deliberately designed this as a transparent switch. Pigsty installs `valkey-server` and `valkey-cli`, while configuration paths, data directories, service names, monitoring jobs, and module parameters all stay under the `redis` namespace. Existing inventories, dashboards, and alert rules require no changes. The engine choice applies per cluster, so do not mix engines within one cluster. Before converting an existing Redis cluster to Valkey, rehearse in a test environment and verify data and replication compatibility for yourself. For an idea of how deep the official-package rabbit hole goes, see [**A Packaging Patch Has Been Corrupting Valkey's Memory Accounting Since 2017**](/db/valkey-bug).
+We deliberately designed this as a transparent switch. Pigsty installs `valkey-server` and `valkey-cli`, while configuration paths, data directories, service names, monitoring jobs, and module parameters all stay under the `redis` namespace. Existing inventories, dashboards, and alert rules require no changes. The engine choice applies per cluster, so do not mix engines within one cluster. Before converting an existing Redis cluster to Valkey, rehearse in a test environment and verify data and replication compatibility for yourself. For an idea of how deep the official-package rabbit hole goes, see [**A Packaging Patch Has Been Corrupting Valkey's Memory Accounting Since 2017**](/en/db/valkey-bug/).
 
 The Redis/Valkey systemd units now use `Type=notify`, and the startup timeout has been extended to 1,800 seconds so systemd no longer kills large instances while they load data. Topology construction, password handling, and removal safeguards were hardened as well.
 
@@ -86,7 +86,7 @@ Kafka is currently a pilot module. Keep one architectural constraint in mind: th
 
 ## MySQL: Bet You Didn't See That Coming
 
-What happened to [**Postgres Is Eating the Database World**](/pg/pg-eat-db-world)? Why turn around and ship a MySQL module in Pigsty?
+What happened to [**Postgres Is Eating the Database World**](/en/pg/pg-eat-db-world/)? Why turn around and ship a MySQL module in Pigsty?
 
 Easy. Even world domination has an order of operations. The installed base of MySQL is enormous. Many users put new systems on PostgreSQL while still having to maintain legacy MySQL applications. Others have committed to migrating, but still need someone to operate dozens of MySQL clusters until that migration finishes. Instead of making them build a separate monitoring, backup, and high-availability stack for legacy systems, Pigsty can manage them on the same foundation. Monitoring, alerting, backup, recovery, and cluster orchestration are generic infrastructure anyway.
 
@@ -101,7 +101,7 @@ The new pilot [**MYSQL module**](https://pigsty.io/docs/mysql/) in v4.5 looks li
 - Five dashboards cover Overview, Cluster, Instance, Replication, and Alert views. mysqld_exporter plugs into the unified service-discovery and alerting system.
 - The `mysql-rm.yml` removal playbook is the most conservative of all the modules: if a target host has no MySQL identity, it fails immediately rather than "helpfully" cleaning anything up.
 
-The demo template is `conf/demo/mysql.yml`. If what you really want is for PostgreSQL to speak the MySQL protocol, Pigsty also offers [**OpenHalo**](/pg/openhalo-mysql). As for whether PostgreSQL or MySQL is better, I will leave that for another essay: [**PostgreSQL vs. MySQL in 2026**](/pg/pg-vs-mysql-2026).
+The demo template is `conf/demo/mysql.yml`. If what you really want is for PostgreSQL to speak the MySQL protocol, Pigsty also offers [**OpenHalo**](/en/pg/openhalo-mysql/). As for whether PostgreSQL or MySQL is better, I will leave that for another essay: [**PostgreSQL vs. MySQL in 2026**](/en/pg/pg-vs-mysql-2026/).
 
 ## The Rest of the List
 

@@ -12,7 +12,7 @@ tags: [Pigsty]
 
 [![Pigsty v2.1：向量+PG全系支持！（图 1）](featured.jpg)](https://github.com/pgsty/pigsty/releases/tag/v2.1.0)
 
-随着 PostgreSQL 夏季小版本例行更新，与 16 Beta 的发布，Pigsty 也紧随PG社区发布了 **v2.1** 版本，这次更新支持了 16 Beta1 的高可用与新监控指标，也提供了 PG 12 - 15 版本的支持。同时，AI 向量扩展插件 PGVector 也于 2.0.2 正式进入 Pigsty 中并默认启用。
+随着 PostgreSQL 夏季小版本例行更新与 16 Beta 的发布，Pigsty 也紧随 PG 社区发布了 **v2.1** 版本。这次更新支持了 16 Beta1 的高可用与新监控指标，也提供了 PG 12 - 15 版本的支持。同时，AI 向量扩展插件 PGVector 也于 2.0.2 正式进入 Pigsty 中并默认启用。
 
 https://github.com/Vonng/pigsty/releases/tag/v2.1.0
 
@@ -30,9 +30,9 @@ https://github.com/Vonng/pigsty/releases/tag/v2.1.0
 
 ## PG16支持与可观测性
 
-Pigsty 也许是最快提供 PostgreSQL 16 支持的发行版 —— 尽管目前仍然处于 Beta 状态，一些功能扩展仍然没有跟进，但你已经可以拉起 PostgreSQL 16 的高可用集群体验测试起来。PostgreSQL 16 有一些比较实用的新功能：从库逻辑解码与逻辑复制，针对I/O的新统计视图，全连接的并行执行，更好的冻结性能，符合 SQL/JSON 标准的新函数集，以及在HBA认证中使用正则表达式。
+Pigsty 也许是最快提供 PostgreSQL 16 支持的发行版 —— 尽管目前仍然处于 Beta 状态，一些功能扩展仍然没有跟进，但你已经可以拉起 PostgreSQL 16 的高可用集群体验测试起来。PostgreSQL 16 有一些比较实用的新功能：从库逻辑解码与逻辑复制，针对 I/O 的新统计视图，全连接的并行执行，更好的冻结性能，符合 SQL/JSON 标准的新函数集，以及在 HBA 认证中使用正则表达式。
 
-Pigsty 特别关注 PostgreSQL 16 中的可观测性改进，新的 `pg_stat_io` 视图，让用户可以直接从数据库内访问到重要的 I/O 统计指标，对于性能优化，故障分析具有非常重要的意义。在以前，用户只能在数据库/BGWriter上看到有限的统计指标，想要更精细的统计数据，只能关联操作系统层面的I/O指标进行分析。现在，你可以从后端进程类型/关系类型/操作类型三个维度，对读/写/追加/回刷/Fsync/命中/逐出等行为进行深入的洞察。
+Pigsty 特别关注 PostgreSQL 16 中的可观测性改进，新的 `pg_stat_io` 视图让用户可以直接从数据库内访问到重要的 I/O 统计指标，对于性能优化，故障分析具有非常重要的意义。在以前，用户只能在数据库/BGWriter上看到有限的统计指标，想要更精细的统计数据，只能关联操作系统层面的I/O指标进行分析。现在，你可以从后端进程类型/关系类型/操作类型三个维度，对读/写/追加/回刷/Fsync/命中/逐出等行为进行深入的洞察。
 
 ![pg-stat-io](pg-stat-io.webp)
 
@@ -40,9 +40,9 @@ Pigsty 特别关注 PostgreSQL 16 中的可观测性改进，新的 `pg_stat_io`
 
 ## PGSQL 12 - 15 支持
 
-Pigsty 从 PostgreSQL 10 开始提供支持，但一直紧跟社区主干的最新版本。但用户确实会有使用旧版本的需求 —— 有的是外部组件最高就支持某个版本，有的是对最新的大版本有所顾虑希望谨慎升级，有的是因为想要从现有的低版本集群创建一个由 Pigsty 托管的 Standby Cluster 完成迁移。不管怎么样，对于较低版本的 PostgreSQL 支持是一个来自用户侧的真实需求。因此我们在 2.1 中，加入了 PG 12 -14 三个大版本的支持，并默认纳入离线软件包中。
+Pigsty 从 PostgreSQL 10 开始提供支持，但一直紧跟社区主干的最新版本。但用户确实会有使用旧版本的需求 —— 有的是外部组件最高就支持某个版本，有的是对最新的大版本有所顾虑希望谨慎升级，有的是因为想要从现有的低版本集群创建一个由 Pigsty 托管的 Standby Cluster 完成迁移。不管怎么样，对于较低版本的 PostgreSQL 支持是一个来自用户侧的真实需求。因此我们在 2.1 中，加入了 PG 12 - 14 三个大版本的支持，并默认纳入离线软件包中。
 
-每个大版本除了核心的软件包，也包括了相应版本的重要扩展插件：地理空间插件 PostGIS，时序数据库插件 **TimescaleDB**，分布式数据库插件 **citus**，向量数据库插件 **PGVector**，在线垃圾清理插件 **pg_repack**，CDC逻辑解码插件 **wal2json** 与 **pglogical**，定时任务插件 **pg_cron**，以及强制检查密码强度的插件 **passwordcheck_cracklib** ，确保每个大版本都可以享受到 PostgreSQL 生态的核心能力。
+每个大版本除了核心的软件包，也包括了相应版本的重要扩展插件：地理空间插件 PostGIS，时序数据库插件 **TimescaleDB**，分布式数据库插件 **citus**，向量数据库插件 **PGVector**，在线垃圾清理插件 **pg_repack**，CDC逻辑解码插件 **wal2json** 与 **pglogical**，定时任务插件 **pg_cron**，以及强制检查密码强度的插件 **passwordcheck_cracklib**，确保每个大版本都可以享受到 PostgreSQL 生态的核心能力。
 
 ![图片](https://mmbiz.qpic.cn/mmbiz_png/Wkpr3rA9wF2x7uWVvRRWtoD8z1o2SArPsPHf3F2auz2O9k86GuibzhYjyNDp6v6UWYDvPNsQ84yapIAVicrJYTSA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
 
@@ -83,14 +83,14 @@ PostgreSQL 11 其实也可以支持，但因为有一些扩展缺失，加之即
 * PostgreSQL 16 beta 支持, 以及 12 ~ 15 的支持.
 * 为 PG 12 - 15 新增了 PGVector 扩展支持，用于存储 AI 嵌入。
 * 为 Grafana 添加了额外6个默认的扩展面板/数据源插件。
-* 添加 `bin/profile` 脚本用于执行远程 Profiling ，生成火焰图。
+* 添加 `bin/profile` 脚本用于执行远程 Profiling，生成火焰图。
 * 添加 `bin/validate` 用于校验 `pigsty.yml` 配置文件合法性。
 * 添加 `bin/repo-add` 用于快速向节点添加 Yum 源定义。
 * PostgreSQL 16 可观测性：添加了 `pg_stat_io` 支持与相关监控面板
 
 **软件升级**
 
-* PostgreSQL 15.3 , 14.8, 13.11, 12.15, 11.20, and 16 beta1
+* PostgreSQL 15.3, 14.8, 13.11, 12.15, 11.20, and 16 beta1
 * pgBackRest 2.46 / pgbouncer 1.19
 * Redis 7.0.11
 * Grafana v9.5.3

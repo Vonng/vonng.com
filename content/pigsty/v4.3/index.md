@@ -67,7 +67,7 @@ Ubuntu 24.04（noble）仍然是当下使用最多的系统版本。Ubuntu 26.04
 其实我们在 Ubuntu 26.04 发布当天就已经添加了初步支持，不过很多 Pigsty 提供的三方扩展还需要花时间构建与核验。
 这次 Ubuntu 26.04 的常规扩展和离线安装包已经就位；Rust 扩展目前还没有提供，后续会继续补齐。
 
-此外，Ubuntu 24.04 的版本也从 24.04.3 升级为 24.04.4，Debian 13 的版本从 13.3 升级到 13.4
+此外，Ubuntu 24.04 的版本也从 24.04.3 升级为 24.04.4，Debian 13 的版本从 13.3 升级到 13.4。
 
 Pigsty 使用的 vagrant 和 terraform 模板也都相应更新到最新的版本。
 不过阿里云目前还没有提供 Ubuntu 26.04 的镜像。
@@ -109,7 +109,7 @@ Victoria 系列也进行了集中更新：
 
 ## etcd CVE 修复
 
-之前，etcd 3.6.8 爆出来一个 CVE，3.6.9 修复了但引入了新的问题，给 member list API 加上了 Auth，导致 PG 高可用组件 Patroni 失效（4.1.0 以前版本），Patroni 4.1.1 修复了这个问题。
+之前，etcd 3.6.8 爆出来一个 CVE，3.6.9 修复了但引入了新的问题，给 member list API 加上了 Auth，导致 PG 高可用组件 Patroni 失效（4.1.0 以前版本）。Patroni 4.1.1 修复了这个问题。
 
 这里要提醒一下用户，Patroni <= 4.1.0 与 etcd <= 3.6.8 配合使用；而 Patroni >= 4.1.1 与 etcd >= 3.6.9 配合使用，也就是这两个软件的版本必须配套。老配老，新配新，否则就会有问题。
 
@@ -117,7 +117,7 @@ Victoria 系列也进行了集中更新：
 
 ## MinIO CVE 修复
 
-老冯之前 fork 了 MinIO，四月份修复了几个 CVE，写了一篇《[续命 MinIO，承诺兑现](/db/minio-promise-kept)》聊了聊这个事，完整背景和漏洞细节可以看那篇。
+老冯之前 fork 了 MinIO，四月份修复了几个 CVE，写了一篇《[续命 MinIO，承诺兑现](/db/minio-promise-kept/)》聊了聊这个事，完整背景和漏洞细节可以看那篇。
 Pigsty v4.3 实装了修复后的新版本：`20260417000000`。
 
 这批修复覆盖 OIDC/JWT、LDAP STS 登录、复制头元数据、S3 Select、unsigned-trailer 签名校验等路径。对 Pigsty 用户来说，重点不是每个漏洞的利用细节，而是对象存储组件已经切到带修复的版本，离线包也一并更新了。
