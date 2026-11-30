@@ -6,7 +6,7 @@ summary: >
   MinIO 社区分支 Silo 完成整体更名，修复高危漏洞，带来改进后的双语控制台，正式从“应急续命 Fork”转变为独立开源项目。
 tags: [对象存储, 开源]
 ---
-半年前，老冯写了一篇《[MinIO 已死，MinIO 复生](/db/minio-resurrect)》，讲了开源对象存储项目 MinIO 放弃维护、软件供应链断裂的故事，上了 HN 头条。
+半年前，老冯写了一篇《[MinIO 已死，MinIO 复生](/db/minio-resurrect/)》，讲了开源对象存储项目 MinIO 放弃维护、软件供应链断裂的故事，上了 HN 头条。
 那篇文章里我立了个 flag：接盘这个烂摊子。
 
 半年过去，可以汇报一下结果了。
@@ -31,7 +31,7 @@ RAGFlow 的默认 Compose 编排、Dokploy 的产品模板、Grafana Loki 的 He
 
 ## 完整改名
 
-在 [**MinIO 已死**](/db/minio-resurrect) 那篇文章里我已经提到过，这个项目最大的隐患在于商标。
+在 [**MinIO 已死**](/db/minio-resurrect/) 那篇文章里我已经提到过，这个项目最大的隐患在于商标。
 MinIO 虽然是开源项目，但开源许可并不附带商标使用权。
 
 老冯一个人还在维护 Pigsty 这种大项目，我肯定没那么多时间去搞重命名这种事。
@@ -40,7 +40,7 @@ MinIO 虽然是开源项目，但开源许可并不附带商标使用权。
 要是放在以前只给自己用，其实倒也无所谓。但是现在，这个镜像已经有超过 50 万次下载，
 这么多知名开源项目把它当作上游，再这么弄就不合适了。这个问题再不解决，就是在给以后埋雷。
 
-为什么呢？虽然我在仓库的各个角落都说明 PGSTY SILO 是独立的社区分支，和 MinIO 公司没有任何关系。
+为什么呢？虽然我在仓库的各个角落都说明 PGSTY SILO 是独立的社区分支，和 MinIO 公司没有任何关系，
 但确实存在这种可能：如果 MinIO 以商标为由发起 DMCA 投诉，要求 GitHub 仓库或 Docker 镜像下架，就会直接破坏供应链的完整性。
 
 一个建立在别人商标地基上、随时可能被一封律师函掐断的供应链，本身就是最大的供应链风险。
@@ -175,8 +175,8 @@ services:
 
 - **完整文档**，中英双语，覆盖部署、运维、监控、复制、加密、IAM 与命令行参考；
 - **[发布说明](https://silo.pgsty.com/zh/blog/release/)**，一版一篇，写清楚上游基线、经过测试的回滚目标、验收记录；
-- **[安全编年史](https://silo.pgsty.com/zh/blog/security/)**，一事一文，包括最初的威胁模型、复核中的转折、被否决的方案，与设计决策
-- **[兼容性审计](https://silo.pgsty.com/zh/compatibility/)**，完整记录 PGSTY SILO 和上游 MINIO 的差异，以及迁移的方案。
+- **[安全编年史](https://silo.pgsty.com/zh/blog/security/)**，一事一文，包括最初的威胁模型、复核中的转折、被否决的方案与设计决策；
+- **[兼容性审计](https://silo.pgsty.com/zh/compatibility/)**，完整记录 PGSTY SILO 和上游 MINIO 的差异，以及迁移的方案；
 - **[下载页](https://silo.pgsty.com/zh/download/)**，Linux / macOS / Windows 二进制、Docker、RPM / DEB / APK、源码、Ansible，一站配齐。
 
 ![Silo 发布说明](release-notes.webp)
@@ -218,7 +218,7 @@ MinIO 自己的 [`SECURITY.md`](https://github.com/minio/minio/blob/master/SECUR
 
 **Coding Agent 是这个项目功能开发与代码 Review 的主力。**
 
-上一篇《[续命 MinIO：承诺兑现](/db/minio-promise-kept)》里我讲过的那套打法，Codex 打铁、Claude Code 站在对抗视角挑毛病、来回收敛、我看 diff 拍板。
+上一篇《[续命 MinIO：承诺兑现](/db/minio-promise-kept/)》里我讲过的那套打法，Codex 打铁、Claude Code 站在对抗视角挑毛病、来回收敛、我看 diff 拍板。
 这一版还是这么干的，只是规模大了不少，有大几十个提交，修了不少问题。
 
 配套的承诺是：每个变更都必须过 CI 和人工审核，所有建设性变更都要经过人类的利弊权衡才会合入；
@@ -245,10 +245,10 @@ Agent 的完整思考记录归档留存，它们做过的权衡会作为设计�
 
 ## 参考阅读
 
-- [**MinIO 已死**](/db/minio-is-dead)（2025-12），上游拿走了什么，什么时候拿走的
-- [**MinIO 已死，谁能接盘？**](/db/minio-alternative)（2025-12），备选方案的逐一评估
-- [**MinIO 已死，MinIO 复生**](/db/minio-resurrect)（2026-02），本 Fork 的诞生宣言
-- [**续命 MinIO：承诺兑现**](/db/minio-promise-kept)（2026-04），头几个月的兑现记录
+- [**MinIO 已死**](/db/minio-is-dead/)（2025-12），上游拿走了什么，什么时候拿走的
+- [**MinIO 已死，谁能接盘？**](/db/minio-alternative/)（2025-12），备选方案的逐一评估
+- [**MinIO 已死，MinIO 复生**](/db/minio-resurrect/)（2026-02），本 Fork 的诞生宣言
+- [**续命 MinIO：承诺兑现**](/db/minio-promise-kept/)（2026-04），头几个月的兑现记录
 - [**Silo 20260806 发布说明**](https://silo.pgsty.com/zh/blog/release/silo-20260806/)，本次发布的完整清单
 - [**Silo 宣言**](https://silo.pgsty.com/zh/about/manifesto/)，我们承诺什么，以及刻意拒绝承诺什么
 

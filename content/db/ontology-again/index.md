@@ -5,7 +5,7 @@ summary: >
   Palantir 的 Ontology 在技术上就是数据建模，但更值得认真讨论的是：它如何借“本体论”的哲学光环包装系统集成与数据建模，以及为什么这套叙事在中国技术生态中极易演化为新一轮概念泡沫。
 tags: [OLAP, 数据主权, 哲学, 技术评论]
 ---
-上个月我写了一篇文章叫《[Palantir 的“本体论”骗局](https://vonng.com/db/ontology-bullshit/)》，用一张“罗塞塔石碑”对照表说了一件事：Palantir 的 Ontology 在技术上就是数据库建模。Object Type 是表，Property 是列，Link 是外键，Action 是存储过程。
+上个月我写了一篇文章叫《[Palantir 的“本体论”骗局](/db/ontology-bullshit/)》，用一张“罗塞塔石碑”对照表说了一件事：Palantir 的 Ontology 在技术上就是数据库建模。Object Type 是表，Property 是列，Link 是外键，Action 是存储过程。
 
 文章引发了激烈争论，最终演变成一场公开直播辩论。辩论的结果没啥悬念，观众投票中老冯以 75% 的支持率获胜。但赢个辩论没什么意义。上一篇只做了“拆”的工作。这一篇，我想把更深层的东西说清楚：本体论到底是什么？Palantir 到底对它做了什么？中国的模仿者为什么注定会失败？
 

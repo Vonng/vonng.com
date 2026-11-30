@@ -42,13 +42,17 @@ tags: [数据库, 故障复盘, 职业]
 >
 > 扁鹊曰：“长兄於病视神，未有形而除之，故名不出于家。中兄治病，其在毫毛，故名不出於闾。若扁鹊者，鑱血脉，投毒药，副肌肤，闲而名出闻于诸侯。”
 
-*\
 
-- [如何用 pg_filedump 抢救数据？](/pg/pg-filedump/)
+## 同期文章
+
 - [SaaS 已死？AI 时代，软件从数据库开始](/ai/ai-agent-era/)
 - [分布式数据库是伪需求吗？](/db/distributive-bullshit/)
 - [2025 年：MySQL vs PostgreSQL](/db/mysql-vs-pgsql/)
 - [Claude Code 泄密：MCP 爆火的隐藏真相](/ai/mcp-hidden-truth/)
+
+## 推荐阅读
+
+- [如何用 pg_filedump 抢救数据？](/pg/pg-filedump/)
 - [草台班子唱大戏，阿里云 RDS 翻车记](/cloud/rds-failure/)
 - [云 RDS：从删库到跑路](/cloud/drop-rds/)
 

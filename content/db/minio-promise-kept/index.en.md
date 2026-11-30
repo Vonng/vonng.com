@@ -7,7 +7,7 @@ summary: >
   No new features — just working builds, a restored console, and timely security fixes.
 tags: [Object Storage, Security, Open Source]
 ---
-Two months ago in ["MinIO is Dead, Long Live MinIO,"](/en/db/minio-resurrect) I promised I'd keep the MinIO fork patched.
+Two months ago in ["MinIO is Dead, Long Live MinIO,"](/en/db/minio-resurrect/) I promised I'd keep the MinIO fork patched.
 The recurring objection on HN is fair: can one person actually maintain something like this?
 The real answer isn't clicking fork. It's what happens when CVEs start landing.
 
@@ -85,7 +85,7 @@ MinIO is a production dependency for [Pigsty](https://pigsty.io/docs/minio).
 I need working binaries, a complete console, packages that keep shipping, and someone actually handling CVEs.
 That keeps the scope narrow. No new features, no turning the repo into a playground. Compatibility, supply chain, fixes when they're needed.
 
-— Chainguard also ships MinIO container images that track upstream's post-archive commits, a useful option if you use their images. This fork
+Chainguard also ships MinIO container images that track upstream's post-archive commits, a useful option if you use their images. This fork
 is a different shape: source tree, RPM/DEB packages, restored console, and doesn't depend on upstream continuing to push patches somewhere.
 
 The fork is at about **1,300 stars** on GitHub and **50,000+ pulls** on Docker Hub now.
@@ -113,6 +113,9 @@ If you're running OSS MinIO, the migration is cheap and the patches are current.
 
 ![release.webp](release.webp)
 
-- [**MinIO Is Dead, Long Live MinIO**](/en/db/minio-resurrect)
+> <a href="/db/minio-promise-kept/" hreflang="zh-CN" lang="en"><strong>Originally published in Chinese</strong></a>
+
+## Related reading
+
+- [**MinIO Is Dead, Long Live MinIO**](/en/db/minio-resurrect/)
 - [**From AGPL to Apache: Reflections on Pigsty's License Change**](/en/pg/pigsty-relicense/)
-- [**Originally published in Chinese**](https://vonng.com/db/minio-promise-kept)

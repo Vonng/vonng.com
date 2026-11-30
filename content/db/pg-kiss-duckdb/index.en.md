@@ -30,7 +30,7 @@ For all its top-notch OLAP chops, DuckDB’s Achilles’ heel is data management
 
 Hence, DuckDB feels more like an “OLAP operator” or a storage engine, akin to RocksDB, and less like a fully operational “big data platform.”
 
-Meanwhile, **PostgreSQL** has spent decades polishing data management—rock-solid transactions, access control, backups, HA, a healthy extension ecosystem, and so on. As an OLTP juggernaut, [Postgres is a performence beast](/en/pg/pg-performence/).. The only lingering complaint is that while Postgres handles standard analytics adequately, it still lags behind specialized OLAP systems when data volumes balloon.
+Meanwhile, **PostgreSQL** has spent decades polishing data management—rock-solid transactions, access control, backups, HA, a healthy extension ecosystem, and so on. As an OLTP juggernaut, [Postgres is a performance beast](/en/pg/pg-performence/). The only lingering complaint is that while Postgres handles standard analytics adequately, it still lags behind specialized OLAP systems when data volumes balloon.
 
 ![clickbench.png](clickbench-en.webp)
 
@@ -42,7 +42,7 @@ And guess what—[it’s already happening](https://www.cs.cmu.edu/~pavlo/blog/2
 
 ## The Race to Stitch Them Together
 
-Take a quick peek and you’ll see [competition is fierce](/en/pg/pg-duckdb/)
+Take a quick peek and you’ll see [competition is fierce](/en/pg/pg-duckdb/):
 
 - A lone-wolf developer in China, [Steven Lee](https://x.com/AliTrack), kicked things off with [`duckdb_fdw`](https://github.com/alitrack/duckdb_fdw). It flew under the radar for a while, but definitely laid groundwork.
 - After the post [“PostgreSQL Is Eating the Database World”](https://mp.weixin.qq.com/s/8_uhRH93oAoHZqoC90DA6g) used vector databases as a hint toward future OLAP, the PG crowd got charged up about grafting DuckDB onto Postgres.
@@ -82,7 +82,7 @@ That scenario suggests huge **cost savings** and simpler engineering. No more da
 
 ![img](https://pigsty.io/img/pigsty/ecosystem.jpg)
 
-People call Postgres the “Linux kernel of databases” — open source, infinitely extensible, morphable into anything: even mimic [MySQL](https://pigsty.io/docs/pgsql/kernel/openhalo/), [Oracle](https://pigsty.io/docs/pgsql/kernel/ivorysql/), [MsSQL](https://pigsty.io/docs/pgsql/kernel/babelfish/) and [Mongo](/en/pg/ferretdb/). We’ve already watched PG conquer geospatial, time series, NoSQL, and vector search through its extension hooks. **OLAP** might just be its biggest conquest yet.
+People call Postgres the “Linux kernel of databases” — open source, infinitely extensible, morphable into anything. It can even mimic [MySQL](https://pigsty.io/docs/pgsql/kernel/openhalo/), [Oracle](https://pigsty.io/docs/pgsql/kernel/ivorysql/), [MsSQL](https://pigsty.io/docs/pgsql/kernel/babelfish/) and [Mongo](/en/pg/ferretdb/). We’ve already watched PG conquer geospatial, time series, NoSQL, and vector search through its extension hooks. **OLAP** might just be its biggest conquest yet.
 
 A polished “plug-and-play” DuckDB integration could flip big data analytics on its head. Will specialized OLAP services withstand a nuclear-level blow? Could they end up like “specialized vector DBs” overshadowed by `pgvector`? We don’t know, but we’ll definitely have opinions once the dust settles.
 
@@ -92,7 +92,7 @@ Right now, Postgres OLAP extensions feel like the early vector DB days—small c
 
 When [`pgvector`](https://github.com/pgvector/pgvector) was just getting started, Pigsty was among the [**first adopters**](https://github.com/pgvector/pgvector/issues/54#issuecomment-1491421246), right behind Supabase & Neon. I even [**suggested**](https://github.com/pgvector/pgvector/issues/76) it be added to PGDG’s yum repos. Now, with the DuckDB stitching craze, you can bet I’ll do better.
 
-As a seasoned data hand, I’m bundling all the PG+DuckDB integration [**extensions**](https://pigsty.io/ext/cate/olap/) into simple RPMs/DEBs for [**major Linux distros**](https://pig.pgsty.com/article/forge-a-pg-distro/)., fully compatible with official PGDG binaries. Anyone can install them and start playing with “DuckDB+PG” [in minutes](https://pigsty.io/ext/pig/) — call it a battleground where the new contenders can test their mettle on equal footing.
+As a seasoned data hand, I’m bundling all the PG+DuckDB integration [**extensions**](https://pigsty.io/ext/cate/olap/) into simple RPMs/DEBs for [**major Linux distros**](https://pig.pgsty.com/article/forge-a-pg-distro/), fully compatible with official PGDG binaries. Anyone can install them and start playing with “DuckDB+PG” [in minutes](https://pigsty.io/ext/pig/) — call it a battleground where the new contenders can test their mettle on equal footing.
 
 > The missing package manager for PostgreSQL: [`pig`](https://pgext.cloud/pig/)
 

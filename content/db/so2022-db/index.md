@@ -16,7 +16,7 @@ tags: [PostgreSQL, 数据库, PG生态]
 
 **PostgreSQL 成为现有其他数据库用户最感兴趣的数据库！**
 
-StackOverflow 是享誉全球的开发者社区，其用户调研覆盖 7 万名开发者（77% 为职业开发者），具有非常强的代表性，代表了先进技术的发展方向，对于技术选型极具参考价值。
+Stack Overflow 是享誉全球的开发者社区，其用户调研覆盖 7 万名开发者（77% 为职业开发者），具有非常强的代表性，代表了先进技术的发展方向，对于技术选型极具参考价值。
 
 ## 最流行的数据库
 
@@ -38,7 +38,7 @@ PostgreSQL 与 MySQL 的流行度与其他数据库显著拉开距离：其中�
 
 ![图片](03.webp)
 
-做一个有品味的开发者，请选择**PostgreSQ**L
+做一个有品味的开发者，请选择 **PostgreSQL**
 
 ## 最喜爱的数据库
 
@@ -60,9 +60,9 @@ PostgreSQL 与 Redis 一骑绝尘，以 70%+ 的喜爱率高居榜首。MongoDB 
 
 在职业开发者中（77%），PostgreSQL 占据了最大的流入通量，大量使用其他数据库的开发者对使用 PostgreSQL 感兴趣。其中以来自 MySQL 开发者居多。
 
-一部分 PostgreSQL 用户对使用 Redis (7000)，MongoDB ( 6033 )、SQLite（5275） 感兴趣，但基本没有对 MySQL 感兴趣的 PG 用户。
+一部分 PostgreSQL 用户对使用 Redis（7000）、MongoDB（6033）、SQLite（5275）感兴趣，但基本没有对 MySQL 感兴趣的 PG 用户。
 
-相反，MySQL 的用户对 PostgreSQL 最感兴趣（11,185），其次是 MongoDB(9520) 与 Redis (8124)。
+相反，MySQL 的用户对 PostgreSQL 最感兴趣（11,185），其次是 MongoDB（9520）与 Redis（8124）。
 
 除此之外，高达一万六千名正在使用 PostgreSQL 数据库的用户计划明年继续用，在所有数据库的自我流向数中稳居榜首：不难看出，PostgreSQL 已经成为专业开发者的青睐之选，让用户爱不释手，牢牢守住了自己的基本盘。
 

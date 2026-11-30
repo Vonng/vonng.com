@@ -5,7 +5,7 @@ summary: >
   虽然有趣，但是很鸡贼的题目，用 SQL 计算扑克24点。PostgreSQL 的正解。
 tags: [PostgreSQL, MySQL, 数据库]
 ---
-题目如下： 《[数据库编程大赛：一条SQL计算扑克牌24点](https://www.ninedata.cloud/sql_poker24)》
+题目如下： 《[数据库编程大赛：一条SQL计算扑克牌24点](https://www.cnblogs.com/ninedata/p/17918597.html)》
 
 有一张表 cards，id 是自增字段的数字主键，另外有4个字段 c1,c2,c3,c4 ，每个字段随机从 1~10 之间选择一个整数 要求选手使用一条 SQL 给出 24 点的计算公式，返回的内容示例如右图：
 
@@ -65,18 +65,18 @@ FROM poker24.cards c LEFT JOIN a a ON a.i =
 * CASE c4 WHEN 1 THEN 2 WHEN 2 THEN 3 WHEN 3 THEN 5 WHEN 4 THEN 7 WHEN 5 THEN 11 WHEN 6 THEN 13 WHEN 7 THEN 17 WHEN 8 THEN 19 WHEN 9 THEN 23 WHEN 10 THEN 29 END);
 ```
 
-当然，这里的字符串长度超过了 10000： 10896 个。我们可以用一些手段来压缩，比如把这个巨长的 CASE 弄成一个 inline 函数，然后再把主键从十进制数字字面值换成十六进制，其实长度就在 10KB 以内了。
+当然，这里的字符串长度超过了 10000：10896 个。我们可以用一些手段来压缩，比如把这个巨长的 CASE 弄成一个 inline 函数，然后再把主键从十进制数字字面值换成十六进制，其实长度就在 10KB 以内了。
 不过规则禁止我们使用存储过程，这就要想其他办法了。主要就是如何压缩中间那个长字符串。
 
 ## 压缩优化
 
-当然，这里的字符串长度超过了 10000： 10896 个。所以需要用到额外的压缩功能，来满足题目要求。 Pigsty 原生提供了 `pgsql-gzip` 扩展：
+当然，这里的字符串长度超过了 10000：10896 个。所以需要用到额外的压缩功能，来满足题目要求。Pigsty 原生提供了 `pgsql-gzip` 扩展：
 
 ```sql
 CREATE EXTENSION IF NOT EXISTS gzip;
 ```
 
-然后我们把上面的结果表压缩一下，10018个字符压缩到 7796 个，总长度 8796，满足题目要求
+然后我们把上面的结果表压缩一下，10018 个字符压缩到 7796 个，总长度 8796，满足题目要求。
 
 ```sql
 WITH a(i, result) AS (SELECT (split_part(kv, ':', 1))::INTEGER AS i, split_part(kv, ':', 2) AS result

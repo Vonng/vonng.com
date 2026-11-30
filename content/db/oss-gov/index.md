@@ -41,9 +41,9 @@ EMBAG 的实施预计将成为其他国家考虑类似措施的典范。它旨�
 
 ## 参考阅读
 
-[国产数据库到底能不能打？](/db/db-china)
+[国产数据库到底能不能打？](/db/db-china/)
 
-[数据库真被卡脖子了吗？](/db/db-choke)
+[数据库真被卡脖子了吗？](/db/db-choke/)
 
 [国产数据库是大炼钢铁吗？](/db/great-leap-db/)
 
@@ -51,9 +51,9 @@ EMBAG 的实施预计将成为其他国家考虑类似措施的典范。它旨�
 
 [中国对 PostgreSQL 的贡献约等于零吗？](/pg/china-pg-contribution/)
 
-[分布式数据库是伪需求吗？](/db/distributive-bullshit)
+[分布式数据库是伪需求吗？](/db/distributive-bullshit/)
 
-[EL 兼容发行版哪家强？](/db/rhel-compatibility)
+[EL 兼容发行版哪家强？](/db/rhel-compatibility/)
 
 [机场出租车恶性循环与国产数据库怪圈](/db/airport-taxi-db/)
 

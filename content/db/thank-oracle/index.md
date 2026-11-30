@@ -143,7 +143,9 @@ PostgreSQL 从来不要求贡献者签署版权转让协议。三十年、成百
 
 [PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)
 
-**Oracle 先进，MySQL 开源，PostgreSQL 先进又开源。开源体现在它的社区治理结构上，而先进体现在它极致的可扩展性上。**[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)
+**Oracle 先进，MySQL 开源，PostgreSQL 先进又开源。开源体现在它的社区治理结构上，而先进体现在它极致的可扩展性上。**
+
+[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)
 
 ![PostgreSQL 可扩展性与数据库生态](pg-extensibility.webp)
 

@@ -6,7 +6,7 @@ summary: >
   数据库领域充满着太多胡言乱语与不实营销，数据库老司机带您拨云见日，穿透迷糊，直击行业核心与本质。
 tags: [数据库, 技术评论]
 ---
-> [微信公众号](/db/rethink/)
+> [专栏序言](/db/rethink/)
 
 ## 自主可控篇
 
@@ -50,7 +50,7 @@ tags: [数据库, 技术评论]
 - 2025-04-28 [数据库爆炸了怎么摇人？](/db/db-emergency-help/)
 - 2024-09-07 [先优化碳基 BIO 核，再优化硅基 CPU 核](/db/bio-core-cpu-core/)
 - 2023-12-05 [数据库应该放入 K8S 里吗？](/db/db-in-k8s/)
-- 2023-12-04 [把数据库放入 Docker 是一个好主意吗？](/db/db-in-k8s/)
+- 2023-12-04 [把数据库放入 Docker 是一个好主意吗？](/db/pg-in-docker/)
 - 2023-01-30 [云数据库是不是智商税](/cloud/rds/)
 - 2022-05-16 [云 RDS：从删库到跑路](/cloud/drop-rds/)
 - 2024-02-02 [DBA 会被云淘汰吗？](/cloud/dba-vs-rds/)
@@ -73,7 +73,7 @@ tags: [数据库, 技术评论]
 - 2024-07-25 [StackOverflow 2024 调研：PostgreSQL 已经超神了](/pg/pg-is-no1-again/)
 - 2024-03-24 [PostgreSQL 会修改开源许可证吗？](/pg/pg-license/)
 - 2024-05-16 [为什么 PostgreSQL 是未来数据的基石？](/pg/pg-for-everything/)
-- 2024-03-16 [PostgreSQL is eating the database world](/db/mongo-powered-by-pg/)
+- 2024-03-16 [PostgreSQL is eating the database world](https://mp.weixin.qq.com/s/AMQ8eMR8ivpbhAelaJgXEQ)
 - 2024-03-04 [PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)
 - 2024-02-19 [技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)
 - 2024-01-03 [2023 年度数据库：PostgreSQL (DB-Engine)](/pg/dbengines-2023/)
@@ -115,7 +115,7 @@ tags: [数据库, 技术评论]
 
 - 2025-12-21 [MySQL：互联网行业的服从测试](/db/mysql-baijiu/)
 - 2024-11-05 [PZ：MySQL 还有机会赶上 PostgreSQL 的势头吗？](/db/can-mysql-catchup/)
-- 2024-07-12 [MySQL 新版恶性 Bug，表太多就崩给你看！](/db/mysql-is-dead/)
+- 2024-07-12 [MySQL 新版恶性 Bug，表太多就崩给你看！](https://mp.weixin.qq.com/s/LTlR65SY7ZOpPFGH0kUsVg)
 - 2024-07-09 [MySQL 安魂九霄，PostgreSQL 驶向云外](/db/mysql-is-dead/)
 - 2024-06-26 [用 PG 的开发者，年薪比 MySQL 多赚四成？](/pg/pg-dev-salary/)
 - 2024-06-20 [Oracle 最终还是杀死了 MySQL！](/db/oracle-kill-mysql/)
@@ -244,7 +244,7 @@ tags: [数据库, 技术评论]
 - 2024-07-31 [ClickHouse 收购 PeerDB：这浓眉大眼的也要来搞 PG 了？](/pg/clickhouse-peerdb/)
 - 2024-07-25 [StackOverflow 2024 调研：PostgreSQL 已经超神了](/pg/pg-is-no1-again/)
 - 2024-07-15 [机场出租车恶性循环与国产数据库怪圈](/db/airport-taxi-db/)
-- 2024-07-12 [MySQL 新版恶性 Bug，表太多就崩给你看！](/db/mysql-is-dead/)
+- 2024-07-12 [MySQL 新版恶性 Bug，表太多就崩给你看！](https://mp.weixin.qq.com/s/LTlR65SY7ZOpPFGH0kUsVg)
 - 2024-07-09 [MySQL 安魂九霄，PostgreSQL 驶向云外](/db/mysql-is-dead/)
 - 2024-06-28 [CentOS 7 过保了，换什么 OS 发行版更好？](/misc/centos7-eol/)
 - 2024-06-26 [用 PG 的开发者，年薪比 MySQL 多赚四成？](/pg/pg-dev-salary/)
@@ -258,7 +258,7 @@ tags: [数据库, 技术评论]
 - 2024-03-28 [PostgreSQL 主要贡献者 Simon Riggs 因坠机去世](/pg/simon-riggs/)
 - 2024-03-26 [Redis 不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
 - 2024-03-24 [PostgreSQL 会修改开源许可证吗？](/pg/pg-license/)
-- 2024-03-16 [PostgreSQL is eating the database world](/db/mongo-powered-by-pg/)
+- 2024-03-16 [PostgreSQL is eating the database world](https://mp.weixin.qq.com/s/AMQ8eMR8ivpbhAelaJgXEQ)
 - 2024-03-14 [RDS 阉掉了 PostgreSQL 的灵魂](/cloud/rds-castrates-pg/)
 - 2024-03-04 [PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)
 - 2024-02-19 [技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)
@@ -273,7 +273,7 @@ tags: [数据库, 技术评论]
 - 2023-12-31 [2023 总结：三十而立](/misc/2023/)
 - 2023-12-30 [MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
 - 2023-12-05 [数据库应该放入 K8S 里吗？](/db/db-in-k8s/)
-- 2023-12-04 [把数据库放入 Docker 是一个好主意吗？](/db/db-in-k8s/)
+- 2023-12-04 [把数据库放入 Docker 是一个好主意吗？](/db/pg-in-docker/)
 - 2023-11-22 [向量数据库凉了吗？](/db/svdb-is-dead/)
 - 2023-11-17 [重新拿回计算机硬件的红利](/cloud/bonus/)
 - 2023-11-02 [数据库真被卡脖子了吗？](/db/db-choke/)

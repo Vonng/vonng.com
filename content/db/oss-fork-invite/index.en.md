@@ -99,8 +99,8 @@ So to my friends in the Kubernetes world: sorry, I'll have to sit this one out. 
 
 ## Further Reading
 
-- [PostgreSQL 19 Released: Another Milestone (Chinese)](/pg/pg19-released/)
-- [After The Mythical Man-Month: How Far Can a One-Person Database Company Go? (Chinese)](/ai/thu-opc-talk/)
+- [PostgreSQL 19 Released: Another Milestone (Chinese)](/pg/pg19-released/) (in Chinese)
+- [After The Mythical Man-Month: How Far Can a One-Person Database Company Go? (Chinese)](/ai/thu-opc-talk/) (in Chinese)
 - [Goodbye Vagrant, Hello Barn](/en/db/barn-intro/)
 - [Taking Over Another PostgreSQL Extension: vchord Yesterday, pg_mooncake Today](/en/pg/fork-pg-mooncake/)
 - [Why I'm Maintaining a VectorChord Fork](/en/pg/maintain-vchord/)

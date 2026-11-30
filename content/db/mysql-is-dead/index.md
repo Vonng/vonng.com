@@ -9,13 +9,13 @@ tags: [MySQL, PostgreSQL, 数据库, 技术评论]
 ---
 本月，MySQL 9.0 终于发布了（@2024-07），距离上一次大版本更新 8.0 ([@2016-09](https://dev.mysql.com/doc/relnotes/mysql/8.0/en/news-8-0-0.html)) 已经过去八年了。然而这个空洞无物的所谓“创新版本”却犹如一个恶劣的玩笑，宣告着 MySQL **正在死去**。
 
-PostgreSQL 正在高歌猛进，而 MySQL 却日薄西山，作为 MySQL 生态主要扛旗者的 Percona 也不得不悲痛地承认这一现实，连发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql)》，公开表达了对 MySQL 的失望与沮丧；
+PostgreSQL 正在高歌猛进，而 MySQL 却日薄西山，作为 MySQL 生态主要扛旗者的 Percona 也不得不悲痛地承认这一现实，连发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧。
 
 Percona 的 CEO Peter Zaitsev 也表示：
 
 > **有了 PostgreSQL，谁还需要 MySQL 呢？** —— 但如果 MySQL 死了，PostgreSQL 就真的垄断数据库世界了，所以 MySQL 至少还可以作为 PostgreSQL 的磨刀石，让 PG 进入全盛状态。
 
-有的数据库正在[吞噬数据库世界](/pg/pg-eat-db-world)，而有的数据库正在[黯然地凋零死去](/db/mysql-is-dead)。
+有的数据库正在[吞噬数据库世界](/pg/pg-eat-db-world/)，而有的数据库正在[黯然地凋零死去](/db/mysql-is-dead/)。
 
 **MySQL is dead，Long live PostgreSQL！**
 
@@ -71,7 +71,7 @@ MySQL 9.0 的向量数据类型只是 `BLOB` 类型换皮 —— 只加了个数
 当然，也不排除 Oracle 在自己的 MySQL Heatwave 上有一个不糊弄的版本。可在 MySQL 上，最后实际交付的东西，就是一个十分钟就能写完的玩意糊弄了事。
 
 不糊弄的例子可以参考 MySQL 的老对手 PostgreSQL。在过去一年中，PG 生态里就涌现出了至少六款向量数据库扩展（ `pgvector`，`pgvector.rs`，`pg_embedding`，`latern`，`pase`，`pgvectorscale`），并在你追我赶的赛马中卷出了新高度。
-最后的胜出者是 2021 年就出来的 [`pgvector`](/pg/llm-and-pgvector/)，它在无数开发者、厂商、用户的共同努力下，站在 PostgreSQL 的肩膀上，很快便达到了许多专业向量数据库都无法企及的高度，甚至可以说凭借一己之力，干死了这个数据库细分领域 —— 《[专用向量数据库凉了吗？](/db/svdb-is-dead)》。
+最后的胜出者是 2021 年就出来的 [`pgvector`](/pg/llm-and-pgvector/)，它在无数开发者、厂商、用户的共同努力下，站在 PostgreSQL 的肩膀上，很快便达到了许多专业向量数据库都无法企及的高度，甚至可以说凭借一己之力，干死了这个数据库细分领域 —— 《[专用向量数据库凉了吗？](/db/svdb-is-dead/)》。
 
 在这一年内，`pgvector` [性能翻了 150 倍](https://jkatz05.com/post/postgres/pgvector-performance-150x-speedup/)，功能上更是有了翻天覆地的变化 —— `pgvector` 提供了 float 向量，半精度向量，bit 向量，稀疏向量几种数据类型；提供了 L1 距离，L2 距离，内积距离，汉明距离，Jaccard 距离度量函数；提供了各种向量、标量计算函数与运算符；支持 IVFFLAT，HNSW 两种专用向量索引算法（扩展的扩展 pgvectorscale 还提供了 DiskANN 索引）；支持了并行索引构建，向量量化处理，稀疏向量处理，子向量索引，混合检索，可以使用 SIMD 指令加速。这些丰富的功能，加上开源免费的协议，以及整个 PG 生态的合力与协同效应 —— 让 `pgvector` 大获成功，并与 PostgreSQL 一起，成为无数 AI 项目使用的默认（向量）数据库。
 
@@ -112,7 +112,7 @@ MySQL 在功能上缺失的绝不仅仅是是编程语言/存储过程支持，�
 
 当 MySQL 还局限在 “**关系型 OLTP 数据库**” 的定位时，PostgreSQL 早已经放飞自我，从一个关系型数据库发展成了一个多模态的数据库，成为了一个数据管理的抽象框架与开发平台。
 
-[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world) —— 它正在通过插件的方式，将整个数据库世界内化其中。“[一切皆用 Postgres](/pg/just-use-pg/)” 也已经不再是少数精英团队的前沿探索，而是成为了一种进入主流视野的最佳实践。
+[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/) —— 它正在通过插件的方式，将整个数据库世界内化其中。“[一切皆用 Postgres](/pg/just-use-pg/)” 也已经不再是少数精英团队的前沿探索，而是成为了一种进入主流视野的最佳实践。
 
 而在新功能支持上，MySQL 却显得十分消极 —— 一个应该有大量 Breaking Change 的“创新大版本更新”，不是糊弄人的摆烂特性，就是企业级的特供鸡肋，一个大版本就连鸡零狗碎的小修小补都凑不够数。
 
@@ -138,7 +138,7 @@ MySQL 曾引以为傲的核心特点便是 **性能** —— 至少对于互联�
 
 > ClickBench：MySQL 打这个榜确实有些不明智
 
-Peter Zaitsev 在博文《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql)》中评论：“与 MySQL 5.6 相比，MySQL 8.x 单线程简单工作负载上的性能出现了大幅下滑。你可能会说增加功能难免会以牺牲性能为代价，但 MariaDB 的性能退化要轻微得多，而 PostgreSQL 甚至能在 [**新增功能的同时显著提升性能**](https://smalldatum.blogspot.com/2024/06/postgres-17beta1-vs-sysbench-on-large.html)”。
+Peter Zaitsev 在博文《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》中评论：“与 MySQL 5.6 相比，MySQL 8.x 单线程简单工作负载上的性能出现了大幅下滑。你可能会说增加功能难免会以牺牲性能为代价，但 MariaDB 的性能退化要轻微得多，而 PostgreSQL 甚至能在 [**新增功能的同时显著提升性能**](https://smalldatum.blogspot.com/2024/06/postgres-17beta1-vs-sysbench-on-large.html)”。
 
 MySQL 的性能随版本更新而逐步衰减，但在同样的性能回归测试中，PostgreSQL 性能却可以随版本更新有着稳步提升。特别是在最关键的写入吞吐性能上，最新的 PostgreSQL 17beta1 相比六年前的 PG 10 甚至有了 30% ～ 70% 的提升。
 
@@ -160,21 +160,21 @@ PostgreSQL 的各种读吞吐量相比 MySQL 高 25% ～ 100% 不等，在一些
 例如，Percona 最近刚刚在 MySQL 8.0.38 以上的版本（8.4.x，9.0.0）中发现了一个 [严重 Bug](https://perconadev.atlassian.net/browse/PS-9306) —— 如果数据库里表超过 1 万张，那么重启的时候 MYSQL 服务器会直接崩溃！
 一个数据库里有 1 万张表并不常见，但也并不罕见 —— 特别是当用户使用了一些分表方案，或者应用会动态创建表的时候。而直接崩溃显然是可用性故障中最严重的一类情形。
 
-但 MySQL 的问题不仅仅是几个软件 Bug，而是根本性的问题 —— 《[MySQL 正确性竟有如此大的问题？](/db/bad-mysql)》一文指出，在 **正确性** 这个体面数据库产品必须的基本属性上，MySQL 的表现一塌糊涂。
+但 MySQL 的问题不仅仅是几个软件 Bug，而是根本性的问题 —— 《[MySQL 正确性竟有如此大的问题？](/db/bad-mysql/)》一文指出，在 **正确性** 这个体面数据库产品必须的基本属性上，MySQL 的表现一塌糊涂。
 
 权威的分布式事务测试组织 [JEPSEN](https://jepsen.io/analyses/mysql-8.0.34) 研究发现，MySQL 文档声称实现的 **可重复读/RR** 隔离等级，实际提供的正确性保证要弱得多 —— MySQL 8.0.34 默认使用的 RR 隔离等级实际上并不可重复读，甚至既不 **原子** 也不 **单调**，连 **单调原子视图/MAV** 的基本水平都不满足。
 
-[![mysql-bad-case.png](mysql-bad-case.png)](/db/bad-mysql)
+[![mysql-bad-case.png](mysql-bad-case.png)](/db/bad-mysql/)
 
 **MySQL 的 ACID 存在缺陷，且与文档承诺不符** —— 而轻信这一虚假承诺可能会导致严重的正确性问题，例如数据错漏与对账不平。对于一些数据完整性很关键的场景 —— 例如金融，这一点是无法容忍的。
 
 此外，能“避免”这些异常的 MySQL **可串行化/SR** 隔离等级难以生产实用，也非官方文档与社区认可的最佳实践；尽管专家开发者可以通过在查询中显式加锁来规避此类问题，但这样的行为极其影响性能，而且容易出现死锁。
 
-与此同时，PostgreSQL 在 9.1 引入的 可串行化快照隔离（SSI） 算法可以用极小的性能代价提供完整可串行化隔离等级 —— 而且 PostgreSQL 的 SR 在正确性实现上毫无瑕疵 —— 这一点即使是 Oracle 也难以企及。
+与此同时，PostgreSQL 在 9.1 引入的可串行化快照隔离（SSI）算法可以用极小的性能代价提供完整可串行化隔离等级 —— 而且 PostgreSQL 的 SR 在正确性实现上毫无瑕疵 —— 这一点即使是 Oracle 也难以企及。
 
 ![consistency.png](consistency.png)
 
-李海翔教授在《[一致性八仙图](https://mp.weixin.qq.com/s/_BhAjcMkmthTf8Zw3RWKDw)》论文中，系统性地评估了主流 DBMS 隔离等级的正确性，图中蓝/绿色代表正确用规则/回滚避免异常；黄 A 代表异常，越多则正确性问题就越多；红“D”指使用了影响性能的死锁检测来处理异常，红 D 越多性能问题就越严重；
+李海翔教授在《[一致性八仙图](https://mp.weixin.qq.com/s/_BhAjcMkmthTf8Zw3RWKDw)》论文中，系统性地评估了主流 DBMS 隔离等级的正确性，图中蓝/绿色代表正确用规则/回滚避免异常；黄 A 代表异常，越多则正确性问题就越多；红“D”指使用了影响性能的死锁检测来处理异常，红 D 越多，性能问题就越严重。
 
 不难看出，这里正确性最好（无黄 A）的实现是 PostgreSQL SR，与基于 PG 的 CockroachDB SR，其次是略有缺陷 Oracle SR；主要都是通过机制与规则避免并发异常；而 MySQL 出现了大面积的黄 A 与红 D，正确性水平与实现手法糙地不忍直视。
 
@@ -190,7 +190,7 @@ MySQL 曾经搭乘互联网东风扶摇而起，攒下了丰厚的家底，它�
 
 ![so-rank.jpg](so-rank.jpg)
 
-不幸地是在 2023 年，至少根据全世界最权威的开发者调研之一的 [StackOverflow Annual Developer Survey](/pg/pg-is-no1) 结果来看，MySQL 的使用率已经被 PostgreSQL 反超了 —— **最流行数据库的桂冠已经被 PostgreSQL 摘取**。
+不幸地是在 2023 年，至少根据全世界最权威的开发者调研之一的 [StackOverflow Annual Developer Survey](/pg/pg-is-no1/) 结果来看，MySQL 的使用率已经被 PostgreSQL 反超了 —— **最流行数据库的桂冠已经被 PostgreSQL 摘取**。
 
 特别是，如果将过去七年的调研数据放在一起，就可以得到这幅 PostgreSQL / MySQL 在专业开发者中使用率的变化趋势图（左上） —— 在横向可比的同一标准下，PostgreSQL 流行与 MySQL 过气的趋势显得一目了然。
 
@@ -209,7 +209,7 @@ MySQL 曾经搭乘互联网东风扶摇而起，攒下了丰厚的家底，它�
 
 ## 究竟是谁杀死了 MySQL？
 
-究竟是谁杀死了 MySQL，难道是 PostgreSQL 吗？Peter Zaitsev 在《[Oracle 最终还是杀死了 MySQL](/db/sakila-where-are-you-going)》一文中控诉 —— **Oracle 的不作为与瞎指挥最终害死了 MySQL**；并在后续《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》一文中指出了真正的根因：
+究竟是谁杀死了 MySQL，难道是 PostgreSQL 吗？Peter Zaitsev 在《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》一文中控诉 —— **Oracle 的不作为与瞎指挥最终害死了 MySQL**；并在后续《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》一文中指出了真正的根因：
 
 MySQL 的知识产权被 Oracle 所拥有，它不是像 PostgreSQL 那种 “由社区拥有和管理” 的数据库，也没有 PostgreSQL 那样广泛的独立公司贡献者。不论是 MySQL 还是其分叉 MariaDB，它们都不是真正意义上像 Linux，PostgreSQL，Kubernetes 这样由社区驱动的的原教旨纯血开源项目，而是由单一商业公司主导。
 
@@ -266,37 +266,37 @@ MySQL 曾经也辉煌过，也曾经是“开源软件”的一杆标杆，但�
 
 ## 参考阅读
 
-[Oracle 还能拯救 MySQL 吗？](/db/can-oracle-save-mysql)
+[Oracle 还能拯救 MySQL 吗？](/db/can-oracle-save-mysql/)
 
-[Oracle 最终还是杀死了 MySQL！](/db/mysql-is-dead/)
+[Oracle 最终还是杀死了 MySQL！](/db/oracle-kill-mysql/)
 
-[MySQL 性能越来越差，Sakila 将何去何从？](/db/sakila-where-are-you-going)
+[MySQL 性能越来越差，Sakila 将何去何从？](/db/sakila-where-are-you-going/)
 
-[MySQL 的正确性为何如此拉垮？](/db/bad-mysql)
+[MySQL 的正确性为何如此拉垮？](/db/bad-mysql/)
 
-[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world)
+[PostgreSQL 正在吞噬数据库世界](/pg/pg-eat-db-world/)
 
-[PostgreSQL 17 Beta1 发布！牙膏管挤爆了！](/pg/pg-17-beta1)
+[PostgreSQL 17 Beta1 发布！牙膏管挤爆了！](/pg/pg-17-beta1/)
 
-[为什么 PostgreSQL 是未来数据的基石？](/pg/pg-for-everything)
+[为什么 PostgreSQL 是未来数据的基石？](/pg/pg-for-everything/)
 
-[PostgreSQL is eating the database world](/pg/pg-eat-db-world)
+[PostgreSQL is eating the database world](https://mp.weixin.qq.com/s/AMQ8eMR8ivpbhAelaJgXEQ)
 
-[技术极简主义：一切皆用 Postgres](/pg/just-use-pg)
+[技术极简主义：一切皆用 Postgres](/pg/just-use-pg/)
 
-[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1)
+[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1/)
 
 [PostgreSQL 到底有多强？](/pg/pg-performence/)
 
-[专用向量数据库凉了吗？](/db/svdb-is-dead)
+[专用向量数据库凉了吗？](/db/svdb-is-dead/)
 
-[向量是新的 JSON](/pg/vector-json-pg)
+[向量是新的 JSON](/pg/vector-json-pg/)
 
 [AI 大模型与 PGVECTOR](/pg/llm-and-pgvector/)
 
-[云数据库的模式与新挑战](/cloud/dba-vs-rds)
+[云数据库的模式与新挑战](/cloud/dba-vs-rds/)
 
-云计算泥石流
+## 云计算泥石流
 
 [Redis 不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
 

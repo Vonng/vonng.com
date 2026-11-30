@@ -10,7 +10,7 @@ tags: [Domestic Database, Database, Commentary]
 ---
 > [WeChat](https://mp.weixin.qq.com/s/vh1JE_BdaLetWtt5vvPDDw) | [Zhihu](https://zhuanlan.zhihu.com/p/664816961)
 
-If "[cloud databases](/cloud/rds/)" can be considered passable products with slightly underwhelming cost ROI, then many "domestic databases" are simply shoddy, inferior products that can't be helped. Xinchuang OS/databases are essentially **IT pre-made meals in schools**. Users hold their noses while migrating, developers pretend to work hard, and everyone plays along with leaders who neither understand nor care about technology. Massive human and financial resources are squandered on worthless endeavors, wasting real opportunities. The [infrastructure software](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486061&idx=1&sn=a1452dfa864f702d40bf612839a4e9e4&chksm=fe4b3fb6c93cb6a0aa5aef59d4381c49354ee0f741dd7e92c91549864ac58597f93a6ab886ed&scene=21#wechat_redirect) industry isn't being strangled by anyone - the real chokehold comes from the so-called "insiders."
+If "[cloud databases](/en/cloud/rds/)" can be considered passable products with slightly underwhelming cost ROI, then many "domestic databases" are simply shoddy, inferior products that can't be helped. Xinchuang OS/databases are essentially **IT pre-made meals in schools**. Users hold their noses while migrating, developers pretend to work hard, and everyone plays along with leaders who neither understand nor care about technology. Massive human and financial resources are squandered on worthless endeavors, wasting real opportunities. The [infrastructure software](http://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247486061&idx=1&sn=a1452dfa864f702d40bf612839a4e9e4&chksm=fe4b3fb6c93cb6a0aa5aef59d4381c49354ee0f741dd7e92c91549864ac58597f93a6ab886ed&scene=21#wechat_redirect) industry isn't being strangled by anyone - the real chokehold comes from the so-called "insiders."
 
 [![A man choking himself while an elephant watches from outside the window](featured.jpg)](https://mp.weixin.qq.com/s/vh1JE_BdaLetWtt5vvPDDw)
 
@@ -78,37 +78,37 @@ If China wants to build its own world system and become a responsible major powe
 
 How can IT follower countries ensure autonomous control of software systems? [Switzerland's government passing open-source legislation](https://mp.weixin.qq.com/s/2fwQi0pf34sCnUzix2_ouw) walks at the forefront of the times, setting an example for other countries. It mentions that the US government's acceptance of open source (relative to Europe) is low because America has countless commercial software and cloud computing service companies - it's the IT world's hegemon, innovation source, and first mover.
 
-For followers wanting to overturn this international order and challenge this software hegemony, the true kingly way is to fully embrace open source - [**software communism**](/cloud/paradigm/). This is also the true practice of **community of shared future for mankind** in the software world, and a practical, vigorously developing broad path.
+For followers wanting to overturn this international order and challenge this software hegemony, the true kingly way is to fully embrace open source - [**software communism**](/en/cloud/paradigm/). This is also the true practice of **community of shared future for mankind** in the software world, and a practical, vigorously developing broad path.
 
 European countries have always walked at the forefront of this. Even semi-European, semi-Asian Russia, after truly suffering sanctions, meets IT software needs through open source - Postgres Pro became the backbone of Russia's database world, quickly filling and supporting the void left by Oracle/MySQL's departure - completely without any "strangling" problems, and no strange "Russian domestic database/domestic operating system" industry.
 
 "[**Nationalist domestic software**](https://mp.weixin.qq.com/s/aLXC7f2iYUfATNWsnyotkA)" is a complete dead end that will drag the entire industry into irredeemable abyss.
-Some people have carefully woven a massive lie - "[**strangling**](/db/db-choke/)" to deceive the motherland, distorting the country's real need for software "[autonomous control](/db/sovereign-dbos/)" into the pseudo-need of "domestication" for private gain.
+Some people have carefully woven a massive lie - "[**strangling**](/en/db/db-choke/)" to deceive the motherland, distorting the country's real need for software "[autonomous control](/en/db/sovereign-dbos/)" into the pseudo-need of "domestication" for private gain.
 Even worse are those using unlimited nationalist marketing to seek unfair competitive advantages, polluting open-source software ecosystems through low-level repetitive construction and malicious hard-forking communities, creating division and decoupling to monopolize technical discourse power by isolating the software industry from the world - this poison will harm for unknown years.
 
-General Secretary pointed out at the 11th collective study session of the 20th Central Political Bureau: "**Developing new quality productive forces is an inherent requirement and important focus for promoting high-quality development**". So what are new quality productive forces? In the infrastructure software field, open source is new quality productive forces, while "domesticated software" that re-skins and modifies open source, [this path won't lead to the world's forefront](/db/db-china/).
+General Secretary pointed out at the 11th collective study session of the 20th Central Political Bureau: "**Developing new quality productive forces is an inherent requirement and important focus for promoting high-quality development**". So what are new quality productive forces? In the infrastructure software field, open source is new quality productive forces, while "domesticated software" that re-skins and modifies open source, [this path won't lead to the world's forefront](/en/db/db-china/).
 
-Abandoning the delusional requirement of "not changing a single line of code" in applications, open-source database kernels like PostgreSQL can replace Oracle long ago. Many domestic databases wearing PG's skin, under the banner of solving "Oracle" strangling, rush to do so-called "Oracle compatibility," but [completely miss the frontier development directions in the database field](https://mp.weixin.qq.com/s/79_PnX-a5iSfDMgz_VUx5A) - cloud vendors like AWS take open-source PostgreSQL/MySQL kernels with their own [RDS management](/cloud/dba-vs-rds) and dominate, punching Oracle, kicking SQL Server, already becoming the database market leader.
+Abandoning the delusional requirement of "not changing a single line of code" in applications, open-source database kernels like PostgreSQL can replace Oracle long ago. Many domestic databases wearing PG's skin, under the banner of solving "Oracle" strangling, rush to do so-called "Oracle compatibility," but [completely miss the frontier development directions in the database field](https://mp.weixin.qq.com/s/79_PnX-a5iSfDMgz_VUx5A) - cloud vendors like AWS take open-source PostgreSQL/MySQL kernels with their own [RDS management](/en/cloud/dba-vs-rds/) and dominate, punching Oracle, kicking SQL Server, already becoming the database market leader.
 
 High-tech industries must rely on technological innovation. If you can use open-source PG to replace Oracle, so can others - the best outcome is nothing more than Oracle abandoning traditional databases to transform into cloud services, with traditional databases becoming low-profit manufacturing. Just like twenty years of PC industry. Twenty years ago, IBM, Dell, and HP were international players, and China's Lenovo said it wanted to become world-class. Today, Lenovo indeed achieved this, but the PC industry long ceased being high-tech - it's just the most boring ordinary manufacturing.
 
-Even seemingly most capable [truly self-developed domestic distributed databases](/db/distributive-bullshit) like OB and Ti, the best ending they can expect is becoming the Changhong of the database industry, earning five points of profit. Then being ridden and ground into the ground by cloud vendor RDS and local-first RDS using open-source PostgreSQL kernels, along with the Oracle they obsess about replacing - just like IBM IMS twenty years ago, flushed into history's toilet.
+Even seemingly most capable [truly self-developed domestic distributed databases](/en/db/distributive-bullshit/) like OB and Ti, the best ending they can expect is becoming the Changhong of the database industry, earning five points of profit. Then being ridden and ground into the ground by cloud vendor RDS and local-first RDS using open-source PostgreSQL kernels, along with the Oracle they obsess about replacing - just like IBM IMS twenty years ago, flushed into history's toilet.
 
 ## Further Reading
 
-[Can Domestic Databases Really Fight?](/db/db-china)
+[Can Domestic Databases Really Fight?](/en/db/db-china/)
 
-[Are Databases Really Being Strangled?](/db/db-choke)
+[Are Databases Really Being Strangled? (original on WeChat, in Chinese)](https://mp.weixin.qq.com/s/vh1JE_BdaLetWtt5vvPDDw)
 
 [Are Domestic Databases the Great Steel Smelting?](https://mp.weixin.qq.com/s/aLXC7f2iYUfATNWsnyotkA)
 
-[What Kind of Autonomous Control Do Infrastructure Software Really Need?](/db/sovereign-dbos/)
+[What Kind of Autonomous Control Do Infrastructure Software Really Need?](/en/db/sovereign-dbos/)
 
 [Is China's Contribution to PostgreSQL Really Close to Zero?](https://mp.weixin.qq.com/s/79_PnX-a5iSfDMgz_VUx5A)
 
-[Are Distributed Databases a Pseudo-Requirement?](/db/distributive-bullshit)
+[Are Distributed Databases a Pseudo-Requirement?](/en/db/distributive-bullshit/)
 
-[Which EL Compatible Distribution is Strongest?](/db/rhel-compatibility)
+[Which EL Compatible Distribution is Strongest?](/en/db/rhel-compatibility/)
 
 [Airport Taxi Vicious Cycle and Domestic Database Strange Circle](https://mp.weixin.qq.com/s/uccjOkAR1zgur6tftHkzMg)
 

@@ -10,7 +10,7 @@ tags: [MySQL, Oracle, 数据库, 技术评论]
 ---
 > [Peter Zaitsev](https://www.percona.com/blog/author/pz/) | 译：[冯若航](https://vonng.com)（[@Vonng](https://vonng.com/en/)） | [微信原文](https://mp.weixin.qq.com/s/1zlDPie_bVvP7eO6_uTkSw) | [Percona's Blog](https://www.percona.com/blog/is-oracle-finally-killing-mysql/)
 
-大约15年前，[Oracle收购了Sun公司](https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html)，从而也拥有了MySQL，互联网上关于Oracle何时会“扼杀MySQL”的[讨论](https://www.quora.com/Did-Oracle-buy-MySQL-in-order-to-kill-it)此起彼伏。当时流传有各种理论：从彻底扼杀 MySQL 以减少对 Oracle 专有数据库的竞争，到干掉 MySQL 开源项目，只留下 “MySQL企业版” 作为唯一选择。这些谣言的传播对 MariaDB，PostgreSQL 以及其他小众竞争者来说都是好生意，因此在当时传播得非常广泛。
+大约15年前，[Oracle收购了Sun公司](https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html)，从而也拥有了 MySQL。互联网上关于 Oracle何时会“扼杀MySQL”的[讨论](https://www.quora.com/Did-Oracle-buy-MySQL-in-order-to-kill-it)此起彼伏。当时流传有各种理论：从彻底扼杀 MySQL 以减少对 Oracle 专有数据库的竞争，到干掉 MySQL 开源项目，只留下 “MySQL企业版” 作为唯一选择。这些谣言的传播对 MariaDB、PostgreSQL 以及其他小众竞争者来说都是好生意，因此在当时传播得非常广泛。
 
 > 作者：Percona Blog，Marco Tusa，MySQL 生态的重要贡献者，开发了知名的PT系列工具，MySQL备份工具，监控工具与发行版。
 >
@@ -22,7 +22,7 @@ tags: [MySQL, Oracle, 数据库, 技术评论]
 
 在此期间我也常为 Oracle 辩护，因为许多人都觉得 MySQL 会遭受虐待，毕竟 —— Oracle 的名声确实比较糟糕。
 
-不过在那段期间，我认为 Oracle 确实遵守了这条众所周知的开源成功黄金定律：“**转换永远不应该妨碍采用**”
+不过在那段期间，我认为 Oracle 确实遵守了这条众所周知的开源成功黄金定律：“**转换永远不应该妨碍采用**”。
 
 ![conversion.png](conversion.png)
 
@@ -30,7 +30,7 @@ tags: [MySQL, Oracle, 数据库, 技术评论]
 
 然而随着近些年来 Oracle 推出了 “MySQL Heatwave”（一种 MySQL 云数据库服务），事情开始起变化了。
 
-MySQL Heatwave 引入了许多 MySQL 社区版或企业版中没有的功能，如 加速分析查询 与 机器学习。
+MySQL Heatwave 引入了许多 MySQL 社区版或企业版中没有的功能，如加速分析查询与机器学习。
 
 在“**分析查询**”上，MySQL 的问题相当严重，到现在甚至都还不支持 **并行查询**。市场上新出现的 CPU 核数越来越多，都到几百个了，但单核性能并没有显著增长，而不支持并行严重制约了 MySQL 的分析性能提升 —— 不仅仅影响分析应用的查询，日常事务性应用里面简单的 `GROUP BY` 查询也会受影响。（备注：MySQL 8 对 DDL 有一些 [并行支持](https://dev.mysql.com/blog-archive/mysql80-innodb-parallel-threads-ddl/)，但查询没有这种支持）
 

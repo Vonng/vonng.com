@@ -18,7 +18,7 @@ tags: [对象存储, 开源, 随笔]
 
 有人用，有人认可，做开源最朴素的快乐莫过于此。
 
-这哥们还在 LinkedIn 上加了我，点进去一看 —— 好家伙，还是个大佬。Google Distinguished Software Engineer，从 2006 年开始在苏黎世做基础设施，负责 Google Cloud 和 Alphabet 的技术基础设施。顺手 Claude 了一下
+这哥们还在 LinkedIn 上加了我，点进去一看 —— 好家伙，还是个大佬。Google Distinguished Software Engineer，从 2006 年开始在苏黎世做基础设施，负责 Google Cloud 和 Alphabet 的技术基础设施。顺手 Claude 了一下：
 
 ![图片](03.webp)
 

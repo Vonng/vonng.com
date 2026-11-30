@@ -26,7 +26,7 @@ Currently, EL8 is the mainstream choice: software versions are new enough and st
 
 We build the out-of-the-box PostgreSQL database distribution [Pigsty](https://pigsty.cc/), without using containers/orchestration solutions, so we inevitably deal with various operating systems. We've basically tested all EL-series OS distributions and recently completed adaptation for Anolis/Euler as well as Ubuntu/Debian. We have some experience with OS EL compatibility.
 
-Pigsty's scenario is very representative — running [the world's most advanced and popular open-source relational database PostgreSQL](/pg/pg-is-no1) on bare operating systems, along with complete software components needed for enterprise-grade database services. This includes 5 major versions of PostgreSQL (12-16) and over a hundred extension plugins. There are also dozens of commonly used host node packages, the complete Prometheus/Grafana observability stack, and auxiliary components like ETCD/MinIO/Redis.
+Pigsty's scenario is very representative — running [the world's most advanced and popular open-source relational database PostgreSQL](/en/pg/pg-is-no1/) on bare operating systems, along with complete software components needed for enterprise-grade database services. This includes 5 major versions of PostgreSQL (12-16) and over a hundred extension plugins. There are also dozens of commonly used host node packages, the complete Prometheus/Grafana observability stack, and auxiliary components like ETCD/MinIO/Redis.
 
 ![pigsty-banner.png](https://pigsty.io/img/pigsty/banner.png)
 
@@ -91,7 +91,7 @@ BTW, there's an article on Zhihu that also introduces the pitfalls and compariso
 
 ## Some Thoughts
 
-I previously wrote "[What Kind of Self-Reliance Do Infrastructure Software Need](/db/sovereign-dbos/)" discussing the current situation of domestic OS/databases. The core point is: **the nation's core need for infrastructure software self-reliance is whether existing systems can continue running under sanctions and blockades - operational self-reliance, not R&D self-reliance**.
+I previously wrote "[What Kind of Self-Reliance Do Infrastructure Software Need](/en/db/sovereign-dbos/)" discussing the current situation of domestic OS/databases. The core point is: **the nation's core need for infrastructure software self-reliance is whether existing systems can continue running under sanctions and blockades - operational self-reliance, not R&D self-reliance**.
 
 Here I tested and adapted two mainstream domestic OS distributions, representing two different approaches: **OpenAnolis** is fully compatible with EL, standing on giants' shoulders to provide services and support for users who need it (operational self-reliance), truly meeting user needs — **don't create trouble, let existing software/systems run stably**. When CentOS stopped service, having domestic companies/communities step up to take responsibility for maintenance work has real value for users, existing systems, and services.
 

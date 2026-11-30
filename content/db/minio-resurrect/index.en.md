@@ -17,7 +17,7 @@ Everything else stays the same. ([CVE fixed](https://nvd.nist.gov/vuln/detail/CV
 
 ## The Death Certificate
 
-On December 3, 2025, MinIO announced "maintenance mode" on GitHub. I wrote about it in [MinIO Is Dead](/db/minio-is-dead).
+On December 3, 2025, MinIO announced "maintenance mode" on GitHub. I wrote about it in [MinIO Is Dead](/en/db/minio-is-dead/).
 
 On February 12, 2026, MinIO updated the repo status from "maintenance mode" to **"no longer maintained"**, then officially archived the repository.
 Read-only. No PRs, no issues, no contributions accepted. A project with 60k stars and over a billion Docker pulls became a digital tombstone.
@@ -84,7 +84,7 @@ managing ~25 PB of data — one of the earliest and largest MinIO deployments in
 
 More importantly, [MinIO is an optional module in Pigsty](https://pigsty.io/docs/minio).
 Many users run it as the default backup repository for PostgreSQL in production.
-We did consider several [**alternatives**](/en/db/minio-alternative), but none were a drop-in replacement for MinIO-based workflows.
+We did consider several [**alternatives**](/en/db/minio-alternative/), but none were a drop-in replacement for MinIO-based workflows.
 
 [![minio-docs-en.webp](minio-docs-en.webp)](https://pigsty.io/docs/minio/config/)
 
@@ -168,7 +168,7 @@ Some things worth stating up front to set expectations.
 
 MinIO as an S3-compatible object store is already feature-complete. It's a **finished software**.
 It doesn't need more bells and whistles — it needs a stable, reliable, continuously available build.
-(I already have PostgreSQL for these, so I don't need something like S3 table or S3 vector. A stable S3 core is all I need)
+(I already have PostgreSQL for these, so I don't need something like S3 table or S3 vector. A stable S3 core is all I need.)
 
 What we're doing: **making sure you can get a working, complete MinIO binary**, **with the admin console included and CVE fixed.**
 RPM, DEB, Docker images — built automatically via CI/CD, drop-in compatible with your existing minio.
@@ -212,7 +212,7 @@ You might ask: can one person really maintain this?
 
 It's 2026. Things are different now.
 
-[AI coding tools are changing the economics of open-source maintenance](/db/try-codex/).
+[AI coding tools are changing the economics of open-source maintenance](/en/ai/try-codex/).
 
 With tools like Claude Code & Codex, the cost of locating and fixing bugs in a complex Go project has dropped by more than an order of magnitude.
 What used to require a dedicated team to maintain a complex infra project can now be handled by one experienced engineer with an AI copilot.
@@ -222,7 +222,7 @@ The key requirement is testing and validation. and we already have that scenario
 which lets us verify compatibility, reliability, and security in practice.
 
 Consider: Elon cut X/Twitter's engineering team down to ~30 people and the system still runs.
-Maintaining a MinIO fork without new features is considerably less daunting
+Maintaining a MinIO fork without new features is considerably less daunting.
 
 ## Just Fork It
 
@@ -237,11 +237,11 @@ Fork is the most powerful spell in open source. When a company decides to shut t
 
 **Fork it.**
 
-## Reference
+> <a href="/db/minio-resurrect/" hreflang="zh-CN" lang="en"><strong>Originally published in Chinese</strong></a>
 
-- [**MinIO Is Dead**](/db/minio-is-dead)
-- [**MinIO Is Dead, Are There Alternatives?**](/db/minio-alternative)
-- [**From AGPL to Apache: Reflections on Pigsty's License Change**](/pg/pigsty-relicense/)
-- [**MinIO: Promise made, Promise kept**](/db/minio-promise-kept)
+## Related reading {#reference}
 
-> [**Originally published in Chinese**](/db/minio-promise-kept/)
+- [**MinIO Is Dead**](/en/db/minio-is-dead/)
+- [**MinIO Is Dead, Are There Alternatives?**](/en/db/minio-alternative/)
+- [**From AGPL to Apache: Reflections on Pigsty's License Change**](/en/pg/pigsty-relicense/)
+- [**MinIO: Promise made, Promise kept**](/en/db/minio-promise-kept/)

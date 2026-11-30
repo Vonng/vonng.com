@@ -27,7 +27,7 @@ The latest release, [`RELEASE.2026-08-06T00-00-00Z`](https://github.com/pgsty/si
 
 ## A Complete Rename
 
-In February's [MinIO Is Dead, Long Live MinIO](/en/db/minio-resurrect), I wrote that the fork's largest unresolved risk was the MinIO trademark. MinIO is open source, but an open-source license does not grant trademark rights.
+In February's [MinIO Is Dead, Long Live MinIO](/en/db/minio-resurrect/), I wrote that the fork's largest unresolved risk was the MinIO trademark. MinIO is open source, but an open-source license does not grant trademark rights.
 
 With Pigsty already taking most of my maintenance time, a full rename was easy to postpone. So I took the lazy route: I clicked Fork, built the packages, and left the name alone. The repository was simply [`pgsty/minio`](https://github.com/pgsty/minio).
 
@@ -200,7 +200,7 @@ One more point appears in the homepage FAQ, and it is worth repeating here:
 
 **Coding agents do most of this project's feature development and code review.**
 
-I described the workflow in [Two Months into Maintaining a MinIO Fork](/en/db/minio-promise-kept): Codex writes the implementation, Claude Code reviews it from an adversarial perspective, they iterate until they converge, and I read the diff and make the final call. This release used the same process at a larger scale, across dozens of commits and a long list of fixes.
+I described the workflow in [Two Months into Maintaining a MinIO Fork](/en/db/minio-promise-kept/): Codex writes the implementation, Claude Code reviews it from an adversarial perspective, they iterate until they converge, and I read the diff and make the final call. This release used the same process at a larger scale, across dozens of commits and a long list of fixes.
 
 That comes with a commitment: every change must pass CI and human review, and every substantive change is merged only after a human weighs the tradeoffs. The agents' complete work logs and decision trails are archived, and the tradeoffs they considered are retained as design documentation. The security chronicle's discussions of rejected approaches and four regressions we introduced came directly from those records.
 
@@ -221,15 +221,15 @@ For downloads and installation, see [PGSTY SILO Downloads](https://silo.pgsty.co
 
 The old `pgsty/minio` repository and images will remain available, frozen at `RELEASE.2026-08-04` as an archive. They will not be deleted, but all future updates will ship only under `pgsty/silo`.
 
+> [**Originally published in Chinese**](https://mp.weixin.qq.com/s/zq-rNfKNZHB_4Krb1hE9Mw)
+
 ## Further Reading
 
-- [**MinIO Is Dead**](/en/db/minio-is-dead) (December 2025): what upstream removed, and when
-- [**MinIO Is Dead. Who Picks Up the Pieces?**](/en/db/minio-alternative) (December 2025): an evaluation of the alternatives
-- [**MinIO Is Dead, Long Live MinIO**](/en/db/minio-resurrect) (February 2026): the fork's original declaration
-- [**Two Months into Maintaining a MinIO Fork**](/en/db/minio-promise-kept) (April 2026): the first few months of follow-through
+- [**MinIO Is Dead**](/en/db/minio-is-dead/) (December 2025): what upstream removed, and when
+- [**MinIO Is Dead. Who Picks Up the Pieces?**](/en/db/minio-alternative/) (December 2025): an evaluation of the alternatives
+- [**MinIO Is Dead, Long Live MinIO**](/en/db/minio-resurrect/) (February 2026): the fork's original declaration
+- [**Two Months into Maintaining a MinIO Fork**](/en/db/minio-promise-kept/) (April 2026): the first few months of follow-through
 - [**Silo 20260806 Release Notes**](https://silo.pgsty.com/blog/release/silo-20260806/): the complete list of changes in this release
 - [**The Silo Manifesto**](https://silo.pgsty.com/about/manifesto/): what we promise, and what we deliberately do not
 
 > Trademark notice: MinIO® is a registered trademark of MinIO, Inc. Silo is an independent AGPLv3 open-source fork maintained by the Pigsty community. It is not affiliated with, sponsored by, or endorsed by MinIO, Inc. Every use of “MinIO” in this article is descriptive.
-
-> [**Originally published in Chinese**](/db/long-live-silo/)

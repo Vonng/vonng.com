@@ -9,11 +9,11 @@ tags: [对象存储, 开源]
 MinIO 开源仓库正式归档，不再维护。一个时代落幕，但开源的精神不死。
 老冯 Fork 了 MinIO，复活了管理控制台，重建了二进制分发渠道，让 MinIO 浴火重生。
 
-如果你正在用 MinIO，把 `minio/minio` 换成 `pgsty/minio` ，其他一切照旧。
+如果你正在用 MinIO，把 `minio/minio` 换成 `pgsty/minio`，其他一切照旧。
 
 ## MinIO 的死亡证明
 
-2025年12月3日，MinIO 在 GitHub 上宣布进入"维护模式"。我写了一篇《[MinIO 已死](/db/minio-is-dead)》。
+2025年12月3日，MinIO 在 GitHub 上宣布进入"维护模式"。我写了一篇《[MinIO 已死](/db/minio-is-dead/)》。
 
 2026年2月12日，MinIO 在 GitHub 首页将状态从"维护模式"更新为 **“不再维护”**，随后正式将仓库归档（Archived）。Read-only，不接受 PR Issue，不接受任何贡献。
 一个拥有六万 star、超过十亿次 Docker 拉取的项目，变成了一座数字墓碑。
@@ -57,7 +57,7 @@ Percona 创始人 Peter Zaitsev 也在 LinkedIn 上表达了对开源基础设�
 MinIO 公司可以归档一个仓库，但它归档不了 [AGPL](https://github.com/minio/minio/blob/master/LICENSE) 协议赋予社区的权利。
 
 讽刺的是，AGPL 正是 MinIO 自己选的。他们当年从 Apache 2.0 换成 AGPL，是为了在保留开源名份的同时拿它当武器打 Nutanix 和 Weka。
-但开源许可证 是双刃剑 —— 同一把刀，如今也 保障了社区 Fork 的完全合法性。
+但开源许可证是双刃剑 —— 同一把刀，如今也保障了社区 Fork 的完全合法性。
 代码一旦以 AGPL 发布，许可就不可撤回。你可以把仓库设为只读，但你收不回已经发出的许可证。
 
 这就是开源协议设计的深意：**公司可以抛弃项目，但不能带走代码。**
@@ -65,7 +65,7 @@ MinIO 公司可以归档一个仓库，但它归档不了 [AGPL](https://github.
 所以 —— **MinIO 已死，但 MinIO 也可以复生。**
 
 但也先别急着热血沸腾。Fork 谁都会，点一下 Fork 按钮的事。
-真正关键的问题不是 “能不能 Fork”，而是 有没有人真的能把它当成生产组件来维护。
+真正关键的问题不是 “能不能 Fork”，而是有没有人真的能把它当成生产组件来维护。
 
 ------
 
@@ -77,7 +77,7 @@ MinIO 公司可以归档一个仓库，但它归档不了 [AGPL](https://github.
 我对 MinIO 也不陌生。2018年，我们在探探内部就维护过一个 MinIO 的内部分支（当时还是 Apache 2.0），
 支撑了约 25 PB 数据，是当时国内最早、最大的 MinIO 部署之一。
 
-更关键的是，[MinIO 在 Pigsty 中是 真实使用的组件](https://pigsty.cc/docs/minio)，
+更关键的是，[MinIO 在 Pigsty 中是真实使用的组件](https://pigsty.cc/docs/minio)，
 很多用户将它作为 PostgreSQL 的备份仓库默认跑在生产环境里。
 
 ![minio-doc.webp](minio-doc.webp)
@@ -105,7 +105,7 @@ MinIO 公司可以归档一个仓库，但它归档不了 [AGPL](https://github.
 ![gui.webp](gui.webp)
 
 讽刺的是，这甚至不需要逆向工程。你只需要把 `minio/console` 子模块的版本号改回去就行了。
-也就是说，MinIO 当初做的事情就是 改了一个依赖版本号，把完整控制台换成了残废版。功能都在那，代码都在那，他们只是给你关上了门。
+也就是说，MinIO 当初做的事情就是改了一个依赖版本号，把完整控制台换成了残废版。功能都在那，代码都在那，他们只是给你关上了门。
 
 [![console.webp](console.webp)](https://github.com/pgsty/minio/commit/8630937e7d1c3426ae28508e06f7091d7bde3a49#diff-3295df7234525439d778f1b282d146a4f1ff6b415248aaac074e8042d9f42d63L424)
 
@@ -129,7 +129,7 @@ MinIO 公司可以归档一个仓库，但它归档不了 [AGPL](https://github.
 **CI/CD Pipeline**
 : GitHub 上全自动化构建流程已经搭建完毕，确保供应链持续稳定。
 
-如果你在用 Docker 镜像，把 `minio/minio` 简单换成 `pgsty/minio` 就好了
+如果你在用 Docker 镜像，把 `minio/minio` 简单换成 `pgsty/minio` 就好了。
 
 喜欢原生 Linux 安装的朋友，可以直接从 [GitHub Release](https://github.com/pgsty/minio/releases/tag/RELEASE.2026-02-14T12-00-00Z) 页面下载 RPM/DEB 包。
 老冯的 pig （PG扩展包管理器）也可以简单的免翻墙安装。你也可以自己配置启用 [**pigsty-infra**](https://pigsty.cc/docs/repo/infra) APT/DNF 软件仓库来安装。
@@ -200,7 +200,7 @@ AGPLv3 虽然允许我们合法 Fork 和分发，但商标法是另一个领域�
 
 可能有人会问：一个人能维护得了吗？
 
-2026 年了，情况和五年前不一样。[AI 编码工具正在改变开源维护的经济学](/db/try-codex/)。
+2026 年了，情况和五年前不一样。[AI 编码工具正在改变开源维护的经济学](/ai/try-codex/)。
 
 一个复杂 Go 项目的 bug 定位和修复，在 Claude Code 的辅助下，成本已经降低了不止一个数量级。
 以前维护一个复杂基础设施项目需要一个专业团队，现在一个自带 AI 助理的老司机就够了。
@@ -225,6 +225,6 @@ MinIO 的情况其实更有利 —— AGPL 比 BSL 更友好，社区 Fork 没�
 
 ## 参考阅读
 
-- [**MinIO 已死**](/db/minio-is-dead)
-- [**MinIO 已死，谁来接盘**](/db/minio-alternative)
+- [**MinIO 已死**](/db/minio-is-dead/)
+- [**MinIO 已死，谁来接盘**](/db/minio-alternative/)
 - [**从AGPL到Apache：Pigsty 协议变更的思考**](/pg/pigsty-relicense/)。

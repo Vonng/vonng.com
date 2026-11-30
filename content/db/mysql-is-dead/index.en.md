@@ -66,7 +66,7 @@ According to MySQL 9.0's [official documentation](https://dev.mysql.com/doc/refm
 
 ![mysql-vector-func.png](mysql-vector-func.png)
 
-The bar for entry into vector databases is not high—a simple vector distance function (think dot product, a 10-line C program, a coding task suitable for elementary students) would suffice. This could enable basic vector retrieval through a full table scan with an `ORDER BY d LIMIT n` query, representing a minimally viable feature. Yet MySQL 9 didn't even bother to implement this basic vector distance function, which is not a capability issue but a clear sign that Oracle has lost interest in progressing MySQL. Any seasoned tech observer can see that this so-called "vector type" is merely a `BLOB`under a different name—it only manages your binary data input without caring how users want to search or utilize it. Of course, it’s possible Oracle has a more robust version on its MySQL Heatwave, but what’s delivered on MySQL itself is a feature you could hack together in ten minutes.
+The bar for entry into vector databases is not high—a simple vector distance function (think dot product, a 10-line C program, a coding task suitable for elementary students) would suffice. This could enable basic vector retrieval through a full table scan with an `ORDER BY d LIMIT n` query, representing a minimally viable feature. Yet MySQL 9 didn't even bother to implement this basic vector distance function, which is not a capability issue but a clear sign that Oracle has lost interest in progressing MySQL. Any seasoned tech observer can see that this so-called "vector type" is merely a `BLOB` under a different name—it only manages your binary data input without caring how users want to search or utilize it. Of course, it’s possible Oracle has a more robust version on its MySQL Heatwave, but what’s delivered on MySQL itself is a feature you could hack together in ten minutes.
 
 In contrast, let's look at PostgreSQL, MySQL's long-standing rival. Over the past year, the PostgreSQL ecosystem has spawned at least six vector database extensions (`pgvector`, `pgvector.rs`, `pg_embedding`, `latern`, `pase`, `pgvectorscale`) and has reached new heights in a competitive race. The frontrunner, [`pgvector`](https://github.com/pgvector/pgvector), which emerged in 2021, quickly reached heights that many specialized vector databases couldn't, thanks to the collective efforts of developers, vendors, and users standing on PostgreSQL’s shoulders. It could even be argued that `pgvector` single-handedly ended this niche in databases—["Is the Dedicated Vector Database Era Over?"](/en/db/svdb-is-dead/).
 
@@ -212,38 +212,38 @@ MySQL had its days of glory and was once a benchmark of "open-source software," 
 
 ## Reference
 
-[Oracle还能拯救MySQL吗？](/db/can-oracle-save-mysql)
+[Oracle还能拯救MySQL吗？](/db/can-oracle-save-mysql/)
 
-[Oracle最终还是杀死了MySQL！](/db/mysql-is-dead/)
+[Oracle最终还是杀死了MySQL！](/db/oracle-kill-mysql/) (in Chinese)
 
-[MySQL性能越来越差，Sakila将何去何从？](/db/sakila-where-are-you-going)
+[MySQL性能越来越差，Sakila将何去何从？](/db/sakila-where-are-you-going/)
 
-[MySQL的正确性为何如此拉垮？](/db/bad-mysql)
+[MySQL的正确性为何如此拉垮？](/en/db/bad-mysql/)
 
-[PostgreSQL正在吞噬数据库世界](/pg/pg-eat-db-world)
+[PostgreSQL正在吞噬数据库世界](/en/pg/pg-eat-db-world/)
 
-[PostgreSQL 17 Beta1 发布！牙膏管挤爆了！](/pg/pg-17-beta1)
+[PostgreSQL 17 Beta1 发布！牙膏管挤爆了！](/en/pg/pg-17-beta1/)
 
-[为什么PostgreSQL是未来数据的基石？](/pg/pg-for-everything)
+[为什么PostgreSQL是未来数据的基石？](/pg/pg-for-everything/)
 
-[PostgreSQL is eating the database world](/pg/pg-eat-db-world)
+[PostgreSQL is eating the database world](/en/pg/pg-eat-db-world/)
 
-[技术极简主义：一切皆用Postgres](/pg/just-use-pg)
+[技术极简主义：一切皆用Postgres](/en/pg/just-use-pg/)
 
-[PostgreSQL：世界上最成功的数据库](/pg/pg-is-no1)
+[PostgreSQL：世界上最成功的数据库](/en/pg/pg-is-no1/)
 
-[PostgreSQL 到底有多强？](/pg/pg-performence/)
+[PostgreSQL 到底有多强？](/en/pg/pg-performence/)
 
-[专用向量数据库凉了吗？](/db/svdb-is-dead)
+[专用向量数据库凉了吗？](/en/db/svdb-is-dead/)
 
-[向量是新的JSON](/pg/vector-json-pg)
+[向量是新的JSON](/pg/vector-json-pg/)
 
-[AI大模型与PGVECTOR](/pg/llm-and-pgvector/)
+[AI大模型与PGVECTOR](/en/pg/llm-and-pgvector/)
 
-[云数据库的模式与新挑战](/cloud/dba-vs-rds)
+[云数据库的模式与新挑战](/en/cloud/dba-vs-rds/)
 
 云计算泥石流
 
-[Redis不开源是“开源”之耻，更是公有云之耻](/db/redis-oss/)
+[Redis不开源是“开源”之耻，更是公有云之耻](/en/db/redis-oss/)
 
 [PostgreSQL会修改开源许可证吗？](/pg/pg-license/)

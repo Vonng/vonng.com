@@ -17,7 +17,7 @@ tags: [MySQL, PostgreSQL, 数据库, 软件工程]
 
 ### 新版本
 
-昨天，MySQL 发布了 “创新版本” [9.3](https://dev.mysql.com/doc/refman/9.3/en/mysql-nutshell.html) 但是看上去和先前的 9.x 一样，都是些修修补补，看不到什么创新的东西。搜索尚未发布的 PostgreSQL 18，你能看到无数特性预览的介绍文章；而搜索 MySQL 9.3，能看到的是社区对此的抱怨与失望。
+昨天，MySQL 发布了 “创新版本” [9.3](https://dev.mysql.com/doc/refman/9.3/en/mysql-nutshell.html)，但是看上去和先前的 9.x 一样，都是些修修补补，看不到什么创新的东西。搜索尚未发布的 PostgreSQL 18，你能看到无数特性预览的介绍文章；而搜索 MySQL 9.3，能看到的是社区对此的抱怨与失望。
 
 MySQL 老司机丁奇看完 ReleaseNote 之后表示，[《MySQL 创新版正在逐渐失去它的意义》](https://mp.weixin.qq.com/s/LLlOkGHIDhUCkJNLlmtXSQ)，德哥看后写了 [《MySQL 将保持平庸》](https://mp.weixin.qq.com/s/QnfCqVOsSxsnjfUZv9UPsg)。对于 MySQL 的 “创新版本”，Percona CEO，Peter Zaitsev 也发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧。
 
@@ -25,7 +25,7 @@ MySQL 老司机丁奇看完 ReleaseNote 之后表示，[《MySQL 创新版正在
 
 ### 新功能
 
-以数据库领域最近两年最为火爆的增量场景 —— 向量数据库为例。在前两年的 向量数据库热潮中，PostgreSQL 生态里就涌现出了至少六七款向量数据库扩展（ `pgvector`，`pgvector.rs`，`pg_embedding`，`latern`，`pase`，`pgvectorscale`, `vchord`），并在你追我赶的赛马中卷出了新高度。最终在 AWS 的资源投入下，`pgvector` 在一年内实现了 150x 的性能飞跃，将整个专用向量数据库市场都给轰平了。
+以数据库领域最近两年最为火爆的增量场景 —— 向量数据库为例。在前两年的向量数据库热潮中，PostgreSQL 生态里就涌现出了至少六七款向量数据库扩展（ `pgvector`，`pgvector.rs`，`pg_embedding`，`latern`，`pase`，`pgvectorscale`, `vchord`），并在你追我赶的赛马中卷出了新高度。最终在 AWS 的资源投入下，`pgvector` 在一年内实现了 150x 的性能飞跃，将整个专用向量数据库市场都给轰平了。
 
 在当下，PostgreSQL 生态正在进行着 [如火如荼的 DuckDB 缝合大赛](/db/pg-kiss-duckdb/)，[`pg_duckdb`](https://github.com/duckdb/pg_duckdb) 与 [`pg_mooncake`](https://pgmooncake.com/) 等扩展甚至已经进 ClickBench 分析性能榜单 T0 梯队，也开始进入 [Thoughtworks 技术雷达评估 Radar](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2025/04/tr_technology_radar_vol_32_cn.pdf)，正在攻克真正的 OLTP 与 OLAP 融合问题，旨在替代 OLAP 大数据全家桶。与此同时进行的还有用于原地替代 ElasticSearch Tantivy/BM25 缝合大赛。
 
@@ -49,7 +49,7 @@ PostgreSQL 有着一个繁荣的扩展生态 —— 地理空间，时间序列�
 
 ### 兼容性
 
-除了海量扩展外，PostgreSQL 生态还有更离谱的：兼容功能：你还可以使用扩展或者分支，实现对其他数据库的兼容。
+除了海量扩展外，PostgreSQL 生态还有更离谱的兼容功能：你还可以使用扩展或者分支，实现对其他数据库的兼容。
 
 | 内核 | 特色 | 交付形态 | 公司 |
 |---|---|---|---|
@@ -144,7 +144,7 @@ MySQL 的性能随版本更新而逐步衰减，但在同样的性能回归测�
 
 ![consistency.png](consistency.png)
 
-李海翔教授在《[一致性八仙图](https://mp.weixin.qq.com/s/_BhAjcMkmthTf8Zw3RWKDw)》论文中，系统性地评估了主流 DBMS 隔离等级的正确性，图中蓝/绿色代表正确用规则/回滚避免异常；黄 A 代表异常，越多则正确性问题就越多；红“D”指使用了影响性能的死锁检测来处理异常，红 D 越多性能问题就越严重；
+李海翔教授在《[一致性八仙图](https://mp.weixin.qq.com/s/_BhAjcMkmthTf8Zw3RWKDw)》论文中，系统性地评估了主流 DBMS 隔离等级的正确性，图中蓝/绿色代表正确用规则/回滚避免异常；黄 A 代表异常，越多则正确性问题就越多；红“D”指使用了影响性能的死锁检测来处理异常，红 D 越多，性能问题就越严重。
 
 不难看出，这里正确性最好（无黄 A）的实现是 PostgreSQL SR，与基于 PG 的 CockroachDB SR，其次是略有缺陷 Oracle SR；主要都是通过机制与规则避免并发异常；而 MySQL 出现了大面积的黄 A 与红 D，正确性水平与实现手法糙地不忍直视。
 
@@ -172,7 +172,7 @@ MySQL 的 Slogan 是 “**世界上最流行的开源关系型数据库** ”，
 
 在最为活跃的前端开发者生态中，PostgreSQL 已经凭借丰富的功能特性，以压倒性优势成为最受欢迎的的数据库。
 
-在 Vercel 支持的 7 款存储服务上，四个是 Postgres 衍生（Neon,Supabase,Nile,Gel），两个 Redis 衍生，一个 DuckDB，完全不见 MySQL 的踪影。
+在 Vercel 支持的 7 款存储服务上，四个是 Postgres 衍生（Neon、Supabase、Nile、Gel），两个 Redis 衍生，一个 DuckDB，完全不见 MySQL 的踪影。
 
 而根据 DBDB.io 的统计数据，派生自 PostgreSQL 的数据库项目也显著超过了 MySQL。
 
@@ -200,11 +200,11 @@ MySQL 的 Slogan 是 “**世界上最流行的开源关系型数据库** ”，
 
 大型互联网公司受制于历史路径依赖于惯性仍然保留有大量 MySQL，但在新兴创业公司中，PostgreSQL 已经取得显著优势。例如，Cursor、Dify、Notion 这样的 AI 新宠都默认使用 PostgreSQL 作为元数据存储。支付明星企业 Strip 也在一些系统中使用 PostgreSQL 进行分析。
 
-Cloudflare 与 Vercel 的内部系统大量使用了 PostgreSQL，Node.js 社区项目也明显对 PostgreSQL 有偏好（例如 Prisma ORM 对 PG 支持更完善）
+Cloudflare 与 Vercel 的内部系统大量使用了 PostgreSQL，Node.js 社区项目也明显对 PostgreSQL 有偏好（例如 Prisma ORM 对 PG 支持更完善）。
 
 ## MYSQL 到底怎么了？
 
-究竟是谁杀死了 MySQL，难道是 PostgreSQL 吗？Peter Zaitsev 在《[Oracle 最终还是杀死了 MySQL](/db/sakila-where-are-you-going/)》一文中控诉 —— **Oracle 的不作为与瞎指挥最终害死了 MySQL**；并在后续《[Oracle 还能挽救 MySQL 吗](https://pigsty.cc/blog/db/can-oracle-save-mysql)》一文中指出了真正的根因：
+究竟是谁杀死了 MySQL，难道是 PostgreSQL 吗？Peter Zaitsev 在《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》一文中控诉 —— **Oracle 的不作为与瞎指挥最终害死了 MySQL**；并在后续《[Oracle 还能挽救 MySQL 吗](https://pigsty.cc/blog/db/can-oracle-save-mysql)》一文中指出了真正的根因：
 
 MySQL 的知识产权被 Oracle 所拥有，它不是像 PostgreSQL 那种 “由社区拥有和管理” 的数据库，也没有 PostgreSQL 那样广泛的独立公司贡献者。不论是 MySQL 还是其分叉 MariaDB，它们都不是真正意义上像 Linux，PostgreSQL，Kubernetes 这样由社区驱动的的原教旨纯血开源项目，而是由单一商业公司主导。
 
@@ -226,7 +226,7 @@ MySQL 曾经也辉煌过，也曾经是“开源软件”的一杆标杆，但�
 
 [MySQL 的创新版正在逐渐失去它的意义](https://mp.weixin.qq.com/s/LLlOkGHIDhUCkJNLlmtXSQ)，德哥看后写了 [MySQL 将保持平庸](https://mp.weixin.qq.com/s/QnfCqVOsSxsnjfUZv9UPsg)。对于 MySQL 的 “创新版本”，Percona 的老板 Peter Zaitsev 也发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧。沮丧；
 
-与此同时，MySQL 的生态正在不断萎缩，由于 MYSQL 属于 Oracle，其他生态参与者越来越没有兴趣为 Oracle 做贡献，Oracle 也将心思放在 了 MySQL 企业版上，导致 MySQL 的开源社区越来越小，越来越没有活力。例如，最近的 MySQL 9.x “创新版本” 被社区评价为毫无诚意的平庸之作。
+与此同时，MySQL 的生态正在不断萎缩，由于 MYSQL 属于 Oracle，其他生态参与者越来越没有兴趣为 Oracle 做贡献，Oracle 也将心思放在了 MySQL 企业版上，导致 MySQL 的开源社区越来越小，越来越没有活力。例如，最近的 MySQL 9.x “创新版本” 被社区评价为毫无诚意的平庸之作。
 
 例如 MySQL 开源生态的关键参与者 Percona 老板 Peter Zaitsev 也 Percona 的老板 Peter Zaitsev 也发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧。沮丧；
 
@@ -256,13 +256,13 @@ MySQL 曾经也辉煌过，也曾经是“开源软件”的一杆标杆，但�
 
 都已经被 PostgreSQL 拉开了差距，而且这个差距还在进一步扩大中。
 
-昨天，MySQL 发布了 “创新版本” [9.3](https://dev.mysql.com/doc/refman/9.3/en/mysql-nutshell.html) 但是看上去和先前的 9.x 一样，都是些修修补补，看不到什么创新的东西。
+昨天，MySQL 发布了 “创新版本” [9.3](https://dev.mysql.com/doc/refman/9.3/en/mysql-nutshell.html)，但是看上去和先前的 9.x 一样，都是些修修补补，看不到什么创新的东西。
 
 MySQL 老司机丁奇看完 ReleaseNote 之后表示，[MySQL 的创新版正在逐渐失去它的意义](https://mp.weixin.qq.com/s/LLlOkGHIDhUCkJNLlmtXSQ)，德哥看后写了 [MySQL 将保持平庸](https://mp.weixin.qq.com/s/QnfCqVOsSxsnjfUZv9UPsg)。对于 MySQL 的 “创新版本”，Percona 的老板 Peter Zaitsev 也发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧。沮丧；
 
 然而和先前的几个版本一样，依然
 
-PostgreSQL 正在高歌猛进，而 MySQL 却日薄西山，作为 MySQL 生态主要扛旗者的 Percona 也不得不悲痛地承认这一现实，连发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧；
+PostgreSQL 正在高歌猛进，而 MySQL 却日薄西山，作为 MySQL 生态主要扛旗者的 Percona 也不得不悲痛地承认这一现实，连发三篇《[MySQL 将何去何从](/db/sakila-where-are-you-going/)》，《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》，《[Oracle 还能挽救 MySQL 吗](/db/can-oracle-save-mysql/)》，公开表达了对 MySQL 的失望与沮丧。
 
 Percona 的 CEO Peter Zaitsev 也表示：
 
@@ -332,7 +332,7 @@ MySQL 9.0 的向量数据类型只是 `BLOB` 类型换皮 —— 只加了个数
 
 ## 究竟是谁杀死了 MySQL？
 
-究竟是谁杀死了 MySQL，难道是 PostgreSQL 吗？Peter Zaitsev 在《[Oracle 最终还是杀死了 MySQL](/db/sakila-where-are-you-going/)》一文中控诉 —— **Oracle 的不作为与瞎指挥最终害死了 MySQL**；并在后续《[Oracle 还能挽救 MySQL 吗](https://pigsty.cc/blog/db/can-oracle-save-mysql)》一文中指出了真正的根因：
+究竟是谁杀死了 MySQL，难道是 PostgreSQL 吗？Peter Zaitsev 在《[Oracle 最终还是杀死了 MySQL](/db/oracle-kill-mysql/)》一文中控诉 —— **Oracle 的不作为与瞎指挥最终害死了 MySQL**；并在后续《[Oracle 还能挽救 MySQL 吗](https://pigsty.cc/blog/db/can-oracle-save-mysql)》一文中指出了真正的根因：
 
 MySQL 的知识产权被 Oracle 所拥有，它不是像 PostgreSQL 那种 “由社区拥有和管理” 的数据库，也没有 PostgreSQL 那样广泛的独立公司贡献者。不论是 MySQL 还是其分叉 MariaDB，它们都不是真正意义上像 Linux，PostgreSQL，Kubernetes 这样由社区驱动的的原教旨纯血开源项目，而是由单一商业公司主导。
 
@@ -353,7 +353,7 @@ MySQL 曾经也辉煌过，也曾经是“开源软件”的一杆标杆，但�
 - [PostgreSQL 取得对 MySQL 的压倒性优势](/pg/pg-beats-mysql/)
 
 - [←上一页](/db/pg-kiss-duckdb/)
-- [下一页→](/db/ai-agent-era/)
+- [下一页→](/ai/ai-agent-era/)
 
 最后修改：2025-04-24
 

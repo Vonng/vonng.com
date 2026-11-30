@@ -45,7 +45,7 @@ aliases: ["/ai/db-for-ai/"]
 
 ![trend.webp](trend.webp)
 
-比如，当我问 OpenAI 的朋友，**你们为什么选型 PostgreSQL 的时候**，他反问了我一句：”PostgreSQL 难道不是现在的默认选择和安全牌吗？不用 PostgreSQL 才需要特殊的理由吧！“（《[OpenAI：将 PostgreSQL 伸缩至新阶段](/db/openai-pg)》）
+比如，当我问 OpenAI 的朋友，**你们为什么选型 PostgreSQL 的时候**，他反问了我一句：”PostgreSQL 难道不是现在的默认选择和安全牌吗？不用 PostgreSQL 才需要特殊的理由吧！“（《[OpenAI：将 PostgreSQL 伸缩至新阶段](/db/openai-pg/)》）
 
 像 OpenAI 和 Curosr 这样的公司，他们的 ”真·Web Scale“ 应用规模可以只用一套主从 PostgreSQL 支撑起其业务，其他的公司的场景自然也更不在话下。
 
@@ -67,7 +67,7 @@ CrunchyData 是 PostgreSQL 生态的知名公司，PostgreSQL 社区的核心组
 
 ![crunchy.webp](crunchy.webp)
 
-**一个 PostgreSQL 数据库发行版**：Crunchy Certified PostgreSQL，大体上就还是那些高可用监控备份恢复的东西，比较有特色的是一些企业安全特性，比如 SELinux 集成/ TDE 与合规认证。还有一些远程 DBA，培训认证之类的服务。
+**一个 PostgreSQL 数据库发行版**：Crunchy Certified PostgreSQL，大体上就还是那些高可用、监控、备份恢复的东西，比较有特色的是一些企业安全特性，比如 SELinux 集成/ TDE 与合规认证。还有一些远程 DBA，培训认证之类的服务。
 
 一个 **Postgres Kubernetes Operator**，老冯对 [K8S 放数据库这种事不感冒](/db/db-in-k8s/)，但显然 CrunchyData 的 PGO 在这个领域绝对算是第一梯队的头部玩家。
 
@@ -81,13 +81,13 @@ CrunchyData 是 PostgreSQL 生态的知名公司，PostgreSQL 社区的核心组
 
 这里涉及到一条关键行业认知与洞察 —— 正如 DuckDB 宣言说的那样：[大数据已死](https://mp.weixin.qq.com/s?__biz=MzU1NTg2ODQ5Nw==&mid=2247488697&idx=1&sn=53f5016903eb5560c2f3006a261385db&scene=21#wechat_redirect)（期货死人）。其实这个趋势在十年前就出现苗头《[小数据的失落十年：分布式分析的错付](/db/smalldata-decade/)》，但真正的影响在最近几年在开始显现 —— **也就是以现代硬件的表现水平，单机（PostgreSQL / DuckDB）已经足以处理绝大多数（let's say 99.99%）应用场景的数据分析了。**
 
-CrunchyData 正好是在去年我那篇 《[PostgreSQL is eating the database world](/pg/pg-eat-db-world)），而这会对以数仓起家的 Snowflake 起到釜底抽薪的效果。
+CrunchyData 正好是在去年我那篇《[PostgreSQL is eating the database world](/pg/pg-eat-db-world/)》，而这会对以数仓起家的 Snowflake 起到釜底抽薪的效果。
 
 简单来说，OLTP 的事实标准已经是 PG 了，那么用户直接拿 PG 同样干 OLAP 是不是比 ETL 到 Snowflake 或者其他大数据方案更省事，省人，省心呢？几年前我们在 Apple 就是这么干的，同时用 PostgreSQL 作为工控系统的 OLTP / OLAP，一个数据库搞定所有问题，直接省掉整个“大数据”部门。但五年前这算小众前沿探索，五年后这种实践已经进入大众视野了。
 
-**现在这种实践成为主流的最后的临门一脚，就是 PG 缝合 DuckDB**，（DuckLake 或者 Iceberg） 一旦缝合足够好，PG 的 OLAP 分析性能直接进入 T0 梯队，**那么这些 OLAP / 大数据方案就没有活路了** —— 我将其形容为数据库世界中的 “[火星撞地球](/db/pg-kiss-duckdb/)”。
+**现在这种实践成为主流的最后的临门一脚，就是 PG 缝合 DuckDB**（DuckLake 或者 Iceberg）。一旦缝合足够好，PG 的 OLAP 分析性能直接进入 T0 梯队，**那么这些 OLAP / 大数据方案就没有活路了** —— 我将其形容为数据库世界中的 “[火星撞地球](/db/pg-kiss-duckdb/)”。
 
-这件事的 **关键阻碍** 是什么，是 PG 的存储引擎表访问接口（TAM）。这就正好卡在 CrunchyData 的 Tom Lane 手中。
+这件事的 **关键阻碍** 是什么？是 PG 的存储引擎表访问接口（TAM）。这就正好卡在 CrunchyData 的 Tom Lane 手中。
 
 ### PG 内核的否决权
 

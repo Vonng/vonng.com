@@ -174,7 +174,7 @@ Palantir 有一种独特的角色叫 **FDE**，Forward Deployed Engineer（前�
 埃森哲在做，德勤在做，Infosys 在做，中国的各种数据中台厂商也在做。区别在于，他们没有把这些人力活包装成“本体论”，所以他们的估值倍数只有 Palantir 的百分之一。
 
 **Ontology 的概念复杂度恰恰服务于这种商业模式。** 如果你把 Object Type 叫做“表”，把 Action 叫做“存储过程”，客户的 IT 部门会说“这个我们自己能干”。
-但如果你把它叫做“本体论”，引入 semantic layer、kinetic layer、dynamic layer 三层架构术语，让整个建模过程需要在专有 GUI 里手动点击几十分钟才能完成。
+但如果你把它叫做“本体论”，引入 semantic layer、kinetic layer、dynamic layer 三层架构术语，让整个建模过程需要在专有 GUI 里手动点击几十分钟才能完成，
 那么客户就永远离不开你的 FDE 了。
 
 ![onto-ui.webp](onto-ui.webp)

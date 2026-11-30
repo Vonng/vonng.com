@@ -56,11 +56,11 @@ Supabase also provides "generous" free cloud service quotas for small entreprene
 
 Since Supabase cloud service is so attractive, why self-host?
 
-The most intuitive reason is what we mentioned in "[Are Cloud Databases an Intelligence Tax?](https://vonng.com/cloud/rds/)": when your data/computing scale exceeds the cloud computing applicable spectrum (Supabase: 4C/8G/500MB free storage), costs can easily explode.
-Moreover, currently, sufficiently reliable [local enterprise-grade NVMe SSDs](https://vonng.com/cloud/bonus/) have a three to four order of magnitude advantage in cost-effectiveness compared to [cloud storage](https://vonng.com/cloud/ebs/), and self-hosting can better leverage this advantage.
+The most intuitive reason is what we mentioned in "[Are Cloud Databases an Intelligence Tax?](/en/cloud/rds/)": when your data/computing scale exceeds the cloud computing applicable spectrum (Supabase: 4C/8G/500MB free storage), costs can easily explode.
+Moreover, currently, sufficiently reliable [local enterprise-grade NVMe SSDs](/en/cloud/bonus/) have a three to four order of magnitude advantage in cost-effectiveness compared to [cloud storage](/en/cloud/ebs/), and self-hosting can better leverage this advantage.
 
 Another important reason is **functionality** — Supabase cloud service functionality is limited. Many powerful PostgreSQL extensions cannot be provided as cloud services due to multi-tenant security challenges and licensing issues.
-Therefore, although [extensions are PostgreSQL's core feature](https://vonng.com/pg/pg-eat-db-world), only **64** extensions are available on Supabase cloud service.
+Therefore, although [extensions are PostgreSQL's core feature](/en/pg/pg-eat-db-world/), only **64** extensions are available on Supabase cloud service.
 Self-built Supabase with Pigsty provides up to [**440**](https://pgext.cloud/list) ready-to-use PostgreSQL extensions.
 
 Additionally, autonomy and avoiding vendor lock-in are important reasons for self-hosting — although Supabase aims to provide an open-source alternative to Google Firebase without vendor lock-in, the threshold for self-building enterprise-grade Supabase to high standards is actually quite high.
@@ -327,7 +327,7 @@ all:
               ENABLE_ANONYMOUS_USERS: false
 ```
 
-Don't forget to use `app.yml` to reload the configuration
+Don't forget to use `app.yml` to reload the configuration.
 
 ## Advanced Topic: True High Availability
 
@@ -344,6 +344,6 @@ To achieve RTO < 30s with zero data loss failover, you need to use [multi-node](
 - [INFRA](https://pigsty.io/docs/infra/): Monitoring infrastructure failure has less impact, recommend using dual replicas in production
 - Supabase stateless containers themselves can also be multi-node replicas to achieve high availability.
 
-In this case, you also need to modify PostgreSQL and MinIO access points to use DNS/L2 VIP/HAProxy and other [high availability access points](https://pigsty.io/docs/pgsql/service/#access-service)
+In this case, you also need to modify PostgreSQL and MinIO access points to use DNS/L2 VIP/HAProxy and other [high availability access points](https://pigsty.io/docs/pgsql/service/#access-service).
 For these parts, you only need to refer to the documentation of each module in Pigsty for configuration and deployment.
 We recommend referring to the configurations in [`conf/ha/trio.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/trio.yml) and [`conf/ha/safe.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/trio.yml) to upgrade cluster scale to three nodes or more.

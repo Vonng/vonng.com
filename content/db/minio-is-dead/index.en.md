@@ -6,7 +6,7 @@ summary: >
   MinIO announces it is entering maintenance mode, the dragon-slayer has become the dragon – how MinIO transformed from an open-source S3 alternative to just another commercial software company
 tags: [Object Storage, Database, Open Source]
 ---
-December 3, 2025 was a day to mark in open-source software history.
+December 3, 2025, was a day to mark in open-source software history.
 MinIO's team updated the project status on GitHub, announcing the MinIO open-source project was entering "**maintenance mode**."
 This basically declared the death of MinIO as an open-source project.
 
@@ -139,7 +139,7 @@ Then it turned around and told the very users who propped it up: *"You free-ride
 This "bait and switch" tactic is even more nauseating than a crypto rug pull. A rug pull only takes your money —
 MinIO is pulling the rug out from under the tech stacks of thousands of companies.
 Adopting a technology isn't just picking up a binary; it's buying into an ecosystem and a design philosophy.
-They got everyone onboard, let the switching costs pile up sky-high, and then suddenly kicked away the ladder.
+They got everyone on board, let the switching costs pile up sky-high, and then suddenly kicked away the ladder.
 In fact, as open-source expert Tison thoroughly discussed in his article [*The Bait-and-Switch Open-Source Strategy*](https://mp.weixin.qq.com/s/HsgoUoBzsyXSmDfV00DlgQ), the core issue with this model is **deception**.
 
 MinIO betrayed the community, so the community may abandon it as well.
@@ -149,6 +149,6 @@ If I have to sum up my feelings, I'd borrow a line from *The Hitchhiker's Guide 
 
 —— **"So long, and thanks for all the fish."**
 
-> 2026-02-14 Update: [MinIO's official repo has been fully archived and is no longer maintained](/db/minio-resurrect).
+> 2026-02-14 Update: [MinIO's official repo has been fully archived and is no longer maintained](/en/db/minio-resurrect/).
 > Besides, I've personally maintained an oss fork of minio: [`pgsty/minio`](https://github.com/pgsty/minio) / Docs: [https://silo.pigsty.io](https://silo.pigsty.io).
 > Which based on the last upstream version 2025-12-03 with restored console capabilities.

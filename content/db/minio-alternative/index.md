@@ -6,7 +6,7 @@ summary: >
   MinIO进入维护模式，有什么替代品？Ceph、RustFS、SeaweedFS、Garage各有各的问题。老冯把这些方案都打好了包挨个试了一遍，总结一句话：没有完美替代。
 tags: [对象存储, 数据库, 开源]
 ---
-前天 MinIO 宣告进入维护模式，老冯写了一篇《[MinIO 已死](/db/minio-is-dead)》聊了聊这个话题。
+前天 MinIO 宣告进入维护模式，老冯写了一篇《[MinIO 已死](/db/minio-is-dead/)》聊了聊这个话题。
 很多朋友也问我，MinIO 既然摆烂躺平了，有谁能接 MinIO 的班？
 
 大方向的话，台面上的替代品无非就那几个：Ceph、RustFS、SeaweedFS、Garage……
@@ -84,7 +84,7 @@ CVE-2025-62506: Privilege escalation via session policy bypass (HIGH)
 这个漏洞已经在 MinIO 20251015 版本中修复了，但是 MinIO 很鸡贼的从这个版本开始移除了二进制，只提供源代码。
 
 不过老冯觉得还好，因为 MinIO 是一个 Go 语言项目，编译就一条命令，跨平台编译 goreleaser 一把梭也很简单。
-流程我已经跑通了，其实很简单，老冯就直接 Fork 了 MinIO ：然后用 MinIO 自己的打包器做了 2025-12-03 的 RPM/DEB 包，起码不会带病上岗。
+流程我已经跑通了，其实很简单，老冯就直接 Fork 了 MinIO，然后用 MinIO 自己的打包器做了 2025-12-03 的 RPM/DEB 包，起码不会带病上岗。
 把 MinIO 重新从一个 “源码发行版” 恢复成一个二进制发行版。https://github.com/pgsty/minio
 
 ![minio.png](minio.png)
@@ -99,6 +99,6 @@ CVE-2025-62506: Privilege escalation via session policy bypass (HIGH)
 这种维护状态的软件，搞一个 LTS，社区自发维护起来并不难。如果 MinIO 团队不愿意继续维护，老冯觉得社区里会自发涌现出接棒的人选 ——
 毕竟现在有很多商业存储硬件公司都在用 MinIO。 比起自己从零瞎搞一个对象存储，接手一个成熟的项目，反而是更省事的选择。
 
-> 题外话与更新（2026-02-14），[MinIO 官方仓库已经彻底归档并不再维护](/db/minio-resurrect)。
+> 题外话与更新（2026-02-14），[MinIO 官方仓库已经彻底归档并不再维护](/db/minio-resurrect/)。
 > 我创建了一个 Fork：[`pgsty/minio`](https://github.com/pgsty/minio) / 文档 [https://silo.pigsty.io](https://silo.pigsty.io)。
 > 搭建了 CI/CD 提供 RPM/DEB 二进制包与 Docker 镜像，基于最后的上游版本 2025-12-03 构建，恢复了 2025-05 阉割的控制台能力。

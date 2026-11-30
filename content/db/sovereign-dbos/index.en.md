@@ -14,7 +14,7 @@ tags: [Domestic Database, Database]
 
 For infrastructure software (operating systems/databases), does self-reliance and control mean: developed, distributed, and controlled by Chinese companies/Chinese people? Or can it run on "domestic operating systems"/domestic chips? Proper names lead to smooth words, and smooth words lead to successful actions. The current chaos in "self-reliance and control" is closely related to unclear definitions and ambiguous standards. But this doesn't prevent us from exploring what the goal of "信创安可 self-reliance and control" is **trying to achieve**.
 
-The nation's need is simple: **can existing systems continue running after war and sanctions**.
+The nation's need is simple: **can existing systems continue running after war and sanctions**?
 
 Software self-reliance and control has two parts: **operational self-reliance** and **R&D self-reliance**. What nations/users truly need is the **former**. If we express infrastructure software "self-reliance and control" needs in a pyramid hierarchy, then in this demand pyramid, the nation's requirement can be described as: **for infrastructure software with practical value: secure level 3, strive for level 5**. At minimum, achieve "**local autonomous operation**", ideally reach "**source code control**".
 

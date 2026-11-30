@@ -277,4 +277,4 @@ The reason is that using Interval instead of time zone names has different proce
 
 First, East 8th zone `TIMESTAMPTZ '2024-01-15 12:00:00+08'` is converted to UTC time `TIMESTAMPTZ '2024-01-15 04:00:00+00'`.
 Then, UTC time `TIMESTAMPTZ '2024-01-15 04:00:00+00'` has its time zone part truncated to `'2024-01-15 04:00:00'` and the new time zone `+1` appended
-to become a new `TIMESTAMPTZ '2024-01-15 04:00:00+1'`, then this new timestamp is converted back to timezone-free UTC time `'2024-01-15 03:00:00'`
+to become a new `TIMESTAMPTZ '2024-01-15 04:00:00+1'`, then this new timestamp is converted back to timezone-free UTC time `'2024-01-15 03:00:00'`.

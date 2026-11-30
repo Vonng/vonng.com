@@ -6,7 +6,7 @@ summary: >
   ElasticSearch官宣使用AGPLv3协议“再次开源”，老实说再不这么搞，生态位就全被Tantivy，PostgreSQL和Grafana占走了。
 tags: [数据库, 开源]
 ---
-就在刚刚，ElasticSearch 官方博客发表了一篇新的公告《ElasticSearch 开源了，又一次》。宣布 ES 和 Kibana 重新使用一个新的 AGPLv3 协议，而不是 EL / SSPL 了。其实原因也很简单，ES 要是再不改许可证，生态位就会被 Tantivy 换皮和 Grafana 彻底占领了。
+就在刚刚，ElasticSearch 官方博客发表了一篇新的公告《ElasticSearch 开源了，又一次》，宣布 ES 和 Kibana 重新使用一个新的 AGPLv3 协议，而不是 EL / SSPL 了。其实原因也很简单，ES 要是再不改许可证，生态位就会被 Tantivy 换皮和 Grafana 彻底占领了。
 
 ## Elasticsearch is Open Source, Again
 
@@ -42,7 +42,7 @@ tags: [数据库, 开源]
 
 我认为现阶段对于商业开源公司来说，最合适的开源许可证是 AGPLv3。**弱于此等级的开源协议基本上是给云厂商和同行白嫖者打白工，高于此等级的协议又失去了 “开源” 这个名份大义，容易被抢占生态位**。
 
-作为例证，使用 Apache 2.0 的 Grafana（Kibana 分支替代）在 8.0 的时候切换到了 AGPLv3 协议，基本上占领了 Kibana 空缺的生态位。而 ES 修改开源协议后，AWS 也分支了 Apache 协议的 OpenSearch 来抢占生态位（同理还有 Redis 和 Mongo，请看《[**Redis 不开源，是“公有云”的耻辱**](/db/redis-oss/)》）
+作为例证，使用 Apache 2.0 的 Grafana（Kibana 分支替代）在 8.0 的时候切换到了 AGPLv3 协议，基本上占领了 Kibana 空缺的生态位。而 ES 修改开源协议后，AWS 也分支了 Apache 协议的 OpenSearch 来抢占生态位（同理还有 Redis 和 Mongo，请看《[**Redis 不开源，是“公有云”的耻辱**](/db/redis-oss/)》）。
 
 而 ElasticSearch 的本体，正在面临下一代搜索引擎内核 **Tantivy** 的冲击。正如我在《[**谁缝好 DuckDB，谁赢得 OLAP 未来**](/pg/pg-duckdb/)》中讲到的 OLAP 领域 DuckDB 缝合大赛正如火如荼一样，在 全文检索领域，谁包好 Tantivy，谁赢得 FTS 领域的未来。目前来看，ParadeDB 的 pg_search / pg_bm25 插件已经抢占了有利地形。借力 PostgreSQL，对 ElasticSearch 形成了威胁。（广告时间：PG 生态的 DuckDB / Tantivy 缝合插件全部在 [**Pigsty**](/pigsty/v3.0/) 中开箱即用！）
 

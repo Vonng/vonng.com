@@ -104,4 +104,4 @@ MySQL had a great run; every show ends. It’s dying—stalled releases, lagging
 - [PostgreSQL Achieves an Overwhelming Advantage Over MySQL](https://mp.weixin.qq.com/s/tuzmmkEIOsuq2-8rMbmVLw)
 
 - [← Previous](/en/db/pg-kiss-duckdb/)
-- [Next →](/en/db/ai-agent-era/)
+- [Next →](/en/ai/ai-agent-era/)

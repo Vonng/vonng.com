@@ -10,7 +10,7 @@ tags: [PostgreSQL, 数据库, 架构, PG生态]
 
 ## 驱动未来的数据库
 
-不久之前，Omnigres 的创始人 Yurii 在 [第七届PG生态大会](https://mp.weixin.qq.com/s/Hybx7nIPAGfuyul-wDHU-A) 上 进行了题为《[数据库驱动未来](https://gamma.app/docs/The-Database-Drives-the-Future-41vma58e3502p70?mode=doc)》的演讲分享。抛出了一个有趣的观点 —— **数据库就是业务架构**。
+不久之前，Omnigres 的创始人 Yurii 在 [第七届PG生态大会](https://mp.weixin.qq.com/s/Hybx7nIPAGfuyul-wDHU-A) 上进行了题为《[数据库驱动未来](https://gamma.app/docs/The-Database-Drives-the-Future-41vma58e3502p70?mode=doc)》的演讲分享，抛出了一个有趣的观点 —— **数据库就是业务架构**。
 
 他的开源项目 [Omnigres](https://omnigres.com/) 做了一件“疯狂”的事：**把所有应用逻辑，甚至 Web Server 都塞进 PostgreSQL 数据库**。不只是后端包个REST接口，而是把前后端都整个塞进 PG 里去了！他是怎么做到的？Omnigres 提供了一套扩展全家桶，包括 `httpd`、`vfs`、`os`、`python` 等33个 PG “标准库”扩展模块。安装完后，一条 SQL 就能把 PostgreSQL 变成一个能跑在 8080 端口的 'Nginx'：
 
@@ -87,7 +87,7 @@ SET query = (SELECT omni_httpd.cascading_query(name, query order by priority des
 
 ![数据库即业务架构：什么，还能这么玩（图 4）](pl.png)
 
-除了这里的 `httpd` 扩展外，Omnigres 还提供了另外 33 个扩展插件，这套扩展全家桶，提供了在 PostgreSQL 中进行完整 Web 应用开发的能力！
+除了这里的 `httpd` 扩展外，Omnigres 还提供了另外 33 个扩展插件，这套扩展全家桶提供了在 PostgreSQL 中进行完整 Web 应用开发的能力！
 
 ## 这会是一个好主意吗？
 
@@ -115,7 +115,7 @@ GPT 已经达到了能够熟练编写存储过程的中高级开发者的水准�
 硬件的发展让数据库服务器的性能重新出现大量的富余，而数据库软件的发展让存储过程的编写变得更加容易，
 那么拆分剥离的趋势也很有可能会逆转，原本从数据库中分离出去的业务逻辑，又会重新回到数据库中。
 
-实际上，我们已经可以在《[PostgreSQL吞噬数据库世界](/pg/pg-eat-db-world)》，以及社区正在流行的 “一切皆用 PostgreSQL” 口号中，观察到观察到数据库领域正在出现的收敛趋势：
+实际上，我们已经可以在《[PostgreSQL吞噬数据库世界](/pg/pg-eat-db-world/)》，以及社区正在流行的 “一切皆用 PostgreSQL” 口号中，观察到观察到数据库领域正在出现的收敛趋势：
 原先从数据库中分离出去的细分领域专用数据库，如全文搜索、向量，机器学习、图数据库、时序数据库等，现在都在重新以插件超融合的方式回归到 PostgreSQL 中。
 
 相应地，前端，后端重新融合回归到数据库的实践也开始出现。我认为一个非常值得注意的例子是 Supabase，一个号称 “开源 Firebase” 的项目，据说 80% YC 创业公司都在使用它。

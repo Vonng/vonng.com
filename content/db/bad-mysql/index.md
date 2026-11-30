@@ -40,7 +40,7 @@ MySQL 文档声称实现了 **可重复读/RR** 隔离等级，但实际提供�
 
 ![ansi-sql.png](mysql-ansi-sql.png)
 
-RDBMS 允许使用不同的 **隔离级别**，供用户在 **性能** 与 **正确性** 之间进行权衡。ANSI SQL92 用三种 **并发异常（Anomaly）**，划分出四种不同的 **隔离级别**，将这种利弊权衡进行了（糟糕的）标准化。：更弱的隔离级别“理论上”可以提供更好的性能，但也会出现更多种类的 **并发异常（Anomaly）**，这会影响应用的正确性。
+RDBMS 允许使用不同的 **隔离级别**，供用户在 **性能** 与 **正确性** 之间进行权衡。ANSI SQL92 用三种 **并发异常（Anomaly）**，划分出四种不同的 **隔离级别**，将这种利弊权衡进行了（糟糕的）标准化。更弱的隔离级别“理论上”可以提供更好的性能，但也会出现更多种类的 **并发异常（Anomaly）**，这会影响应用的正确性。
 
 为了确保正确性，用户可以使用额外的并发控制机制，例如显式加锁或 SELECT FOR UPDATE ，但这会引入额外的复杂度并影响系统的简单性。对于金融场景而言，正确性是极其重要的 —— 记账错漏，对账不平很可能会在现实世界中产生严重后果；然而对于糙猛快的互联网场景而言，错漏几条数据并非不可接受 —— 正确性的优先级通常会让位于性能。
 这也为伴随互联网东风而流行的 **MySQL** 的正确性问题埋下了祸根。
@@ -77,7 +77,7 @@ MySQL 8.0.34 的 **RU**，**RC**，**SR** 隔离等级符合 ANSI 标准的描�
 
 ![mysql-level.png](mysql-level.png)
 
- MySQL RR 下的事务观察到了违反内部一致性、单调性、原子性的现象。这使得其评级被进一步调整至一个仅略高于 RC 的未定隔离等级水平上。
+MySQL RR 下的事务观察到了违反内部一致性、单调性、原子性的现象。这使得其评级被进一步调整至一个仅略高于 RC 的未定隔离等级水平上。
 
 在 JEPSEN 的测试中共披露了六项异常，其中在2014年已知的问题我们先跳过，这里重点关注 JEPSEN 的新发现的异常，下面是几个具体的例子。
 
@@ -105,13 +105,13 @@ SELECT name FROM people WHERE id = 0;  -- 结果为 “moss”
 COMMIT;
 ```
 
-但是在测试结果中 ，9048个事务中的126个出现了 **内部一致性错误** —— 尽管是在 可重复读 隔离等级上运行的，但是实际读到的名字还是出现了变化。这样的行为与 MySQL 的[隔离级别文档](https://dev.mysql.com/doc/refman/8.0/en/innodb-transaction-isolation-levels.html#isolevel_repeatable-read)矛盾，该文档声称：“同一事务中的一致读取，会读取第一次读取建立的快照”。它与 MySQL 的[一致性读文档](https://dev.mysql.com/doc/refman/8.0/en/innodb-consistent-read.html)相矛盾，该文档特别指出，“InnoDB 在事务的第一次读时分配一个时间点，并发事务的影响不应出现在后续的读取中”。
+但是在测试结果中，9048 个事务中的 126 个出现了 **内部一致性错误** —— 尽管是在可重复读隔离等级上运行的，但是实际读到的名字还是出现了变化。这样的行为与 MySQL 的[隔离级别文档](https://dev.mysql.com/doc/refman/8.0/en/innodb-transaction-isolation-levels.html#isolevel_repeatable-read)矛盾，该文档声称：“同一事务中的一致读取，会读取第一次读取建立的快照”。它与 MySQL 的[一致性读文档](https://dev.mysql.com/doc/refman/8.0/en/innodb-consistent-read.html)相矛盾，该文档特别指出，“InnoDB 在事务的第一次读时分配一个时间点，并发事务的影响不应出现在后续的读取中”。
 
 ANSI / Adya 可重复读实质是：一旦事务观察到某个值，它就可以指望该值在事务的其余部分保持稳定。MySQL 则相反：**写入请求是邀请另一个事务潜入，并破坏用户刚刚读取的状态**。这样的隔离设计与行为表现确实是难以置信地愚蠢。但这儿还有更离谱的事情 —— 比如 **单调性** 和 **原子性** 问题。
 
 ## 原子性问题：非单调视图
 
-Kleppmann 在 Hermitage 中将 MySQL 可重复读评级为[单调原子视图/MAV](https://jepsen.io/consistency/models/monotonic-atomic-view)。根据 [Bailis 等](https://amplab.cs.berkeley.edu/wp-content/uploads/2013/10/hat-vldb2014.pdf) 的定义，单调原子视图确保一旦事务 *T2* 观察到事务*T1* 的任意结果，*T2* 即观察到 *T1* 的所有结果。
+Kleppmann 在 Hermitage 中将 MySQL 可重复读评级为[单调原子视图/MAV](https://jepsen.io/consistency/models/monotonic-atomic-view)。根据 [Bailis 等](https://amplab.cs.berkeley.edu/wp-content/uploads/2013/10/hat-vldb2014.pdf) 的定义，单调原子视图确保一旦事务 *T2* 观察到事务 *T1* 的任意结果，*T2* 即观察到 *T1* 的所有结果。
 
 如果 MySQL 的 RR 只是在每次执行写入查询时重新获取一个快照，那么如果快照是单调的，它还是可以提供 MAV 等级的隔离保证 —— 而这正是 PostgreSQL **读已提交/RC** 隔离级别的工作原理。
 

@@ -60,7 +60,7 @@ For example, the FerretDB project achieves MongoDB wire protocol compatibility o
 (Another one with native compatibility is [SQL Server](https://mp.weixin.qq.com/s/c2TmMo0DflkSUli1BsLthQ)); PongoDB directly simulates PG as MongoDB on the NodeJS client driver side.
 Additionally, there's `mongo_fdw` allowing PG to read data from MongoDB using SQL, and `wal2mongo` extracting PG changes as BSON.
 
-For example, the [**FerretDB**](/pg/ferretdb) project achieves MongoDB wire protocol compatibility on PostgreSQL clusters through middleware - MongoDB applications don't even need to change client drivers or modify business code to migrate to PostgreSQL. (Another with native wire compatibility is [**SQL Server**](/pg/pg-replace-mssql)); **PongoDB** directly simulates PG as MongoDB on the NodeJS client driver side. Additionally, there's `mongo_fdw` allowing PG to read data from MongoDB using SQL, and `wal2mongo` extracting PG changes as BSON.
+For example, the [**FerretDB**](/en/pg/ferretdb/) project achieves MongoDB wire protocol compatibility on PostgreSQL clusters through middleware - MongoDB applications don't even need to change client drivers or modify business code to migrate to PostgreSQL. (Another with native wire compatibility is [**SQL Server**](/en/pg/pg-replace-mssql/)); **PongoDB** directly simulates PG as MongoDB on the NodeJS client driver side. Additionally, there's `mongo_fdw` allowing PG to read data from MongoDB using SQL, and `wal2mongo` extracting PG changes as BSON.
 
 ![ferret.webp](ferret.webp)
 
@@ -70,7 +70,7 @@ Furthermore, compared to MongoDB's SSPL license (no longer an open source licens
 
 ## Crushed in Correctness and Performance
 
-For databases, **correctness is paramount** - the neutral distributed transaction testing framework JEPSEN evaluated MongoDB's correctness: the results can be described as "**a complete mess**" (BTW: another troubled brother is [**MySQL**](/db/bad-mysql)).
+For databases, **correctness is paramount** - the neutral distributed transaction testing framework JEPSEN evaluated MongoDB's correctness: the results can be described as "**a complete mess**" (BTW: another troubled brother is [**MySQL**](/en/db/bad-mysql/)).
 
 Of course, MongoDB's strength is shameless "deception." Despite JEPSEN raising so many issues, on MongoDB's official website, their introduction to Jespen's evaluation goes: "*So far, causal consistency has generally been limited to research projects... MongoDB is one of the first commercial databases we know of to provide an implementation*"
 
@@ -96,9 +96,9 @@ A [PG vs Mongo performance comparison evaluation report](https://info.enterprise
 
 Another more recent [performance comparison](https://medium.com/@yurexus/can-postgresql-with-its-jsonb-column-type-replace-mongodb-30dc7feffaf3) focused on testing performance under JSONB/GIN indexes, concluding: PostgreSQL JSONB columns are MongoDB replacements.
 
-Currently, [**single-machine PostgreSQL performance**](/pg/pg-performence/) can easily scale to tens of TB to hundreds of TB, supporting hundreds of thousands of point write QPS and millions of point query QPS. Using only PostgreSQL to support business to millions of daily active users / millions in revenue or even direct IPO is no problem.
+Currently, [**single-machine PostgreSQL performance**](/en/pg/pg-performence/) can easily scale to tens of TB to hundreds of TB, supporting hundreds of thousands of point write QPS and millions of point query QPS. Using only PostgreSQL to support business to millions of daily active users / millions in revenue or even direct IPO is no problem.
 
-Honestly, MongoDB's performance is completely outdated, and its proud "built-in sharding" scalability appears meaningless in the current era of [**rapid software architecture and performance advancement**](/pg/pg-scalability) and [**hardware following Moore's Law exponential development**](/cloud/bonus/).
+Honestly, MongoDB's performance is completely outdated, and its proud "built-in sharding" scalability appears meaningless in the current era of [**rapid software architecture and performance advancement**](/en/pg/pg-scalability/) and [**hardware following Moore's Law exponential development**](/en/cloud/bonus/).
 
 ## Declining Popularity and Heat
 
@@ -106,7 +106,7 @@ If we observe DB-Engine popularity scores, it's clear that over the past decade,
 
 ![db-engine.webp](db-engine.webp)
 
-But their difference is that PostgreSQL continues to grow, even becoming the [**most popular database**](/pg/pg-in-2024) in StackOverflow's global developer survey for three consecutive years with undiminished momentum. MongoDB started declining after 2021 and began to fade. Usage rates, reputation, and demand have all shown stagnation or downward development trends:
+But their difference is that PostgreSQL continues to grow, even becoming the [**most popular database**](/pg/pg-in-2024/) in StackOverflow's global developer survey for three consecutive years with undiminished momentum. MongoDB started declining after 2021 and began to fade. Usage rates, reputation, and demand have all shown stagnation or downward development trends:
 
 ![sf-metric.png](sf-metric.png)
 
@@ -173,9 +173,9 @@ Partners [breaking into curses and whistleblowing](https://mp.weixin.qq.com/s/e3
 Stonebraker stated that the relational model with extensible types has covered every corner of the database world, and the NoSQL movement was a detour in database development history.
 The "What Goes Around Comes Around" paper believes the future development trend of document databases is to move closer to relational databases, re-adding the SQL/ACID they once "despised" to make up for their intelligence gap with RDBMS, ultimately converging toward RDBMS.
 
-But here's the problem: if these document databases eventually become relational databases anyway, why not just use PostgreSQL relational databases directly? Can users expect this lone commercial database company MongoDB to catch up with the entire PostgreSQL open source ecosystem in this race? - This ecosystem includes almost all software/cloud//tech giants - **only another ecosystem can defeat an ecosystem**.
+But here's the problem: if these document databases eventually become relational databases anyway, why not just use PostgreSQL relational databases directly? Can users expect this lone commercial database company MongoDB to catch up with the entire PostgreSQL open source ecosystem in this race? This ecosystem includes almost all software/cloud/tech giants - **only another ecosystem can defeat an ecosystem**.
 
-While MongoDB continuously reinvents various wheels from the RDBMS world, clumsily following PG step by step in remedial studies, while simultaneously describing PG as a "complex and error-prone legacy monolithic relational database," PostgreSQL has grown into a multi-modal hyper-converged database beyond MongoDB's imagination. Through hundreds of extension plugins, it has become the [**all-around king and overlord of the database field**](/pg/pg-eat-db-world). JSON is merely the tip of the iceberg in its arsenal, with XML, full-text search, vector embeddings, AI/ML, geospatial information, time-series data, distribution, message queues, FDWs, and support for over twenty stored procedure languages.
+While MongoDB continuously reinvents various wheels from the RDBMS world, clumsily following PG step by step in remedial studies, while simultaneously describing PG as a "complex and error-prone legacy monolithic relational database," PostgreSQL has grown into a multi-modal hyper-converged database beyond MongoDB's imagination. Through hundreds of extension plugins, it has become the [**all-around king and overlord of the database field**](/en/pg/pg-eat-db-world/). JSON is merely the tip of the iceberg in its arsenal, with XML, full-text search, vector embeddings, AI/ML, geospatial information, time-series data, distribution, message queues, FDWs, and support for over twenty stored procedure languages.
 
 ![ecosystem.jpg](ecosystem.jpg)
 

@@ -5,7 +5,7 @@ summary: >
   A fun but devious challenge: solve the 24-point card game in SQL. Here is the PostgreSQL answer.
 tags: [PostgreSQL, MySQL, Database]
 ---
-Here is the challenge: [Database Programming Contest: Solve the 24-Point Card Game with One SQL Query](https://www.ninedata.cloud/sql_poker24), hosted by the database tooling platform NineData.
+Here is the challenge: [Database Programming Contest: Solve the 24-Point Card Game with One SQL Query](https://www.cnblogs.com/ninedata/p/17918597.html), hosted by the database tooling platform NineData.
 
 There is a table named `cards`. Its auto-incrementing numeric primary key is `id`, and it has 4 additional columns: `c1`, `c2`, `c3`, and `c4`. Each contains a random integer from 1 through 10. Contestants must use a single SQL statement to produce a formula that evaluates to 24, returning rows in the format shown on the right.
 

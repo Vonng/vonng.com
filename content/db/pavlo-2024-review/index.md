@@ -80,7 +80,7 @@ Databricks 和 Snowflake 之间的互怼依然火力全开。这俩大厂的恩�
 
 ## DuckDB 缝合大赛开始！
 
-**就像做在线业务时，首选数据库是** **PostgreSQL** **一样，如今做分析时的 “默认之王” 就是 DuckDB**。以前大家可能还会说用 Pandas，但现在几乎一开口就是“DuckDB 走起”。这货特别轻便，所以很多人想把它塞进那些本身对 OLAP 支持不是特别好的数据库。今年，我们就看到四款把 DuckDB 集成到 Postgres 的扩展相继亮相。
+**就像做在线业务时，首选数据库是 PostgreSQL 一样，如今做分析时的 “默认之王” 就是 DuckDB**。以前大家可能还会说用 Pandas，但现在几乎一开口就是“DuckDB 走起”。这货特别轻便，所以很多人想把它塞进那些本身对 OLAP 支持不是特别好的数据库。今年，我们就看到四款把 DuckDB 集成到 Postgres 的扩展相继亮相。
 
 第一枪是 2024 年 5 月，Crunchy Data<sup>[69]</sup> 宣布做了个专有扩展<sup>[70]</sup>，把 Postgres 重定向到 DuckDB 来处理 OLAP 查询。随后他们又搞了个更厉害的版本，利用 DuckDB 的空间扩展<sup>[71]</sup> 来加速 PostGIS 查询<sup>[72]</sup>。
 
@@ -142,7 +142,7 @@ Limbo Turso 一直在搞 libSQL<sup>[98]</sup>（SQLite 的分支），结果 20
 >
 > [PZ：MySQL 还有机会赶上 PostgreSQL 的势头吗？](/db/can-mysql-catchup/)
 >
-> [MySQL 新版恶性 Bug，表太多就崩给你看！](/db/mysql-is-dead/)
+> [MySQL 新版恶性 Bug，表太多就崩给你看！](https://mp.weixin.qq.com/s/LTlR65SY7ZOpPFGH0kUsVg)
 >
 > [MySQL 安魂九霄，PostgreSQL 驶向云外](/db/mysql-is-dead/)
 >
@@ -317,7 +317,7 @@ PS：还想给 ByteBase 点个赞，他们写了篇《2024 年数据库工具回
 - `[80]` Neon: <https://neon.tech/>
 - `[81]` 阿拉伯王子： <https://youtu.be/ECAfnZIN1-A>
 - `[82]` pg_mooncake: <https://github.com/Mooncake-Labs/pg_mooncake>
-- `[83]` 博文： <https://mooncake.dev/blog/how-we-built-pgmooncake>
+- `[83]` 博文： <https://mooncake.pgsty.com/blog/how-we-built-pgmooncake/>
 - `[84]` 中位数查询只扫描 100 MB： <https://www.fivetran.com/blog/how-do-people-use-snowflake-and-redshift>
 - `[85]` ClickHouse: <https://clickhouse.com/>
 - `[86]` 回顾部署难度的文章： <https://clickhouse.com/blog/clickhouse-over-the-years-with-benchmarks>

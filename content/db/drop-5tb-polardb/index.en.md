@@ -87,8 +87,8 @@ As for "spectacular database drop" stories as a topic—**I would rather stay pe
 
 ## Further Reading
 
-- [How Do You Call in the Cavalry When Your Database Explodes?](/db/db-emergency-help/)
-- [This Time the Database Really Exploded, and Even the Cavalry Couldn't Help](/db/database-really-exploded/)
+- [How Do You Call in the Cavalry When Your Database Explodes?](/db/db-emergency-help/) (in Chinese)
+- [This Time the Database Really Exploded, and Even the Cavalry Couldn't Help](/db/database-really-exploded/) (in Chinese)
 - [How to Use pg_filedump for Data Recovery?](/en/pg/pg-filedump/)
 - [Cloud RDS: From Database Drop to Exit](/en/cloud/drop-rds/)
-- [Rumor: Jiangxi Education Department's Gaokao Score Site Dropped Its Database and Ran](/cloud/jiangxi-drop-db/)
+- [Rumor: Jiangxi Education Department's Gaokao Score Site Dropped Its Database and Ran](/cloud/jiangxi-drop-db/) (in Chinese)

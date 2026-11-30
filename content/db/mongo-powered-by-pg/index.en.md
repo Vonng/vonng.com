@@ -99,7 +99,7 @@ After the announcement, Jeff and I returned to our sponsor booth. Jeff asked me 
 
 I thought carefully about this question.
 
-Among the many problems a BI connector would need to solve, one major challenge would be efficiently executing SQL-like analytics on MongoDB. From my [deep](http://github.com/quasar-analytics/)[background](http://github.com/precog) in analytics, I knew that efficiently executing general-purpose analytics on modern databases like MongoDB is extremely challenging.
+Among the many problems a BI connector would need to solve, one major challenge would be efficiently executing SQL-like analytics on MongoDB. From my [deep](http://github.com/quasar-analytics/) [background](http://github.com/precog) in analytics, I knew that efficiently executing general-purpose analytics on modern databases like MongoDB is extremely challenging.
 
 These databases support very rich data structures, and their interfaces are designed for so-called **operational** use cases (not **analytical** use cases). The technology capable of leveraging operational interfaces to run arbitrary analytics on rich data structures takes **years** to develop. It's not something you can whip up in two months.
 

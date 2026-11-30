@@ -56,11 +56,11 @@ Supabase 还为小微创业者提供了“慷慨”的免费云服务额度 —�
 
 既然 Supabase 云服务这么香，为什么要自建呢？
 
-最直观的原因是是我们在《[云数据库是智商税吗？](https://vonng.com/cloud/rds/)》中提到过的：当你的数据/计算规模超出云计算适用光谱（Supabase：4C/8G/500MB免费存储），成本很容易出现爆炸式增长。
-而且在当下，足够可靠的 [本地企业级 NVMe SSD](https://vonng.com/cloud/bonus/) 在性价比上与 [云端存储](https://vonng.com/cloud/ebs/) 有着三到四个数量级的优势，而自建能更好地利用这一点。
+最直观的原因是是我们在《[云数据库是智商税吗？](/cloud/rds/)》中提到过的：当你的数据/计算规模超出云计算适用光谱（Supabase：4C/8G/500MB免费存储），成本很容易出现爆炸式增长。
+而且在当下，足够可靠的 [本地企业级 NVMe SSD](/cloud/bonus/) 在性价比上与 [云端存储](/cloud/ebs/) 有着三到四个数量级的优势，而自建能更好地利用这一点。
 
 另一个重要的原因是 **功能**， Supabase 云服务的功能受限 —— 很多强力PG扩展因为多租户安全挑战与许可证的原因无法以云服务的形式。
-故而尽管 [扩展是 PostgreSQL 的核心特色](https://vonng.com/pg/pg-eat-db-world)，在 Supabase 云服务上也依然只有 **64** 个扩展可用。
+故而尽管 [扩展是 PostgreSQL 的核心特色](/pg/pg-eat-db-world/)，在 Supabase 云服务上也依然只有 **64** 个扩展可用。
 而通过 Pigsty 自建的 Supabase 则提供了多达 [**440**](https://pgext.cloud/zh/list) 个开箱即用的 PG 扩展。
 
 此外，自主可控与规避供应商锁定也是自建的重要原因 —— 尽管 Supabase 虽然旨在提供一个无供应商锁定的 Google Firebase 开源替代，但实际上自建高标准企业级的 Supabase 门槛并不低。
@@ -73,7 +73,7 @@ Supabase 内置了一系列由他们自己开发维护的 PG 扩展插件，并�
 |-----------------------------------------------------------|--------------------------------------------------------|
 | [`pg_graphql`](https://pgext.cloud/e/pg_graphql/)       | 提供PG内的GraphQL支持 (RUST)，Rust扩展，由PIGSTY提供                |
 | [`pg_jsonschema`](https://pgext.cloud/e/pg_jsonschema/) | 提供JSON Schema校验能力，Rust扩展，由PIGSTY提供                     |
-| [`wrappers`](https://pgext.cloud/e/wrappers/)           | Supabase提供的外部数据源包装器捆绑包,，Rust扩展，由PIGSTY提供               |
+| [`wrappers`](https://pgext.cloud/e/wrappers/)           | Supabase提供的外部数据源包装器捆绑包，Rust扩展，由PIGSTY提供               |
 | [`index_advisor`](https://pgext.cloud/e/index_advisor/) | 查询索引建议器，SQL扩展，由PIGSTY提供                                |
 | [`pg_net`](https://pgext.cloud/e/pg_net/)               | 用 SQL 进行异步非阻塞HTTP/HTTPS 请求的扩展 (supabase)，C扩展，由PIGSTY提供 |
 | [`vault`](https://pgext.cloud/e/supabase_vault/)        | 在 Vault 中存储加密凭证的扩展 (supabase)，C扩展，由PIGSTY提供            |
@@ -106,7 +106,7 @@ vi pigsty.yml              # 编辑域名、密码、密钥...
 ./app.yml                  # 使用 docker 启动 supabase 无状态部分
 ```
 
-在部署 Supabase 前请根据实际情况修改自动生成的 `pigsty.yml` 配置文件中的参数（域名与密码）
+在部署 Supabase 前请根据实际情况修改自动生成的 `pigsty.yml` 配置文件中的参数（域名与密码）。
 如果只是本地开发测试，可以先跳过，我们将在后面介绍如何通过修改配置文件来进一步定制。
 
 [![asciicast](https://asciinema.org/a/731206.svg)](https://asciinema.org/a/731206)
@@ -326,7 +326,7 @@ all:
               ENABLE_ANONYMOUS_USERS: false
 ```
 
-不要忘了使用 `app.yml` 来重载配置
+不要忘了使用 `app.yml` 来重载配置。
 
 ## 进阶主题：真·高可用
 
@@ -343,6 +343,6 @@ all:
 - [INFRA](https://pigsty.cc/docs/infra/)：监控基础设施故障影响稍小，建议生产环境使用双副本
 - Supabase 无状态容器本身也可以是多节点的副本，可以实现高可用。
 
-在这种情况下，您还需要修改 PostgreSQL 与 MinIO 的接入点，使用 DNS / L2 VIP / HAProxy 等 [高可用接入点](https://pigsty.cc/docs/pgsql/service/#接入服务)
+在这种情况下，您还需要修改 PostgreSQL 与 MinIO 的接入点，使用 DNS / L2 VIP / HAProxy 等 [高可用接入点](https://pigsty.cc/docs/pgsql/service/#接入服务)。
 关于这些部分，您只需参考 Pigsty 中各个模块的文档进行配置部署即可。
 建议您参考 [`conf/ha/trio.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/trio.yml) 与 [`conf/ha/safe.yml`](https://github.com/pgsty/pigsty/blob/main/conf/ha/trio.yml) 中的配置，将集群规模升级到三节点或以上。

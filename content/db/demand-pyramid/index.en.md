@@ -21,7 +21,7 @@ Similar to Maslow's hierarchy of needs, user demands for databases also have a p
 
 Safety needs and physiological needs both belong to **basic needs**. A serious database system for production environments should at least satisfy these two types of needs to be considered **qualified**. Belonging needs and esteem needs belong to **advanced needs**. Satisfying these two types of needs can be called **decent**. Cognitive needs and aesthetic needs belong to **high-level needs**. Satisfying these two types of needs deserves the word **taste**.
 
-For self-actualization and **transcendence needs**, different types of users may have different requirements. For example, ordinary engineers' transcendence needs might be promotions, raises, achievements, and making big money; while top users might focus on meaning, innovation, and industry transformation.
+For self-actualization and **transcendence needs**, different types of users may have different requirements. For example, ordinary engineers' transcendence needs might be promotions, raises, achievements, and making big money, while top users might focus on meaning, innovation, and industry transformation.
 
 **However, for basic needs and advanced needs, all types of users are almost highly consistent.**
 

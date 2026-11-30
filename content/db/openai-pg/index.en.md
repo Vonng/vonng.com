@@ -17,7 +17,7 @@ At [**PGConf.Dev 2025**](https://2025.pgconf.dev/schedule.html), [Bohan Zhang](h
 
 Bohan Zhang is a member of the OpenAI Infra team, student of [Andy Pavlo](https://www.cs.cmu.edu/~pavlo/), and co-found [OtterTune](https://github.com/OuterTune/OuterTune) with him.
 
-> This article is based on Bohan’s presentation at the conference. with chinese translation/commentary by **Ruohang Feng** ([Vonng](https://github.com/Vonng/)): Author of [Pigsty](https://pigsty.io/). The original chinese version is available on [WeChat Column](https://mp.weixin.qq.com/s/ykrasJ2UeKZAMtHCmtG93Q) and [Pigsty CN Blog](/db/openai-pg/).
+> This article is based on Bohan’s presentation at the conference. with chinese translation/commentary by **Ruohang Feng** ([Vonng](https://github.com/Vonng/)): Author of [Pigsty](https://pigsty.io/). The original chinese version is available on [WeChat Column](https://mp.weixin.qq.com/s/ykrasJ2UeKZAMtHCmtG93Q) and [Pigsty CN Blog](/en/db/openai-pg/).
 
 > Hacker News Discussion: [OpenAI: Scaling Postgres to the Next Level](https://news.ycombinator.com/item?id=44071418#44072781)
 
@@ -172,9 +172,9 @@ UPDATE pg_index SET indisvalid = false WHERE indexrelid = 'pgbench_accounts_pkey
 
 Actually, [**`pg_stat_statements`**](https://pgext.cloud/e/pg_stat_statements/) provides the `mean` and `stddev` metrics, which you can use with properties of the normal distribution to estimate percentile metrics. But this is only a rough estimate, and you need to reset the counters periodically, otherwise the effectiveness of the full historical statistics will degrade over time.
 
-[![pgss.jpg](pgss.jpg)](/pg/pgss/)
+[![pgss.jpg](pgss.jpg)](/en/pg/pgss/)
 
-> RT Distribution with [PGSQL QUERY](https://demo.pigsty.cc/ui/d/pgsql-query) Dashboard from [PGSS](/pg/pgss/)
+> RT Distribution with [PGSQL QUERY](https://demo.pigsty.cc/ui/d/pgsql-query) Dashboard from [PGSS](/en/pg/pgss/)
 
 PGSS is unlikely to provide P95, P99 RT percentile metrics anytime soon, because it would increase the extension’s memory footprint by several dozen times. While that’s not a big deal for modern servers, it could be an issue in extremely conservative environments. I asked the maintainer of PGSS about this at the [Unconference](https://wiki.postgresql.org/wiki/PGConf.dev_2025_Developer_Unconference#The_Future_of_pg_stat_statements), and it’s unlikely to happen in the short term. I also asked Jelte, the maintainer of Pgbouncer, if this could be solved at the connection pool level, and a feature like that is not coming soon either.
 
@@ -220,7 +220,7 @@ If OpenAI is interested, I’d certainly be happy to provide some help. But I th
 
 [2] PostgreSQL is eating the database world: [Postgres is eating the database world](/en/pg/pg-eat-db-world/)
 
-[3] Chinese: Scaling Postgres to the Next Level at OpenAI [OpenAI：将PostgreSQL伸缩至新阶段](/db/openai-pg/)
+[3] Chinese: Scaling Postgres to the Next Level at OpenAI [OpenAI：将PostgreSQL伸缩至新阶段](/en/db/openai-pg/)
 
 [4] The part of PostgreSQL we hate the most: https://www.cs.cmu.edu/~pavlo/blog/2023/04/the-part-of-postgresql-we-hate-the-most.html
 

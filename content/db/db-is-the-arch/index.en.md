@@ -115,7 +115,7 @@ But later, as business logic became more complex and hardware performance (relat
 Hardware development has given database servers abundant performance again, and database software development has made writing stored procedures much easier,
 so the splitting trend might very well reverse - business logic originally separated from databases might return to databases.
 
-Actually, we can already observe convergence trends in the database field in "[PostgreSQL Eating the Database World](/pg/pg-eat-db-world)" and the community's popular "everything uses PostgreSQL" slogan:
+Actually, we can already observe convergence trends in the database field in "[PostgreSQL Eating the Database World](/en/pg/pg-eat-db-world/)" and the community's popular "everything uses PostgreSQL" slogan:
 Specialized databases for subdivisions originally separated from databases, like full-text search, vectors, machine learning, graph databases, time-series databases, are now returning to PostgreSQL through plugin super-convergence.
 
 Correspondingly, practices of front and back ends re-converging into databases are beginning to appear. I think a very noteworthy example is Supabase, a project calling itself "open-source Firebase," reportedly used by 80% of YC startups.

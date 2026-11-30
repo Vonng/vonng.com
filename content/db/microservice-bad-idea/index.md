@@ -18,7 +18,7 @@ tags: [云计算, 架构, 容器化, 技术评论]
 
 这个故事最搞笑的地方是：亚马逊自己就是面向服务架构 / SOA 的最初典范与原始代言人。在微服务流行之前，这种组织模式还是很合理的：在一个疯狂的规模下，公司内部通信使用 API 调用的模式，是能吊打协调跨团队会议的模式的。
 
-SOA 在亚马逊的规模下很有意义，没有任何一个团队能够知道或理解 驾驶这么一艘巨无霸邮轮所需的方方面面，而让团队之间通过公开发布的 API 进行协作简直是神来之笔。
+SOA 在亚马逊的规模下很有意义，没有任何一个团队能够知道或理解驾驶这么一艘巨无霸邮轮所需的方方面面，而让团队之间通过公开发布的 API 进行协作简直是神来之笔。
 
 但正如很多“好主意”一样，**这种模式在脱离了原本的场景用在其他地方后，就开始变得极为有害了**：特别是塞进单一应用架构内部时 —— 而人们就是这么搞微服务的。
 
@@ -47,9 +47,9 @@ SOA 在亚马逊的规模下很有意义，没有任何一个团队能够知道�
 >
 > —— 约翰・加尔，Systemantics（1975）
 
-本文作者 DHH， Ruby on Rails 作者，37signals CTO，译者 Vonng。
+本文作者 DHH，Ruby on Rails 作者，37signals CTO，译者 Vonng。
 
-原题为  Even Amazon can't make sense of serverless or microservices[1] 。即《亚马逊自个都觉得微服务和Serverless扯淡了》
+原题为 Even Amazon can't make sense of serverless or microservices[1]，即《亚马逊自个都觉得微服务和Serverless扯淡了》。
 
 [![微服务是不是个蠢主意？（图 3）](featured.jpg)](https://mp.weixin.qq.com/s/mEmz8pviahEAWy1-SA8vcg)
 

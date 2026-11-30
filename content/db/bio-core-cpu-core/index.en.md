@@ -52,7 +52,7 @@ So, traditional database kernels are a sunset industry that will become low-marg
 
 The high-tech industry must rely on technological innovation as the driver. If you can use open-source PG kernel to replace Oracle and SQL Server, others can too — the best result is nothing more than Oracle and Microsoft both abandoning traditional databases to transform into cloud services, with traditional databases becoming low-profit manufacturing. Just like the PC industry twenty years ago. Twenty years ago, IBM, Dell, and HP were all international players, and China's Lenovo said it wanted to be world-class. Today, Lenovo indeed achieved this, but the PC industry is no longer a high-tech industry — just the most boring ordinary manufacturing.
 
-Even the [truly self-developed distributed database kernels](/db/distributive-bullshit) that look quite capable domestically, if they choose the wrong track, the best ending they can expect is to become the Changhong of the database industry, earning a five-point profit margin. Then being crushed by cloud vendor RDS and local-first RDS services using open-source PostgreSQL kernels, ultimately becoming the "Kilo-Girl" of the database field.
+Even the [truly self-developed distributed database kernels](/en/db/distributive-bullshit/) that look quite capable domestically, if they choose the wrong track, the best ending they can expect is to become the Changhong of the database industry, earning a five-point profit margin. Then being crushed by cloud vendor RDS and local-first RDS services using open-source PostgreSQL kernels, ultimately becoming the "Kilo-Girl" of the database field.
 
 ## Optimize for bio cores first, silicon cores second
 

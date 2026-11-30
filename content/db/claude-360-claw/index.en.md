@@ -39,7 +39,7 @@ A company that markets itself on security shipped its own wildcard certificate p
 
 ## What Happened
 
-360 Secure Lobster launched on March 14, 2026 as a one-click installation tool for OpenClaw agents.
+360 Secure Lobster launched on March 14, 2026, as a one-click installation tool for OpenClaw agents.
 
 Security researchers unpacked the installer and found certificate and private key files in plaintext under:
 

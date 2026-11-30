@@ -6,7 +6,7 @@ summary: >
   pgsty/minio 在三天内修复并发布多项高危漏洞补丁。兑现了“继续维护开源 MinIO 分支”的承诺。
 tags: [对象存储, 安全, 开源]
 ---
-两个月前，我在《[MinIO 已死，MinIO 复生](/db/minio-resurrect)》里立了一个 flag，承接上游的烂摊子，跟 CVE、修 Bug。
+两个月前，我在《[MinIO 已死，MinIO 复生](/db/minio-resurrect/)》里立了一个 flag，承接上游的烂摊子，跟 CVE、修 Bug。
 那篇文章上了几个小时的 Hacker News 头条。鼓励不少，质疑也不少：一个人，真维护得了这种项目吗？
 
 这个问题其实问得很好。因为真正见真章的时刻，不是点 fork 按钮，也不是改 README 文档，而是当安全漏洞真砸下来的时候。

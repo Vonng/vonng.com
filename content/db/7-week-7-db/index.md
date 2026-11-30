@@ -36,7 +36,7 @@ https://matt.blwt.io/post/7-databases-in-7-weeks-for-2025/
 
 ### 默认数据库
 
-“一切皆用 Postgres” 几乎成了一个梗，原因很简单。[PostgreSQL](https://www.postgresql.org/) 是 [枯燥技术](https://boringtechnology.club/) 的巅峰之作，当你需要 客户端-服务器 模型的数据库时，它应该是你的首选。PG 遵循ACID原则，拥有丰富的复制方法 —— 包括物理和逻辑复制—— 并且在所有主要供应商中都有极好的支持。
+“一切皆用 Postgres” 几乎成了一个梗，原因很简单。[PostgreSQL](https://www.postgresql.org/) 是 [枯燥技术](https://boringtechnology.club/) 的巅峰之作，当你需要客户端-服务器模型的数据库时，它应该是你的首选。PG 遵循ACID原则，拥有丰富的复制方法 —— 包括物理和逻辑复制—— 并且在所有主要供应商中都有极好的支持。
 
 然而，我最喜欢 Postgres 功能是 [扩展](https://wiki.postgresql.org/wiki/Extensions)。在这一点上，Postgres 展现出了其他数据库难以企及的生命力。几乎你想要的功能都有相应的扩展——[AGE](https://age.apache.org/)支持图数据结构和Cypher查询语言，[TimescaleDB](https://docs.timescale.com/self-hosted/latest/)支持时间序列工作负载，[Hydra Columnar](https://github.com/hydradatabase/hydra/tree/main/columnar)提供了另一种列式存储引擎，等等。如果你有兴趣亲自尝试，我最近[写了一篇关于编写扩展的文章](https://matt.blwt.io/post/building-a-postgresql-extension-line-by-line)。
 
@@ -54,7 +54,7 @@ https://matt.blwt.io/post/7-databases-in-7-weeks-for-2025/
 
 得益于[Ruby on Rails 8.0](https://rubyonrails.org/2024/9/27/rails-8-beta1-no-paas-required)，SQLite也迎来了一个小型复兴 ——37signals 全面投入 SQLite，构建了一系列 Rails 模块，如 [Solid Queue](https://github.com/rails/solid_queue)，并通过 `database.yml` 配置 Rails 以操作多个 SQLite 数据库。[Bluesky](https://newsletter.pragmaticengineer.com/p/bluesky?open=false#§sqlite) 使用SQLite作为个人数据服务器 —— 每个用户都有自己的 SQLite 数据库。
 
-花一周时间使用 SQLite ，探索一下本地优先架构，你甚至可以研究下是否能将使用 Postgres 的客户端-服务器模型迁移到只使用 SQLite 的模式上。
+花一周时间使用 SQLite，探索一下本地优先架构，你甚至可以研究下是否能将使用 Postgres 的客户端-服务器模型迁移到只使用 SQLite 的模式上。
 
 ## 3. DuckDB
 
@@ -136,7 +136,7 @@ CockroachDB 的另一个有趣特性是如何使用[多区域配置](https://www
 
 我认为作者非常精准的把握了数据库技术发展的趋势，我高度赞同他对数据库技术的选择。实际上在这七个数据库中，我已经深入涉猎了其中三个。Pigsty 本身是一个高可用的 PostgreSQL 发行版，里面也整合了 DuckDB，以及 DuckDB 缝合的PG扩展。Tigerbettle 我也做好了 RPM/DEB 包，作为专业版中默认下载的金融事务专用数据库。
 
-另外两个数据库，正在我的整合 TODOLIST 中，SQLite 除了 FDW，下一步就是把 ElectricSQL 给弄进来；提供本地 PG 与远端 SQLite / PGLite 的同步能力；CockroachDB 则一直在我的 TODOLIST 中，准备一有空闲就做个部署支持。FoundationDB 是我感兴趣的对象，下一个我愿意花时间深入研究的数据库不出意料会是这个。
+另外两个数据库，正在我的整合 TODOLIST 中，SQLite 除了 FDW，下一步就是把 ElectricSQL 给弄进来，提供本地 PG 与远端 SQLite / PGLite 的同步能力；CockroachDB 则一直在我的 TODOLIST 中，准备一有空闲就做个部署支持。FoundationDB 是我感兴趣的对象，下一个我愿意花时间深入研究的数据库不出意料会是这个。
 
 总的来说，我认为这些技术代表着领域前沿的发展趋势。如果让我设想一下十年后的格局，那么大概会是这样的： FoundationDB，TigerBeetle，CockRoachDB 能有自己的小众基本盘生态位。DuckDB 大概会在分析领域大放异彩，SQLite 会在本地优先的端侧继续攻城略地，而 PostgreSQL 会从 “默认数据库” 变成无处不在的的  “Linux 内核”，数据库领域的主旋律变成 Neon，Supabase，Vercel，RDS，Pigsty 这样 PostgreSQL 发行版竞争的战场。
 

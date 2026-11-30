@@ -6,7 +6,7 @@ summary: >
   MinIO just entered maintenance mode. What replaces it? Can RustFS step in? I tested the contenders so you don’t have to.
 tags: [Object Storage, Database, Open Source]
 ---
-MinIO announced maintenance mode two days ago. I ranted in “[MinIO Is Dead](/en/db/minio-is-dead)” and immediately got flooded with “so what now?”
+MinIO announced maintenance mode two days ago. I ranted in “[MinIO Is Dead](/en/db/minio-is-dead/)” and immediately got flooded with “so what now?”
 
 The usual suspects: Ceph, RustFS, SeaweedFS, Garage. I packaged all of them for Linux (RPM/DEB) and ran them through the grinder.
 
@@ -61,6 +61,6 @@ Security patches still need humans. MinIO claims they’ll fix critical issues, 
 
 MinIO is “done” software. It doesn’t need the latest S3 gimmick (Vector/Table); it needs steady bugfixes. That’s perfect for a community branch. Plenty of storage vendors rely on MinIO; maintaining a fork beats writing a new object store from scratch.
 
-> 2026-02-14 Update: [MinIO's official repo has been fully archived and is no longer maintained](/db/minio-resurrect).
+> 2026-02-14 Update: [MinIO's official repo has been fully archived and is no longer maintained](/en/db/minio-resurrect/).
 > Besides, I've personally maintained an oss fork of minio: [`pgsty/minio`](https://github.com/pgsty/minio) / Docs: [https://silo.pigsty.io](https://silo.pigsty.io).
 > Which based on the last upstream version 2025-12-03 with restored console capabilities.

@@ -6,7 +6,7 @@ summary: >
   Tons of users running the official docker postgres image got burned during recent minor version upgrades. A friendly reminder: think twice before containerizing production databases.
 tags: [PostgreSQL, Containers, Incident]
 ---
-Back in 2019, I wrote about ["Is running postgres in docker a good idea?"](/en/db/pg-in-docker) —
+Back in 2019, I wrote about ["Is running postgres in docker a good idea?"](/en/db/pg-in-docker/) —
 **Don't run PostgreSQL in containers for production**, because you'll likely hit a pile of issues that simply don't exist on bare metal or VMs.
 
 Well, users of Docker's "official" Postgres image just learned this the hard way during recent upgrades.
@@ -78,8 +78,8 @@ Any change involving glibc (major Linux distro versions) requires logical migrat
 Unless you're a savvy PG veteran who cleverly specified [PG built-in locale provider with C/C.UTF-8](https://www.postgresql.org/docs/current/app-initdb.html#APP-INITDB-OPTION-LOCALE-PROVIDER) when initializing your cluster.
 
 Long term, you're better off migrating to bare metal/VM database deployments.
-I've covered this in ["Is running postgres in docker a good idea?"](/en/db/db-in-k8s) and
-["Is Putting Databases in Docker a Good Idea?"](/en/db/pg-in-docker) — **The more complex your architectural juggling act, the harder you'll fall when things go wrong!**
+I've covered this in ["Is running postgres in docker a good idea?"](/en/db/pg-in-docker/) and
+["Is Putting Databases in Docker a Good Idea?"](/en/db/pg-in-docker/) — **The more complex your architectural juggling act, the harder you'll fall when things go wrong!**
 
 If you absolutely must use containers, find a decent third-party Docker Postgres image. Even that's better than this "official" amateur hour.
 
@@ -155,7 +155,7 @@ This image works for POC, development, testing, and learning, but it's light-yea
 Even if you dodged this minor version upgrade bullet with Docker Postgres containers, you'll likely hit other landmines.
 Like the default 64 MB shared memory segment; writing directly to Overlay FS; extensions disappearing on replicas; running two PG instances on one volume and frying your data; bizarre replica setup procedures...
 
-These container-specific problems that simply don't exist on bare metal/VMs — I discussed many in ["Is Putting Databases in Docker a Good Idea?"](/en/db/pg-in-docker).
+These container-specific problems that simply don't exist on bare metal/VMs — I discussed many in ["Is Putting Databases in Docker a Good Idea?"](/en/db/pg-in-docker/).
 But clearly, the community keeps discovering new "surprises" (scares). Running databases in containers still hasn't reached the long-term equilibrium of running on bare Linux.
 
 Engineering details like locale configuration are numerous and definitely not solved by a `docker pull` of some "official image."
@@ -167,7 +167,7 @@ But honestly, they're still hampered by containers themselves — a bunch of K8S
 For database veterans, it really feels like scratching an itch through a boot.
 
 Docker is indeed convenient. I use it for stateless services, batch compilation tasks, sometimes as cheap VMs for testing, or quick database feature testing.
-**But when it comes to production, I firmly say "no" to running databases in containers** (— Redis might be the only exception).
+**But when it comes to production, I firmly say "no" to running databases in containers** (Redis might be the only exception).
 
 ## How Should You Install PostgreSQL?
 
@@ -211,9 +211,9 @@ Next time, I'll detail PostgreSQL installation practices — **If not containers
 
 ## Further Reading
 
-**[Is It a Good Idea to Put Databases in Kubernetes?](/en/db/db-in-k8s)**
+**[Is It a Good Idea to Put Databases in Kubernetes?](/en/db/db-in-k8s/)**
 
-**[Is Putting Databases in Docker a Good Idea?](/en/db/pg-in-docker)**
+**[Is Putting Databases in Docker a Good Idea?](/en/db/pg-in-docker/)**
 
 **[Kubernetes Founder Speaks Out! K8s Is Being Devoured!](https://mp.weixin.qq.com/s/9Q9kze9D2LT0-G2lXSvADg)**
 

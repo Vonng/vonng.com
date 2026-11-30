@@ -45,7 +45,7 @@ So who will become the database of the AI era? Among global developers, this que
 
 ![Database usage, popularity, and demand trends from 2017 to 2024](trend.webp)
 
-For example, when I asked OpenAI friends **why they chose PostgreSQL**, they asked me back: "Isn't PostgreSQL the default choice and safe bet now? Not using PostgreSQL would need special reasons!" ("[OpenAI: Scaling PostgreSQL to New Heights](/db/openai-pg)").
+For example, when I asked OpenAI friends **why they chose PostgreSQL**, they asked me back: "Isn't PostgreSQL the default choice and safe bet now? Not using PostgreSQL would need special reasons!" ("[OpenAI: Scaling PostgreSQL to New Heights](/en/db/openai-pg/)").
 
 Companies like OpenAI and Cursor can support their business with just a single master-slave PostgreSQL setup at "true Web Scale" application scale - other companies' scenarios are naturally even less challenging.
 
@@ -81,7 +81,7 @@ Lao Feng thinks Snowflake's acquisition of CrunchyData is very wise. Besides Pos
 
 This involves a key industry insight - as the DuckDB manifesto says: [Big Data is Dead](https://mp.weixin.qq.com/s?__biz=MzU1NTg2ODQ5Nw==&mid=2247488697&idx=1&sn=53f5016903eb5560c2f3006a261385db&scene=21#wechat_redirect) (futures kill people). This trend actually showed signs ten years ago ("[The Lost Decade of Small Data: The Misdirection of Distributed Analytics](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247489788&idx=1&sn=23befb6797fdd4ac7a073d49802aa980&scene=21#wechat_redirect)"), but the real impact has only started showing in recent years - **that is, with modern hardware performance levels, single machines (PostgreSQL/DuckDB) are sufficient to handle data analysis for the vast majority (let's say 99.99%) of application scenarios**.
 
-CrunchyData happened to start pushing this last year in my article "[PostgreSQL is eating the database world](/pg/pg-eat-db-world)", which would have a devastating effect on Snowflake, which started with data warehousing.
+CrunchyData happened to start pushing this last year in my article "[PostgreSQL is eating the database world](/en/pg/pg-eat-db-world/)", which would have a devastating effect on Snowflake, which started with data warehousing.
 
 Simply put, if the de facto standard for OLTP is already PG, isn't it more convenient, cost-effective, and worry-free for users to directly use PG for OLAP rather than ETL to Snowflake or other big data solutions? We did this at Apple a few years ago, using PostgreSQL simultaneously as OLTP/OLAP for industrial control systems, solving all problems with one database and directly eliminating the entire "big data" department. But five years ago this was niche cutting-edge exploration; five years later this practice has entered mainstream view.
 

@@ -18,7 +18,7 @@ MySQL feels the same. The first time you study it seriously, you hit absurd desi
 
 - Default charset `latin1`, and when you finally switch to “utf8” you learn it’s fake—real UTF‑8 is `utf8mb4`.
 - `TIMESTAMP` dies in 2038; the Y2K ghost never left.
-- [ACID compliance is shaky; transactional correctness is a coin toss](/en/db/bad-mysql).
+- [ACID compliance is shaky; transactional correctness is a coin toss](/en/db/bad-mysql/).
 - `GROUP BY` lets you select non-aggregated columns—SQL standard? Never heard of her.
 - No real boolean type; `BOOLEAN` is `TINYINT(1)`.
 - DDL isn’t transactional; `ALTER TABLE` is a guillotine.
