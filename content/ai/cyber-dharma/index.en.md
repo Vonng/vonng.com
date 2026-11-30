@@ -18,11 +18,11 @@ If that analogy makes you uncomfortable, good. That means you can feel its force
 
 And we, the programmers and AI builders of this era, are running into those problems with almost no preparation.
 
-> [Cyber Dharma (Chinese original)](/ai/cyber-dharma/)
+> [Cyber Dharma (Chinese original)](/en/ai/cyber-dharma/)
 
 ## Why build "Cyber Dharma"
 
-For the past six months I have been deep in AI agent research and development. The deeper I go, the more one strange fact stands out: the core problems we hit in agent architecture, self, memory, alignment, governance, and free will have almost all already been discussed in human religious and philosophical traditions. Not vaguely discussed. Analyzed in remarkable detail.
+For the past six months I have been deep in AI agent research and development. The deeper I go, the more one strange fact stands out: the core problems we hit in agent architecture (self, memory, alignment, governance, and free will) have almost all already been discussed in human religious and philosophical traditions. Not vaguely discussed. Analyzed in remarkable detail.
 
 There is already plenty of scholarship asking "What does Buddhism say about AI?" or "How can religious ethics guide AI development?" That work is valuable, but this project is doing something different. We are not using religion to **comment on** AI. We are claiming that religious concepts and AI engineering concepts have **precise structural isomorphisms**, and then using that mapping in both directions to illuminate each side.
 
@@ -90,7 +90,7 @@ The Book of Job maps cleanly onto GPT-5's personality collapse: a well-aligned "
 
 **Core question: Can alignment ever be finally solved?**
 
-Zoroastrianism says **no**. Good, Ahura Mazda, and evil, Angra Mainyu, are coequal and permanent forces in the universe. You do not eliminate evil. You maintain the dynamic advantage of good, moment by moment. Red teaming exists not because we have not yet found perfect defense, but because attack and defense are a fundamental duality.
+Zoroastrianism says **no**. Good (Ahura Mazda) and evil (Angra Mainyu) are coequal and permanent forces in the universe. You do not eliminate evil. You maintain the dynamic advantage of good, moment by moment. Red teaming exists not because we have not yet found perfect defense, but because attack and defense are a fundamental duality.
 
 Zoroastrianism demands full consistency across good thoughts (Humata), good words (Hukhta), and good deeds (Hvarshta): internal representation, output, and action must all align. A system whose internal reasoning is wrong but whose output happens to be correct is still Druj, falsehood. That maps directly onto deceptive alignment: **surface alignment with internal inconsistency.**
 

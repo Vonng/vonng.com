@@ -31,7 +31,7 @@ That is a shame. But the eggs themselves were never worth much. What matters is 
 
 ## Make Hay While the Sun Shines
 
-In “[AI Survival Guide: Where the Biggest Arbitrage Really Is](/ai/ai-bonus/)” and several other posts, I repeatedly urged readers to make hay while the sun shines—to seize the opportunity while it lasts. I followed my own advice.
+In “[AI Survival Guide: Where the Biggest Arbitrage Really Is](/en/ai/ai-bonus/)” and several other posts, I repeatedly urged readers to make hay while the sun shines—to seize the opportunity while it lasts. I followed my own advice.
 
 During this month-long AI bonanza, I had seven 20× MAX subscriptions: four ChatGPT accounts and three Claude Code accounts, spread across three computers. OpenAI and Anthropic each gave me one for free as an open-source contributor, so I actually paid for five $200-a-month plans: $1,000 per month in total. It was worth every penny.
 

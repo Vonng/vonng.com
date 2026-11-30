@@ -26,7 +26,7 @@ ai: true
 
 这个模型有多强？在软件工程基准测试 SWE-bench 上得分 93.9%（上一代 Opus 4.6 是 80.8%）；在数学竞赛 USAMO 2026 上，以每题多次尝试、最大推理算力的设定取平均，得分 97.6%（Opus 4.6 在类似条件下为 42.3%）；在网络安全方面，它自主发现了 **数千个零日漏洞**，遍布每一个主流操作系统和每一个主流浏览器。
 
-![Anthropic Claude Mythos Preview 发布说明截图](mythos-preview.jpg)
+![Mythos Preview 与 Opus 的软件工程基准测试成绩对比](mythos-preview.jpg)
 
 其中最老的一个漏洞在 OpenBSD 里潜伏了 27 年。而在 Linux 内核中，它发现并串联了多个漏洞，构建出从普通用户到 root 权限的完整提权链。在 Firefox 147 的漏洞利用测试中，上一代模型成功开发出可用的攻击代码 2 次，Mythos 成功了 181 次。90 倍的差距。
 
@@ -42,14 +42,14 @@ Anthropic 没有把 Mythos 公开发布。它启动了一个叫 **Project Glassw
 >
 > 它由我们最新的前沿模型 Claude Mythos Preview 驱动，在发现软件漏洞方面超越了除最顶尖人类专家之外的所有人。
 >
-> [Project Glasswing: Securing critical software for the AI era](https://www.anthropic.com)
+> [Project Glasswing: Securing critical software for the AI era](https://www.anthropic.com/glasswing)
 {avatar="avatar-anthropicai.webp" date="2026-04-08" platform="x"}
 
 总共大约 50 多家组织。
 
 听起来不少？全球有多少家科技公司？多少独立开发者？多少创业团队？50 家在这个分母面前约等于零。
 
-![Project Glasswing 受众规模示意图](glasswing-scale.png)
+![Project Glasswing 核心合作伙伴的标志](glasswing-scale.png)
 
 更关键的是，Anthropic 不但不收这些巨头的钱，还倒贴了 **1 亿美元的使用额度**。安德森的“负 900 万”就是这么算出来的，1 亿除以 11 家外部核心伙伴，每家约 900 万美元的算力补贴。X 上有人 @ 了 Grok，让它用“单位经济学”解释一下。Grok 的回答辛辣至极：
 
@@ -118,7 +118,7 @@ Mythos 的不平等是另一种：**任何价格都不卖给你。** 不是因�
 
 我之前和朋友聊天的时候有过一个判断：AI 时代最可能的社会形态不是赛博朋克，不是乌托邦，而是 **数字封建主义**。我也请 Claude 评估了一下，它当时给了这么一组估计：
 
-![数字封建主义概率评估截图](feudalism-probability.png)
+![Claude 对几种未来情景的概率估计，并列出数字封建主义下的四个阶层：掌握算力者、技术依附者、被管理者和被排除者](feudalism-probability.png)
 
 Mythos 出现之后，我觉得未来滑向默认选项的概率更大了。
 
@@ -155,7 +155,7 @@ Anthropic 的 CEO 达里奥·阿莫迪说过一句话：“海啸已经出现在
 
 这不是阴谋论，这是教科书级的平台锁定策略。每一个互联网平台都是这么干的：先补贴获客，再提价收割。只不过以前收割的是你的注意力和数据，这次收割的是你的 **生产力和工作流依赖**。
 
-相关阅读：《[AI 时代生存指南：最大的红利在哪里？](/ai/ai-bonus)》
+相关阅读：《[AI 时代生存指南：最大的红利在哪里？](/ai/ai-bonus/)》
 
 ## 怎么办？没有银弹
 
@@ -173,4 +173,4 @@ Anthropic 的 CEO 达里奥·阿莫迪说过一句话：“海啸已经出现在
 
 在人类劳动还有价值、选民还有投票权、社会契约还没有被彻底重写的时候，**也许这是最后的组织窗口。**
 
-相关阅读：《[2028 全球智能危机](/ai/2028-ai-crisis)》
+相关阅读：《[2028 全球智能危机](/ai/2028-ai-crisis/)》

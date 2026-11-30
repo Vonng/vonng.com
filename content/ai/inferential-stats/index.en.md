@@ -13,7 +13,7 @@ tags: [AI]
 
 ## Philosophical Foundation of Hypothesis Testing
 
-The basic idea of hypothesis testing is: probabilistic proof by contradiction. The hypothesis in hypothesis testing is a general statement about the population, and the test examines whether conclusions drawn from samples can be generalized to the population.
+The basic idea of hypothesis testing is probabilistic proof by contradiction. The hypothesis in hypothesis testing is a general statement about the population, and the test examines whether conclusions drawn from samples can be generalized to the population.
 
 The basic logic of hypothesis testing is based on an important argument from philosophy of science: **universal propositions can only be falsified, not proven**. The reasoning is simple: individual cases cannot prove a universal proposition, but they can refute it.
 
@@ -53,7 +53,7 @@ Accepting the null hypothesis when it is false. False Negative, called Type II e
 
 ### Definition: The Power of an Experiment
 
-Experimental power is defined as: the probability that experimental results allow rejection of the null hypothesis when the independent variable has a real effect.
+Experimental power is defined as the probability that experimental results allow rejection of the null hypothesis when the independent variable has a real effect.
 
 β is defined as the probability of making a Type II error, β = 1 - power.
 
@@ -73,7 +73,7 @@ Experimental power is defined as: the probability that experimental results allo
 
    Calculate the statistic to obtain the probability p of this result or more extreme results occurring.
 
-   Then make decisions based on α level: if p ≤ α, reject $H_0$; otherwise, retain $H_0$.
+   Then make decisions based on the α level: if p ≤ α, reject $H_0$; otherwise, retain $H_0$.
 
 ## Results of Hypothesis Testing
 
@@ -85,7 +85,7 @@ Experimental power is defined as: the probability that experimental results allo
 
 * The α level determines the probability of making a Type I error, and the β level determines the probability of making a Type II error.
 * The p-value **is the likelihood of the current data appearing when you assume there is no effect**.
-* Decision principle: We artificially set a value (0.05 in psychology, 0.0000003 in physics, approximately 5σ in normal distribution). If the p-value is less than this value, we consider there might be an effect.
+* Decision principle: We artificially set a value (0.05 in psychology, 0.0000003 in physics, approximately 5σ in a normal distribution). If the p-value is less than this value, we consider there might be an effect.
 * We don't know the probabilities of $H_0$ being true ($p_1$) or false ($p_2$). What we can know is only the probability of the current result pattern occurring when $H_0$ is true, i.e., when only random factors are at work. That is, $p = P(D^*|H_0)$. We cannot infer the probability $p_1$ of $H_0$ being true from the p-value, because the probability of the current data pattern conditional on $H_0$ being true is not equal to the probability of $H_0$ being true conditional on the current data pattern.
 
 $$

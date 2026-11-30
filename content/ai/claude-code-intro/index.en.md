@@ -10,7 +10,7 @@ aliases: ["/db/claude-code-intro/"]
 ---
 ## Claude Code Quick Start Guide
 
-In my [2025 Year in Review](/misc/2025), I mentioned that Claude Code boosted my productivity by 20x over the past year.
+In my [2025 Year in Review](/en/misc/2025/), I mentioned that Claude Code boosted my productivity by 20x over the past year.
 Some friends asked if I was exaggerating—not at all. If anything, I was being conservative.
 
 This thing is essentially equivalent to having a $7,000/month engineer working for you around the clock, for just $200/month.
@@ -168,7 +168,7 @@ If you see the model showing `GLM-4.7`, you've configured it correctly.
 Now you can launch CC from the command line. The built-in shortcuts `xx` / `glx` are aliases for `claude --dangerously-skip-permissions`, a.k.a. "YOLO mode."
 
 Normal CC mode is like a cautious intern asking about everything. YOLO mode is where CC really shines.
-Of course, things can occasionally go wrong, so always keep backups. Note: YOLO mode doesn't work as root user.
+Of course, things can occasionally go wrong, so always keep backups. Note: YOLO mode doesn't work as root.
 
 Then let your imagination run wild—have it work for you. Any work you can do on a computer, theoretically it can do—not limited to coding.
 For example, you can throw it an Excel spreadsheet, have it read, analyze, and process the data, then generate a report.
@@ -196,7 +196,7 @@ claude mcp add -s user -t http web-reader https://open.bigmodel.cn/api/mcp/web_r
 claude mcp add -s user -t http zread https://open.bigmodel.cn/api/mcp/zread/mcp --header "Authorization: Bearer ${GLM_API_KEY}"
 ```
 
-With these capabilities, your CC can search the web in real-time, read web content, and process images.
+With these capabilities, your CC can search the web in real time, read web content, and process images.
 Various MCP marketplaces also offer all kinds of fancy capabilities. Add them as needed.
 
 ### Summary
@@ -206,4 +206,4 @@ Various MCP marketplaces also offer all kinds of fancy capabilities. Add them as
 - I provide mirror hosting and one-liner scripts—three commands to get started
 - Using it is simple: launch CC → describe your needs → let it work
 
-Questions welcome—I'll keep updating this tutorial. https://vonng.com/db/claude-code-intro/
+Questions welcome—I'll keep updating this tutorial. [https://vonng.com/en/ai/claude-code-intro/](/en/ai/claude-code-intro/)

@@ -20,7 +20,7 @@ Because the capital markets finally realized something: most SaaS products are e
 
 And all three of those things? AI Agents can do them. Faster, cheaper, and more personalized.
 
-In early 2025, Microsoft CEO Nadella declared: **["SaaS is Dead"](/db/ai-agent-era)**.
+In early 2025, Microsoft CEO Nadella declared: **["SaaS is Dead"](/en/ai/ai-agent-era/)**.
 
 Many dismissed it as hyperbole. A year later, the market has spoken.
 
@@ -137,7 +137,7 @@ The Agent-native version gives machine-friendly structured output:
 }
 ```
 
-Human DBAs grok the first version instantly. But Agents need to parse natural language and guess the fix. With the second version, Agents can directly read error type, locate the issue, and execute the suggested fix.
+Human DBAs grok the first version instantly. But Agents need to parse natural language and guess the fix. With the second version, Agents can directly read the error type, locate the issue, and execute the suggested fix.
 
 **Every existing CLI tool deserves a redo for the Agent era.**
 
@@ -191,7 +191,7 @@ Those who understand this trend will define the next generation of infrastructur
 
 ## References
 
-- [Nadella: SaaS is Dead: Software Starts from the Database](/db/ai-agent-era)
+- [Nadella: SaaS is Dead: Software Starts from the Database](/en/ai/ai-agent-era/)
 - [Peter Steinberger on Mastodon: "Apps will melt away"](https://mastodon.social/@steipete/115928636716067050)
 - [MacStories: Clawdbot Showed Me What the Future of Personal AI Assistants Looks Like](https://www.macstories.net/stories/clawdbot-showed-me-what-the-future-of-personal-ai-assistants-looks-like/)
 - [The Pragmatic Engineer: The creator of Clawd: "I ship code I don't read"](https://newsletter.pragmaticengineer.com/p/the-creator-of-clawd-i-ship-code)

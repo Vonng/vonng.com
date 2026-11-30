@@ -43,7 +43,7 @@ images: [featured.webp]
 
 ![Artificial Analysis Coding Agent Index（v2.1）：Gemini 4 Neon 以 59 分登顶第一，力压 Claude Fable 5.2 与 Opus 5.5](aa-coding.webp)
 
-查看原始图表：[AA Intelligence Index](https://artificialanalysis.ai/#artificial-analysis-intelligence-index-chart) · [智能指数与单任务成本](https://artificialanalysis.ai/#intelligence-index-vs-cost-per-task-chart) · [Coding Agent Index](https://artificialanalysis.ai/coding-agents)。
+查看原始图表：[AA Intelligence Index](https://artificialanalysis.ai/#artificial-analysis-intelligence-index-chart) · [智能指数与单任务成本](https://artificialanalysis.ai/#intelligence-index-vs-cost-per-task-chart) · [Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents)。
 
 更难得的是，一向带点工程师傲慢的 Google，最近在商业运营上也终于开窍了。
 

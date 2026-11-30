@@ -20,7 +20,7 @@ First things first: **it currently offers a free one-month trial**. If you sign 
 
 ## A Semantic Input Method, Not Just Speech-to-Text
 
-I have tried voice-to-text tools before. Back when I was [throwing together websites](/db/dba-meets-frontend/), I used the built-in dictation feature in the Logitech Options mouse driver: hold a mouse button to dictate in real time, release to stop. It worked, but it was never smooth. Technical jargon and English terms mixed into Chinese speech tripped it up constantly, and file paths, shell commands, and code snippets were basically a lost cause. Worst of all, fixing the transcription errors took so much effort that it broke my vibe-coding flow, so I gave up on it after a while.
+I have tried voice-to-text tools before. Back when I was [throwing together websites](/db/dba-meets-frontend/) (in Chinese), I used the built-in dictation feature in the Logitech Options mouse driver: hold a mouse button to dictate in real time, release to stop. It worked, but it was never smooth. Technical jargon and English terms mixed into Chinese speech tripped it up constantly, and file paths, shell commands, and code snippets were basically a lost cause. Worst of all, fixing the transcription errors took so much effort that it broke my vibe-coding flow, so I gave up on it after a while.
 
 ### Semantic Input: Not Real-Time, and Much More Accurate
 
@@ -34,7 +34,7 @@ What I like most about this workflow is that **it gives your thinking a buffer**
 
 You can dump whatever is in your head out loud without worrying about speaking in print-ready sentences. Even if you misspeak in the first half of a sentence and correct yourself in the second half, Typeless stitches the fragments back into a coherent whole. That buffer matters a lot for vibe coding: thinking through code is rarely linear. You are constantly talking, revising, and adding context on the fly, and the tool reassembles those scattered thoughts into a clean prompt.
 
-I dictated this post the same way. Typeless gave me a structured rough draft, I passed that to Claude and GPT for a second round of organization and editing, and then I did a final pass myself to tune the voice, pacing, punchlines, and cuts. The whole workflow is much faster than typing from scratch.
+I dictated this post the same way. Typeless gave me a structured rough draft. I passed that to Claude and GPT for a second round of organization and editing, and then I did a final pass myself to tune the voice, pacing, punchlines, and cuts. The whole workflow is much faster than typing from scratch.
 
 ![Dictating a blog post with Typeless](04.webp)
 

@@ -22,13 +22,13 @@ Given that reality, everyone is moving toward PG: vendors that used to belong to
 
 Where things get interesting is at the PG distribution layer. Whether you use RDS, Aurora, Supabase, EDB, CloudNativePG, or Pigsty, the core is still PostgreSQL, but each comes with its own flavor and value proposition. That is where the meaningful competition in databases is happening now.
 
-[PostgreSQL Has Already Conquered the Database World](/pg/so2025-pg/)
+[PostgreSQL Has Already Conquered the Database World](/en/pg/so2025-pg/)
 
-[PostgreSQL vs MySQL: A War That Already Ended](/pg/pg-vs-mysql-2026/)
+[PostgreSQL vs MySQL: A War That Already Ended](/en/pg/pg-vs-mysql-2026/)
 
-[A PostgreSQL Distribution Built in China, for the World](/pg/forge-a-pg-distro/)
+[A PostgreSQL Distribution Built in China, for the World](/en/pg/forge-a-pg-distro/)
 
-[PostgreSQL Dominates the Database World. But Who Will Devour PG?](/pg/proprity-pg/)
+[PostgreSQL Dominates the Database World. But Who Will Devour PG?](/en/pg/proprity-pg/)
 
 [CMU PostgreSQL vs. The World Seminar Series](https://db.cs.cmu.edu/seminars/spring2026/)
 
@@ -44,11 +44,11 @@ The technical signals are dense too. Extensions like `pgai` and `pg_vectorize`, 
 
 That said, a lot of the AI enthusiasm is happening at the vendor and distribution layer, not inside the database kernel itself. At the core developer level, the PostgreSQL community has stayed steady and restrained. It has not been chasing trends or stuffing flashy AI or agent features into the engine. For example, in last year's PG conference developer vote, there was very little interest in merging the `pgvector` extension into core. **That restraint is itself a signal. It shows the PG community has a clear understanding of what belongs in core and what should stay in the ecosystem.**
 
-[The Moat Around Agents: Runtime](/en/db/agent-moat/)
+[The Moat Around Agents: Runtime](/en/ai/agent-moat/)
 
-[PGFS: Using the Database as a File System](/pg/pgfs/)
+[PGFS: Using the Database as a File System](/en/pg/pgfs/)
 
-[Stop Arguing, the Database Question in the AI Era Is Already Settled](/db/db-for-ai/)
+[Stop Arguing, the Database Question in the AI Era Is Already Settled](/en/db/db-for-ai/)
 
 ## What Did PG Get Right?
 
@@ -56,13 +56,13 @@ That said, a lot of the AI enthusiasm is happening at the vendor and distributio
 
 PostgreSQL did not suddenly get anything right. It has been doing the right thing all along: **extensibility**.
 
-I made this argument in 2023 in [PostgreSQL Is Eating the Database World](/pg/pg-eat-db-world/). It later became close to a consensus inside the PG community, and community steward Bruce Momjian has echoed it many times in talks. The extensible architecture PostgreSQL has held onto for 30 years is what truly makes it "advanced."
+I made this argument in 2023 in [PostgreSQL Is Eating the Database World](/en/pg/pg-eat-db-world/). It later became close to a consensus inside the PG community, and community steward Bruce Momjian has echoed it many times in talks. The extensible architecture PostgreSQL has held onto for 30 years is what truly makes it "advanced."
 
 Take `pgvector` as an example. Roughly 8,000 lines of extension code, sitting on top of PostgreSQL's 1.7 million lines of core code, already covers most real-world vector retrieval needs. The reason is simple: if you want to build a complete standalone vector database from scratch, you first have to solve HA, backup and recovery, ACID transactions, and all the generic database plumbing. That part alone is worth millions of lines of code. A team building a vector extension gets to stand on the shoulders of giants, reuse the whole PG ecosystem, and focus on a few thousand lines of domain logic.
 
 The same pattern is now showing up in full-text search, analytics, and more. More and more `pgvector`-like extensions are emerging and taking down one database niche after another. That flourishing extension ecosystem exists because PG's extensibility is so extreme. By contrast, MySQL still does not have a mature vector search capability even in the community edition. It largely missed this entire AI wave.
 
-[Whoever Integrates DuckDB Best Wins OLAP](/pg/pg-duckdb/)
+[Whoever Integrates DuckDB Best Wins OLAP](/en/pg/pg-duckdb/)
 
 ## pgvector and the Vector Database Track
 
@@ -78,7 +78,7 @@ At the two ends of the spectrum, there are still niches. If you only need a smal
 
 [Are Dedicated Vector Databases Dead?](/en/db/svdb-is-dead/)
 
-[LLMs and PGVector](/pg/llm-and-pgvector/)
+[LLMs and PGVector](/en/pg/llm-and-pgvector/)
 
 ## What Capabilities Does AI Need From a Database?
 
@@ -96,7 +96,7 @@ This path of evolution brings another huge side benefit: it collapses the cognit
 
 Of course, DuckDB is another database with strong extensibility, and SQLite counts for half. In my view, only databases with this property really deserve to be called databases for the AI era. The future belongs to data platforms that support agile parallel exploration, flexible composition, free extension loading, and synergistic effects.
 
-[Why PG Will Dominate Databases in the AI Era](/pg/ai-db-king/)
+[Why PG Will Dominate Databases in the AI Era](/en/pg/ai-db-king/)
 
 ## What Capabilities Does an Agent Need From a Database?
 
@@ -114,9 +114,9 @@ In the broad sense, "exosomatic memory" can include file systems, object storage
 
 Agent memory frameworks are indeed flourishing right now, but from a moat perspective, those upper-layer frameworks mostly solve the "memory organization strategy" problem: what to store, what to forget, how to retrieve. The lower layer, storage, retrieval, transactions, permissions, still bottoms out in the database. The durable moat is the database underneath.
 
-[The OS Moment for AI Agents](/en/db/agent-os/)
+[The OS Moment for AI Agents](/en/ai/agent-os/)
 
-[What Kind of Database Do Agents Need?](/db/agent-native-db/)
+[What Kind of Database Do Agents Need?](/en/db/agent-native-db/)
 
 ## What AI-Relevant Features Are in PG 18?
 
@@ -130,7 +130,7 @@ PG 18 has two features that matter a lot for AI. The most important one, in my v
 
 More than that, it gives agents the ability to explore in parallel: fork multiple branches, try multiple paths in parallel, then pick the best one or merge results, much like Git in the code world. Coding agents already use Git to manage repository state and `worktree` to branch out for parallel exploration. Database cloning finally gives the data layer the same branching primitive.
 
-[Git for Data: Instantly Cloning a PG Database](/pg/pg-clone/)
+[Git for Data: Instantly Cloning a PG Database](/en/pg/pg-clone/)
 
 ### OAuth Authentication
 
@@ -140,7 +140,7 @@ There is already an early proof of concept. Look at Moltbook, basically a little
 
 I say "might" because this is still just a minimal prototype. Between a social experiment like Moltbook and a real "database as application architecture," there is still a missing layer of **convention**: how does an agent discover the core tables inside a database? How are semantics self-described? How do you enforce fine-grained resource quotas? There are no standard answers yet. But PG already provides the base layer: identity, concurrency control, access control, transaction isolation. Those are all necessary conditions for multi-agent collaboration.
 
-[Database as Application Architecture](/db/db-is-the-arch/)
+[Database as Application Architecture](/en/db/db-is-the-arch/)
 
 ## Database Choice Is Moving to Agents
 
@@ -178,17 +178,17 @@ But DBAs have one structural advantage that often gets overlooked: AI's impact o
 
 **DBAs are also under pressure, but in this wave their opportunity to transform may actually be better than that of many other technical roles.** They can use that structural advantage to arm themselves into something closer to "full stack" much faster. Of course, this is not a free pass. The barrier for frontend and backend engineers to do database work is also dropping quickly. **The DBA's structural advantage is a time window, not a permanent moat.** Whether someone can complete that transition inside the window depends on the person.
 
-[Where Do Databases and DBAs Go in the AI Era?](/db/ai-dba-job/)
+[Where Do Databases and DBAs Go in the AI Era?](/en/db/ai-dba-job/)
 
-[Will the Cloud Eliminate DBAs?](/cloud/dba-vs-rds/)
+[Will the Cloud Eliminate DBAs?](/en/cloud/dba-vs-rds/)
 
-[AI Ripped the Software Facade Off](/db/saas-burn-pg-rise/)
+[AI Ripped the Software Facade Off](/en/ai/saas-burn-pg-rise/)
 
-["Software Meltdown: When the Translation Layer Gets Flattened"](/db/neo-software/)
+["Software Meltdown: When the Translation Layer Gets Flattened"](/en/ai/neo-software/)
 
-[In the AI Era, Software Starts From the Database](/db/ai-agent-era/)
+[In the AI Era, Software Starts From the Database](/en/ai/ai-agent-era/)
 
-[AI Was Used as the Excuse to Lay Off 4,000 People, but Demand for Programmers Still Rose 11%](/ai/ai-sack/)
+[AI Was Used as the Excuse to Lay Off 4,000 People, but Demand for Programmers Still Rose 11%](/en/ai/ai-sack/)
 
 ## What Should New Engineers Do?
 
@@ -206,11 +206,11 @@ My advice to newcomers is to build **real skills**: **software engineering abili
 
 When you connect both ends, understanding infrastructure downward and harnessing AI productivity upward, you become the new kind of full stack.
 
-[Can Expertise Be Distilled?](/en/misc/tacit-knowledge/)
+[Can Expertise Be Distilled?](/en/ai/tacit-knowledge/)
 
-[New Programmers in the AI Era: Where Do You Go?](/en/db/ai-survival/)
+[New Programmers in the AI Era: Where Do You Go?](/en/ai/ai-survival/)
 
-[The AI Era Survival Guide: Where Is the Biggest Upside?](/en/db/ai-bonus/)
+[The AI Era Survival Guide: Where Is the Biggest Upside?](/en/ai/ai-bonus/)
 
 ## Closing
 

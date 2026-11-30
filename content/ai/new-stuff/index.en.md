@@ -41,7 +41,7 @@ This means running personal-assistant workloads locally is becoming practical. A
 
 ### ChatGPT Images 2.0
 
-First, **ChatGPT Images 2.0**, launched the day before yesterday, April 21. In the API it is called `gpt-image-2`. Many friends have asked where to use it. There is nothing to hunt down: just ask ChatGPT to draw something in the regular chat box. The default has already switched to the new model.
+First, **ChatGPT Images 2.0** launched the day before yesterday, April 21. In the API it is called `gpt-image-2`. Many friends have asked where to use it. There is nothing to hunt down: just ask ChatGPT to draw something in the regular chat box. The default has already switched to the new model.
 
 Friends in my group chats have spent the past few days putting it through its paces and producing all kinds of stunts. Someone designed a Taobao storefront mockup for pigsty.io. Someone else typed "comic-book-style Pigsty beating up RDS" and got remarkably polished design assets.
 

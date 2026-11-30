@@ -89,7 +89,7 @@ On Pigsty, I am user number one. I know firsthand what I need as a DBA, an ops e
 
 - [What Is a PostgreSQL Distribution?](/en/pg/what-is-pg-distro/)
 
-- [Pigsty Passes 5,000 Stars: A One-Person PostgreSQL Distribution](/pigsty/star-5000/)
+- [Pigsty Passes 5,000 Stars: A One-Person PostgreSQL Distribution](/en/pigsty/star-5000/)
 
 - [Forging a China-Rooted, Global PostgreSQL Distro](/en/pg/forge-a-pg-distro/)
 

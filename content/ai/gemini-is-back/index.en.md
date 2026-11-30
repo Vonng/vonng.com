@@ -43,7 +43,7 @@ At this point on the curve, Google's strategic intent is hiding in plain sight: 
 
 ![Artificial Analysis Coding Agent Index (v2.1): Gemini 4 Neon takes first place at 59, edging out Claude Fable 5.2 and Opus 5.5](aa-coding.webp)
 
-Original charts: [AA Intelligence Index](https://artificialanalysis.ai/#artificial-analysis-intelligence-index-chart) · [Intelligence Index vs. Cost per Task](https://artificialanalysis.ai/#intelligence-index-vs-cost-per-task-chart) · [Coding Agent Index](https://artificialanalysis.ai/coding-agents).
+Original charts: [AA Intelligence Index](https://artificialanalysis.ai/#artificial-analysis-intelligence-index-chart) · [Intelligence Index vs. Cost per Task](https://artificialanalysis.ai/#intelligence-index-vs-cost-per-task-chart) · [Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents).
 
 More surprising still, Google, long known for a streak of engineer-knows-best arrogance, has finally figured out commercial execution.
 

@@ -9,7 +9,7 @@ ai: true
 ---
 People keep asking what I have to show for pedaling seven $200-a-month Max subscriptions at once—including two comped through open-source programs. Honestly, I have lost count myself.
 
-After I published [*The Codex Reset Party Is Over: No More Free Lunch*](/ai/codex-reset-end/), I said the next post would take inventory. Then Tibo handed out two resets in as many days, so I jumped back on the bike and set this article aside. I put out a couple of project announcements as placeholders instead. Today I am nearly out of quota again, so I can finally stop pedaling and make good on that promise.
+After I published [*The Codex Reset Party Is Over: No More Free Lunch*](/en/ai/codex-reset-end/), I said the next post would take inventory. Then Tibo handed out two resets in as many days, so I jumped back on the bike and set this article aside. I put out a couple of project announcements as placeholders instead. Today I am nearly out of quota again, so I can finally stop pedaling and make good on that promise.
 
 I had Codex scan my token usage over the past two or three months. The total exceeded 100 billion tokens, and I used only top-tier models at their highest reasoning settings. But counting beans means nothing. The real question is whether those tokens became code, packages, documentation, releases, shippable products, or durable assets.
 

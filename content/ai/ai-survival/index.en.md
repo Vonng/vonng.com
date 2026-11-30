@@ -49,7 +49,7 @@ There's an even crueler reality: **every programmer is using AI, but when everyo
 
 Classic prisoner's dilemma. Or rather, the **Red Queen Effect**: you have to keep running just to stay in place.
 
-Say 1 programmer + AI = 10x output. But market demand didn't grow 10x — it might even be [shrinking as agents replace translation-layer work](/db/neo-software).
+Say 1 programmer + AI = 10x output. But market demand didn't grow 10x — it might even be [shrinking as agents replace translation-layer work](/en/ai/neo-software/).
 
 Result? **The number of programmers the industry needs drops off a cliff.**
 
@@ -67,8 +67,8 @@ Think again.
 
 **AI is a multiplier, not an adder.**
 
-- 10 years experience × AI = devastating output
-- 1 year experience × AI = still junior, just faster at being junior
+- 10 years of experience × AI = devastating output
+- 1 year of experience × AI = still junior, just faster at being junior
 
 > [!SOCIAL] 象牙山刘能 `@disksing`
 >
@@ -200,7 +200,7 @@ Still waiting for a company to pay you to grind XP? Forget it.
 
 You have to create your own opportunities. You need more agency than an Agent to fight your way out from between AI and the old guard.
 
-An AI Agent's defining trait: give it a goal, it autonomously plans, executes, and self-corrects. As a human, you need even more of this initiative — proactively finding projects, resources, and mentors, not waiting to be assigned.
+An AI Agent's defining trait: give it a goal and it autonomously plans, executes, and self-corrects. As a human, you need even more of this initiative — proactively finding projects, resources, and mentors, not waiting to be assigned.
 
 Through McLuhan's "obsolescence-retrieval" lens: what does AI obsolete? The paradigm of "knowledge scarcity" as a value source — you used to be valuable because you knew things others didn't. Now AI knows everything.
 
@@ -223,7 +223,7 @@ Not the "carry me, senpai" fantasy, but the real work:
 - Build reputation in the community. Let the right people notice you.
 - Learn to ask good questions — this is itself the scarcest skill.
 
-**Knowledge got democratized. Trust didn't.** Whoever builds trust, breaks through.
+**Knowledge got democratized. Trust didn't.** Whoever builds trust breaks through.
 
 ### 3. Bet on Things That Won't Get Flipped
 

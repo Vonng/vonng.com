@@ -18,7 +18,7 @@ gpt-oss-120b & gpt-oss-20b 模型卡<sup>[2]</sup>
 
 Hugging Face: gpt-oss-120b<sup>[3]</sup>
 
-早晨起来一看，Sam Altman 发了个推说 GPT 又双叒叕开源了，这是 OpenAI 首次提供开放权重模型，而且上次开源已经是 GPT-2 时代了。\
+早晨起来一看，Sam Altman 发了个推说 GPT 又双叒叕开源了，这是 OpenAI 首次提供开放权重模型，而且上次开源已经是 GPT-2 时代了。
 
 > [!SOCIAL] Sam Altman `@sama`
 >
@@ -31,7 +31,7 @@ Hugging Face: gpt-oss-120b<sup>[3]</sup>
 > 为团队感到无比自豪；这是一次技术的巨大胜利。
 {avatar="avatar-sama.webp" date="2025-08-06" platform="x"}
 
-在 OpenAI 的网站上也发布了公告与模型卡，而且很贴心的提供了部署运行，微调，提示词设计教程。\
+在 OpenAI 的网站上也发布了公告与模型卡，而且很贴心的提供了部署运行，微调，提示词设计教程。
 
 ![图片](03.webp)
 

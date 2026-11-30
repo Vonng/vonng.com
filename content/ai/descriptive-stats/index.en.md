@@ -296,7 +296,7 @@ Therefore, calculating the median is calculating the 50th percentile, which won'
 
 ##### Characteristics of the Median
 
-1. The median is less sensitive to extreme scores than the mean
+1. The median is less sensitive to extreme scores than the mean.
    Therefore, when describing skewed distribution data, the median is more suitable than the mean.
 2. The median has lower sampling stability than the mean.
    So it's rarely used in inferential statistics.

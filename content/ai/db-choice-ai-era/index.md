@@ -68,7 +68,7 @@ LAMP 时代的特征是具名技术栈捆绑。它有明确的缩写：LAMP，WA
 
 平台默认配置更强大，因为它是隐形标准化。
 
-Heroku 是第一个证明这个机制的平台。2007 年创立时，Heroku 只提供 PostgreSQL——不是选择，是约束。你要用 Heroku 部署 Rails，就必须用 PostgreSQL。DATABASE_URL 环境变量约定成为 Rails 社区标准，`git push heroku main`的部署流程和 PostgreSQL 深度集成。开发者根本没有"选择"这个步骤，PostgreSQL 就在那里了。结果：Heroku 管理了 2 百万+个 PostgreSQL 数据库。
+Heroku 是第一个证明这个机制的平台。2007 年创立时，Heroku 只提供 PostgreSQL——不是选择，是约束。你要用 Heroku 部署 Rails，就必须用 PostgreSQL。DATABASE_URL 环境变量约定成为 Rails 社区标准，`git push heroku main` 的部署流程和 PostgreSQL 深度集成。开发者根本没有"选择"这个步骤，PostgreSQL 就在那里了。结果：Heroku 管理了 2 百万+个 PostgreSQL 数据库。
 
 Vercel 把这个机制推向极致。2023 年推出 Vercel Postgres，背后是 Neon PostgreSQL（大多数开发者不知道）。当你运行`create-next-app`，启动模板已经配置好 PostgreSQL + Prisma。Next.js 的官方教程和文档假定你用 PostgreSQL。`npx vercel db init`自动部署 PostgreSQL。开发者说"我用 Next.js"时，PostgreSQL 是隐含的。
 
@@ -174,7 +174,7 @@ Zettle 也是类似思路。交易系统跑在 AWS EC2 和 RDS 上，600GB 的�
 
 这个跨云模式几乎成了北欧金融科技的标准范式。不是被 GCP 营销说服，而是理性选择：AWS 运行业务逻辑，BigQuery 做数据分析。当 Zettle 和 Tink 都被高价收购，这个架构就被验证了。后来的创业公司不需要再评估——直接复制，招这两家出来的工程师，照着已验证的最佳实践做。
 
-**生态系统：人才市场与工具栈标准化**。Spotify 培养了大批 BigQuery 专家，这些人离职后去创业公司、咨询公司，带着 BigQuery 技能。招聘市场形成：职位描述写"BigQuery 经验优先"，候选人简历里写"Spotify 数据工程师，精通 BigQuery"。Tink 的技术负责人说得很直白，选 BigQuery 是因为"需要最少的工程资源，同时提供最高的生产力".
+**生态系统：人才市场与工具栈标准化**。Spotify 培养了大批 BigQuery 专家，这些人离职后去创业公司、咨询公司，带着 BigQuery 技能。招聘市场形成：职位描述写"BigQuery 经验优先"，候选人简历里写"Spotify 数据工程师，精通 BigQuery"。Tink 的技术负责人说得很直白，选 BigQuery 是因为"需要最少的工程资源，同时提供最高的生产力"。
 
 更重要的是工具栈的标准化。Validio 的调研显示，北欧数据团队有明确的技术栈共识：Airflow 做编排，dbt 做转换，BigQuery 做仓库，Looker 做可视化，Postgres 做事务数据库，Kafka 做流处理。这六个工具成为事实标准。新公司不需要重新评估技术选型——直接用这个栈，在 LinkedIn 上搜索"Stockholm + BigQuery + Airflow"就能找到候选人，Stack Overflow 上的问题都有北欧工程师回答过。
 

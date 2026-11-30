@@ -103,7 +103,7 @@ Beyond Claude Code monitoring, this sandbox does more. It comes pre-configured w
 
 ![VS Code Vibe](vscode-vibe.webp)
 
-You can also use GLM models without VPN — just add one config line. The beauty of Claude Code: if you're already using it, you don't need to sweat the details. **Just tell it what you want and let it vibe.**
+You can also use GLM models without a VPN — just add one config line. The beauty of Claude Code: if you're already using it, you don't need to sweat the details. **Just tell it what you want and let it vibe.**
 
 ```yaml
 # Switch to other models, e.g., GLM 4.7

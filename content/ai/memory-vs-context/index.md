@@ -8,7 +8,7 @@ tags: [AI, Agent, 数据库, 技术评论]
 ---
 
 
-11 月 6 日，Anthropic 发了一篇工程博客 [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)，用一组实验讲透了 Agent 怎么跨会话积累经验，写得非常好。这个话题老冯一直很关心。今年我写过好几篇关于 Agent 的文章，多次聊了这个问题：**[Agent 的壁垒到底在哪？](https://vonng.com/ai/agent-moat/)**
+11 月 6 日，Anthropic 发了一篇工程博客 [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)，用一组实验讲透了 Agent 怎么跨会话积累经验，写得非常好。这个话题老冯一直很关心。今年我写过好几篇关于 Agent 的文章，多次聊了这个问题：**[Agent 的壁垒到底在哪？](/ai/agent-moat/)**
 
 老冯的判断是：Agent 的机会不在于 Agent 本身，而在于它运行的环境 —— Agent Runtime；Agent 本身没有壁垒。
 
@@ -26,11 +26,11 @@ tags: [AI, Agent, 数据库, 技术评论]
 
 ![Sonnet 3.7 与 Fable 5 的宝可梦记忆文件规模对比](pokemon-memory.jpg)
 
-那这种“挑着记”的本事从哪来？另一组实验给出的答案是：来自模型自己。挂上同一套记忆机制，Opus 5.5 在 CL-Bench 上的得分从 0.655 涨到了 0.838，而 Sonnet 4.6 只从 0.330 微涨到 0.364。强模型懂得把规则、证据和踩过的坑串在一起记下来，弱模型却只会堆砌一堆未经验证的猜测。反过来，如果你非要给强模型立规矩——比如硬性规定“只许记录失败”——记忆带来的收益反而会缩水。
+那这种“挑着记”的本事从哪来？另一组实验给出的答案是：来自模型自己。挂上同一套记忆机制，Opus 5.5 在 CL-Bench 上的得分从 0.655 涨到了 0.838，而 Sonnet 4.6 只从 0.330 微涨到 0.364。强模型懂得把规则、证据和踩过的坑串在一起记下来，弱模型却只会堆砌未经验证的猜测。反过来，如果你非要给强模型立规矩——比如硬性规定“只许记录失败”——记忆带来的收益反而会缩水。
 
 > 衍生结论就是：现在这些所谓记忆框架，可能都是昙花一现的临时玩意。因为只有模型本身才知道应该记什么，记哪些。它完全可以直接对接 FS/DB 设计任何自己想要的结构，不需要画蛇添足的先验。
 
-[三分天下：为什么 Agent Memory 框架是死路](https://vonng.com/ai/agent-memory-framework/)
+[三分天下：为什么 Agent Memory 框架是死路](/ai/agent-memory-framework/)
 
 最后一个问题：记错了怎么办？有一局宝可梦里，Agent 记错了一条路线，结果在月见山里死磕了三圈，最后只能放弃。Anthropic 的解法叫 dreaming（做梦）：离线回放原始日志，把写错的笔记改掉，再把碎片整理成互相链接的 Wiki。等把那条写错的路线改过来，原来卡死的路一下就走通了。
 
@@ -44,21 +44,21 @@ tags: [AI, Agent, 数据库, 技术评论]
 
 “只记环境里看不到的东西”，这句话反过来念就是：**记忆是环境的补集。** 环境能直接告诉你的，根本不用记；环境本身越可读，Agent 需要背在身上的记忆就越少。
 
-对这句话，我是有[切身体感](https://vonng.com/ai/dba-agent-body/)的。
+对这句话，我是有[切身体感](/ai/dba-agent-body/)的。
 
-今年 1 月老冯上线过一个 [DBA Agent](https://vonng.com/ai/dba-agent-body/)。我当时根本没去搭什么 harness，也没写一行 Python 代码，更没接任何记忆中间件。全身上下就一个简简单单的 `agents.md` 文件：把我整个[文档站的目录索引](https://vonng.com/ai/rag-is-dead/)丢进去，再告诉它环境里的监控在哪、数据库在哪、密码怎么拿、出了问题去哪看。
+今年 1 月老冯上线过一个 [DBA Agent](/ai/dba-agent-body/)。我当时根本没去搭什么 harness，也没写一行 Python 代码，更没接任何记忆中间件。全身上下就一个简简单单的 `agents.md` 文件：把我整个[文档站的目录索引](/ai/rag-is-dead/)丢进去，再告诉它环境里的监控在哪、数据库在哪、密码怎么拿、出了问题去哪看。
 
 就这么一个文本文件，DBA Agent 就直接上线了。
 
-是不是有点滑稽？但这还真不是糊弄，现在很多用户就是这么拿到生产环境里用的，实际效果远超他们的预期。之前我在《[百万流量](https://vonng.com/misc/pigsty-opc/)》那篇文章里晒过后台数据，老冯文档站的请求量暴增，其中 [90% 以上的流量](https://vonng.com/ai/agent-traffic-100x/)全来自这些 Agent。
+是不是有点滑稽？但这还真不是糊弄，现在很多用户就是这么拿到生产环境里用的，实际效果远超他们的预期。之前我在《[百万流量](/misc/pigsty-opc/)》那篇文章里晒过后台数据，老冯文档站的请求量暴增，其中 [90% 以上的流量](/ai/agent-traffic-100x/)全来自这些 Agent。
 
 ![文档站的 Cloudflare 边缘请求与 HTML 页面浏览趋势](agent-traffic.png)
 
-它为什么不需要复杂的记忆系统？说白了，**所有 Agent 的问题的核心，最后都会变成 [Context（上下文与环境）管理](https://vonng.com/ai/sdd/)问题。** 老冯在之前 [锐评 DS SuperAgent 的文章](https://vonng.com/ai/ds-super-agent/) 里就讲过，做 Agent 第一重要的事，永远是如何设计 Context。
+它为什么不需要复杂的记忆系统？说白了，**所有 Agent 的问题的核心，最后都会变成 [Context（上下文与环境）管理](/ai/sdd/)问题。** 老冯在之前 [锐评 DS SuperAgent 的文章](/ai/ds-super-agent/) 里就讲过，做 Agent 第一重要的事，永远是如何设计 Context。
 
 设计环境，就像开一家公司：要搭组织架构、拆分工作职责，你真正要设计的是一套运转规则——说白了就是“立法”，创造秩序：工具在哪、边界在哪、能干什么、不能干什么。
 
-当这套环境高度可读、规矩全部立好之后：[指标和日志随时能去监控里查](https://vonng.com/ai/dba-agent-body/)，操作全部收敛在命令行里，规范和参数都明明白白写在文档里。Agent 拎包入住就行，留给它记的，只剩下“这家客户有什么特殊怪癖”和“[上次为什么这么做决策](https://vonng.com/ai/sdd/)”——给它配个小记事本就绰绰有余了。反过来，要是把它丢进一个[黑盒环境](https://vonng.com/ai/agent-moat/)里，它就得拼命拿本子记“昨天改过什么参数”、“哪台机器磁盘快满了”。
+当这套环境高度可读、规矩全部立好之后，[指标和日志随时能去监控里查](/ai/dba-agent-body/)，操作全部收敛在命令行里，规范和参数都明明白白写在文档里。Agent 拎包入住就行，留给它记的，只剩下“这家客户有什么特殊怪癖”和“[上次为什么这么做决策](/ai/sdd/)”——给它配个小记事本就绰绰有余了。反过来，要是把它丢进一个[黑盒环境](/ai/agent-moat/)里，它就得拼命拿本子记“昨天改过什么参数”、“哪台机器磁盘快满了”。
 
 ![月见山路线对比：错误记忆让 Agent 走错方向，Dreaming 修正后返回洞口](mt-moon.jpg)
 
@@ -101,27 +101,27 @@ Anthropic 在后半篇列了不少工程难题，基本都出在“做梦”和 
 | 怎么不全量重查也能让记忆保鲜                   | 增量视图维护（IVM）     |
 | 按访问频率决定多久做一次梦                     | autovacuum 的触发阈值   |
 
-再退后一步看它的整体架构：[原始日志就是 WAL](https://vonng.com/ai/ds-super-agent/)，是[唯一事实来源（Single Source of Truth）](https://vonng.com/ai/db-fs/)；笔记和 Wiki 是物化视图；而所谓的“做梦”，本质上就是离线批处理加上 `VACUUM`。
+再退后一步看它的整体架构：[原始日志就是 WAL](/ai/ds-super-agent/)，是[唯一事实来源（Single Source of Truth）](/ai/db-fs/)；笔记和 Wiki 是物化视图；而所谓的“做梦”，本质上就是离线批处理加上 `VACUUM`。
 
-当然，老冯是做数据库的，手里拿着锤子，看什么都像钉子。这把锤子我也确实抡了大半年——从《[AI Agent 的操作系统时刻](https://vonng.com/ai/agent-os/)》、《[AI 说：我有智慧，但无人生](https://vonng.com/ai/ai-conscious-again/)》到《[三分天下](https://vonng.com/ai/agent-memory-framework/)》，好几篇文章都在讲同一个判断：Agent 记忆的终局是数据库。
+当然，老冯是做数据库的，手里拿着锤子，看什么都像钉子。这把锤子我也确实抡了大半年——从《[AI Agent 的操作系统时刻](/ai/agent-os/)》、《[AI 说：我有智慧，但无人生](/ai/ai-conscious-again/)》到《[三分天下](/ai/agent-memory-framework/)》，好几篇文章都在讲同一个判断：Agent 记忆的终局是数据库。
 
-但这大半年自己真刀真枪用下来，我发现有数据库还没到那一步，**反而 [Markdown 知识管理](https://vonng.com/ai/sdd/)是 Agent 的刚需。**
+但这大半年自己真刀真枪用下来，我发现有数据库还没到那一步，**反而 [Markdown 知识管理](/ai/sdd/)是 Agent 的刚需。**
 
 
 
 ## 五、Markdown 与 Wiki
 
-Anthropic 自己的测试数据就印证了这一点。他们让 Agent 通过“做梦”，把一大堆原始语料整理成互相链接的 Wiki，然后去测答题准确率：只搜原始语料是 53%，只看 Wiki 是 48%，而把两者结合起来，准确率直接涨到了 61%，平均每道题还能省下约 2 万个 token。[原始事实加底层检索](https://vonng.com/ai/rag-is-dead/)是地基，这是数据库的活；但在地基上面叠一层[结构良好的 Wiki](https://vonng.com/ai/ds-super-agent/)，效果才最好。
+Anthropic 自己的测试数据就印证了这一点。他们让 Agent 通过“做梦”，把一大堆原始语料整理成互相链接的 Wiki，然后去测答题准确率：只搜原始语料是 53%，只看 Wiki 是 48%，而把两者结合起来，准确率直接涨到了 61%，平均每道题还能省下约 2 万个 token。[原始事实加底层检索](/ai/rag-is-dead/)是地基，这是数据库的活；但在地基上面叠一层[结构良好的 Wiki](/ai/ds-super-agent/)，效果才最好。
 
 ![Wiki 生成投入与答题准确率：原始检索为 53%，Wiki 为 48%，两者结合为 61%](wiki-accuracy.jpg)
 
 这个 Wiki 是什么？说白了，就是一堆良好组织，互相链接的 Markdown 文件。
 
-“做梦”是很贵的。Anthropic 整理那份 Wiki 花了上亿 token，按最高档粗算，得被提问几千次才能回本。让每个野生的 Agent 各自去做梦，这账怎么算都亏；但如果我们[事先把一份高质量的 Wiki 维护好](https://vonng.com/ai/sdd/)，[让所有过来的 Agent 反复读取](https://vonng.com/ai/rag-is-dead/)，这笔账就非常划算了。
+“做梦”是很贵的。Anthropic 整理那份 Wiki 花了上亿 token，按最高档粗算，得被提问几千次才能回本。让每个野生的 Agent 各自去做梦，这账怎么算都亏；但如果我们[事先把一份高质量的 Wiki 维护好](/ai/sdd/)，[让所有过来的 Agent 反复读取](/ai/rag-is-dead/)，这笔账就非常划算了。
 
-这也是为什么老冯最近花了不少时间做 [Oink](https://vonng.com/ai/oink-intro/)。表面上看，它是一个文档框架，但你也可以把它理解为一个基于 Markdown 的 Wiki 知识库。我手上每开一个开源项目，都会标配一套这样的 Wiki。
+这也是为什么老冯最近花了不少时间做 [Oink](/ai/oink-intro/)。表面上看，它是一个文档框架，但你也可以把它理解为一个基于 Markdown 的 Wiki 知识库。我手上每开一个开源项目，都会标配一套这样的 Wiki。
 
-[如何验收 AI 拉出来的屎山？](https://vonng.com/ai/sdd/)
+[如何验收 AI 拉出来的屎山？](/ai/sdd/)
 
 我现在写代码也是这么干的，我管它叫 SDD（Spec-Driven Development，我更愿意叫它文档驱动开发）：把所有核心知识集中沉淀在项目的 Wiki 里。这比放任 Agent 在项目的 `docs`、`research notes`、`reports` 目录里随地大小便要好太多了。那些散落一地的笔记没人整理、互相矛盾、版本错位，攒到最后，全是一堆等着爆雷的“月见山笔记”。
 
@@ -143,7 +143,7 @@ Anthropic 自己的测试数据就印证了这一点。他们让 Agent 通过“
 ## 参考
 
 - [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)，Anthropic，2026-11-06
-- [AI Agent 的操作系统时刻](https://vonng.com/ai/agent-os/)，2026-01
-- [AI 说：我有智慧，但没有人生](https://vonng.com/ai/ai-conscious-again/)，2026-03
-- [三分天下：为什么 Agent Memory 框架是死路](https://vonng.com/ai/agent-memory-framework/)，2026-04
+- [AI Agent 的操作系统时刻](/ai/agent-os/)，2026-01
+- [AI 说：我有智慧，但没有人生](/ai/ai-conscious-again/)，2026-03
+- [三分天下：为什么 Agent Memory 框架是死路](/ai/agent-memory-framework/)，2026-04
 - [OpenAI hires OpenClaw creator](https://www.tomshardware.com/tech-industry/openai-hires-genius-openclaw-creator-but-popular-ai-assistant-will-remain-open-source-sam-altman-says-creator-will-work-on-smart-agents-in-new-role)，Tom's Hardware

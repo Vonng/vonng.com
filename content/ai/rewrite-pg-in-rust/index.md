@@ -269,7 +269,7 @@ pgrust 没必要急着被当成产品，作者本人也没把它说成成熟产�
 他很清楚自己最后做成的是一次翻译，一次 code laundering，而不是凭空造出了另一个 PostgreSQL。
 
 这个实验并非没有价值，pgrust 证明了在 SOTA 模型的支持下，通过语言翻译平移一个复杂项目是可行的。
-把 C 写的 PG 翻译成 Rust 可能属于无用功，但是把一大堆 Java，Python 写的项目翻译成 Go，Rust 是有明显收益的。
+把 C 写的 PG 翻译成 Rust 可能属于无用功，但是把一大堆 Java、Python 写的项目翻译成 Go、Rust 是有明显收益的。
 
 提交历史里还有个细节我很喜欢：git 作者一栏中，Claude Fable 5 规规矩矩在 832 个提交上署了名。一个 agent 开始在 Git 里拥有独立的贡献记录。
 《[开源的业力](/ai/oss-karma/)》结尾提到过，市场迟早会逼着 AI 个体化，因为信用总得落到一个账户上。这 832 个署名，至少说明这件事已经开始了。
@@ -291,4 +291,4 @@ AI 能把开发工时压到极限，却压不短信任要走的日历。代码�
 - SQLite 测试方法（TH3 与 MC/DC）：<https://www.sqlite.org/testing.html>
 - Yukon（禹贡）文档与已知限制：<https://yukon.supermap.io/>
 - Apache Cloudberry 的项目历史：<https://cloudberry.apache.org/blog/cloudberry-database-enters-the-apache-incubator/>
-- 前篇：《开源的业力：当代码一文不值，信用从哪里来》：<https://vonng.com/ai/oss-karma/>
+- 前篇：《开源的业力：当代码一文不值，信用从哪里来》：[https://vonng.com/ai/oss-karma/](/ai/oss-karma/)

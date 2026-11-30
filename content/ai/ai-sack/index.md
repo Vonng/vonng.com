@@ -43,9 +43,9 @@ AI 只不过给了管理层一个体面的说法。不是“我们搞砸了”�
 
 ![jobs.webp](jobs.webp)
 
-> https://www.citadelsecurities.com/news-and-insights/2026-global-intelligence-crisis/
+> https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/2026-global-intelligence-crisis/
 
-一边是 Block 砍掉 40% 的人。一边是行业招聘在涨。这两件事怎么会同时发生。
+一边是 Block 砍掉 40% 的人。一边是行业招聘在涨。这两件事怎么会同时发生？
 
 这就是杰文斯悖论。简单讲，蒸汽机效率提高后，煤炭消耗不降反升，因为煤变便宜了，能烧煤做的事就爆发了。
 AI 对编程干的是同一件事。软件生产成本趋近于零，需求没有消失，反而被大规模释放出来。
@@ -78,7 +78,7 @@ YC 掌门人 Garry Tan 分享过一个数据：软件工程占 AI Agent 工具�
 
 > 来源：[Anthropic：Measuring AI agent autonomy in practice](https://www.anthropic.com/research/measuring-agent-autonomy)
 
-这意味着什么。意味着 AI Engineering 这一整套东西正在向外扩散。
+这意味着什么？意味着 AI Engineering 这一整套东西正在向外扩散。
 它包括 AI 辅助开发、Agent 构建、自动化工程实践，并会随着这波从大厂溢出的程序员，进入传统行业。
 一到两年内，这些人会爆炸性提高全行业生产力。（并带来真正惊人的失业率）
 
@@ -115,7 +115,7 @@ AI 是一个效能倍乘器。原来的 10 倍程序员，现在变成了 100 �
 最近来问搭建问题的人少了。
 但出现了一种全新用户画像：**他们什么都不懂，但靠 AI 自己把 Pigsty 跑起来了。**
 
-怎么做到的。我之前发过 Claude Code 教程，以及如何用 Claude Code 自学 PG 的教程。
+怎么做到的？我之前发过 Claude Code 教程，以及如何用 Claude Code 自学 PG 的教程。
 还教过大家怎么不翻墙买 GLM Key，搭学习环境。这些用户就在环境里直接跟 Agent 说：“你去给我找个方案，把 PostgreSQL 部署上来。”
 然后 AI 自己搜到 Pigsty，自动下载、自动配置、自动部署，一条龙搞定。门槛直接归零。
 
@@ -125,7 +125,7 @@ AI 是一个效能倍乘器。原来的 10 倍程序员，现在变成了 100 �
 持续稳定负载下，自建比公有云便宜十几二十倍。
 就算用云服务器自建，也能便宜几倍。
 
-但以前不敢做，因为没那个能力，运维一套自建数据库集群搞不定。现在呢。
+但以前不敢做，因为没那个能力，运维一套自建数据库集群搞不定。现在呢？
 一个初级运维拿着 AI，就能做到过去中高级 DBA 或 SRE 才能干的事。
 
 这就是 AI 的 **二阶效应**。

@@ -35,7 +35,7 @@ This crash didn't come out of nowhere. Back in December 2024, Microsoft CEO Saty
 
 **Most SaaS = database CRUD + business logic. When the business logic migrates to the agent layer, SaaS becomes an empty shell.**
 
-A year ago, I cited this in [Software Starts from the Database in the AI Era](/db/ai-agent-era/). Some called it fear-mongering. Now look at how software companies' pricing models are cracking — especially per-seat pricing. When the "user" shifts from humans to agents, seats as a billing unit simply don't work.
+A year ago, I cited this in [Software Starts from the Database in the AI Era](/en/ai/ai-agent-era/). Some called it fear-mongering. Now look at how software companies' pricing models are cracking — especially per-seat pricing. When the "user" shifts from humans to agents, seats as a billing unit simply don't work.
 
 The question is: if SaaS's intermediary value gets compressed, where does the remaining value collapse to?
 
@@ -63,7 +63,7 @@ When a "super-translator" can turn natural language directly into reliable datab
 
 **When translation capability is strong enough, the translation layer gets deleted.**
 
-The software stack is collapsing toward a simpler structure: [**Agent + Database**](/db/ai-agent-era/).
+The software stack is collapsing toward a simpler structure: [**Agent + Database**](/en/ai/ai-agent-era/).
 
 But "collapse" doesn't mean "software is dead." Because agents have two hard limitations, and these limitations determine how the market reprices.
 
@@ -111,7 +111,7 @@ There's an even deeper reason the rightmost end is nearly immune to generative A
 
 AI can generate copy, code, and reports — but it can't generate your company's transaction records from the past decade. It can't "guess" balances, reconciliation discrepancies, audit trails, or permission change history. Those answers can only be **recorded** by systems, not **hallucinated** by models. So the database moat is double: on one side, the taste-and-verification barrier of infrastructure; on the other, the more physical fact — **state must be remembered somewhere.**
 
-When the translation layer gets squeezed thin by agents, what remains isn't "prettier software" — it's: **Agent + Database**. The market isn't doing a blanket panic sell — it's pricing "handle" and "bit," "skin" and "bone," separately.
+When the translation layer gets squeezed thin by agents, what remains isn't "prettier software" — it's **Agent + Database**. The market isn't doing a blanket panic sell — it's pricing "handle" and "bit," "skin" and "bone," separately.
 
 ## VI. Where Value Collapse Ends
 
@@ -129,7 +129,7 @@ Academic and industry consensus is converging too: more and more heavyweight voi
 
 ![cmu.webp](cmu.webp)
 
-If two years ago my [PostgreSQL Is Eating the Database World](/pg/pg-eat-db-world) was in the present tense, it's now approaching past perfect. The database landscape is clear: **PostgreSQL** is the Linux kernel of databases, unifying the database world. In other words, the endpoint of value collapse isn't the generic "databases" — it's increasingly: **PostgreSQL as the default digital reality interface.**
+If two years ago my [PostgreSQL Is Eating the Database World](/en/pg/pg-eat-db-world/) was in the present tense, it's now approaching past perfect. The database landscape is clear: **PostgreSQL** is the Linux kernel of databases, unifying the database world. In other words, the endpoint of value collapse isn't the generic "databases" — it's increasingly: **PostgreSQL as the default digital reality interface.**
 
 ## VII. The Ultimate Runtime
 

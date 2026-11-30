@@ -25,7 +25,7 @@ aliases: ["/db/try-codex/"]
 
 [**Pigsty 4.0 发布前**](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247491076&idx=1&sn=812a90effed5dcc46c9930c953478fad&scene=21#wechat_redirect)，我曾经用 Claude Code 对代码仓库进行了连续两三周的密集扫描：逐日扫描、逐个修复、标记误报，直到它再也扫不出新问题。然后 Opus 4.5 和 Codex 5.3 同时发布，我让两个模型再次扫描同一个仓库：
 
-结果 **Codex 5.3 xHigh** 又给我揪出了二三十个问题。而 **Claude Opus 4.6**：表现平平，没能发现更多问题，这就是一种很直观的模型能力对比。
+结果 **Codex 5.3 xHigh** 又给我揪出了二三十个问题。而 **Claude Opus 4.6** 表现平平，没能发现更多问题，这就是一种很直观的模型能力对比。
 
 不过 Claude 也有自己的长处，Claude 的优势在于写码速度快、沟通风格直接不谄媚；但在“代码质量”这件事上，特别是 Code Review，Codex 5.3 xHigh 有明显优势。
 

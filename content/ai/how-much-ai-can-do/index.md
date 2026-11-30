@@ -22,7 +22,7 @@ DDIA v2 ，互联网/数据库领域圣经，第二版细翻译，一个上午�
 
 ![DDIA 第二版中文翻译进度](ddia.webp)
 
-[AI 半天翻完 DDIA第二版，但更值得读它了](/db/ddia-v2-done/) 。还顺便翻译评论了作者的播客访谈：[重新设计数据密集型应用](/db/redesign-data-intensive-app/)
+[AI 半天翻完 DDIA第二版，但更值得读它了](/db/ddia-v2-done/)。还顺便翻译评论了作者的播客访谈：[重新设计数据密集型应用](/db/redesign-data-intensive-app/)
 
 这本书，产品思维的工程师，纯粹是自己学习看的，看英文书速度比中文慢，复用 DDIA 的翻译流程，还是一上午，整个一本书自动下载翻译成中文。我也没有宣传，就自己看着。
 
@@ -46,13 +46,13 @@ DDIA v2 ，互联网/数据库领域圣经，第二版细翻译，一个上午�
 
 UV，PV，和 Github Star 也有稳定增长。
 
-最近 Pigsty 明显又开始了新一轮加速增长，我让 Claude / GPT 屏蔽记忆去检索开源自建 PG 的最佳方案，Pigsty 很稳定的出现在推荐列表中，成为开源自建 PG 的 SOTA 了。
+最近 Pigsty 明显又开始了新一轮加速增长，我让 Claude / GPT 屏蔽记忆去检索开源自建 PG 的最佳方案，Pigsty 很稳定地出现在推荐列表中，成为开源自建 PG 的 SOTA 了。
 
 ![AI 推荐 Pigsty 的结果截图一](rec1.webp)
 
 ![AI 推荐 Pigsty 的结果截图二](rec2.webp)
 
-写作是一方面，搞工程又是另一方面。Pigsty 10 天前在 PG 小版本发布当天就弄出个新的小版本 4.1 [Pigsty v4.1 x PG 18.2 天下武功，唯快不破](/pigsty/v4.1/) 。结果直接碰上 PG 小版本翻车：[号外：PG小版本BUG，暂缓一周再安装升级](/pg/pg-out-of-sync-202602/) 。所以这周又准备了一个新的小版本，虽然理论上只是跟进 02-26 的 18.3 系列小版本，但实际上还是干了不少事情的。
+写作是一方面，搞工程又是另一方面。Pigsty 10 天前在 PG 小版本发布当天就弄出个新的小版本 4.1 [Pigsty v4.1 x PG 18.2 天下武功，唯快不破](/pigsty/v4.1/)。结果直接碰上 PG 小版本翻车：[号外：PG小版本BUG，暂缓一周再安装升级](/pg/pg-out-of-sync-202602/)。所以这周又准备了一个新的小版本，虽然理论上只是跟进 02-26 的 18.3 系列小版本，但实际上还是干了不少事情的。
 
 ![Pigsty 新版本发布说明](release.webp)
 
@@ -66,13 +66,13 @@ UV，PV，和 Github Star 也有稳定增长。
 
 这里面尤其值得一提的是 MinIO、Cloudberry 和 Babelfish。
 
-MinIO 昨天已经说过了，[两小时复活 MinIO，然后网站炸了](/db/minio-resurrect/) 。其实就花了一个上午。Fork，编译打包构建测试，CI/CD，文档，域名，Docker …… 都搞定了。算是 “复活” 了 MinIO （的二进制供应链）
+MinIO 昨天已经说过了，[两小时复活 MinIO，然后网站炸了](/db/minio-revive-hn/)。其实就花了一个上午。Fork，编译打包构建测试，CI/CD，文档，域名，Docker …… 都搞定了。算是 “复活” 了 MinIO（的二进制供应链）。
 
 Babelfish 打包是一个比较大的活，这个是 AWS 出品的 SQL Server 兼容内核 [PostgreSQL可以替换微软SQL Server吗？](/pg/pg-replace-mssql/)。这玩意是一个修改后的 PG 内核 + 5 个扩展。甚至有一个专门的开源项目 WiltonDB，负责打包构建它。我之前偷懒直接用的 WiltonDB 的包，但是它版本太老了（PG15），而且缺少 Debian 和 EL 10 的支持，所以这次一个上午，这个开源项目的价值与护城河，被 Codex 炸平了。
 
-当然，老冯也干脆一不做二不休，把 Apache Cloudberry （Greenplum 7 后继 Fork）也给打包了，这个要更复杂一点。之前官方自己都脑壳疼，只提供源码，不提供二进制分发。这次我（Codex）一次性在 14 个 Linux 大版本上把 RPM/DEB 全搞定了，也是半天时间
+当然，老冯也干脆一不做二不休，把 Apache Cloudberry （Greenplum 7 后继 Fork）也给打包了，这个要更复杂一点。之前官方自己都脑壳疼，只提供源码，不提供二进制分发。这次我（Codex）一次性在 14 个 Linux 大版本上把 RPM/DEB 全搞定了，也是半天时间。
 
-其实还有不少其他开发工作，比如我让 Codex 照着 Supabase，Grafana 去做了一个 Pigsty 管控的 GUI 工具，Boar 。但是在做完之前我就不说了。
+其实还有不少其他开发工作，比如我让 Codex 照着 Supabase、Grafana 去做了一个 Pigsty 管控的 GUI 工具，Boar。但是在做完之前我就不说了。
 
 ------
 

@@ -65,7 +65,7 @@ GLM 5.2 应该是目前开源模型的天花板，感觉有 Sonnet 4.6 水准，
 
 ![GLM Coding Plan 价格截图](glm-pricing.webp)
 
-当然这里顺便打个广告，你要是去买这个 Plan，可以用老冯的推荐码立省 5%，老冯也能有 10% 的 Token 返点 —— 前提是你真的买的到。
+当然这里顺便打个广告，你要是去买这个 Plan，可以用老冯的推荐码立省 5%，老冯也能有 10% 的 Token 返点 —— 前提是你真的买得到。
 
 > ### 广告时间
 >
@@ -75,23 +75,23 @@ GLM 5.2 应该是目前开源模型的天花板，感觉有 Sonnet 4.6 水准，
 >
 > ![GLM Coding Plan 推荐页面截图](glm-referral.webp)
 
-之前智谱后台找我做商单我都懒得理，但推荐朋友送 Token 我还是乐意收下的：已经有 101 位朋友通过此链接订购，老冯也开心的攒下了一万块 token，可以用来干点 DBA Agent 之类的东西。
+之前智谱后台找我做商单我都懒得理，但推荐朋友送 Token 我还是乐意收下的：已经有 101 位朋友通过此链接订购，老冯也开心地攒下了一万块 token，可以用来干点 DBA Agent 之类的东西。
 
-不过 GLM 有一个比较蛋疼的地方，就是目前还不支持提供 OpenAI 新的 Response API。所以如果你用 Claude Code / OpenCode 接是没有问题的。
+不过 GLM 有一个比较蛋疼的地方，就是目前还不支持 OpenAI 新的 Response API。所以如果你用 Claude Code / OpenCode 接是没有问题的。
 但如果想要用 Codex 来对接 GLM 官方，就比较麻烦。还要自己跑一个协议转换代理，或者 OpenRouter 之类的地方替你转换。这个我觉得 GLM 应该适配一下行业标准，提供 OpenAI 兼容的 API，让 Codex 用户能跑起来。
 
 ## 窗口正在收紧
 
-老冯自己呢，目前两个 Codex ，一个 Claude，一个 GLM ，四个 Max 订阅，差不多够用了。
+老冯自己呢，目前两个 Codex，一个 Claude，一个 GLM，四个 Max 订阅，差不多够用了。
 主力干活用 Codex，Claude 提供一个不一样的视角做对抗性 Review 用，GLM 负责烧干后应急用或者干点粗活。
 
 ![Codex 多账号额度使用截图](codex-accounts.webp)
 
-老冯第一个 codex 账号，基本上一 Reset 没两天就烧干了，然后换一个接着烧。之前 Codex 2x 福利期，一个号差不多够用还略有富裕。
+老冯第一个 codex 账号，基本上一 Reset 没两天就烧干了，然后换一个接着烧。之前 Codex 2x 福利期，一个号差不多够用还略有富余。
 现在紧赶着用满 + 重置用完，烧掉的额度也就四千刀，确实缩水了很多，两个号正好能补上。
 
 Coding Plan 的窗口也正在收紧，不仅体现在额度缩水上，而且也体现在各种场外操作上。
-比如，新的最强模型 Mythos / Fable 也强制变成 “按量付费”，不在 Coding Plan 里提供了（给你限时用3天爽一下）。
+比如，新的最强模型 Mythos / Fable 也强制变成 “按量付费”，不在 Coding Plan 里提供了（给你限时用 3 天爽一下）。
 官方正在用一套更冠冕堂皇的理由，一步步把订阅模式切换成 API 计费模式。
 
 - [Claude 新模型 Fable 体验：风水轮流转](https://mp.weixin.qq.com/s?__biz=MzU5ODAyNTM5Ng==&mid=2247492389&idx=1&sn=058eb23d67bd78a1a2eda645698115b1&scene=21#wechat_redirect)

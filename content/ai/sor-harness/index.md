@@ -92,7 +92,7 @@ Harness 这个词现在还没有权威译法，有翻成马具的，有翻成挽
 ## 三、记录系统：Supabase 到底做对了什么
 
 要说国内谁最了解 Supabase，老冯可以当仁不让说一句第一人。
-早在 2023 年，我就非常看好 Supabase ，当时俺把它的几个独家扩展构建出来分发，
+早在 2023 年，我就非常看好 Supabase，当时俺把它的几个独家扩展构建出来分发，
 成为第一个第三方开源自建 Supabase 方案，还是企业级 Postgres Underneath.
 到今天，能做到这件事的开源项目也没几个。
 
@@ -127,7 +127,7 @@ Harness 这个词现在还没有权威译法，有翻成马具的，有翻成挽
 
 ## 四、驾驶舱：Codex、Jev、DSH
 
-再来聊聊 Harness
+再来聊聊 Harness。
 
 ### Codex：从编程助手到通用 Agent
 
@@ -153,7 +153,7 @@ Codex 现在能干的事已经强到令人发指。你给它一台笔记本，�
 ### Jev：程序需要的模型形态
 
 但上周 TypeSafe AI 发的 Jev，就是冲着这个问题来的。这家公司是前 OpenAI 研究员 Diogo Almeida 创办的，Jev 是它的第一个模型，特点是不生成文本：
-把定义好的问题和选项丢给它，百毫秒级的时间里告诉你选哪个、概率多少。输入每百万 token 四美分，输出免费。 老冯称之为 —— [**无嘴模型**](https://vonng.com/ai/jev-shutup-model/)
+把定义好的问题和选项丢给它，百毫秒级的时间里告诉你选哪个、概率多少。输入每百万 token 四美分，输出免费。老冯称之为 —— [**无嘴模型**](/ai/jev-shutup-model/)。
 
 ![Jev 将输入转化为程序可以直接使用的结构化选择](jev.webp)
 
@@ -236,7 +236,7 @@ Salesforce 自己也看到了这一点。AIforce 发布时它反复强调两件�
 扩展、生态、多模态。Agent 干活从来不是一张表的事：要向量做召回，要全文做检索，要地理算距离，要时序看趋势，要图查关系。
 PG 生态里这些扩展全是现成的，光我们扩展目录收录在案的就有两千多个。可云上给你开的，也就几十个白名单。
 
-些不是锦上添花，AI 是真的需要。
+这些不是锦上添花，AI 是真的需要。
 
 而且说到底，Supabase 也好，Neon 也好，都是云服务。
 
@@ -247,7 +247,7 @@ PostGIS 自带的一个不起眼的小扩展 address_standardizer 缺一个边�
 > https://mehmetince.net/part-1-6-systemic-risks-in-the-managed-postgresql-industry-extension-risks-are-real-exploiting-postgis-memory-corruption-bug-at-neondb-supabase-and-many-more/
 
 这里要分清两个护城河。Salesforce 的护城河退守到了它的 CRM 数据里，那是它的账本；
-而你的护城河，是你自己的账本。驾驶舱可以随便换，账本是最后的堡垒。 结果这座堡垒，是从别人那儿租来的。
+而你的护城河，是你自己的账本。驾驶舱可以随便换，账本是最后的堡垒。结果这座堡垒，是从别人那儿租来的。
 
 有没有一种办法：企业级的能力全都要，云服务那种开箱即用的体验也要，账本还得攥在自己手里？
 
@@ -264,7 +264,7 @@ PostGIS 自带的一个不起眼的小扩展 address_standardizer 缺一个边�
 **但老冯敢。** 前面说的那几个站点，库就是 Agent 在直接读写。
 
 **因为老冯就是国内 PG DBA 塔尖** —— 这行我干了十几年。把 PG 搞砸了，几分钟我就能给你整回来；
-甚至你连备份都没有，我们也刚有一个 [删库 5TB](/db/drop-5tb-polardb/) / [删库 Gitlab](https://vonng.com/db/drop-5tb-polardb/) 抢救回来的例子。
+甚至你连备份都没有，我们也刚有一个 [删库 5TB](/db/drop-5tb-polardb/) / [删库 Gitlab](/db/drop-5tb-polardb/) 抢救回来的例子。
 
 PITR，时间点恢复。Agent 三点零五分删了一张表，我就能一键把整个库拉回三点零四分五十九秒。
 或者更好的，让 Agent 先创建一个零成本 fork 在上面实验，确认后再应用到主库去。
@@ -272,7 +272,7 @@ PITR，时间点恢复。Agent 三点零五分删了一张表，我就能一键�
 前面讲 DSH 的时候说过，它为了让执行层能安全地热替换，在进程里自己造了个撤销栈。
 **数据库的撤销栈就叫 PITR，PostgreSQL 二十年前就有了。**
 
-- 《[瞬间克隆 PostgreSQL 数据库，无需黑魔法](https://vonng.com/pg/pg-pig-clone/)》
+- 《[瞬间克隆 PostgreSQL 数据库，无需黑魔法](/pg/pg-pig-clone/)》
 
 有这颗后悔药兜着，我才敢让 Agent 放开手脚去干。
 

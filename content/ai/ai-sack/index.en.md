@@ -46,7 +46,7 @@ Not down. Up—and against the backdrop of an otherwise flat hiring market.
 
 ![jobs.webp](jobs.webp)
 
-> https://www.citadelsecurities.com/news-and-insights/2026-global-intelligence-crisis/
+> https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/2026-global-intelligence-crisis/
 
 Block is cutting 40% of its workforce while hiring across the industry is rising. How can both be true?
 
@@ -77,7 +77,7 @@ The third layer is what I really want to talk about.
 
 YC's Garry Tan shared a striking figure: software engineering accounts for nearly 50% of AI agent tool calls.
 
-Healthcare, law, finance, and more than a dozen other verticals, meanwhile, remain almost blank canvases. Jensen Huang made a similar point at Davos: models for these industries are, "for the first time, good enough to build applications on top of."
+Healthcare, law, finance, and more than a dozen other verticals, meanwhile, remain almost blank canvases. Jensen Huang made a similar point at Davos: models for these industries are "for the first time, good enough to build applications on top of."
 
 ![anthropic-se-usage-50.png](anthropic-se-usage-50.png)
 

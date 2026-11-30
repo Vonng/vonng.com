@@ -10,7 +10,7 @@ aliases: ["/db/claude-code-intro/"]
 ---
 ## Claude Code 免翻墙安装使用教程
 
-在《[2025年度总结](/misc/2025)》里老冯提到过，过去一年 Claude Code 让我的生产力翻了 20 倍。
+在《[2025年度总结](/misc/2025/)》里老冯提到过，过去一年 Claude Code 让我的生产力翻了 20 倍。
 有朋友问我是不是吹牛——真没有，其实老冯说的还保守了。
 
 这玩意实际上相当于月薪5万的工程师全天候帮你干活，而只要 1800¥ 的工资。
@@ -222,4 +222,4 @@ claude mcp add -s user -t http zread https://open.bigmodel.cn/api/mcp/zread/mcp 
 - 老冯提供了墙内镜像和一键脚本，三行命令搞定
 - 用起来很简单：启动 CC → 用中文说需求 → 让它干活
 
-有问题欢迎留言，老冯会持续更新这篇教程。 https://vonng.com/db/claude-code-intro/
+有问题欢迎留言，老冯会持续更新这篇教程。 [https://vonng.com/ai/claude-code-intro/](/ai/claude-code-intro/)

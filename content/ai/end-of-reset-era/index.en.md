@@ -265,7 +265,7 @@ Compute is a perishable commodity, like fresh produce. The moment a data center 
 
 When the capital bubble pops and inference capacity tips into severe oversupply, nobody will need promotional quota resets—base token prices will collapse on their own.
 
-But a capital bubble is not a technology bubble. **One-person companies (OPCs) with real engineering execution and battle-tested AI workflows** will have a huge advantage here—
+But a capital bubble is not a technology bubble. **One-person companies (OPCs) with real engineering execution and battle-tested AI workflows** will have a huge advantage here.
 
 **They will buy surplus tokens at a tenth of today’s prices and out-ship incumbents across entire software categories.**
 

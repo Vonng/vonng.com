@@ -77,7 +77,7 @@ This is the tier that can actually substitute for Claude Sonnet or GPT-4o. It is
 
 The current open-source frontier is already in this range: DeepSeek V3 is a 671B MoE model with 37B active parameters, Llama 4 Maverick is 400B+ MoE, and Qwen3 MoE is in the same ballpark. By 2027, frontier open-source models will likely look like 1T+ MoE or 200B-400B dense systems, with capability roughly comparable to today's Claude Sonnet 4.6.
 
-What does it take to run a model like that?
+**What does it take to run a model like that?**
 
 First, memory capacity. A 400B dense model needs about 800 GB in FP16, or still about 200 GB even with FP4 quantization. Only HBM can hold that comfortably. Second, memory bandwidth. You need something on the order of 22 TB/s from HBM4 to get interactive inference speeds. Third, raw compute: roughly 50 PFLOPS of FP4-class Tensor Core throughput.
 
@@ -164,7 +164,7 @@ One last point beyond the spreadsheet.
 
 The value of local AI is not just lower cost. The deeper point is this: **your thinking tools should not depend on someone else's goodwill.**
 
-If your core productivity stack, code assistance, knowledge retrieval, decision support, lives entirely behind closed APIs, then the lifeline of your business runs through somebody else's servers. APIs can get more expensive, disappear, change their terms, or censor inputs and outputs. Vendor behavior during the GPU scarcity era has already shown what happens when a market stops being fully competitive: suppliers use their leverage.
+If your core productivity stack (code assistance, knowledge retrieval, decision support) lives entirely behind closed APIs, then the lifeline of your business runs through somebody else's servers. APIs can get more expensive, disappear, change their terms, or censor inputs and outputs. Vendor behavior during the GPU scarcity era has already shown what happens when a market stops being fully competitive: suppliers use their leverage.
 
 Local AI is the last missing piece of data sovereignty. If you own your data stack (PostgreSQL), your infrastructure (Pigsty), and your AI compute, then your digital sovereignty is complete.
 

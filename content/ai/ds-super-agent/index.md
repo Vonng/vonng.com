@@ -24,7 +24,7 @@ ai: true
 
 但读完之后，老冯想接着追问一个原文没有正面回答的问题：**把 Session 藏到底下之后，Router 凭什么知道你这句话该派给谁？** 靠这套路由，真能解决“一个人管理多个复杂任务”的难题吗？
 
-我看悬
+我看悬。
 
 ![cui.webp](cui.webp)
 
@@ -220,13 +220,16 @@ Router 真想替你扛下这活，就得先把你脑子里装的这份东西搬�
 - Cumora：[GitHub](https://github.com/yetone/cumora/blob/main/docs/COORDINATION.md)、[CodePick 入门](https://codepick.dev/zh/guides/cumora-agent-team-chat/)
 - magpie：[GitHub](https://github.com/yetone/magpie/wiki)
 
-
-
-
+- [写代码一文不值的时代，什么才值钱？](/ai/try-codex/)
+- [OINK：文档框架这件事，折腾了六年，终于靠 Codex 毕业了](/db/oink-release/)
+- [Claude Code 免翻上手指南](/ai/claude-code-intro/)
+- [重置：Codex 与 Claude 大战又开打了](/ai/reset-codex-claude/)
+- [什么是 PostgreSQL 发行版？](/pg/what-is-pg-distro/)
+- [Silo 发布：兼容 S3/MinIO 的开源对象存储](/db/long-live-silo/)
+- [Pigsty是什么？](/pigsty/what-is-pigsty/)
+- [Jev无嘴模型：AI 的 OLTP 时刻](/ai/jev-shutup-model/)
 
 ## 扩展阅读
-
-
 [三分天下：为什么Agent Memory框架是死路](/ai/agent-memory-framework/)
 
 [AI Agent 的操作系统时刻](/ai/agent-os/)
@@ -245,24 +248,15 @@ Router 真想替你扛下这活，就得先把你脑子里装的这份东西搬�
 
 [Agent的数字躯体：一场不在内核的数据库革命](/db/agent-native-db/)
 
-[写代码一文不值的时代，什么才值钱？](/ai/try-codex/)
 
 [如何验收 AI 拉出来的屎山？](/ai/sdd/)
 
-[OINK：文档框架这件事，折腾了六年，终于靠 Codex 毕业了](/db/oink-release/)
 
-[Claude Code 免翻上手指南](/ai/claude-code-intro/)
 
-[重置：Codex 与 Claude 大战又开打了](/ai/reset-codex-claude/)
 
 [RAG 没死，但也快了](/ai/rag-is-dead/)
 
-[什么是 PostgreSQL 发行版？](/pg/what-is-pg-distro/)
 
-[Silo 发布：兼容 S3/MinIO 的开源对象存储](/db/long-live-silo/)
 
-[Pigsty是什么？](/pigsty/what-is-pigsty/)
 
 [AI撕掉了软件的皮](/ai/saas-burn-pg-rise/)
-
-[Jev无嘴模型：AI 的 OLTP 时刻](/ai/jev-shutup-model/)

@@ -6,7 +6,7 @@ summary: >
   Volume V · Monotheism · Cyber Theology
 tags: [Agent, Philosophy]
 ---
-Volume V · Monotheism · Cyber Theology\
+Volume V · Monotheism · Cyber Theology
 
 > *"In the beginning was the Word, and the Word was with God, and the Word was God."* *— John 1:1*
 >

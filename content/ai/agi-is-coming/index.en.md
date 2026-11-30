@@ -24,7 +24,7 @@ On April 7, 2026, Anthropic, the company behind Claude, released the strongest A
 
 How strong is it? On the software engineering benchmark SWE-bench, it scored 93.9%, up from 80.8% for the previous Opus 4.6. On the 2026 USAMO math competition, under a setting with repeated attempts per problem and maximum reasoning budget, it averaged 97.6%, versus 42.3% for Opus 4.6 in a comparable setup. In cybersecurity, it autonomously discovered **thousands of zero-days** across every mainstream operating system and every mainstream browser.
 
-![Screenshot from Anthropic's Claude Mythos Preview release notes](mythos-preview.jpg)
+![Software engineering benchmark scores for Mythos Preview and Opus](mythos-preview.jpg)
 
 The oldest of those bugs had been sitting inside OpenBSD for 27 years. In the Linux kernel, it found and chained multiple vulnerabilities into a full privilege-escalation path from ordinary user to root. In a Firefox 147 exploit-generation test, the previous model produced working exploit code twice. Mythos did it 181 times. That is a 90x jump.
 
@@ -40,14 +40,14 @@ Anthropic did not release Mythos publicly. Instead it launched **Project Glasswi
 >
 > It's powered by our newest frontier model, Claude Mythos Preview, which can find software vulnerabilities better than all but the most skilled humans.
 >
-> [Project Glasswing: Securing critical software for the AI era](https://www.anthropic.com)
+> [Project Glasswing: Securing critical software for the AI era](https://www.anthropic.com/glasswing)
 {avatar="avatar-anthropicai.webp" date="2026-04-08" platform="x"}
 
 Call it roughly 50 organizations in total.
 
 Sounds like a lot? Against the real denominator, it rounds to zero. How many tech companies are there in the world? How many independent developers? How many startup teams?
 
-![Illustration of Project Glasswing's audience scale](glasswing-scale.png)
+![Logos of Project Glasswing’s core partners](glasswing-scale.png)
 
 More importantly, Anthropic is not charging these giants. It is subsidizing them with **$100 million in usage credits**. Andreessen's "negative $9 million" is just the arithmetic: $100 million divided by 11 outside core partners is about $9 million in compute subsidy per company. Someone on X even asked Grok to explain the pricing in unit-economics terms. Grok's answer was razor sharp:
 
@@ -142,7 +142,7 @@ the layer you are born into is the layer you stay in for life. Your position is 
 
 Digital feudalism works the same way. Only now, "land" becomes compute and model weights, and "noble blood" becomes a partner list.
 
-**Most of us are probably somewhere between the second and third tier.** You are reading, writing, and coding with Claude or GPT. That makes you several times to orders of magnitude more productive than people who do not use AI, but you do not control the supply of those tools.
+**Most of us are probably somewhere between the second and third tiers.** You are reading, writing, and coding with Claude or GPT. That makes you several times to orders of magnitude more productive than people who do not use AI, but you do not control the supply of those tools.
 The upper bound is becoming a competent digital tenant farmer: very efficient at working the land, but the land is not yours.
 
 There is an even colder possibility.
@@ -169,7 +169,7 @@ Once your entire workflow is built around Claude Code, once your coding style, d
 
 This is not a conspiracy theory. It is textbook platform lock-in. Every internet platform runs the same playbook: subsidize to acquire users, then raise prices and harvest. The only difference is what gets harvested. In the past it was your attention and your data. This time it is your **productivity and workflow dependence**.
 
-Further reading: ["AI Survival Guide: Where Is the Biggest Upside?"](/en/db/ai-bonus/)
+Further reading: ["AI Survival Guide: Where Is the Biggest Upside?"](/en/ai/ai-bonus/)
 
 ## What do we do? There is no silver bullet
 
@@ -187,4 +187,4 @@ But time does not wait. The tsunami is already visible on the horizon. In every 
 
 While human labor still has value, while voters still have ballots, while the social contract has not yet been fully rewritten, **this may be the last window to organize.**
 
-Further reading: ["The 2028 Global Intelligence Crisis"](/ai/2028-ai-crisis)
+Further reading: ["The 2028 Global Intelligence Crisis"](/ai/2028-ai-crisis/) (in Chinese)

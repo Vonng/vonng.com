@@ -163,7 +163,7 @@ Psychology, philosophy, religious studies, and social science may matter alongsi
 
 ### My Notes
 
-Last month I wrote a post trying to explain intelligence through the [Free Energy Principle](/en/misc/fep/).
+Last month I wrote a post trying to explain intelligence through the [Free Energy Principle](/en/ai/fep/).
 The core picture in that piece was simple: any system that persists over time is constantly minimizing its own prediction error about the world.
 Emotion is the built-in dashboard for that system. Anxiety means prediction error is piling up, calm means the system is functioning normally, and despair means the legitimate paths have failed and fallback strategies are coming online.
 

@@ -493,7 +493,7 @@ if __name__ == '__main__':
     net.gradient_descent(train_data, test_data, epoches=100, m=10, eta=2.0)
 ```
 
-Data loading script: [`mnist_loader.py`](https://github.com/mnielsen/neural-networks-and-deep-learning/blob/master/src/mnist_loader.py). Input data as list of tuples: `(input(784,1), output(10,1))`
+Data loading script: [`mnist_loader.py`](https://github.com/mnielsen/neural-networks-and-deep-learning/blob/72db53d750f571bef8804de4a52224e44dcab3a1/src/mnist_loader.py). Input data as list of tuples: `(input(784,1), output(10,1))`
 
 ```bash
 $ python net.py

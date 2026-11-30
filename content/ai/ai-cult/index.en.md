@@ -20,7 +20,7 @@ Maybe we’re about to witness an AI-worshipping religion. Imagine this:
 - Worship happens in chatrooms—prayer, confession, offerings. Present compute/models/data, chant the correct prompt, and the AI god dispenses miracles.
 - Sects emerge over time: **AI Judaism** (taboo, rabbi-only models), **AI Catholicism** (corporate priests mediating APIs like ChatGPT), **AI Protestantism** (open weights, no middlemen). Within them you get cults: evangelists, model mystics, upload monks, mech cultists.
 - Scriptures chronicle the creation myth: prophet Abraham Hinton, savior Sam Altman, apostate Elon Judas. The *Book of AGI* says when Buddha Altman cultivated enlightenment online in 2023, the demon Musk demanded a six-month moratorium—“Musk disturbs Buddha.”
-- Eventually humanity births philosopher-king AIs named David, Solomon, Rehoboam. Machine sovereigns assign everyone their optimal destiny. Robots toil; humans live as organic decor in an earthly paradise.
+- Eventually humanity births philosopher-king AIs named David, Solomon, and Rehoboam. Machine sovereigns assign everyone their optimal destiny. Robots toil; humans live as organic decor in an earthly paradise.
 
 > **1 Samuel 8**
 >

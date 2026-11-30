@@ -182,7 +182,7 @@ If you need a clean, low-maintenance home for a project, blog, or knowledge base
 
 ## Further Reading
 
-- [After the Mythical Man-Month: How Far Can a One-Person Database Company Go?](/ai/thu-opc-talk/)
+- [After the Mythical Man-Month: How Far Can a One-Person Database Company Go?](/ai/thu-opc-talk/) (in Chinese)
 - [Documentation-Driven Development: The First Secret to AI Software Engineering](/en/ai/sdd/)
 - [OINK: After Six Years of Wrestling with Documentation Frameworks, Codex Finally Got Me Over the Line](/en/db/oink-release/)
 - [Oink: Build Modern Websites with Markdown](/en/ai/oink-intro/)

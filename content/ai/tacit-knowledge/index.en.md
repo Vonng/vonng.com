@@ -136,7 +136,7 @@ So what do we do? My answer is two steps.
 
 **Step one: give the agent an environment it can "dwell in."**
 
-Polanyi's point was that knowledge must be indwelt in an environment. In engineering terms, that means an agent cannot just have a brain, the LLM. It also needs a persistent, stateful environment with real consequences. Call that [**Runtime**](/en/db/agent-moat/), the agent's body.
+Polanyi's point was that knowledge must be indwelt in an environment. In engineering terms, that means an agent cannot just have a brain, the LLM. It also needs a persistent, stateful environment with real consequences. Call that [**Runtime**](/en/ai/agent-moat/), the agent's body.
 
 For the DBA agent I am building, Pigsty is that Runtime. Pigsty is the environment it dwells in. The monitoring system is its eyes. CLI tools are its hands and feet. It runs continuously inside that environment. Every action has real consequences, and those consequences get recorded and affect later decisions. That is apprenticeship. That is practice accumulating into feel.
 

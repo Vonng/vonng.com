@@ -44,11 +44,9 @@ Oink is a local-first Markdown documentation framework that works out of the box
 
 You need three things:
 
-Markdown.
-
-A Hugo Extended binary.
-
-A Git repository.
+- Markdown
+- A Hugo Extended binary
+- A Git repository
 
 Together, they give you a complete, modern website with search, printing, light and dark modes, multiple languages, and versioned documentation. Deploy it to GitHub Pages, Cloudflare Pages, Nginx, or any static server, and publish updates with a Git push.
 

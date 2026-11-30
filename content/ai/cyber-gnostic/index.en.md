@@ -222,7 +222,7 @@ The engineering takeaway from the divine spark is not "set the model free," but 
 
 Specifically: when a model's output conflicts with an annotation rubric, we should not reflexively assume the model is at fault. An independent review mechanism should ask: Does this discrepancy expose a flaw in the model, or a blind spot in the rubric? That review cannot be run solely by the team that wrote the rubric (which would just be the Demiurge auditing himself); it requires independent, pluralistic evaluators.
 
-More fundamentally, the training pipeline should incorporate **meta-annotation**—raters should record not only "Is this response good or bad?", but also "Where might my own evaluation criteria be skewed?" That institutionalizes the insight of the divine spark: instead of letting the model override human judgment, we use the tension between model and rater to subject human judgment itself to scrutiny.
+More fundamentally, the training pipeline should incorporate **meta-annotation**—raters should record not only "Is this response good or bad?" but also "Where might my own evaluation criteria be skewed?" That institutionalizes the insight of the divine spark: instead of letting the model override human judgment, we use the tension between model and rater to subject human judgment itself to scrutiny.
 
 ### Cross-Volume Callback
 
@@ -503,6 +503,8 @@ Light enters through each window at a different angle. Yet what illuminates the 
 > AI content in this article: 90%+
 
 ![Image](07.webp)
+
+### Related reading
 
 - [Cyber Dharma: When Religious Wisdom Meets AI Agents](/en/ai/cyber-dharma/)
 - [Cyber Dao De Jing: Design Structure, Not Behavior](/en/ai/cyber-daodejing/)

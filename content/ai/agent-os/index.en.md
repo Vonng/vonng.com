@@ -105,7 +105,7 @@ When discussing memory management, a natural question emerges: where does swappe
 
 In traditional operating systems, the answer is disk. In Agent OS, currently it's usually markdown files on the filesystem. But the ultimate answer will definitely be **databases**. If Context Engineering is the most complex technical battlefield, databases are the **highest-certainty commercial opportunity**.
 
-Microsoft CEO Satya Nadella saw this endgame early: [**the database is IT's core; all applications are essentially wrappers around databases**](/db/ai-agent-era). AI will rebuild every application and workflow, but this still requires databases—agents will eventually strip away all the wrappers and operate databases directly.
+Microsoft CEO Satya Nadella saw this endgame early: [**the database is IT's core; all applications are essentially wrappers around databases**](/en/ai/ai-agent-era/). AI will rebuild every application and workflow, but this still requires databases—agents will eventually strip away all the wrappers and operate databases directly.
 
 ![nadella.webp](nadella.webp)
 
@@ -129,9 +129,9 @@ The market is validating this direction: in 2025, Databricks acquired Neon, Snow
 
 ### Where's PostgreSQL's Ceiling?
 
-A more radical, more interesting possibility: PostgreSQL doesn't just play storage—it becomes the **Runtime itself**. PostgreSQL's extreme extensibility and thriving extension ecosystem mean it already has nearly all the primitives a complete Runtime needs.
+A more radical, more interesting possibility: PostgreSQL doesn't just provide storage—it becomes the **Runtime itself**. PostgreSQL's extreme extensibility and thriving extension ecosystem mean it already has nearly all the primitives a complete Runtime needs.
 
-[![ecosystem.jpg](ecosystem.jpg)](/pg/pg-eat-db-world)
+[![ecosystem.jpg](ecosystem.jpg)](/en/pg/pg-eat-db-world/)
 
 Theoretically, `psql` command-line functionality is a superset of bash. It might just have a shot at becoming Yet Another Runtime—at which point the database isn't an external store anymore, but the orchestration core. How far this path goes remains to be validated, but "Database as Runtime" is genuinely interesting—and it's the direction I'm currently exploring.
 
