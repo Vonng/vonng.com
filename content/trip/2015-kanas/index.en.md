@@ -119,7 +119,7 @@ This interactive topographic map offers two views: "Actual Trek & Photos" plots 
 
 ## Kanas Route {#kanas-route}
 
-Jiadengyu - Hemu - Black Lake - Kanas - Baihaba
+Jiadengyu → Hemu → Black Lake → Kanas → Baihaba
 
 Starting from Jiadengyu, head east along the cement road - that's the route that doesn't go through the scenic area. Both sides of the road are lined with newly built guesthouses and horse team camps. At the end of the road begins the horse trail, marking the start of the trekking route. Head north over the small hill, where the Burqin River flows below. Reach the Bulalehan Pine Wood Bridge. After buying tickets and crossing the bridge, turn right and head east along the left bank of the Kanas River. Follow the horse trail for about 3 kilometers until the river bends east, and the trail ascends following the river's curve eastward. Continue trekking 3 kilometers downstream along the eastern side of the river. After reaching the great bend of the Kanas River, walk east for about 10 kilometers. The entire journey takes roughly 3 hours to reach the delta where the Burqin River meets the Hemu River, arriving at the halfway lodge.
 
