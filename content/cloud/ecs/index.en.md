@@ -211,4 +211,4 @@ From a macro perspective, Alibaba-Cloud's availability zones can be divided into
 
 Domestic availability zones generally fall into two categories: central cities (Beijing, Shanghai, Guangzhou, Shenzhen, Hangzhou + Nanjing, Wuhan, Chengdu, Fuzhou, Qingdao) and remote corners (Ulanqab, Heyuan, Hohhot, Zhangjiakou). Central city availability zone instance pricing remains highly consistent (Chengdu is an exception, with some instance families slightly cheaper). Remote corner pricing can be cheaper, with up to 30% discounts compared to central cities.
 
-[![Analyzing Alibaba-Cloud Server Computing Cost — Availability Zone Impact on Pricing (figure 8)](ecs-9.png)](https://demo.pigsty.cc/ui/d/ecs?viewPanel=21)
+[![Analyzing Alibaba-Cloud Server Computing Cost — Availability Zone Impact on Pricing (figure 8)](ecs-9.webp)](https://demo.pigsty.cc/ui/d/ecs?viewPanel=21)
