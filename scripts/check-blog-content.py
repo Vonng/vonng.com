@@ -29,7 +29,13 @@ def main() -> int:
     args = ap.parse_args()
     parser = MarkdownIt("commonmark", {"html": True}).enable("table")
     findings: list[dict] = []
-    pages = sorted(p for s in SECTIONS for p in (args.content_dir / s).glob("*/index*.md"))
+    pages = sorted(
+        version
+        for section in SECTIONS
+        for article in (args.content_dir / section).rglob("index.md")
+        for version in (article, article.with_name("index.en.md"))
+        if version.is_file()
+    )
     counts: Counter = Counter()
 
     def fail(path: Path, line: int, kind: str, detail: str) -> None:
@@ -134,8 +140,17 @@ def main() -> int:
             if not content:
                 fail(path, 1, "rendered_content", "Rendered article body is missing")
                 continue
+            # OINK renders redundant portrait and map thumbnails with alt="".
+            # Exempt them only when the corresponding visible name is present.
             for image in content.select("img[src]"):
-                if not image.get("alt", "").strip() and not image.find_parent(class_="td-byline__author") and image.get("role") != "presentation" and image.get("aria-hidden") != "true":
+                classes = image.get("class", [])
+                author = image.find_parent(class_="td-social__author")
+                place = image.find_parent("li")
+                redundant = image.get("alt") == "" and (
+                    ("td-social__avatar" in classes and author and author.select_one(".td-social__names"))
+                    or ("td-map__thumb" in classes and place and place.select_one(".td-map__name"))
+                )
+                if not redundant and not image.get("alt", "").strip() and not image.find_parent(class_="td-byline__author") and image.get("role") != "presentation" and image.get("aria-hidden") != "true":
                     fail(path, 1, "image_alt", "Rendered image has no alternative text: " + image["src"])
                 parsed = urlsplit(image["src"])
                 if not parsed.scheme and not parsed.netloc:
