@@ -5,7 +5,6 @@ authors: [vonng]
 summary: >
   Someone mistook a T3 Code fork for the real thing, and Xiaoxin renamed it within 19 minutes of Theo asking him to. The two talked it out, but Chinese Twitter kept fighting over “Temu3 Code.”
 tags: [AI, Open Source, Commentary]
-images: [featured.jpg]
 ---
 
 Theo’s team built T3 Code, an MIT-licensed control plane for coding agent harnesses. It lets you run Claude Code, Codex, OpenCode, and Antigravity from a single chat interface. I’ve been using it myself. There are plenty of agent harnesses around, and T3 Code is about the best third-party open-source chat interface I’ve tried. Gemini has been on a tear lately, but Antigravity still sucks. You can use Gemini directly in T3 Code, so users came flooding in.
