@@ -15,25 +15,6 @@
      26912 into 26.9k, anything else is a printf verb applied to the number,
      e.g. "#%d". Items that already carry a `value` are left alone, and
      everything else is the theme's own metrics section. */ -}}
-{{- $numbers := partialCached "metrics.html" "github" -}}
 {{- $data := .data -}}
-{{- $items := slice -}}
-{{- range $data.items -}}
-  {{- $item := . -}}
-  {{- with .metric -}}
-    {{- $value := index $numbers . -}}
-    {{- if not $value -}}
-      {{- errorf "live-metrics: unknown metric %q; data/metrics.yaml has stars, followers and rank" . -}}
-    {{- end -}}
-    {{- with $item.format -}}
-      {{- if eq . "compact" -}}
-        {{- $value = partial "landing/compact-number.html" $value -}}
-      {{- else -}}
-        {{- $value = printf . $value -}}
-      {{- end -}}
-    {{- end -}}
-    {{- $item = merge $item (dict "value" $value) -}}
-  {{- end -}}
-  {{- $items = $items | append $item -}}
-{{- end -}}
+{{- $items := partial "landing/live-metric-items.html" $data -}}
 {{- partial "landing/sections/metrics.html" (merge . (dict "data" (merge $data (dict "items" $items)))) -}}
