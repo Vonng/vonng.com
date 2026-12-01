@@ -1,0 +1,5 @@
+发表标识,公众号标题,声称原文的文章包,能独立验证的目标,冲突原因
+2247483734-1,理解字符编码,"db/character-encoding,misc/character-encoding","db/character-encoding,misc/character-encoding",同一原稿在 db 和 misc 各保留一份。归档中有 403 个不同的 18 字片段分别与两个本地包相同，约覆盖本地正文的 93% 和 97%。两个本地路径均列入，同一发表标识只计一次。
+2247485528-1,AI 会有自我意识吗？,"ai/ai-conscious,ai/ai-cult","ai/ai-conscious,ai/ai-cult",同一发表包括主文和附录《AI神教狂想曲》。本地主文保留完整稿，附录又独立成包。后一文章的归一化正文片段全部可在归档中定位。
+2247485576-1,技术反思录：正本清源 之 序章,"db/guru,db/rethink",db/rethink,整理前，专栏合订本的英文页首同样标为 WeChat。核实它是序言，已写明用途；合订本的独立发表为 2247488417-1。
+2247487513-1,国产数据库到底能不能打？,"db/cheap-polar,db/db-china",db/db-china,原先两包都用同一原文入口。归档证明谈 130 元 PolarDB 的是 2247488687-1，两种语言均已接回该稿。

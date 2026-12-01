@@ -1,0 +1,1184 @@
+文章相对路径,序号,目标文章包,目标链接,位置,推荐理由
+content/cloud/16b-credentials-leak/index.md,1,cloud/dior-leak,/cloud/dior-leak/,编辑精选,本文提到数据集曾短暂暴露在公网，迪奥一案则从客户收到的通知出发，区分了已确认的数据库未授权访问与尚待证实的云配置问题。
+content/cloud/16b-credentials-leak/index.md,2,cloud/cvv-leak,/cloud/cvv-leak/,编辑精选,登录密码外泄后可以改密，这篇解释了为什么卡号、有效期和 CVV 一起泄露时，持卡人可能得联系发卡行换卡。
+content/cloud/16b-credentials-leak/index.md,3,cloud/oracle-cloud-leak,/cloud/oracle-cloud-leak/,编辑精选,关于 Oracle 云认证数据外泄的争议提供了另一种溯源线索：有客户认出了公开样本中的数据，厂商则否认发生泄露。
+content/cloud/16b-credentials-leak/index.md,4,cloud/china-4b-data-leak,/cloud/china-4b-data-leak/,编辑精选,这是文末提到的微信与支付宝数据事件，研究员在一个没有密码保护的数据库里看到了可交叉关联的住址和财务记录，实例很快下线，数据归属仍是谜。
+content/cloud/16b-credentials-leak/index.md,5,cloud/meituan-cvv-complaint,/cloud/meituan-cvv-complaint/,编辑精选,接着读完本文推荐的 CVV 盗刷报道，可以看美团次日的投诉原文，了解平台对是否存储外卡 CVV 的回应。
+content/cloud/ahrefs-saving/index.md,1,cloud/ebs,/cloud/ebs/,作者手写,Ahrefs 给 gp3 只算了容量费，这篇接着比较本地 NVMe 和云盘的延迟、IOPS 与副本数，解释为什么买到相同容量仍可能得到不同性能。
+content/cloud/ahrefs-saving/index.md,2,cloud/odyssey,/cloud/odyssey/,编辑精选,老冯点名推荐的 37signals 案例也把硬件摊销、机位、电力和网络分开算，还给出了关掉 OpenSearch 日志集群后的实际回本时间。
+content/cloud/ahrefs-saving/index.md,3,cloud/rds,/cloud/rds/,编辑精选,沿着文末的数据库例子，这篇把多可用区 PostgreSQL、预配 IOPS 的 io1 磁盘和自建服务器并排报价，可以看到存储怎样推高整套数据库的费用。
+content/cloud/ahrefs-saving/index.md,4,cloud/ecs,/cloud/ecs/,编辑精选,Ahrefs 用三年预留价比较自建成本，这篇把阿里云不同预付期限折算成每核每月的价格，再算一次配上块存储后的单价。
+content/cloud/ahrefs-saving/index.md,5,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,Ahrefs 算的是假如上了 AWS 会付多少钱，37signals 则披露了迁出后第一年的实际账单，并交代了为什么 S3 长约还在产生费用。
+content/cloud/ahrefs-saving/index.md,6,cloud/uptime,/cloud/uptime/,编辑精选,本文提到迁移时还得维持业务，37signals 用 HEY 迁移当年的可用率说明了运维团队如何靠冗余硬件、备份和熟悉的技术栈维持服务。
+content/cloud/ahrefs-saving/index.en.md,1,cloud/odyssey,/cloud/odyssey/,编辑精选,老冯点名推荐的 37signals 案例也把硬件摊销、机位、电力和网络分开算，还给出了关掉 OpenSearch 日志集群后的实际回本时间。
+content/cloud/ahrefs-saving/index.en.md,2,cloud/ebs,/en/cloud/ebs/,编辑精选,Ahrefs 给 gp3 只算了容量费，这篇接着比较本地 NVMe 和云盘的延迟、IOPS 与副本数，解释为什么买到相同容量仍可能得到不同性能。
+content/cloud/ahrefs-saving/index.en.md,3,cloud/rds,/en/cloud/rds/,编辑精选,沿着文末的数据库例子，这篇把多可用区 PostgreSQL、预配 IOPS 的 io1 磁盘和自建服务器并排报价，可以看到存储怎样推高整套数据库的费用。
+content/cloud/ahrefs-saving/index.en.md,4,cloud/ecs,/en/cloud/ecs/,编辑精选,Ahrefs 用三年预留价比较自建成本，这篇把阿里云不同预付期限折算成每核每月的价格，再算一次配上块存储后的单价。
+content/cloud/ahrefs-saving/index.en.md,5,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,Ahrefs 算的是假如上了 AWS 会付多少钱，37signals 则披露了迁出后第一年的实际账单，并交代了为什么 S3 长约还在产生费用。
+content/cloud/ahrefs-saving/index.en.md,6,cloud/uptime,/en/cloud/uptime/,编辑精选,本文提到迁移时还得维持业务，37signals 用 HEY 迁移当年的可用率说明了运维团队如何靠冗余硬件、备份和熟悉的技术栈维持服务。
+content/cloud/ali-scam/index.md,1,cloud/alipay-crash,/cloud/alipay-crash/,编辑精选,同样是闲鱼、淘宝和支付宝，另一次故障中银行已经扣款，订单却仍显示待付款，可以对照本文里表妹为什么要回闲鱼查单。
+content/cloud/ali-scam/index.md,2,cloud/meituan-purge-photo,/cloud/meituan-purge-photo/,编辑精选,美团把误删照片归因于第三方插件，作者追问究竟是谁向系统申请了存储权限，与本文追问谁有责任保护付款用户相呼应。
+content/cloud/ali-scam/index.md,3,cloud/cvv-leak,/cloud/cvv-leak/,编辑精选,本文的损失发生在付款时，外卡盗刷报道则解释了为什么卡号、有效期和 CVV 一起外泄后，持卡人可能需要联系发卡行换卡。
+content/cloud/ali-scam/index.md,4,cloud/meituan-cvv-complaint,/cloud/meituan-cvv-complaint/,编辑精选,可接着读外卡盗刷报道次日收到的投诉原文，分清持卡人报告了什么、美团否认存储什么，以及哪些问题仍待监管核实。
+content/cloud/ali-scam/index.md,5,ai/ai-trust-issue,/ai/ai-trust-issue/,编辑精选,表妹核过卖家信用，也认得官方 App，这篇用数字签名的例子说明，能辨认来源与有理由相信对方是两件事。
+content/cloud/ali-scam/index.md,6,cloud/bsod-friday,/cloud/bsod-friday/,编辑精选,CrowdStrike 的一次配置更新让大批 Windows 机器蓝屏，从另一个角度回应本文的“自己人，免检”：即使认得供应商，接收更新的一方也需要保留验证的机会。
+content/cloud/ali-scam/index.en.md,1,cloud/alipay-crash,/en/cloud/alipay-crash/,编辑精选,同样是闲鱼、淘宝和支付宝，另一次故障中银行已经扣款，订单却仍显示待付款，可以对照本文里表妹为什么要回闲鱼查单。
+content/cloud/ali-scam/index.en.md,2,cloud/meituan-purge-photo,/en/cloud/meituan-purge-photo/,编辑精选,美团把误删照片归因于第三方插件，作者追问究竟是谁向系统申请了存储权限，与本文追问谁有责任保护付款用户相呼应。
+content/cloud/ali-scam/index.en.md,3,cloud/cvv-leak,/cloud/cvv-leak/,编辑精选,本文的损失发生在付款时，外卡盗刷报道则解释了为什么卡号、有效期和 CVV 一起外泄后，持卡人可能需要联系发卡行换卡。
+content/cloud/ali-scam/index.en.md,4,cloud/meituan-cvv-complaint,/cloud/meituan-cvv-complaint/,编辑精选,可接着读外卡盗刷报道次日收到的投诉原文，分清持卡人报告了什么、美团否认存储什么，以及哪些问题仍待监管核实。
+content/cloud/ali-scam/index.en.md,5,ai/ai-trust-issue,/en/ai/ai-trust-issue/,编辑精选,表妹核过卖家信用，也认得官方 App，这篇用数字签名的例子说明，能辨认来源与有理由相信对方是两件事。
+content/cloud/ali-scam/index.en.md,6,cloud/bsod-friday,/en/cloud/bsod-friday/,编辑精选,CrowdStrike 的一次配置更新让大批 Windows 机器蓝屏，从另一个角度回应本文的“自己人，免检”：即使认得供应商，接收更新的一方也需要保留验证的机会。
+content/cloud/alipay-crash/index.md,1,db/consistency,/db/consistency/,编辑精选,看到扣款成功而订单仍待付，可以接着读这篇对事务不变量的解释，弄清支付和订单两个参与方要对什么达成一致，以及协调者失效会怎样影响提交。
+content/cloud/alipay-crash/index.md,2,cloud/aliyun,/cloud/aliyun/,编辑精选,同样是淘宝和闲鱼一起出问题，2023 年的案例里商品图还能走 CDN，聊天图片却取不到，作者据此追查对象存储与鉴权服务的依赖。
+content/cloud/alipay-crash/index.md,3,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,文中点名的数据库管控故障留下了一个清楚的诊断线索：控制台无法变更实例时，应用仍能连接数据库，正好对照本文怎样用成功的扣款缩小排查范围。
+content/cloud/alipay-crash/index.md,4,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,六月那次事故里，阿里云已宣布解析恢复，作者在海外却仍测到域名指向 Shadowserver，可对照本文里的“故障已修复”究竟覆盖哪些用户。
+content/cloud/alipay-crash/index.md,5,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区的公告列出了网络异常、受影响服务和恢复时间，挖断专线则来自知情人，正好对照本文怎么判断同日 RocketMQ 升级这条线索。
+content/cloud/alipay-crash/index.md,6,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,这篇追踪文补上了本文一笔带过的新加坡机房火灾后续，把多可用区 RDS 的实际切换时间与厂商标注的恢复指标放在一起核对。
+content/cloud/alipay-crash/index.md,7,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,本文猜测消息积压拖慢了订单更新，AWS 的公开复盘则记录了 DynamoDB 恢复后 EC2 租约请求怎样继续积压，以及工程师怎样分批重启来清掉重试队列。
+content/cloud/alipay-crash/index.en.md,1,db/consistency,/en/db/consistency/,编辑精选,看到扣款成功而订单仍待付，可以接着读这篇对事务不变量的解释，弄清支付和订单两个参与方要对什么达成一致，以及协调者失效会怎样影响提交。
+content/cloud/alipay-crash/index.en.md,2,cloud/aliyun,/en/cloud/aliyun/,编辑精选,同样是淘宝和闲鱼一起出问题，2023 年的案例里商品图还能走 CDN，聊天图片却取不到，作者据此追查对象存储与鉴权服务的依赖。
+content/cloud/alipay-crash/index.en.md,3,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,文中点名的数据库管控故障留下了一个清楚的诊断线索：控制台无法变更实例时，应用仍能连接数据库，正好对照本文怎样用成功的扣款缩小排查范围。
+content/cloud/alipay-crash/index.en.md,4,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,六月那次事故里，阿里云已宣布解析恢复，作者在海外却仍测到域名指向 Shadowserver，可对照本文里的“故障已修复”究竟覆盖哪些用户。
+content/cloud/alipay-crash/index.en.md,5,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区的公告列出了网络异常、受影响服务和恢复时间，挖断专线则来自知情人，正好对照本文怎么判断同日 RocketMQ 升级这条线索。
+content/cloud/alipay-crash/index.en.md,6,cloud/aliyun-ha,/en/cloud/aliyun-ha/,编辑精选,这篇追踪文补上了本文一笔带过的新加坡机房火灾后续，把多可用区 RDS 的实际切换时间与厂商标注的恢复指标放在一起核对。
+content/cloud/alipay-crash/index.en.md,7,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,本文猜测消息积压拖慢了订单更新，AWS 的公开复盘则记录了 DynamoDB 恢复后 EC2 租约请求怎样继续积压，以及工程师怎样分批重启来清掉重试队列。
+content/cloud/alipay-subsidy-bug/index.md,1,cloud/jiangxi-drop-db,/cloud/jiangxi-drop-db/,作者手写,这就是文末提到的江教在线删库传闻，作者亲自访问了查分网站，记下能看到的迁移公告，也交代了删库说法的出处。
+content/cloud/alipay-subsidy-bug/index.md,2,cloud/alipay-crash,/cloud/alipay-crash/,编辑精选,另一次支付宝故障中，钱已扣、订单却仍待付款，作者据此追问支付成功的消息有没有送到订单系统。
+content/cloud/alipay-subsidy-bug/index.md,3,cloud/baidu-cloud-bill,/cloud/baidu-cloud-bill/,编辑精选,支付宝用户晒出意外减免，百度云用户则晒出 261.8 KB 下载流量的天价账单，文中还附有百度对计费异常的答复。
+content/cloud/alipay-subsidy-bug/index.md,4,db/consistency,/db/consistency/,编辑精选,如果想弄清补贴资格判错与数据库事务出错有什么区别，可以接着看文中关于业务不变量和事务提交的解释。
+content/cloud/alipay-subsidy-bug/index.md,5,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,本文从扣减集中的几分钟推测补贴配置有误，Cloudflare 的复盘则解释了为什么每隔五分钟重新生成一次配置文件会让故障时好时坏。
+content/cloud/aliyun/index.md,1,cloud/odyssey,/cloud/odyssey/,作者手写,从本文的事故或可用性争议继续追问何时该迁出，这篇梳理了作者权衡公有云与自建的条件。
+content/cloud/aliyun/index.md,2,cloud/finops,/cloud/finops/,作者手写,本文建议用省下的云账单雇 SRE，这篇用探探机房的核月成本说明托管商、网工和自家团队各承担哪些开销。
+content/cloud/aliyun/index.md,3,cloud/profit,/cloud/profit/,作者手写,本文讨论用户为云服务支付的成本，这篇从厂商收入、资本开支与利润的关系看这笔钱去了哪里。
+content/cloud/aliyun/index.md,4,cloud/sla,/cloud/sla/,作者手写,作者拿自己的腾讯云 COS、CDN 和 CVM 账单向客服索赔，写出了从记录停机到申请代金券之间还隔着哪些举证环节。
+content/cloud/aliyun/index.md,5,cloud/ebs,/cloud/ebs/,作者手写,本文提到用 ECS 和 ESSD 跑 MinIO 并不划算，这篇拆开对象存储与块存储的定价，说明改用云盘自建时成本花在了哪里。
+content/cloud/aliyun/index.md,6,cloud/rds,/cloud/rds/,作者手写,文末用一个人维护的开源 RDS 对照几十人的云数据库团队，这篇列出 Pigsty 的监控、部署和滚动维护能力，给出了比较的具体项目。
+content/cloud/aliyun/index.md,7,cloud/paradigm,/cloud/paradigm/,作者手写,本文追问用户能否掌控基础设施，这篇从软件交付方式解释自托管为什么又成了一个选择。
+content/cloud/aliyun/index.md,8,cloud/cdn,/cloud/cdn/,作者手写,本文质疑云产品交付的服务水平，CDN 实例用一次具体开通和计费经历检验厂商与用户各自承担什么。
+content/cloud/aliyun/index.md,9,cloud/cheap-ecs,/cloud/cheap-ecs/,作者手写,故障期间仍有人成功付钱购买双十一 ECS，是文中分析计费系统的一条线索；这篇活动实录给出了当时所购实例的配置、下单和续费流程。
+content/cloud/aliyun/index.md,10,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,两周后，阿里云中美七个区域的数据库管控再次中断，已有数据库仍能接受连接，正好接上本文对 RDS 为何还能用的分析。
+content/cloud/aliyun/index.en.md,1,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,两周后，阿里云中美七个区域的数据库管控再次中断，已有数据库仍能接受连接，正好接上本文对 RDS 为何还能用的分析。
+content/cloud/aliyun/index.en.md,2,cloud/qcloud,/en/cloud/qcloud/,编辑精选,腾讯云复盘追到错误配置如何触发云 API 进程崩溃，可以对照两次事故中仍在运行的实例，以及受管控面牵连的对象存储。
+content/cloud/aliyun/index.en.md,3,cloud/sla,/en/cloud/sla/,编辑精选,作者拿自己的腾讯云 COS、CDN 和 CVM 账单向客服索赔，写出了从记录停机到申请代金券之间还隔着哪些举证环节。
+content/cloud/aliyun/index.en.md,4,cloud/ebs,/en/cloud/ebs/,编辑精选,本文提到用 ECS 和 ESSD 跑 MinIO 并不划算，这篇拆开对象存储与块存储的定价，说明改用云盘自建时成本花在了哪里。
+content/cloud/aliyun/index.en.md,5,cloud/rds,/en/cloud/rds/,编辑精选,文末用一个人维护的开源 RDS 对照几十人的云数据库团队，这篇列出 Pigsty 的监控、部署和滚动维护能力，给出了比较的具体项目。
+content/cloud/aliyun/index.en.md,6,cloud/finops,/en/cloud/finops/,编辑精选,本文建议用省下的云账单雇 SRE，这篇用探探机房的核月成本说明托管商、网工和自家团队各承担哪些开销。
+content/cloud/aliyun/index.en.md,7,cloud/cheap-ecs,/en/cloud/cheap-ecs/,编辑精选,故障期间仍有人成功付钱购买双十一 ECS，是文中分析计费系统的一条线索；这篇活动实录给出了当时所购实例的配置、下单和续费流程。
+content/cloud/aliyun-cdn-sla/index.md,1,cloud/sla,/cloud/sla/,编辑精选,作者在腾讯云故障后亲自找客服要求赔付，交代了用户要留哪些停机证据，以及拿到的代金券能抵什么损失。
+content/cloud/aliyun-cdn-sla/index.md,2,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,这就是文中提醒别漏报的 6 月 6 日故障，文中记录了 aliyuncs.com 的解析何时修复，以及为什么部分用户之后仍访问不了对象存储。
+content/cloud/aliyun-cdn-sla/index.md,3,cloud/aliyun,/cloud/aliyun/,编辑精选,双十一后的阿里云故障也涉及多项服务，文中分别讨论了 OSS 无法访问和 ECS 仍在运行时，月度赔付该怎么算。
+content/cloud/aliyun-cdn-sla/index.md,4,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云复盘写明了管控 API 出错时哪些服务还在运行，作者的索赔工单则显示客户与厂商对服务是否中断会有不同判断。
+content/cloud/aliyun-cdn-sla/index.md,5,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区 N 的通报分别记录了故障解决用时 31 分钟、业务影响消退用时 38 分钟，可对照本文的节点下线和产品全部恢复两个时点。
+content/cloud/aliyun-cdn-sla/index.md,6,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,阿里云新加坡机房起火后，一周仍有数据库未恢复，这篇用恢复耗时和数据损失解释了月度可用率之外用户还要关心什么。
+content/cloud/aliyun-dns/index.md,1,cloud/cloudflare,/cloud/cloudflare/,编辑精选,本文直接把 DNS 迁移后的 Cloudflare 免费权威 DNS，延伸到 Pages、Workers、R2 和整体开发体验，适合作为 Cloudflare 能提供什么的完整补充。
+content/cloud/aliyun-dns/index.md,2,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,本文讨论日解析量限流，这篇从一次 DNS 失效写到 DynamoDB、EC2、Lambda 等服务的级联故障，补足 DNS 作为基础设施依赖时的事件机制。
+content/cloud/aliyun-dns/index.md,3,cloud/aliyun,/cloud/aliyun/,编辑精选,这篇复盘阿里云全球故障中的跨区域控制面依赖，并明确提出给业务域名增加其他 DNS 供应商作为 Plan B，和本文的迁移动机直接相连。
+content/cloud/aliyun-dns/index.md,4,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,这篇记录 aliyuncs.com 解析异常如何影响 OSS 等核心服务，是本文讨论阿里云 DNS 可用性与故障半径时最接近的同厂商事件案例。
+content/cloud/aliyun-dns/index.md,5,cloud/cdn,/cloud/cdn/,编辑精选,这篇用腾讯云 CDN 的流量和账单经历比较国内云服务的价格与工程质量，能接着阅读本文对 Cloudflare 服务体验的对照。
+content/cloud/aliyun-dns/index.md,6,cloud/finops,/cloud/finops/,编辑精选,本文把 48 元限流放在服务收费态度里讨论，这篇进一步从资源单价、供应商锁定和自建能力解释为什么云成本优化最终会走向下云。
+content/cloud/aliyun-dns/index.md,7,cloud/cloud-exit-2026,/cloud/cloud-exit-2026/,编辑精选,这篇是下云主题的后续文章，用 DHH 搬离 S3、购买硬件和数据主权的案例，继续讨论把基础设施控制权拿回来的长期收益。
+content/cloud/aliyun-dns/index.en.md,1,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,本文直接把 DNS 迁移后的 Cloudflare 免费权威 DNS，延伸到 Pages、Workers、R2 和整体开发体验，适合作为 Cloudflare 能提供什么的完整补充。
+content/cloud/aliyun-dns/index.en.md,2,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,本文讨论日解析量限流，这篇从一次 DNS 失效写到 DynamoDB、EC2、Lambda 等服务的级联故障，补足 DNS 作为基础设施依赖时的事件机制。
+content/cloud/aliyun-dns/index.en.md,3,cloud/aliyun,/en/cloud/aliyun/,编辑精选,这篇复盘阿里云全球故障中的跨区域控制面依赖，并明确提出给业务域名增加其他 DNS 供应商作为 Plan B，和本文的迁移动机直接相连。
+content/cloud/aliyun-dns/index.en.md,4,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,这篇记录 aliyuncs.com 解析异常如何影响 OSS 等核心服务，是本文讨论阿里云 DNS 可用性与故障半径时最接近的同厂商事件案例。
+content/cloud/aliyun-dns/index.en.md,5,cloud/cdn,/en/cloud/cdn/,编辑精选,这篇用腾讯云 CDN 的流量和账单经历比较国内云服务的价格与工程质量，能接着阅读本文对 Cloudflare 服务体验的对照。
+content/cloud/aliyun-dns/index.en.md,6,cloud/finops,/en/cloud/finops/,编辑精选,本文把 48 元限流放在服务收费态度里讨论，这篇进一步从资源单价、供应商锁定和自建能力解释为什么云成本优化最终会走向下云。
+content/cloud/aliyun-dns/index.en.md,7,cloud/cloud-exit-2026,/en/cloud/cloud-exit-2026/,编辑精选,这篇是下云主题的后续文章，用 DHH 搬离 S3、购买硬件和数据主权的案例，继续讨论把基础设施控制权拿回来的长期收益。
+content/cloud/aliyun-domain-seized/index.md,1,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,这是事后 20 天的直接后续，作者在记录 CDN 故障时专门提醒，6 月 6 日受域名故障影响的客户也要留意赔付申请时限。
+content/cloud/aliyun-domain-seized/index.md,2,cloud/openai-failure,/cloud/openai-failure/,编辑精选,本文怀疑 DNS 缓存让部分用户更晚看到恢复，OpenAI 的复盘则记录了缓存怎样在故障初期掩盖异常，直到 Kubernetes 控制面过载才大面积暴露。
+content/cloud/aliyun-domain-seized/index.md,3,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,AWS 的复盘追到两个 DNS 执行器如何错删 DynamoDB 区域端点的地址，解释了一处解析故障怎样一路拖累 EC2 实例启动和负载均衡。
+content/cloud/aliyun-domain-seized/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,同样是阿里云 OSS 无法访问，双十一后的故障中已有 ECS 实例仍在运行，作者正是从这组差异推测问题出在鉴权环节。
+content/cloud/aliyun-domain-seized/index.md,5,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区 N 的网络故障也波及 OSS，通报分别给出了修好网络和业务影响消退的时间，可对照本文里状态页与海外用户看到的恢复时差。
+content/cloud/aliyun-domain-seized/index.md,6,cloud/apple-music-cert,/cloud/apple-music-cert/,编辑精选,文中记录了 Apple Music 用户遇到的 TLS 证书过期问题，把它与这次 DNS 异常放在一起，可以分清客户端在解析域名和建立加密连接时看到的两类故障。
+content/cloud/aliyun-domain-seized/index.md,7,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云复盘从旧配置里的空字典追到管控 API 崩溃，解释了为什么已有实例还能用，访问对象存储的客户却仍可能受到影响。
+content/cloud/aliyun-domain-seized/index.md,8,cloud/sla,/cloud/sla/,编辑精选,本文留下了状态页时间和用户侧实测，两者在索赔时能派什么用场，可以接着看作者为腾讯云 COS、CDN 和 CVM 向客服举证的经历。
+content/cloud/aliyun-drive-bug/index.md,1,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,这篇后续追到新加坡机房失火后一周，作者直接回引云盘照片事件，用两起事故分清了机密性、完整性和可用性。
+content/cloud/aliyun-drive-bug/index.md,2,db/me-pro,/db/me-pro/,编辑精选,想知道作者后来把自己的照片存在哪儿，可以看他如何用群晖保管主副本，再用零刻 NAS、PostgreSQL 和 Immich 搭起私人相册。
+content/cloud/aliyun-drive-bug/index.md,3,misc/wechat-spyware,/misc/wechat-spyware/,编辑精选,同样从相册隐私传闻出发，这次作者拿出了自己手机的 iOS 访问日志，能看清微信何时开始访问相册、持续了多久。
+content/cloud/aliyun-drive-bug/index.md,4,cloud/meituan-purge-photo,/cloud/meituan-purge-photo/,编辑精选,阿里云盘事件关心谁能看到照片，美团误删相册的案例接着追问谁能删除文件，以及安卓用户授予的存储权限究竟有多大。
+content/cloud/aliyun-drive-bug/index.md,5,cloud/cvv-leak,/cloud/cvv-leak/,编辑精选,作者在讨论外卡盗刷时直接回引本文，解释了信用卡背面的 CVV 一旦泄露，为什么持卡人可能马上面临金钱损失。
+content/cloud/aliyun-drive-bug/index.md,6,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,UniSuper 的两个异地副本随同一云订阅一起被删，另一家供应商的备份帮助恢复了服务，给文末关于掌控数据的建议补上了一个实例。
+content/cloud/aliyun-drive-bug/index.md,7,cloud/debris,/cloud/debris/,编辑精选,这是作者在文末亲自引出的专栏，收录了对云存储成本和 SLA 条款的分析，方便接着衡量自建与租用的取舍。
+content/cloud/aliyun-fiber-cut/index.md,1,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,上海这次提到数据库可以跨区切换，两个月后新加坡机房起火时，多可用区 RDS 实际花了约 70 分钟才完成切换。
+content/cloud/aliyun-fiber-cut/index.md,2,cloud/aliyun,/cloud/aliyun/,编辑精选,这是正文两次提到的双十一故障，作者从全球各区的 OSS 同时受影响、已有 ECS 实例却仍在运行，推断问题可能出在共用的鉴权服务。
+content/cloud/aliyun-fiber-cut/index.md,3,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,同样是云数据库告警，这次中美七个区域的用户无法在控制台或通过 API 管理实例，却仍能连接数据库执行查询。
+content/cloud/aliyun-fiber-cut/index.md,4,cloud/aws-tokyo-outage,/cloud/aws-tokyo-outage/,编辑精选,东京一个可用区的主备电源同时中断，AWS 在通报中交代了为什么大部分实例恢复后，仍建议用户替换少数受损硬件上的实例和卷。
+content/cloud/aliyun-fiber-cut/index.md,5,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,上海故障中可以把部分数据库流量切往其他可用区，UniSuper 的异地备份却随同一订阅一起被删，最后靠另一家供应商的备份恢复。
+content/cloud/aliyun-fiber-cut/index.md,6,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,上海通报区分了故障解决与服务恢复，腾讯云这篇则把官网宣告恢复的时间与用户仍在上报故障的时间摆在了一起。
+content/cloud/aliyun-fiber-cut/index.md,7,cloud/smile,/cloud/smile/,编辑精选,结尾提醒采购托管服务后仍要管运维，这篇借滴滴的长时间停摆讨论谁能定位故障，以及开掉经历过事故的工程师会损失什么。
+content/cloud/aliyun-ha/index.md,1,cloud/odyssey,/cloud/odyssey/,作者手写,从本文的事故或可用性争议继续追问何时该迁出，这篇梳理了作者权衡公有云与自建的条件。
+content/cloud/aliyun-ha/index.md,2,cloud/finops,/cloud/finops/,作者手写,本文讨论云上买冗余是否值得，这篇比较继续调优账单与把负载迁回自管基础设施的经济条件。
+content/cloud/aliyun-ha/index.md,3,cloud/profit,/cloud/profit/,作者手写,本文讨论用户为云服务支付的成本，这篇从厂商收入、资本开支与利润的关系看这笔钱去了哪里。
+content/cloud/aliyun-ha/index.md,4,cloud/sla,/cloud/sla/,作者手写,本文用“几个 9”评价容灾，这篇拆解 SLA 的可用性、赔付门槛与数据可靠性承诺之间的差异。
+content/cloud/aliyun-ha/index.md,5,cloud/ebs,/cloud/ebs/,作者手写,本文谈高可用需要付出的额外成本，这篇把账拆到块存储单价、容量和性能这一层。
+content/cloud/aliyun-ha/index.md,6,cloud/rds,/cloud/rds/,作者手写,本文以 RDS 的多 AZ 宣传和故障表现切入，这篇从价格、备份与可靠性等方面系统评估云数据库。
+content/cloud/aliyun-ha/index.md,7,cloud/paradigm,/cloud/paradigm/,作者手写,本文追问用户能否掌控基础设施，这篇从软件交付方式解释自托管为什么又成了一个选择。
+content/cloud/aliyun-ha/index.md,8,cloud/cdn,/cloud/cdn/,作者手写,本文质疑云产品交付的服务水平，CDN 实例用一次具体开通和计费经历检验厂商与用户各自承担什么。
+content/cloud/aliyun-ha/index.md,9,cloud/aliyun,/cloud/aliyun/,作者手写,本文引出 2023 年双十一全球故障，这篇复盘全球控制面故障如何跨区域级联，能补足本文对可用区与管控平面的质疑。
+content/cloud/aliyun-ha/index.md,10,cloud/cheap-ecs,/cloud/cheap-ecs/,作者手写,可靠性方案要多买多少实例，取决于单机价格与配置，这篇拆开比较入门云服务器的实际条件。
+content/cloud/aliyun-ha/index.md,11,cloud/rds-failure,/cloud/rds-failure/,编辑精选,本文泛论可用区级故障，这篇给出一次 RDS 扩容后主备同时失效、WAL 堆积的具体事故机制。
+content/cloud/aliyun-ha/index.en.md,1,cloud/exit,/en/cloud/exit/,作者手写,发生故障后是否该迁出，作者把多起迁移、定价和运维案例编成了下云专栏，可按问题追读。
+content/cloud/aliyun-ha/index.en.md,2,cloud/odyssey,/cloud/odyssey/,作者手写,从本文的事故或可用性争议继续追问何时该迁出，这篇梳理了作者权衡公有云与自建的条件。
+content/cloud/aliyun-ha/index.en.md,3,cloud/finops,/en/cloud/finops/,作者手写,本文讨论云上买冗余是否值得，这篇比较继续调优账单与把负载迁回自管基础设施的经济条件。
+content/cloud/aliyun-ha/index.en.md,4,cloud/profit,/en/cloud/profit/,作者手写,本文讨论用户为云服务支付的成本，这篇从厂商收入、资本开支与利润的关系看这笔钱去了哪里。
+content/cloud/aliyun-ha/index.en.md,5,cloud/sla,/en/cloud/sla/,作者手写,本文用“几个 9”评价容灾，这篇拆解 SLA 的可用性、赔付门槛与数据可靠性承诺之间的差异。
+content/cloud/aliyun-ha/index.en.md,6,cloud/ebs,/en/cloud/ebs/,作者手写,本文谈高可用需要付出的额外成本，这篇把账拆到块存储单价、容量和性能这一层。
+content/cloud/aliyun-ha/index.en.md,7,cloud/rds,/en/cloud/rds/,作者手写,本文以 RDS 的多 AZ 宣传和故障表现切入，这篇从价格、备份与可靠性等方面系统评估云数据库。
+content/cloud/aliyun-ha/index.en.md,8,cloud/paradigm,/en/cloud/paradigm/,作者手写,本文追问用户能否掌控基础设施，这篇从软件交付方式解释自托管为什么又成了一个选择。
+content/cloud/aliyun-ha/index.en.md,9,cloud/cdn,/en/cloud/cdn/,作者手写,本文质疑云产品交付的服务水平，CDN 实例用一次具体开通和计费经历检验厂商与用户各自承担什么。
+content/cloud/aliyun-ha/index.en.md,10,cloud/aliyun,/en/cloud/aliyun/,编辑精选,本文引出 2023 年双十一全球故障，这篇复盘全球控制面故障如何跨区域级联，能补足本文对可用区与管控平面的质疑。
+content/cloud/aliyun-rotten/index.md,1,cloud/rds-failure,/cloud/rds-failure/,作者手写,结尾问到为什么不用阿里云 RDS，作者亲自链接的这个客户案例交代了内存扩容如何演变成主从库停机，随后又遇到 WAL 堆积。
+content/cloud/aliyun-rotten/index.md,2,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,文中只一笔带过给 RDS 和 PolarDB 做监控适配的经历，这篇实操记写出了作者怎样在阿里云 ECS 上部署 Pigsty，再给两种数据库配置监控用户和视图。
+content/cloud/aliyun-rotten/index.md,3,ai/zcode-upload,/ai/zcode-upload/,编辑精选,读到提交密钥后又提了个 Commit 清理，可以接着看作者检查 ZCode 工作区快照的经历，理解为什么即使从当前文件删掉凭据，打包进去的 Git 历史仍可能留有副本。
+content/cloud/aliyun-rotten/index.md,4,cloud/rds-mysql-crash,/cloud/rds-mysql-crash/,编辑精选,另一位读者拿出了 RDS MySQL 的故障短信和厂商答复，可以顺着一条后台监控查询，追到它怎样阻塞写入并触发主备切换。
+content/cloud/aliyun-rotten/index.md,5,cloud/aliyun-solutions-team,/cloud/aliyun-solutions-team/,编辑精选,本文提到的瑞典马工也写过另一场删文争议，他逐项列出阿里云本可用来回应小红书下云讨论的技术问题，包括自建机房的总成本和数据安全。
+content/cloud/aliyun-rotten/index.md,6,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,末段问用 Pigsty 自建意味着什么，这篇把迁走数据库之后谁能接手运维讲得更细，举了配置入库、恢复演练和变更回滚的例子。
+content/cloud/aliyun-solutions-team/index.md,1,cloud/rednote-cloud-exit,/cloud/rednote-cloud-exit/,编辑精选,冯若航在被投诉后的第二篇文章里引述小红书的联邦调度实践，交代了自建资源用尽时怎样向公有云扩容，以及他为何仍称之为下云。
+content/cloud/aliyun-solutions-team/index.md,2,cloud/exit,/cloud/exit/,编辑精选,专栏的“商业评论篇”收录了马工在文末重提的《卡在政企客户门口的阿里云》，旁边的《门内的国企如何看门外的云厂商》又给出了采购方的视角。
+content/cloud/aliyun-solutions-team/index.md,3,cloud/developers-are-db-users,/cloud/developers-are-db-users/,编辑精选,马工用开发者编写 SQL 和云厂商派工程师驻场两件事，展开了本文留下的问题：谁在使用基础设施，谁在替供应商把方案交付给用户？
+content/cloud/aliyun-solutions-team/index.md,4,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,马工追问自建机房的总成本，Ahrefs 给出了一份可逐项核算的账本，把服务器、电费、机柜、网络和暗光纤分摊到每台机器，再与同城 AWS 报价对照。
+content/cloud/aliyun-solutions-team/index.md,5,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,小红书也曾受阿里云上海可用区 N 网络故障影响，这次事故让本文提到的可用性问题具体到了哪些服务中断、哪些数据库可以跨区切换。
+content/cloud/aliyun-solutions-team/index.md,6,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,37signals 交代了下云后谁维护应用、谁去机房上架服务器，可与小红书连机房监控系统也要自建的做法比较运维责任。
+content/cloud/aliyun-solutions-team/index.md,7,cloud/profit,/cloud/profit/,编辑精选,马工在结尾写客户压价、厂商抢单，冯若航则从机房托管商压低算力价格、开源软件替代托管服务两头解释云厂商的定价困境。
+content/cloud/aliyun-supabase/index.md,1,db/supabase,/db/supabase/,作者手写,本文直接提到 Pigsty 与 StackGres 的两种自建路径，这篇给出 Supabase 自建的完整部署与运维细节，适合从争议转到可操作方案。
+content/cloud/aliyun-supabase/index.md,2,db/openai-supabase-rumor,/db/openai-supabase-rumor/,作者手写,先看阿里云托管 Supabase 引起的上游争议，再读这篇收购传闻分析，可以比较谁掌握产品和生态的控制权。
+content/cloud/aliyun-supabase/index.md,3,pg/supabase-series-c,/pg/supabase-series-c/,作者手写,要理解独立创业公司为什么在意云产品的品牌和分发入口，可以回看这轮 Supabase 融资时的业务背景。
+content/cloud/aliyun-supabase/index.md,4,db/redis-oss,/db/redis-oss/,作者手写,本文讨论云厂商搭便车如何推动 Redis 从宽松许可转向 RSAL/SSPL，直接接上本文关于开源许可在云时代陷入被动的判断。
+content/cloud/aliyun-supabase/index.md,5,db/elasticsearch-reopen,/db/elasticsearch-reopen/,作者手写,Supabase 与云厂商争议背后还有许可问题，Elasticsearch 的重新开放给出了另一家公司应对云托管竞争的选择。
+content/cloud/aliyun-supabase/index.md,6,cloud/paradigm,/cloud/paradigm/,作者手写,这篇从云吞噬开源、本地优先和云软件价值攫取的机制出发，提供本文关于云厂商与开源冲突的更长周期分析框架。
+content/cloud/aliyun-supabase/index.md,7,cloud/rds-duckdb,/cloud/rds-duckdb/,编辑精选,同一云厂商拿开源生态成果做托管产品的近邻案例，文中进一步拆解接口相似、MIT 署名义务和“致敬/抄袭”的边界。
+content/cloud/aliyun-supabase/index.md,8,cloud/wordpress-drama,/cloud/wordpress-drama/,编辑精选,这篇从 Automattic 与 WP Engine 的冲突讨论 GPL 托管服务、社区贡献和边界划分，补足本文对法律与社区治理关系的另一种案例。
+content/cloud/aliyun-supabase/index.en.md,1,db/supabase,/en/db/supabase/,编辑精选,本文直接提到 Pigsty 与 StackGres 的两种自建路径，这篇给出 Supabase 自建的完整部署与运维细节，适合从争议转到可操作方案。
+content/cloud/aliyun-supabase/index.en.md,2,cloud/rds-duckdb,/en/cloud/rds-duckdb/,编辑精选,同一云厂商拿开源生态成果做托管产品的近邻案例，文中进一步拆解接口相似、MIT 署名义务和“致敬/抄袭”的边界。
+content/cloud/aliyun-supabase/index.en.md,3,db/redis-oss,/en/db/redis-oss/,编辑精选,本文讨论云厂商搭便车如何推动 Redis 从宽松许可转向 RSAL/SSPL，直接接上本文关于开源许可在云时代陷入被动的判断。
+content/cloud/aliyun-supabase/index.en.md,4,cloud/wordpress-drama,/en/cloud/wordpress-drama/,编辑精选,这篇从 Automattic 与 WP Engine 的冲突讨论 GPL 托管服务、社区贡献和边界划分，补足本文对法律与社区治理关系的另一种案例。
+content/cloud/aliyun-supabase/index.en.md,5,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,作者以 Pigsty 从 AGPL 转 Apache 的经历说明如何在同行或云厂商白嫖风险与开放生态之间做许可选择，可对照本文的授权讨论。
+content/cloud/aliyun-supabase/index.en.md,6,db/db-for-ai,/en/db/db-for-ai/,编辑精选,这篇把 Supabase 放进 Neon、CrunchyData 等 PostgreSQL 公司被资本市场追逐的背景中，解释这家创业公司的商业位置。
+content/cloud/aliyun-supabase/index.en.md,7,pg/orioledb-is-coming,/en/pg/orioledb-is-coming/,编辑精选,这篇介绍 Supabase 收购 OrioleDB 及其 PostgreSQL 内核和云原生存储路线，补充本文只提到 Supabase 品牌与产品层面的背景。
+content/cloud/aliyun-supabase/index.en.md,8,cloud/paradigm,/en/cloud/paradigm/,编辑精选,这篇从云吞噬开源、本地优先和云软件价值攫取的机制出发，提供本文关于云厂商与开源冲突的更长周期分析框架。
+content/cloud/aliyun-weekly-crash/index.md,1,cloud/bonus,/cloud/bonus/,作者手写,本文追问为什么不直接租机柜买服务器，这篇从硬件性能、IDC 成本和云租赁价格对比回答自建的经济基础。
+content/cloud/aliyun-weekly-crash/index.md,2,cloud/aliyun,/cloud/aliyun/,作者手写,本文接着 11 月 12 日故障追问复盘，这篇从全球控制面与 Auth 故障的爆炸半径展开，能补足数据库管控为何仍可运行的背景。
+content/cloud/aliyun-weekly-crash/index.md,3,cloud/odyssey,/cloud/odyssey/,作者手写,从本文的事故或可用性争议继续追问何时该迁出，这篇梳理了作者权衡公有云与自建的条件。
+content/cloud/aliyun-weekly-crash/index.md,4,cloud/finops,/cloud/finops/,作者手写,本文提出用省下的溢价雇 SRE，这篇把 FinOps 从削减浪费推进到核算单价、建设自有能力和下云。
+content/cloud/aliyun-weekly-crash/index.md,5,cloud/profit,/cloud/profit/,作者手写,本文讨论用户为云服务支付的成本，这篇从厂商收入、资本开支与利润的关系看这笔钱去了哪里。
+content/cloud/aliyun-weekly-crash/index.md,6,cloud/sla,/cloud/sla/,作者手写,本文质疑云厂商稳定性是否配得上溢价，这篇拆解 SLA 的可用性承诺、赔付门槛和可靠性含义。
+content/cloud/aliyun-weekly-crash/index.md,7,cloud/ebs,/cloud/ebs/,作者手写,本文把托管服务与自建资源放在同一笔账上，这篇解释 EBS 和 RDS 如何成为公有云的高溢价收入来源。
+content/cloud/aliyun-weekly-crash/index.md,8,cloud/rds,/cloud/rds/,作者手写,本文以 RDS 作为托管资源的例子，这篇按硬件成本、云价和运维能力核算云数据库的溢价。
+content/cloud/aliyun-weekly-crash/index.md,9,cloud/paradigm,/cloud/paradigm/,作者手写,本文追问用户能否掌控基础设施，这篇从软件交付方式解释自托管为什么又成了一个选择。
+content/cloud/aliyun-weekly-crash/index.md,10,cloud/cdn,/cloud/cdn/,作者手写,本文质疑云产品交付的服务水平，CDN 实例用一次具体开通和计费经历检验厂商与用户各自承担什么。
+content/cloud/aliyun-weekly-crash/index.md,11,cloud/qcloud,/cloud/qcloud/,编辑精选,同一站点的云厂商全球故障对照，按事实、原因、影响和教训拆开，方便比较阿里云与腾讯云的管控面问题。
+content/cloud/apple-music-cert/index.md,1,cloud/exit,/cloud/exit/,编辑精选,本文正文末尾直接引向“云计算泥石流”专栏，可以从证书续期这个单点运维问题接着阅读云服务的整体取舍与故障案例。
+content/cloud/apple-music-cert/index.md,2,cloud/zhihu-outage,/cloud/zhihu-outage/,编辑精选,这篇后续文章直接把 Apple Music、淘宝和 DeepSeek 并列为证书翻车案例，并进一步区分源站证书错误与 CDN 回源失败两种机制。
+content/cloud/apple-music-cert/index.md,3,cloud/deepseek-cert-error,/cloud/deepseek-cert-error/,编辑精选,DeepSeek 把自签名证书挂到主域名的案例与本文同属证书配置失误，能对照“证书过期”与“证书类型错误”造成的不同客户端表现。
+content/cloud/apple-music-cert/index.md,4,cloud/netease,/cloud/netease/,编辑精选,网易云音乐故障同样表现为音乐服务中断，但文章从离线播放、在线资源报错和 502 现象追到云盘存储与迁移，适合对照本文的 TLS 故障机制。
+content/cloud/apple-music-cert/index.md,5,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,AWS 文章从一条内部 DNS 解析失效追到 DynamoDB、EC2 和 Lambda 的级联故障，具体展示了基础设施小故障怎样放大成全局中断。
+content/cloud/apple-music-cert/index.md,6,cloud/aliyun,/cloud/aliyun/,编辑精选,阿里云全球故障复盘根据 OSS、ECS、RDS 和管控 API 的差异推断 Auth 控制面的影响范围，可继续阅读服务依赖与故障爆炸半径。
+content/cloud/apple-music-cert/index.md,7,cloud/bsod-friday,/cloud/bsod-friday/,编辑精选,蓝屏事件把安全供应商的全球推送与缺少灰度验证联系起来，能接着讨论证书和安全变更如何在降低风险的同时控制发布爆炸半径。
+content/cloud/apple-music-cert/index.md,8,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区光缆故障记录了网络异常、服务恢复和影响消退的时间差，可与本文的证书过期中断一起比较不同基础设施故障的观测与恢复过程。
+content/cloud/aws-dns-failure/index.md,1,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,作者手写,这篇记录 GCP IAM 控制服务故障如何先影响 Cloudflare，再把错误扩散到 Cursor、Claude、Spotify 等依赖服务，正好对应本文的控制平面级联主题。
+content/cloud/aws-dns-failure/index.md,2,cloud/openai-failure,/cloud/openai-failure/,作者手写,这篇把新遥测服务压垮 Kubernetes 控制平面、DNS 依赖放大故障的过程拆开，能和本文的循环依赖段落对读。
+content/cloud/aws-dns-failure/index.md,3,cloud/aliyun,/cloud/aliyun/,作者手写,这篇复盘阿里云全球故障中 Auth、OSS、OTS 等控制面和基础服务的依赖关系，可与 AWS us-east-1 的全局控制平面对照。
+content/cloud/aws-dns-failure/index.md,4,cloud/aws-tokyo-outage,/cloud/aws-tokyo-outage/,作者手写,这篇记录 AWS 东京单个可用区主备电源同时中断并影响 13 项服务，可对照本文从区域控制面故障扩展到全球服务的不同爆炸半径。
+content/cloud/aws-dns-failure/index.md,5,cloud/aliyun-ha,/cloud/aliyun-ha/,作者手写,这篇用新加坡可用区火灾的真实 RTO、RPO 和数据恢复情况检验多可用区高可用，承接本文对冗余和容灾的质疑。
+content/cloud/aws-dns-failure/index.md,6,cloud/bsod-friday,/cloud/bsod-friday/,作者手写,这篇从 CrowdStrike 全球蓝屏事故讨论灰度发布、供应链信任和控制爆炸半径，延伸本文关于集中化脆弱性的结论。
+content/cloud/aws-dns-failure/index.md,7,cloud/odyssey-done,/cloud/odyssey-done/,作者手写,这篇给出 37signals 从 AWS 迁回自有硬件后的账单、容量和五年节省数字，把本文的混合部署与下云判断落到真实成本上。
+content/cloud/aws-dns-failure/index.md,8,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,这是本文之后紧接发布的 AWS 官方复盘，逐段解释 DynamoDB DNS 管理系统的竞态条件，以及 EC2、NLB 和 Lambda 如何分阶段恢复。
+content/cloud/aws-dns-failure/index.en.md,1,cloud/openai-failure,/en/cloud/openai-failure/,作者手写,这篇把新遥测服务压垮 Kubernetes 控制平面、DNS 依赖放大故障的过程拆开，能和本文的循环依赖段落对读。
+content/cloud/aws-dns-failure/index.en.md,2,cloud/aliyun,/en/cloud/aliyun/,作者手写,这篇复盘阿里云全球故障中 Auth、OSS、OTS 等控制面和基础服务的依赖关系，可与 AWS us-east-1 的全局控制平面对照。
+content/cloud/aws-dns-failure/index.en.md,3,cloud/aws-tokyo-outage,/cloud/aws-tokyo-outage/,作者手写,这篇记录 AWS 东京单个可用区主备电源同时中断并影响 13 项服务，可对照本文从区域控制面故障扩展到全球服务的不同爆炸半径。
+content/cloud/aws-dns-failure/index.en.md,4,cloud/aliyun-ha,/en/cloud/aliyun-ha/,作者手写,这篇用新加坡可用区火灾的真实 RTO、RPO 和数据恢复情况检验多可用区高可用，承接本文对冗余和容灾的质疑。
+content/cloud/aws-dns-failure/index.en.md,5,cloud/bsod-friday,/en/cloud/bsod-friday/,作者手写,这篇从 CrowdStrike 全球蓝屏事故讨论灰度发布、供应链信任和控制爆炸半径，延伸本文关于集中化脆弱性的结论。
+content/cloud/aws-dns-failure/index.en.md,6,cloud/odyssey-done,/en/cloud/odyssey-done/,作者手写,这篇给出 37signals 从 AWS 迁回自有硬件后的账单、容量和五年节省数字，把本文的混合部署与下云判断落到真实成本上。
+content/cloud/aws-dns-failure/index.en.md,7,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,这是本文之后紧接发布的 AWS 官方复盘，逐段解释 DynamoDB DNS 管理系统的竞态条件，以及 EC2、NLB 和 Lambda 如何分阶段恢复。
+content/cloud/aws-dns-failure/index.en.md,8,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,这篇记录 GCP IAM 控制服务故障如何先影响 Cloudflare，再把错误扩散到 Cursor、Claude、Spotify 等依赖服务，正好对应本文的控制平面级联主题。
+content/cloud/aws-me-bomb/index.md,1,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,本文把 AWS 中东物理打击与区域隔离、控制平面风险相连，这篇复盘 us-east-1 DNS 失效如何通过 DynamoDB、EC2、Lambda 等依赖形成全球级联，提供对照的事件机制。
+content/cloud/aws-me-bomb/index.md,2,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,这篇紧接 AWS 同一时期故障的官方复盘，沿着 DNS 竞态、EC2 租约、网络管理器和 NLB 健康检查还原故障链，适合继续看 AWS 内部机制。
+content/cloud/aws-me-bomb/index.md,3,cloud/claude-outage,/cloud/claude-outage/,编辑精选,本文提到同周末 Claude 故障但暂不下因果结论，这篇专门区分 API、网页端、认证和 AWS 中东事件，给出直接后续。
+content/cloud/aws-me-bomb/index.md,4,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,本文质疑跨 AZ 高可用在物理打击前的边界，这篇从新加坡可用区事故与数据丢失展开，具体拆解多 AZ 容灾和可用性承诺的失效。
+content/cloud/aws-me-bomb/index.md,5,cloud/aliyun,/cloud/aliyun/,编辑精选,本文强调区域隔离与跨 Region 或跨云容灾，这篇复盘阿里云全球故障中的控制面、云服务与纯资源分离，能对照同类云故障的爆炸半径。
+content/cloud/aws-me-bomb/index.md,6,cloud/cloud-exit-2026,/cloud/cloud-exit-2026/,编辑精选,本文最后把跨区域甚至跨云视为真正容灾，这篇从 DHH 下云案例继续谈退出权、数据锁定与自建能力，承接别把命交给单一区域的主题。
+content/cloud/aws-me-bomb/index.md,7,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,本文重新审视数据中心选址与云的单点风险，这篇用 Ahrefs 的实际硬件、托管机房与 AWS 成本对比，补充自建基础设施的现实依据。
+content/cloud/aws-me-bomb/index.en.md,1,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,本文把 AWS 中东物理打击与区域隔离、控制平面风险相连，这篇复盘 us-east-1 DNS 失效如何通过 DynamoDB、EC2、Lambda 等依赖形成全球级联，提供对照的事件机制。
+content/cloud/aws-me-bomb/index.en.md,2,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,这篇紧接 AWS 同一时期故障的官方复盘，沿着 DNS 竞态、EC2 租约、网络管理器和 NLB 健康检查还原故障链，适合继续看 AWS 内部机制。
+content/cloud/aws-me-bomb/index.en.md,3,cloud/claude-outage,/en/cloud/claude-outage/,编辑精选,本文提到同周末 Claude 故障但暂不下因果结论，这篇专门区分 API、网页端、认证和 AWS 中东事件，给出直接后续。
+content/cloud/aws-me-bomb/index.en.md,4,cloud/aliyun-ha,/en/cloud/aliyun-ha/,编辑精选,本文质疑跨 AZ 高可用在物理打击前的边界，这篇从新加坡可用区事故与数据丢失展开，具体拆解多 AZ 容灾和可用性承诺的失效。
+content/cloud/aws-me-bomb/index.en.md,5,cloud/aliyun,/en/cloud/aliyun/,编辑精选,本文强调区域隔离与跨 Region 或跨云容灾，这篇复盘阿里云全球故障中的控制面、云服务与纯资源分离，能对照同类云故障的爆炸半径。
+content/cloud/aws-me-bomb/index.en.md,6,cloud/cloud-exit-2026,/en/cloud/cloud-exit-2026/,编辑精选,本文最后把跨区域甚至跨云视为真正容灾，这篇从 DHH 下云案例继续谈退出权、数据锁定与自建能力，承接别把命交给单一区域的主题。
+content/cloud/aws-me-bomb/index.en.md,7,cloud/ahrefs-saving,/en/cloud/ahrefs-saving/,编辑精选,本文重新审视数据中心选址与云的单点风险，这篇用 Ahrefs 的实际硬件、托管机房与 AWS 成本对比，补充自建基础设施的现实依据。
+content/cloud/aws-postmotem/index.md,1,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,这是作者在 AWS 公布复盘前写的同一场事故首报，可把当时状态页上的 DNS 故障和 142 项受影响服务，与事后查明的执行器竞态逐项对照。
+content/cloud/aws-postmotem/index.md,2,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,这是 IAM 段点名的 Google Cloud 故障，文中追踪了 Google 服务异常如何借 Cloudflare 对上游的依赖，波及两家云厂商之外的应用。
+content/cloud/aws-postmotem/index.md,3,cloud/aliyun,/cloud/aliyun/,编辑精选,同样怀疑故障经由鉴权扩散，作者在阿里云案例中给出了判断依据：OSS 请求失败时，已经运行的 ECS 和 RDS 仍可访问，控制台却无法管理这些资源。
+content/cloud/aws-postmotem/index.md,4,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云回滚后仍然拉不起 API 服务，因为负责调度容器的平台也依赖该 API，可以对照 AWS 在 DynamoDB 恢复后为何还得手工处理 DWFM 队列。
+content/cloud/aws-postmotem/index.md,5,cloud/openai-failure,/cloud/openai-failure/,编辑精选,AWS 修好区域端点后还要等用户侧 DNS 缓存过期，OpenAI 的案例则记录了缓存如何在故障初期暂时维持解析，让控制面过载更晚才显现。
+content/cloud/aws-postmotem/index.md,6,cloud/ms-exchange-down,/cloud/ms-exchange-down/,编辑精选,想继续看 NLB 健康检查为何会扩大故障，可以对照 Exchange 的抢修记录：节点被摘除后，流量压到剩余服务器，重启的节点一接回真实请求就再次失去响应。
+content/cloud/aws-postmotem/index.md,7,cloud/uptime,/cloud/uptime/,编辑精选,结尾提到租机柜、跑数据库和 Docker，这篇给出 37signals 的实际技术栈，以及 Basecamp 2 在自有硬件上连续两年零停机的运行记录。
+content/cloud/aws-postmotem/index.en.md,1,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,这是作者在 AWS 公布复盘前写的同一场事故首报，可把当时状态页上的 DNS 故障和 142 项受影响服务，与事后查明的执行器竞态逐项对照。
+content/cloud/aws-postmotem/index.en.md,2,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,这是 IAM 段点名的 Google Cloud 故障，文中追踪了 Google 服务异常如何借 Cloudflare 对上游的依赖，波及两家云厂商之外的应用。
+content/cloud/aws-postmotem/index.en.md,3,cloud/aliyun,/en/cloud/aliyun/,编辑精选,同样怀疑故障经由鉴权扩散，作者在阿里云案例中给出了判断依据：OSS 请求失败时，已经运行的 ECS 和 RDS 仍可访问，控制台却无法管理这些资源。
+content/cloud/aws-postmotem/index.en.md,4,cloud/qcloud,/en/cloud/qcloud/,编辑精选,腾讯云回滚后仍然拉不起 API 服务，因为负责调度容器的平台也依赖该 API，可以对照 AWS 在 DynamoDB 恢复后为何还得手工处理 DWFM 队列。
+content/cloud/aws-postmotem/index.en.md,5,cloud/openai-failure,/en/cloud/openai-failure/,编辑精选,AWS 修好区域端点后还要等用户侧 DNS 缓存过期，OpenAI 的案例则记录了缓存如何在故障初期暂时维持解析，让控制面过载更晚才显现。
+content/cloud/aws-postmotem/index.en.md,6,cloud/ms-exchange-down,/en/cloud/ms-exchange-down/,编辑精选,想继续看 NLB 健康检查为何会扩大故障，可以对照 Exchange 的抢修记录：节点被摘除后，流量压到剩余服务器，重启的节点一接回真实请求就再次失去响应。
+content/cloud/aws-postmotem/index.en.md,7,cloud/uptime,/en/cloud/uptime/,编辑精选,结尾提到租机柜、跑数据库和 Docker，这篇给出 37signals 的实际技术栈，以及 Basecamp 2 在自有硬件上连续两年零停机的运行记录。
+content/cloud/aws-tokyo-outage/index.md,1,cloud/aliyun-ha,/cloud/aliyun-ha/,作者手写,同样遇到机房供电中断，阿里云新加坡多可用区 RDS 花了约 70 分钟完成切换，单可用区实例的用户一周后仍在等待恢复。
+content/cloud/aws-tokyo-outage/index.md,2,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,作者手写,上海可用区 N 的网络故障也波及多项服务，通报分别给出网络修复和业务恢复的时间，正好对照东京通报中的两个时间点。
+content/cloud/aws-tokyo-outage/index.md,3,cloud/qcloud,/cloud/qcloud/,作者手写,东京用户遇到实例失联，腾讯云的用户却可能仍能访问已有实例，这篇复盘从管控 API 崩溃追到了两类故障症状不同的原因。
+content/cloud/aws-tokyo-outage/index.md,4,cloud/sla,/cloud/sla/,作者手写,如果用户的实例在 AWS 宣告恢复后仍不可用，可以接着看作者向腾讯云申请 SLA 赔付时，怎样用自己的观测记录和客服核对停机时间。
+content/cloud/aws-tokyo-outage/index.md,5,cloud/uptime,/cloud/uptime/,作者手写,DHH 讲了 37signals 把 HEY 迁出云时，运维团队怎样用冗余硬件、备份和熟悉的技术把全年可用性维持在 99.99%。
+content/cloud/aws-tokyo-outage/index.md,6,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,东京断电影响了已经运行的 EC2 实例，美东另一次事故中旧实例仍在运行，DynamoDB 中断却让宿主机租约陆续过期，挡住了新实例启动。
+content/cloud/azure-openai-audit/index.md,1,db/openai-pg,/db/openai-pg/,编辑精选,本文开头链接的原始文章，详细写了 OpenAI 在 Azure 上使用一主多从的未分片 PostgreSQL、读副本和百万级 QPS，能补足这次事件所涉及的 Azure 托管 PostgreSQL 背景。
+content/cloud/azure-openai-audit/index.md,2,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,本文末尾明确点名这篇文章，文中从 PostgreSQL 的扩展生态和“一切皆用 Postgres”解释了它为何能在全球数据库社区获得超出中文平台的影响。
+content/cloud/azure-openai-audit/index.md,3,cloud/openai-failure,/cloud/openai-failure/,编辑精选,同属 OpenAI 基础设施事件复盘，这篇拆解遥测服务压垮 Kubernetes 控制面、DNS 缓存延迟故障暴露，以及控制面循环依赖如何阻碍回滚。
+content/cloud/azure-openai-audit/index.md,4,cloud/rds-castrates-pg,/cloud/rds-castrates-pg/,编辑精选,这篇把 RDS 从名称带到产品边界，具体比较 AWS 和阿里云 RDS 对 PostgreSQL 扩展的支持，能解释托管 PostgreSQL 服务为何对通用 RDS 称呼和能力边界都很敏感。
+content/cloud/azure-openai-audit/index.md,5,cloud/rds,/cloud/rds/,编辑精选,这篇从成本、可靠性、监控、扩展和 DBA 服务讨论云数据库，能继续理解文章里 Azure 托管 PostgreSQL 与自建 PostgreSQL 之间的产品取舍。
+content/cloud/azure-openai-audit/index.md,6,cloud/aliyun,/cloud/aliyun/,编辑精选,阿里云全球故障复盘用 Auth、OSS、管控面与 ECS/RDS 数据面的差异还原爆炸半径，提供云厂商基础设施和托管服务边界的事件机制对照。
+content/cloud/azure-openai-audit/index.md,7,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云复盘记录了配置数据灰度不足、版本回滚与容器平台循环依赖，以及跨地域调度恢复 API 的完整链路，适合对读云厂商如何处理控制面故障。
+content/cloud/azure-openai-audit/index.md,8,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,AWS 官方复盘从 DNS 更新竞态追到 DynamoDB、EC2、NLB 和 Lambda 的级联恢复，能把本文对云服务沟通与系统机制的兴趣延伸到更完整的故障链。
+content/cloud/baidu-cloud-bill/index.md,1,cloud/cdn,/cloud/cdn/,编辑精选,本文提到的那笔腾讯云预热费在这里有完整追查过程：监控里看不到来源 IP，工程师才解释是各个 CDN 节点分别回源，产生了 1TB 流量。
+content/cloud/baidu-cloud-bill/index.md,2,cloud/s3-scam,/cloud/s3-scam/,编辑精选,另一位开发者给私有 S3 桶放了少量测试文件，却收到超过 1300 美元的账单，访问日志帮他追到了当时计费的大量未授权写请求。
+content/cloud/baidu-cloud-bill/index.md,3,cloud/tencent-2yuan,/cloud/tencent-2yuan/,编辑精选,百度的停机短信说欠费后会删除数据，这篇追问另一宗欠费两元事件里，开发者为何错过通知，又为何拿不出自己的备份。
+content/cloud/baidu-cloud-bill/index.md,4,cloud/s3,/cloud/s3/,编辑精选,要看懂 BOS 账单里的下载流量，可以接着看对象存储的成本拆解，特别是低价存储档位如何通过数据取回收费。
+content/cloud/baidu-cloud-bill/index.md,5,cloud/finops,/cloud/finops/,编辑精选,结尾提到 FinOps，这篇用同一项业务从自建 Hadoop 搬到 ODPS 前后的支出，说明为什么核账既要看用量也要查单价。
+content/cloud/baidu-cloud-bill/index.md,6,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,本文说 AWS 故障值得借鉴，这份复盘给出一个实例：DNS 管理系统中的竞态清空了 DynamoDB 区域端点的记录，自动化系统也没能及时纠正。
+content/cloud/baidu-cloud-bill/index.en.md,1,cloud/cdn,/en/cloud/cdn/,编辑精选,本文提到的那笔腾讯云预热费在这里有完整追查过程：监控里看不到来源 IP，工程师才解释是各个 CDN 节点分别回源，产生了 1TB 流量。
+content/cloud/baidu-cloud-bill/index.en.md,2,cloud/s3-scam,/en/cloud/s3-scam/,编辑精选,另一位开发者给私有 S3 桶放了少量测试文件，却收到超过 1300 美元的账单，访问日志帮他追到了当时计费的大量未授权写请求。
+content/cloud/baidu-cloud-bill/index.en.md,3,cloud/tencent-2yuan,/cloud/tencent-2yuan/,编辑精选,百度的停机短信说欠费后会删除数据，这篇追问另一宗欠费两元事件里，开发者为何错过通知，又为何拿不出自己的备份。
+content/cloud/baidu-cloud-bill/index.en.md,4,cloud/s3,/en/cloud/s3/,编辑精选,要看懂 BOS 账单里的下载流量，可以接着看对象存储的成本拆解，特别是低价存储档位如何通过数据取回收费。
+content/cloud/baidu-cloud-bill/index.en.md,5,cloud/finops,/en/cloud/finops/,编辑精选,结尾提到 FinOps，这篇用同一项业务从自建 Hadoop 搬到 ODPS 前后的支出，说明为什么核账既要看用量也要查单价。
+content/cloud/baidu-cloud-bill/index.en.md,6,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,本文说 AWS 故障值得借鉴，这份复盘给出一个实例：DNS 管理系统中的竞态清空了 DynamoDB 区域端点的记录，自动化系统也没能及时纠正。
+content/cloud/blackwall/index.md,1,cloud/net-attack,/cloud/net-attack/,编辑精选,这是本文次日的直接续篇，开头明确回指《当云被打成筛子》，继续展开 Zeabur、TiDB Cloud、IDCF Cloud 等事件，以及漏洞公开后补丁落地的维护压力。
+content/cloud/blackwall/index.md,2,cloud/bsod-friday,/cloud/bsod-friday/,编辑精选,它把本文提出的补丁时间差与隔离问题落到 CrowdStrike 全球推送事故，具体解释灰度发布、爆炸半径和由用户决定更新时点。
+content/cloud/blackwall/index.md,3,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,它正面回答本文最后的本地自建如何落地，说明怎样把依赖单个老师傅的手艺活固化成标准化工具、内部运营和外部兜底。
+content/cloud/blackwall/index.md,4,cloud/uptime,/cloud/uptime/,编辑精选,它从下云后的可用性机制切入，展示冗余硬件、成熟技术、备份与低复杂度如何支撑连续运行，补足本文对云上隔离之外的可靠性讨论。
+content/cloud/blackwall/index.md,5,cloud/data-sovereignty-manifesto,/cloud/data-sovereignty-manifesto/,编辑精选,它把本文的本地优先与物理隔离提升为数据自主原则，具体说明数据存储、迁移和运行权为何应掌握在用户手里。
+content/cloud/blackwall/index.md,6,cloud/paradigm,/cloud/paradigm/,编辑精选,它从云数据库高溢价和开源被云厂商封装讲起，梳理云软件与本地优先软件的范式转移，为本文的“退回黑墙”提供产业背景。
+content/cloud/blackwall/index.md,7,cloud/s3-scam,/cloud/s3-scam/,编辑精选,它用公开 S3 桶名被第三方批量 PUT/GET、造成账单和数据泄露的案例，补充本文关于配置错误如何把云端风险转成可计费攻击面的机制。
+content/cloud/blackwall/index.md,8,cloud/rds,/cloud/rds/,编辑精选,它从数据库成本、RDS 控制权、监控、可靠性和公网暴露逐项比较云数据库与自建，具体化本文对托管数据库安全账本的质疑。
+content/cloud/blackwall/index.en.md,1,cloud/net-attack,/en/cloud/net-attack/,编辑精选,这是本文次日的直接续篇，开头明确回指《当云被打成筛子》，继续展开 Zeabur、TiDB Cloud、IDCF Cloud 等事件，以及漏洞公开后补丁落地的维护压力。
+content/cloud/blackwall/index.en.md,2,cloud/bsod-friday,/en/cloud/bsod-friday/,编辑精选,它把本文提出的补丁时间差与隔离问题落到 CrowdStrike 全球推送事故，具体解释灰度发布、爆炸半径和由用户决定更新时点。
+content/cloud/blackwall/index.en.md,3,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,它正面回答本文最后的本地自建如何落地，说明怎样把依赖单个老师傅的手艺活固化成标准化工具、内部运营和外部兜底。
+content/cloud/blackwall/index.en.md,4,cloud/uptime,/en/cloud/uptime/,编辑精选,它从下云后的可用性机制切入，展示冗余硬件、成熟技术、备份与低复杂度如何支撑连续运行，补足本文对云上隔离之外的可靠性讨论。
+content/cloud/blackwall/index.en.md,5,cloud/data-sovereignty-manifesto,/en/cloud/data-sovereignty-manifesto/,编辑精选,它把本文的本地优先与物理隔离提升为数据自主原则，具体说明数据存储、迁移和运行权为何应掌握在用户手里。
+content/cloud/blackwall/index.en.md,6,cloud/paradigm,/en/cloud/paradigm/,编辑精选,它从云数据库高溢价和开源被云厂商封装讲起，梳理云软件与本地优先软件的范式转移，为本文的“退回黑墙”提供产业背景。
+content/cloud/blackwall/index.en.md,7,cloud/s3-scam,/en/cloud/s3-scam/,编辑精选,它用公开 S3 桶名被第三方批量 PUT/GET、造成账单和数据泄露的案例，补充本文关于配置错误如何把云端风险转成可计费攻击面的机制。
+content/cloud/blackwall/index.en.md,8,cloud/rds,/en/cloud/rds/,编辑精选,它从数据库成本、RDS 控制权、监控、可靠性和公网暴露逐项比较云数据库与自建，具体化本文对托管数据库安全账本的质疑。
+content/cloud/bonus/index.md,1,db/distributive-bullshit,/db/distributive-bullshit/,编辑精选,本文用一台机器跑 Twitter 的估算质疑分片的必要性。那篇直接比较两代 SSD 的 4K 随机 IOPS，并用单机 sysbench 点查、点写的结果讨论事务库要到什么负载才值得分布。
+content/cloud/bonus/index.md,2,db/future-hardware,/db/future-hardware/,编辑精选,本文问数据库软件能否吃满新 SSD 的带宽。那篇从 LSM 树与闪存垃圾回收如何相互影响讲起，还举了将过滤下推到 SmartSSD 的例子。
+content/cloud/bonus/index.md,3,cloud/odyssey,/cloud/odyssey/,编辑精选,这里按五年摊销的戴尔服务器，在 DHH 的迁移记录里有实际负载可对照。Basecamp Classic 搬上双路 EPYC 后，请求耗时中位数从 67 毫秒降到 19 毫秒。
+content/cloud/bonus/index.md,4,cloud/ebs,/cloud/ebs/,编辑精选,文中把云盘溢价折成每 TB 每月的价格。这篇并排比较本地 3.2 TB NVMe、AWS io2 和阿里云 ESSD PL3，并单独算了多副本会怎样改变倍率。
+content/cloud/bonus/index.md,5,cloud/rds,/cloud/rds/,编辑精选,正文点名请读者查阅的 RDS 算例。作者把两三台 R730 组成的高可用集群，与附带 3.2 TB 磁盘的托管 PostgreSQL 并排计价，列出了存储各占多少。
+content/cloud/bonus/index.md,6,cloud/cheap-ecs,/cloud/cheap-ecs/,编辑精选,双十一小实例是文中给出的反例。活动原文写明每年 99 元可买到的 2C/2G、3M 带宽与公网 IP，还说明这台机器能怎样用作个人开发机。
+content/cloud/bonus/index.md,7,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 用同一地区的价格，将一台自有服务器与两台半规格 EC2 配对，把机房租金、电费和出网流量拆开算，可用来对照本文每台每月 666 美元的成本口径。
+content/cloud/bonus/index.md,8,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,本文发表时，37signals 用硬件采购价估算回报。迁出后的首个完整年度有了实际账单，还能看到沿用既有机柜和电力怎样影响回本，以及留在 S3 上的文件继续花了多少钱。
+content/cloud/bonus/index.en.md,1,db/distributive-bullshit,/en/db/distributive-bullshit/,编辑精选,本文用一台机器跑 Twitter 的估算质疑分片的必要性。那篇直接比较两代 SSD 的 4K 随机 IOPS，并用单机 sysbench 点查、点写的结果讨论事务库要到什么负载才值得分布。
+content/cloud/bonus/index.en.md,2,db/future-hardware,/db/future-hardware/,编辑精选,本文问数据库软件能否吃满新 SSD 的带宽。那篇从 LSM 树与闪存垃圾回收如何相互影响讲起，还举了将过滤下推到 SmartSSD 的例子。
+content/cloud/bonus/index.en.md,3,cloud/odyssey,/cloud/odyssey/,编辑精选,这里按五年摊销的戴尔服务器，在 DHH 的迁移记录里有实际负载可对照。Basecamp Classic 搬上双路 EPYC 后，请求耗时中位数从 67 毫秒降到 19 毫秒。
+content/cloud/bonus/index.en.md,4,cloud/ebs,/en/cloud/ebs/,编辑精选,文中把云盘溢价折成每 TB 每月的价格。这篇并排比较本地 3.2 TB NVMe、AWS io2 和阿里云 ESSD PL3，并单独算了多副本会怎样改变倍率。
+content/cloud/bonus/index.en.md,5,cloud/rds,/en/cloud/rds/,编辑精选,正文点名请读者查阅的 RDS 算例。作者把两三台 R730 组成的高可用集群，与附带 3.2 TB 磁盘的托管 PostgreSQL 并排计价，列出了存储各占多少。
+content/cloud/bonus/index.en.md,6,cloud/cheap-ecs,/en/cloud/cheap-ecs/,编辑精选,双十一小实例是文中给出的反例。活动原文写明每年 99 元可买到的 2C/2G、3M 带宽与公网 IP，还说明这台机器能怎样用作个人开发机。
+content/cloud/bonus/index.en.md,7,cloud/ahrefs-saving,/en/cloud/ahrefs-saving/,编辑精选,Ahrefs 用同一地区的价格，将一台自有服务器与两台半规格 EC2 配对，把机房租金、电费和出网流量拆开算，可用来对照本文每台每月 666 美元的成本口径。
+content/cloud/bonus/index.en.md,8,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,本文发表时，37signals 用硬件采购价估算回报。迁出后的首个完整年度有了实际账单，还能看到沿用既有机柜和电力怎样影响回本，以及留在 S3 上的文件继续花了多少钱。
+content/cloud/bsod-friday/index.md,1,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 分批修改了 ClickHouse 权限，但节点生成的反爬特征文件仍会发往全网，可以对照 CrowdStrike 的案例看灰度究竟要覆盖哪一步。
+content/cloud/bsod-friday/index.md,2,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云的新 API 生成了一条错误配置，灰度不足让它扩散到各地域，回滚后运维还得手动拉起相互依赖的服务。
+content/cloud/bsod-friday/index.md,3,cloud/paradigm,/cloud/paradigm/,编辑精选,本文把选择更新时间的权力交给用户，这篇再往前追问一步：供应商如果停服，用户手里的本地副本还能否继续工作？
+content/cloud/bsod-friday/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,阿里云故障时已有的 ECS 实例仍在运行，OSS 却无法正常访问，作者用这组差异推测哪些服务共用一套鉴权系统。
+content/cloud/bsod-friday/index.md,5,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,AWS 修好 DNS 后，积压的重试请求仍在拖慢恢复，可以接着看共享依赖怎样把故障延长到最初的触发点修复之后。
+content/cloud/bsod-friday/index.en.md,1,cloud/cf-ck-down,/en/cloud/cf-ck-down/,编辑精选,Cloudflare 分批修改了 ClickHouse 权限，但节点生成的反爬特征文件仍会发往全网，可以对照 CrowdStrike 的案例看灰度究竟要覆盖哪一步。
+content/cloud/bsod-friday/index.en.md,2,cloud/qcloud,/en/cloud/qcloud/,编辑精选,腾讯云的新 API 生成了一条错误配置，灰度不足让它扩散到各地域，回滚后运维还得手动拉起相互依赖的服务。
+content/cloud/bsod-friday/index.en.md,3,cloud/paradigm,/en/cloud/paradigm/,编辑精选,本文把选择更新时间的权力交给用户，这篇再往前追问一步：供应商如果停服，用户手里的本地副本还能否继续工作？
+content/cloud/bsod-friday/index.en.md,4,cloud/aliyun,/en/cloud/aliyun/,编辑精选,阿里云故障时已有的 ECS 实例仍在运行，OSS 却无法正常访问，作者用这组差异推测哪些服务共用一套鉴权系统。
+content/cloud/bsod-friday/index.en.md,5,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,AWS 修好 DNS 后，积压的重试请求仍在拖慢恢复，可以接着看共享依赖怎样把故障延长到最初的触发点修复之后。
+content/cloud/cdn/index.md,1,pigsty/v1.4,/pigsty/v1.4/,编辑精选,v1.4 的下载脚本会判断网络环境，境外走 GitHub Releases，境内走腾讯云 CDN。读完这段实现，就能理解作者为什么只买境内流量包，也能看出账单上的“境外其他”为何反常。
+content/cloud/cdn/index.md,2,cloud/baidu-cloud-bill,/cloud/baidu-cloud-bill/,编辑精选,作者从百度 BOS 的 261.8 KB 下载账单谈回这次腾讯云预热，补记了腾讯云随后的承认和改进。想知道追问客服之后还有什么下文，可以从这里接着读。
+content/cloud/cdn/index.md,3,pigsty/v2.6,/pigsty/v2.6/,编辑精选,这份发布说明交代了软件包此后怎么分发：全球下载转向 Cloudflare，同时列出中国大陆的 CDN 地址。它接上了本文标题里“放弃”之后的选择。
+content/cloud/cdn/index.md,4,cloud/cloudflare,/cloud/cloudflare/,编辑精选,作者拿自己网站一个月的 300 GB 流量算账，又在 R2 一节回引这次预热。文中把存储、读写请求和数据传输分别列价，便于比较分发同一个包时究竟为哪一项付钱。
+content/cloud/cdn/index.md,5,cloud/s3-scam,/cloud/s3-scam/,编辑精选,另一位用户靠访问日志查出，大量请求来自使用同一默认桶名的第三方，连遭拒的写请求也上了当时的账单。两次查账都要回答同一个问题：发起请求的人是谁，最后又是谁付费？
+content/cloud/cdn/index.md,6,cloud/cf-interview,/cloud/cf-interview/,编辑精选,圆桌里有个独立站长也遇到来历不明的海外 CDN 流量。站长换服务后流量消失，来源仍是疑问；本文则有工程师解释各节点怎样回源。并读可见两起事件各自查实到了哪一步。
+content/cloud/cdn/index.md,7,cloud/rds,/cloud/rds/,编辑精选,本文两次提到这场云数据库定价争论。原文列出自建、阿里云和 AWS 的成本，还解释了作者为何一度能接受基础算力和网络的溢价，这正是一次 CDN 预热改变他看法的背景。
+content/cloud/cdn/index.md,8,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,腾讯云客服在账单争议后提出退款；阿里云这次 CDN 中断则可以用故障时长和 SLA 条款算出月费代金券。两篇留下了用户向厂商交涉时可依据的不同凭证。
+content/cloud/cdn/index.en.md,1,pigsty/v1.4,/en/pigsty/v1.4/,编辑精选,v1.4 的下载脚本会判断网络环境，境外走 GitHub Releases，境内走腾讯云 CDN。读完这段实现，就能理解作者为什么只买境内流量包，也能看出账单上的“境外其他”为何反常。
+content/cloud/cdn/index.en.md,2,cloud/baidu-cloud-bill,/en/cloud/baidu-cloud-bill/,编辑精选,作者从百度 BOS 的 261.8 KB 下载账单谈回这次腾讯云预热，补记了腾讯云随后的承认和改进。想知道追问客服之后还有什么下文，可以从这里接着读。
+content/cloud/cdn/index.en.md,3,pigsty/v2.6,/en/pigsty/v2.6/,编辑精选,这份发布说明交代了软件包此后怎么分发：全球下载转向 Cloudflare，同时列出中国大陆的 CDN 地址。它接上了本文标题里“放弃”之后的选择。
+content/cloud/cdn/index.en.md,4,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,作者拿自己网站一个月的 300 GB 流量算账，又在 R2 一节回引这次预热。文中把存储、读写请求和数据传输分别列价，便于比较分发同一个包时究竟为哪一项付钱。
+content/cloud/cdn/index.en.md,5,cloud/s3-scam,/en/cloud/s3-scam/,编辑精选,另一位用户靠访问日志查出，大量请求来自使用同一默认桶名的第三方，连遭拒的写请求也上了当时的账单。两次查账都要回答同一个问题：发起请求的人是谁，最后又是谁付费？
+content/cloud/cdn/index.en.md,6,cloud/cf-interview,/en/cloud/cf-interview/,编辑精选,圆桌里有个独立站长也遇到来历不明的海外 CDN 流量。站长换服务后流量消失，来源仍是疑问；本文则有工程师解释各节点怎样回源。并读可见两起事件各自查实到了哪一步。
+content/cloud/cdn/index.en.md,7,cloud/rds,/en/cloud/rds/,编辑精选,本文两次提到这场云数据库定价争论。原文列出自建、阿里云和 AWS 的成本，还解释了作者为何一度能接受基础算力和网络的溢价，这正是一次 CDN 预热改变他看法的背景。
+content/cloud/cdn/index.en.md,8,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,腾讯云客服在账单争议后提出退款；阿里云这次 CDN 中断则可以用故障时长和 SLA 条款算出月费代金券。两篇留下了用户向厂商交涉时可依据的不同凭证。
+content/cloud/cf-ck-down/index.md,1,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,这是文中直接列出的 AWS 官方复盘，详细拆解了 DNS 规划器与执行器的竞态，以及故障如何继续传到 EC2、NLB 和 Lambda。
+content/cloud/cf-ck-down/index.md,2,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,这篇先从 142 项服务和 us-east-1 的全球控制面依赖展开，再解释 DNS 失效、重试风暴和循环依赖如何级联放大，适合与 Cloudflare 事件对照。
+content/cloud/cf-ck-down/index.md,3,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,它记录了 GCP 的 IAM 控制面故障如何经 Cloudflare 的第三方依赖放大为全球互联网事故，与本文讨论的集中化爆炸半径直接相连。
+content/cloud/cf-ck-down/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,本文把阿里云 IAM、OSS 循环依赖造成的全局故障拆开分析，是本文“行业通病”清单中最接近的对照案例。
+content/cloud/cf-ck-down/index.md,5,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,这篇讨论 Google Cloud 配置错误删除整个云账户及两地备份，能把本文的可用性故障延伸到数据完整性、异地备份和多云容灾。
+content/cloud/cf-ck-down/index.md,6,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云复盘展示了错误配置扩散、回滚失效和容器平台依赖 API 的循环依赖，可对照本文的配置文件失控与降级不足。
+content/cloud/cf-ck-down/index.md,7,cloud/smile,/cloud/smile/,编辑精选,这篇用复杂度成本与可用智力功率解释云故障为何难以定位和恢复，正好承接本文评论部分对复杂度与可靠性的判断。
+content/cloud/cf-ck-down/index.en.md,1,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,这是文中直接列出的 AWS 官方复盘，详细拆解了 DNS 规划器与执行器的竞态，以及故障如何继续传到 EC2、NLB 和 Lambda。
+content/cloud/cf-ck-down/index.en.md,2,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,这篇先从 142 项服务和 us-east-1 的全球控制面依赖展开，再解释 DNS 失效、重试风暴和循环依赖如何级联放大，适合与 Cloudflare 事件对照。
+content/cloud/cf-ck-down/index.en.md,3,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,它记录了 GCP 的 IAM 控制面故障如何经 Cloudflare 的第三方依赖放大为全球互联网事故，与本文讨论的集中化爆炸半径直接相连。
+content/cloud/cf-ck-down/index.en.md,4,cloud/aliyun,/en/cloud/aliyun/,编辑精选,本文把阿里云 IAM、OSS 循环依赖造成的全局故障拆开分析，是本文“行业通病”清单中最接近的对照案例。
+content/cloud/cf-ck-down/index.en.md,5,cloud/gcp-unisuper,/en/cloud/gcp-unisuper/,编辑精选,这篇讨论 Google Cloud 配置错误删除整个云账户及两地备份，能把本文的可用性故障延伸到数据完整性、异地备份和多云容灾。
+content/cloud/cf-ck-down/index.en.md,6,cloud/qcloud,/en/cloud/qcloud/,编辑精选,腾讯云复盘展示了错误配置扩散、回滚失效和容器平台依赖 API 的循环依赖，可对照本文的配置文件失控与降级不足。
+content/cloud/cf-ck-down/index.en.md,7,cloud/smile,/en/cloud/smile/,编辑精选,这篇用复杂度成本与可用智力功率解释云故障为何难以定位和恢复，正好承接本文评论部分对复杂度与可靠性的判断。
+content/cloud/cf-interview/index.md,1,cloud/cloudflare,/cloud/cloudflare/,编辑精选,开场明确推荐的前篇。作者演示了怎样把 GitHub 中的静态站点交给 Pages 部署，还给出了 Worker 查询 D1 的代码和自己使用 R2 的流量账单。
+content/cloud/cf-interview/index.md,2,pg/pg-scalability,/pg/pg-scalability/,编辑精选,访谈提到 Cloudflare 自己也重度使用 PostgreSQL。这篇文章具体指出数据库存的是服务元数据，并解释了 Cloudflare 怎样用 PgBouncer 限制各租户的连接数。
+content/cloud/cf-interview/index.md,3,cloud/s3,/cloud/s3/,编辑精选,圆桌比较了 R2 和 S3 的每 GB 月价。这篇把存储容量和数据取回费用分开算，也交代了作者为什么会给几十 GB 的出海业务推荐 R2，却给大容量本地存储算 MinIO 的账。
+content/cloud/cf-interview/index.md,4,cloud/cdn,/cloud/cdn/,编辑精选,访谈中站长说不清异常流量来自哪里。作者在自己分发软件包时则追到了具体来源。各个 CDN 节点分别向对象存储回源预热，产生了 1 TB 计费流量。
+content/cloud/cf-interview/index.md,5,cloud/luo-live,/cloud/luo-live/,编辑精选,访谈用吸尘器和牙膏之间卖云服务器作比喻。这篇记录了那场直播卖了什么，也解释了为什么对个人站长而言，99 元的云服务器很难与 Cloudflare 的免费套餐竞争。
+content/cloud/cf-interview/index.md,6,cloud/aliyun,/cloud/aliyun/,编辑精选,这就是作者在圆桌上提到的双十一非官方复盘。他根据控制台、OSS 和仍在运行的 ECS 受到的不同影响，解释了自己为何怀疑故障发生在共享认证服务。
+content/cloud/cf-interview/index.md,7,cloud/qcloud,/cloud/qcloud/,编辑精选,访谈批评腾讯云四月的复盘交代不足。这篇引出了报告中的具体经过。回滚后，负责调度的容器平台也依赖正在恢复的 API，最终需要人工启动服务。
+content/cloud/cf-interview/index.md,8,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,访谈谈到 CEO 如何披露机房断电事故。这篇收录了 Cloudflare 对另一次事故的复盘，从 ClickHouse 权限变更写到反爬特征文件变大、代理报错和恢复旧文件的过程。
+content/cloud/cf-interview/index.en.md,1,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,开场明确推荐的前篇。作者演示了怎样把 GitHub 中的静态站点交给 Pages 部署，还给出了 Worker 查询 D1 的代码和自己使用 R2 的流量账单。
+content/cloud/cf-interview/index.en.md,2,pg/pg-scalability,/en/pg/pg-scalability/,编辑精选,访谈提到 Cloudflare 自己也重度使用 PostgreSQL。这篇文章具体指出数据库存的是服务元数据，并解释了 Cloudflare 怎样用 PgBouncer 限制各租户的连接数。
+content/cloud/cf-interview/index.en.md,3,cloud/s3,/en/cloud/s3/,编辑精选,圆桌比较了 R2 和 S3 的每 GB 月价。这篇把存储容量和数据取回费用分开算，也交代了作者为什么会给几十 GB 的出海业务推荐 R2，却给大容量本地存储算 MinIO 的账。
+content/cloud/cf-interview/index.en.md,4,cloud/cdn,/en/cloud/cdn/,编辑精选,访谈中站长说不清异常流量来自哪里。作者在自己分发软件包时则追到了具体来源。各个 CDN 节点分别向对象存储回源预热，产生了 1 TB 计费流量。
+content/cloud/cf-interview/index.en.md,5,cloud/luo-live,/en/cloud/luo-live/,编辑精选,访谈用吸尘器和牙膏之间卖云服务器作比喻。这篇记录了那场直播卖了什么，也解释了为什么对个人站长而言，99 元的云服务器很难与 Cloudflare 的免费套餐竞争。
+content/cloud/cf-interview/index.en.md,6,cloud/aliyun,/en/cloud/aliyun/,编辑精选,这就是作者在圆桌上提到的双十一非官方复盘。他根据控制台、OSS 和仍在运行的 ECS 受到的不同影响，解释了自己为何怀疑故障发生在共享认证服务。
+content/cloud/cf-interview/index.en.md,7,cloud/qcloud,/en/cloud/qcloud/,编辑精选,访谈批评腾讯云四月的复盘交代不足。这篇引出了报告中的具体经过。回滚后，负责调度的容器平台也依赖正在恢复的 API，最终需要人工启动服务。
+content/cloud/cf-interview/index.en.md,8,cloud/cf-ck-down,/en/cloud/cf-ck-down/,编辑精选,访谈谈到 CEO 如何披露机房断电事故。这篇收录了 Cloudflare 对另一次事故的复盘，从 ClickHouse 权限变更写到反爬特征文件变大、代理报错和恢复旧文件的过程。
+content/cloud/cheap-ecs/index.md,1,misc/isd,/misc/isd/,编辑精选,“然后呢？”列出的第一个样例在这里展开：用 Go 取回气象观测记录，在 PostgreSQL 建表查询，再用 Grafana 看单个气象站的历史数据。
+content/cloud/cheap-ecs/index.md,2,db/rhel-compatibility,/db/rhel-compatibility/,编辑精选,选镜像时单列的《EL系统兼容性哪家强？》对应这篇实测。作者把同一批数据库 RPM 装到不同发行版，解释为什么教程选 Rocky，也接受 Anolis。
+content/cloud/cheap-ecs/index.md,3,pigsty/v2.5,/pigsty/v2.5/,编辑精选,示例配置写明 version 为 v2.5.0。这版发布说明列出当时支持的 Ubuntu 和 Debian 版本，还解释了 configure 如何为单机选择对应的软件源和模板。
+content/cloud/cheap-ecs/index.md,4,pg/learn-pg-fast,/pg/learn-pg-fast/,编辑精选,本文把 PostgreSQL 装到 ECS 就收住了，这篇接着示范 SSH 登录后用 psql 连库，并解释主机、端口、用户、密码和库名五个连接参数。
+content/cloud/cheap-ecs/index.md,5,pigsty/v3.3,/pigsty/v3.3/,编辑精选,本文手工配置子域名，并在文末提到 Let’s Encrypt。后来的 v3.3 用一个 Nginx 站点定义和 Certbot 演示怎样把建站和申请 HTTPS 证书连起来。
+content/cloud/cheap-ecs/index.md,6,misc/site-renovation,/misc/site-renovation/,编辑精选,本文预告用 Hugo 搭个人静态网站。这篇记录作者迁移自己博客时怎样选 Blowfish 主题、使用备案域名，并给搬过来的文章提供站内全文检索。
+content/cloud/cheap-ecs/index.md,7,cloud/cheap-vps,/cloud/cheap-vps/,编辑精选,作者后来给 PostgreSQL 初学者挑境外 VPS 时，比较了日本节点与阿里云东京实例的带宽、流量和费用，接续本文对个人开发机公网连接的讨论。
+content/cloud/cheap-ecs/index.md,8,cloud/ecs,/cloud/ecs/,编辑精选,开头把个人活动机和大用户分开讨论。这篇按每核每月核算常规 ECS，并拆出预付期限和 ESSD 云盘的影响，解释为什么企业租机是另一笔账。
+content/cloud/cheap-ecs/index.en.md,1,misc/isd,/en/misc/isd/,编辑精选,“然后呢？”列出的第一个样例在这里展开：用 Go 取回气象观测记录，在 PostgreSQL 建表查询，再用 Grafana 看单个气象站的历史数据。
+content/cloud/cheap-ecs/index.en.md,2,db/rhel-compatibility,/en/db/rhel-compatibility/,编辑精选,选镜像时单列的《EL系统兼容性哪家强？》对应这篇实测。作者把同一批数据库 RPM 装到不同发行版，解释为什么教程选 Rocky，也接受 Anolis。
+content/cloud/cheap-ecs/index.en.md,3,pigsty/v2.5,/en/pigsty/v2.5/,编辑精选,示例配置写明 version 为 v2.5.0。这版发布说明列出当时支持的 Ubuntu 和 Debian 版本，还解释了 configure 如何为单机选择对应的软件源和模板。
+content/cloud/cheap-ecs/index.en.md,4,pg/learn-pg-fast,/en/pg/learn-pg-fast/,编辑精选,本文把 PostgreSQL 装到 ECS 就收住了，这篇接着示范 SSH 登录后用 psql 连库，并解释主机、端口、用户、密码和库名五个连接参数。
+content/cloud/cheap-ecs/index.en.md,5,pigsty/v3.3,/en/pigsty/v3.3/,编辑精选,本文手工配置子域名，并在文末提到 Let’s Encrypt。后来的 v3.3 用一个 Nginx 站点定义和 Certbot 演示怎样把建站和申请 HTTPS 证书连起来。
+content/cloud/cheap-ecs/index.en.md,6,misc/site-renovation,/misc/site-renovation/,编辑精选,本文预告用 Hugo 搭个人静态网站。这篇记录作者迁移自己博客时怎样选 Blowfish 主题、使用备案域名，并给搬过来的文章提供站内全文检索。
+content/cloud/cheap-ecs/index.en.md,7,cloud/cheap-vps,/cloud/cheap-vps/,编辑精选,作者后来给 PostgreSQL 初学者挑境外 VPS 时，比较了日本节点与阿里云东京实例的带宽、流量和费用，接续本文对个人开发机公网连接的讨论。
+content/cloud/cheap-ecs/index.en.md,8,cloud/ecs,/en/cloud/ecs/,编辑精选,开头把个人活动机和大用户分开讨论。这篇按每核每月核算常规 ECS，并拆出预付期限和 ESSD 云盘的影响，解释为什么企业租机是另一笔账。
+content/cloud/cheap-vps/index.md,1,cloud/clawcloud-gone,/cloud/clawcloud-gone/,编辑精选,ClawCloud 公告关停 VPS 后，作者交代了文中两台机器原来托管哪些网站，以及他为什么为晚高峰的线路质量改选大阪机房。
+content/cloud/cheap-vps/index.md,2,pg/pg-36-stratagems,/pg/pg-36-stratagems/,编辑精选,这是开篇点名的教程缘起，作者解释了为什么讲 PostgreSQL 开发与运维，要先教初学者买服务器、配域名和用 SSH 登录。
+content/cloud/cheap-vps/index.md,3,pg/learn-pg-fast,/pg/learn-pg-fast/,编辑精选,这篇把本文列为准备 Linux 环境的第一步，接着带读者在 VPS 上安装 Pigsty，开始用自己的数据库练习。
+content/cloud/cheap-vps/index.md,4,cloud/cheap-ecs,/cloud/cheap-ecs/,编辑精选,作者也曾买过年费 99 元、带公网 IP 的阿里云活动机，文中从选实例一直讲到装 Pigsty，可以对照低带宽套餐适合做哪些练习。
+content/cloud/cheap-vps/index.md,5,cloud/ecs,/cloud/ecs/,编辑精选,本文只比了东京一款 ECS 的报价，这篇把不同预付期限折成每核每月的单价，再单算 ESSD 云盘给账单加了多少。
+content/cloud/cheap-vps/index.md,6,db/barn-intro,/db/barn-intro/,编辑精选,开篇一笔带过了笔记本上的 Vagrant 虚拟机，这篇回忆 Pigsty 最初怎样在这些虚机里开发，也演示了如何用 Barn 搭本地多节点环境。
+content/cloud/cheap-vps/index.md,7,cloud/exit,/cloud/exit/,编辑精选,这是作者回答为什么不选大品牌云时引用的专栏，读者可以沿着其中的 Ahrefs 成本测算和 37signals 迁移记录，比较租机器与买硬件的长期支出。
+content/cloud/china-4b-data-leak/index.md,1,db/bad-mongo,/db/bad-mongo/,编辑精选,老冯在评论末尾点名推荐此文，其中迁移实时统计库时清洗异常文档的经历，交代了他评价 MongoDB 产品取舍的背景。
+content/cloud/china-4b-data-leak/index.md,2,cloud/dior-leak,/cloud/dior-leak/,编辑精选,迪奥能按客户名单发出短信，说明哪些资料外泄、哪些支付信息未受影响，恰好对照本案连数据库归谁都无法确认的困境。
+content/cloud/china-4b-data-leak/index.md,3,cloud/16b-credentials-leak,/cloud/16b-credentials-leak/,编辑精选,同一位 Cybernews 记者在这篇报道中解释了多份凭据集为何会重叠，有助于理解本文的记录条数与受影响人数之间的差别。
+content/cloud/china-4b-data-leak/index.md,4,cloud/oracle-cloud-leak,/cloud/oracle-cloud-leak/,编辑精选,Oracle 否认认证数据外泄，客户却从公开样本中认出了自己的数据，这给出了核对泄露来源的另一条线索。
+content/cloud/china-4b-data-leak/index.md,5,cloud/rds,/cloud/rds/,编辑精选,文中的安全性一节对照公网端口、弱密码和 VPN 堡垒机，具体解释了评论里“监听公网”和“未启用 Auth”各自意味着什么。
+content/cloud/china-4b-data-leak/index.md,6,cloud/aliyun-drive-bug,/cloud/aliyun-drive-bug/,编辑精选,云盘用户报告看到他人的照片缩略图，作者据此讨论何时应该停服止损，可接着思考本文实例下线后仍有哪些隐私风险。
+content/cloud/claude-outage/index.md,1,ai/trump-bans-anthropic,/ai/trump-bans-anthropic/,编辑精选,本文引过的前文收录了赫格塞斯的声明，也交代了 Anthropic 对大规模监控和自主武器划下的两条红线，可以还原用户转投 Claude 之前的争端。
+content/cloud/claude-outage/index.md,2,cloud/huawei-iam,/cloud/huawei-iam/,编辑精选,华为云国际站的登录失败恰逢 IAM 升级窗口，这篇把用户看到的症状、厂商确认的范围和仍待证实的根因逐项分开，适合对照本文的认证故障判断。
+content/cloud/claude-outage/index.md,3,cloud/openai-failure,/cloud/openai-failure/,编辑精选,OpenAI 的新遥测服务压垮了 Kubernetes 控制面，连 DNS 服务发现和回滚也受阻，可以对照 Claude 登录出错时模型 API 仍能响应的情形。
+content/cloud/claude-outage/index.md,4,cloud/ms-exchange-down,/cloud/ms-exchange-down/,编辑精选,微软最初也怀疑流量激增，随后发现健康检查摘掉了大批节点，原有请求就足以压垮剩余机器，给本文的容量推断提供了另一种解释过载的实例。
+content/cloud/claude-outage/index.md,5,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,本文讨论 Claude 停服与 AWS 异常是否有关。这篇复盘已确认的云端 DNS 故障怎样传到上层服务，可用来对照两种证据链。
+content/cloud/claude-outage/index.md,6,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,Cloudflare 曾因 Google Cloud 的依赖项而掉线；这次有双方时间线和官方复盘，能说明判断跨厂商故障关联需要什么证据。
+content/cloud/claude-outage/index.en.md,1,ai/trump-bans-anthropic,/en/ai/trump-bans-anthropic/,编辑精选,本文引过的前文收录了赫格塞斯的声明，也交代了 Anthropic 对大规模监控和自主武器划下的两条红线，可以还原用户转投 Claude 之前的争端。
+content/cloud/claude-outage/index.en.md,2,cloud/huawei-iam,/en/cloud/huawei-iam/,编辑精选,华为云国际站的登录失败恰逢 IAM 升级窗口，这篇把用户看到的症状、厂商确认的范围和仍待证实的根因逐项分开，适合对照本文的认证故障判断。
+content/cloud/claude-outage/index.en.md,3,cloud/openai-failure,/en/cloud/openai-failure/,编辑精选,OpenAI 的新遥测服务压垮了 Kubernetes 控制面，连 DNS 服务发现和回滚也受阻，可以对照 Claude 登录出错时模型 API 仍能响应的情形。
+content/cloud/claude-outage/index.en.md,4,cloud/ms-exchange-down,/en/cloud/ms-exchange-down/,编辑精选,微软最初也怀疑流量激增，随后发现健康检查摘掉了大批节点，原有请求就足以压垮剩余机器，给本文的容量推断提供了另一种解释过载的实例。
+content/cloud/claude-outage/index.en.md,5,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,本文讨论 Claude 停服与 AWS 异常是否有关。这篇复盘已确认的云端 DNS 故障怎样传到上层服务，可用来对照两种证据链。
+content/cloud/claude-outage/index.en.md,6,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,Cloudflare 曾因 Google Cloud 的依赖项而掉线；这次有双方时间线和官方复盘，能说明判断跨厂商故障关联需要什么证据。
+content/cloud/clawcloud-gone/index.md,1,cloud/cheap-vps,/cloud/cheap-vps/,编辑精选,这是开头点名的前篇，记录了同一台每月 18 美元的日本服务器当初从上海测得的延迟，以及作者当时推荐它的理由。
+content/cloud/clawcloud-gone/index.md,2,pg/learn-pg-fast,/pg/learn-pg-fast/,编辑精选,这就是文中提到的 PG 上手教程，读者可以接着看作者当初为何让初学者租一台 ClawCloud VPS，以及机器到手后怎么用 Pigsty 搭起练习环境。
+content/cloud/clawcloud-gone/index.md,3,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,文末的老冯评论写于 ClawCloud 刚出现时，当时它正以低价和搬瓦工、Linode 竞争，给这次关停补上了入场时的背景。
+content/cloud/clawcloud-gone/index.md,4,cloud/cloudflare,/cloud/cloudflare/,编辑精选,作者记下了把 Pigsty 网站部署到 Cloudflare Pages 的经过，以及实测的大陆访问体验，可与这次为低延迟自付大阪 VPS 月租的选择对照。
+content/cloud/clawcloud-gone/index.md,5,cloud/aliyun-dns,/cloud/aliyun-dns/,编辑精选,迁走服务器之后还要考虑谁来解析域名，这篇记下作者因查询限额更换权威 DNS 的经过，也提到了本文所托管的 pg.center。
+content/cloud/clawcloud-gone/index.md,6,cloud/cdn,/cloud/cdn/,编辑精选,同样是为大陆用户提供下载，这篇追到多个 CDN 节点各自回源，把一次软件包预热放大成 1 TB 流量，说明包月流量为何值得单独算账。
+content/cloud/clawcloud-gone/index.en.md,1,cloud/cheap-vps,/cloud/cheap-vps/,编辑精选,这是开头点名的前篇，记录了同一台每月 18 美元的日本服务器当初从上海测得的延迟，以及作者当时推荐它的理由。
+content/cloud/clawcloud-gone/index.en.md,2,pg/learn-pg-fast,/en/pg/learn-pg-fast/,编辑精选,这就是文中提到的 PG 上手教程，读者可以接着看作者当初为何让初学者租一台 ClawCloud VPS，以及机器到手后怎么用 Pigsty 搭起练习环境。
+content/cloud/clawcloud-gone/index.en.md,3,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,文末的老冯评论写于 ClawCloud 刚出现时，当时它正以低价和搬瓦工、Linode 竞争，给这次关停补上了入场时的背景。
+content/cloud/clawcloud-gone/index.en.md,4,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,作者记下了把 Pigsty 网站部署到 Cloudflare Pages 的经过，以及实测的大陆访问体验，可与这次为低延迟自付大阪 VPS 月租的选择对照。
+content/cloud/clawcloud-gone/index.en.md,5,cloud/aliyun-dns,/en/cloud/aliyun-dns/,编辑精选,迁走服务器之后还要考虑谁来解析域名，这篇记下作者因查询限额更换权威 DNS 的经过，也提到了本文所托管的 pg.center。
+content/cloud/clawcloud-gone/index.en.md,6,cloud/cdn,/en/cloud/cdn/,编辑精选,同样是为大陆用户提供下载，这篇追到多个 CDN 节点各自回源，把一次软件包预热放大成 1 TB 流量，说明包月流量为何值得单独算账。
+content/cloud/cloud-exit-2026/index.md,1,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,DHH 把七个应用迁走后，逐项算出沿用现成机架和供电省了多少钱，也交代了为什么账单上还剩 S3。
+content/cloud/cloud-exit-2026/index.md,2,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,要赶在合同到期前搬走近 6 PB 文件，37signals 即使用上 40 Gbit 专线也预留了至少三周，这解释了 DHH 为什么把延期成本算到每一天。
+content/cloud/cloud-exit-2026/index.md,3,cloud/uptime,/cloud/uptime/,编辑精选,37signals 给出了迁移当年 HEY 的实际可用率，并列出支撑它的技术栈，可以接着看七个应用搬家时服务究竟停了多久。
+content/cloud/cloud-exit-2026/index.md,4,cloud/finops,/cloud/finops/,编辑精选,作者把同一批负载在自建 Hadoop 和云上 ODPS 的开销摊开比较，给出了企业谈折扣时可以拿上桌的成本底账。
+content/cloud/cloud-exit-2026/index.md,5,cloud/s3,/cloud/s3/,编辑精选,文中把对象存储的容量费与取回、传输费用分开计算，读者可以据此判断自己的访问方式会怎样改变自建的回本门槛。
+content/cloud/cloud-exit-2026/index.md,6,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,如果老板担心下云后只能依赖一名 DBA，这篇具体解释了怎样把备份、变更回滚和故障演练交给接班人。
+content/cloud/cloud-exit-2026/index.md,7,db/long-live-silo,/db/long-live-silo/,编辑精选,Silo 的兼容性表逐项列出保留的 S3 API、磁盘格式和环境变量，解释了从 MinIO 换过去为什么能连已有数据一起接手。
+content/cloud/cloud-exit-2026/index.en.md,1,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,DHH 把七个应用迁走后，逐项算出沿用现成机架和供电省了多少钱，也交代了为什么账单上还剩 S3。
+content/cloud/cloud-exit-2026/index.en.md,2,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,要赶在合同到期前搬走近 6 PB 文件，37signals 即使用上 40 Gbit 专线也预留了至少三周，这解释了 DHH 为什么把延期成本算到每一天。
+content/cloud/cloud-exit-2026/index.en.md,3,cloud/uptime,/en/cloud/uptime/,编辑精选,37signals 给出了迁移当年 HEY 的实际可用率，并列出支撑它的技术栈，可以接着看七个应用搬家时服务究竟停了多久。
+content/cloud/cloud-exit-2026/index.en.md,4,cloud/finops,/en/cloud/finops/,编辑精选,作者把同一批负载在自建 Hadoop 和云上 ODPS 的开销摊开比较，给出了企业谈折扣时可以拿上桌的成本底账。
+content/cloud/cloud-exit-2026/index.en.md,5,cloud/s3,/en/cloud/s3/,编辑精选,文中把对象存储的容量费与取回、传输费用分开计算，读者可以据此判断自己的访问方式会怎样改变自建的回本门槛。
+content/cloud/cloud-exit-2026/index.en.md,6,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,如果老板担心下云后只能依赖一名 DBA，这篇具体解释了怎样把备份、变更回滚和故障演练交给接班人。
+content/cloud/cloud-exit-2026/index.en.md,7,db/long-live-silo,/en/db/long-live-silo/,编辑精选,Silo 的兼容性表逐项列出保留的 S3 API、磁盘格式和环境变量，解释了从 MinIO 换过去为什么能连已有数据一起接手。
+content/cloud/cloud-exit-faq/index.md,1,cloud/odyssey,/cloud/odyssey/,编辑精选,FAQ 开头一笔带过的采购和迁移，在这份逐次记录里可以看到实物和账本，包括两地机柜的配置，以及 Basecamp Classic 从 EKS、RDS 搬到戴尔服务器的经过。
+content/cloud/cloud-exit-faq/index.md,2,cloud/uptime,/cloud/uptime/,编辑精选,想知道双机房冗余在迁移当年表现如何，可以看 DHH 公布的 HEY 全年 99.99% 可用率，以及团队为何继续沿用 Linux、KVM 和 MySQL。
+content/cloud/cloud-exit-faq/index.md,3,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,长期合同到期后，DHH 用 2024 年的完整账单复核了五年省下 700 万美元的估算，也交代了沿用原有机柜和供电为何让节省额超出预期。
+content/cloud/cloud-exit-faq/index.md,4,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,应用搬完后还有客户文件留在 S3，这篇算出了四年长约的到期日、近 6 PB 的存量和 40 Gbit 专线怎样共同决定最后一批数据何时必须开搬。
+content/cloud/cloud-exit-faq/index.md,5,cloud/finops,/cloud/finops/,编辑精选,对于省下的硬件钱会不会被工资吃掉，探探给出一份可比的账，连两位 DBA、一位网工的工资和五年硬件摊销都算进了数据库成本。
+content/cloud/cloud-exit-faq/index.md,6,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 把新加坡机房的租金、电费和网络开销摊到每台服务器，再同当地的 EC2、EBS 比价，给出了另一家公司核算自购硬件成本的办法。
+content/cloud/cloud-rebels/index.md,1,cloud/debris,/cloud/debris/,作者手写,文末手写推荐的《云计算泥石流》把屠龙寓言里的收费手法拆成几笔账，从 EC2、S3 的获客价格一路讲到 EBS 和 RDS 的溢价。
+content/cloud/cloud-rebels/index.md,2,cloud/finops,/cloud/finops/,编辑精选,作者说下云的关键在数据库，这篇用探探的自建账本解释为什么无状态应用容易搬，而数据库迁移要先过质量和安全两关。
+content/cloud/cloud-rebels/index.md,3,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,想看文末提到的 Pigsty 怎样接手 RDS 的运维工作，可以从这篇的主备自动切换、备份和按时间点恢复读起。
+content/cloud/cloud-rebels/index.md,4,cloud/ecs,/cloud/ecs/,编辑精选,点评中“显著的影响”指向这次阿里云降价，文章逐项区分包年折扣和云盘价格，算出降价后用户实际要付多少钱。
+content/cloud/cloud-rebels/index.md,5,cloud/ebs,/cloud/ebs/,编辑精选,Ubicloud 强调托管 PostgreSQL 使用本地 NVMe，这篇把自购 SSD、云实例临时盘和 EBS 放在一起，比较其持久性、性能与价格。
+content/cloud/cloud-rebels/index.md,6,cloud/rds,/cloud/rds/,编辑精选,文中把自建成本与 RDS 相比，这篇给出每核每月的核算口径，也说明什么样的负载值得为托管和弹性付费。
+content/cloud/cloud-rebels/index.md,7,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,要追问作者为什么独挑 PostgreSQL，这篇用 Citus、TimescaleDB 等扩展的分析性能和适用场景说明一个数据库能承接哪些工作。
+content/cloud/cloudflare/index.md,1,cloud/cf-interview,/cloud/cf-interview/,编辑精选,作者在深圳圆桌上接着讲了 Pigsty 为什么选用 Cloudflare 分发软件包，又向 Cloudflare 团队追问它与 AWS 究竟在哪些业务上竞争。
+content/cloud/cloudflare/index.md,2,cloud/cdn,/cloud/cdn/,编辑精选,本文略过的腾讯云账单经历在这里有了来龙去脉：各 CDN 节点预热时分别回源，同一批软件包因此产生了 1 TB 流量。
+content/cloud/cloudflare/index.md,3,cloud/s3,/cloud/s3/,编辑精选,作者把几十 GB、需要海外分发的网站和在本地保存 TB 或 PB 数据的业务放在一起算账，解释什么规模适合用 R2、什么时候值得自建 MinIO。
+content/cloud/cloudflare/index.md,4,cloud/aliyun-dns,/cloud/aliyun-dns/,编辑精选,从一个域名触及阿里云免费解析限额，到五个域名切换权威 DNS，作者记录了网站托管之后又把哪一层交给 Cloudflare，以及怎样切换。
+content/cloud/cloudflare/index.md,5,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,一次 ClickHouse 权限变更让反爬特征文件超出代理能处理的大小，复盘展示了把网站入口交给 Cloudflare 后，源站正常也可能无法对外服务的原因。
+content/cloud/cloudflare/index.md,6,cloud/finops,/cloud/finops/,编辑精选,探探把 PostgreSQL 和 Redis 放在托管机房，只为 CDN 等少数业务使用公有云，其人力、硬件和网电开支给出了本文混合部署思路的一本实账。
+content/cloud/cloudflare/index.md,7,cloud/profit,/cloud/profit/,编辑精选,本文末段指向这篇文章，它从 IDC 低价出售计算资源和开源软件接手数据库运维两方面，解释了传统公有云的利润空间怎样受到挤压。
+content/cloud/cloudflare/index.en.md,1,cloud/cf-interview,/en/cloud/cf-interview/,编辑精选,作者在深圳圆桌上接着讲了 Pigsty 为什么选用 Cloudflare 分发软件包，又向 Cloudflare 团队追问它与 AWS 究竟在哪些业务上竞争。
+content/cloud/cloudflare/index.en.md,2,cloud/cdn,/en/cloud/cdn/,编辑精选,本文略过的腾讯云账单经历在这里有了来龙去脉：各 CDN 节点预热时分别回源，同一批软件包因此产生了 1 TB 流量。
+content/cloud/cloudflare/index.en.md,3,cloud/s3,/en/cloud/s3/,编辑精选,作者把几十 GB、需要海外分发的网站和在本地保存 TB 或 PB 数据的业务放在一起算账，解释什么规模适合用 R2、什么时候值得自建 MinIO。
+content/cloud/cloudflare/index.en.md,4,cloud/aliyun-dns,/en/cloud/aliyun-dns/,编辑精选,从一个域名触及阿里云免费解析限额，到五个域名切换权威 DNS，作者记录了网站托管之后又把哪一层交给 Cloudflare，以及怎样切换。
+content/cloud/cloudflare/index.en.md,5,cloud/cf-ck-down,/en/cloud/cf-ck-down/,编辑精选,一次 ClickHouse 权限变更让反爬特征文件超出代理能处理的大小，复盘展示了把网站入口交给 Cloudflare 后，源站正常也可能无法对外服务的原因。
+content/cloud/cloudflare/index.en.md,6,cloud/finops,/en/cloud/finops/,编辑精选,探探把 PostgreSQL 和 Redis 放在托管机房，只为 CDN 等少数业务使用公有云，其人力、硬件和网电开支给出了本文混合部署思路的一本实账。
+content/cloud/cloudflare/index.en.md,7,cloud/profit,/en/cloud/profit/,编辑精选,本文末段指向这篇文章，它从 IDC 低价出售计算资源和开源软件接手数据库运维两方面，解释了传统公有云的利润空间怎样受到挤压。
+content/cloud/cvv-leak/index.md,1,cloud/meituan-cvv-complaint,/cloud/meituan-cvv-complaint/,编辑精选,这是次日的直接后续，刊出了美团否认存储外卡 CVV 的投诉原文，也交代了作者对平台归属的回应。
+content/cloud/cvv-leak/index.md,2,cloud/aliyun-drive-bug,/cloud/aliyun-drive-bug/,编辑精选,这是作者在正文和文末都点名的案例，文中分开叙述了群友看到他人照片缩略图的反馈、作者自己的复现结果，以及他为何主张停服止损。
+content/cloud/cvv-leak/index.md,3,cloud/dior-leak,/cloud/dior-leak/,编辑精选,迪奥给客户的通知具体区分了泄露的个人资料与涉事数据库没有保存的银行卡信息，可对照理解本文为何紧盯 CVV 是否落库。
+content/cloud/cvv-leak/index.md,4,cloud/oracle-cloud-leak,/cloud/oracle-cloud-leak/,编辑精选,Oracle 否认认证数据泄露后，有客户从公开样本中认出了自己的记录，可对照本文思考怎样验证一项遭到否认的泄露指控。
+content/cloud/cvv-leak/index.md,5,cloud/china-4b-data-leak,/cloud/china-4b-data-leak/,编辑精选,研究者在公开数据库里发现了微信和支付宝明细，却未能确认数据库归属，正好回应本文从共同绑卡平台追溯泄露源头的难题。
+content/cloud/cvv-leak/index.md,6,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,这篇文末手选文章逐项比对腾讯云首份公告和客户实际遇到的故障，示范了如何核对平台披露的影响范围。
+content/cloud/cvv-leak/index.md,7,cloud/s3-scam,/cloud/s3-scam/,编辑精选,这篇文末手选文章从一张异常账单出发，用请求日志和客服答复还原陌生账户的请求为何会让桶主付费。
+content/cloud/data-sovereignty-manifesto/index.md,1,cloud/slack-exit,/cloud/slack-exit/,编辑精选,Slack 工作区停用后，连管理员也进不了自助导出后台，这个案例说明第七节的迁移权为何需要在停服前就能行使。
+content/cloud/data-sovereignty-manifesto/index.md,2,cloud/paradigm,/cloud/paradigm/,编辑精选,本地优先软件把数据存在用户自己的硬件上，同时保留同步和协作功能，具体回答了掌控数据后如何继续享受云的便利。
+content/cloud/data-sovereignty-manifesto/index.md,3,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,Pigsty 把数据库高可用、监控和备份写进标准配置与运维手册，让读者看到负责搭建的人离职后，团队如何仍有能力自己运行系统。
+content/cloud/data-sovereignty-manifesto/index.md,4,ai/open-weight,/ai/open-weight/,编辑精选,从闭源 API 的零保留承诺到硬盘上的模型权重，文中逐项比较供应商改约后用户还能掌控什么，把运行权的问题延伸到模型本身。
+content/cloud/data-sovereignty-manifesto/index.md,5,cloud/s3,/cloud/s3/,编辑精选,有些对象存储档位的主要收费发生在取回数据时，正好解释了第三节所说的进平台和离开平台为何代价不同。
+content/cloud/data-sovereignty-manifesto/index.md,6,ai/agi-is-coming,/ai/agi-is-coming/,编辑精选,作者把土地换成算力与模型权重，把贵族身份换成合作伙伴名单，接着追问第五节的阶层固化如何发生在模型准入这一关。
+content/cloud/data-sovereignty-manifesto/index.en.md,1,cloud/slack-exit,/en/cloud/slack-exit/,编辑精选,Slack 工作区停用后，连管理员也进不了自助导出后台，这个案例说明第七节的迁移权为何需要在停服前就能行使。
+content/cloud/data-sovereignty-manifesto/index.en.md,2,cloud/paradigm,/en/cloud/paradigm/,编辑精选,本地优先软件把数据存在用户自己的硬件上，同时保留同步和协作功能，具体回答了掌控数据后如何继续享受云的便利。
+content/cloud/data-sovereignty-manifesto/index.en.md,3,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,Pigsty 把数据库高可用、监控和备份写进标准配置与运维手册，让读者看到负责搭建的人离职后，团队如何仍有能力自己运行系统。
+content/cloud/data-sovereignty-manifesto/index.en.md,4,ai/open-weight,/en/ai/open-weight/,编辑精选,从闭源 API 的零保留承诺到硬盘上的模型权重，文中逐项比较供应商改约后用户还能掌控什么，把运行权的问题延伸到模型本身。
+content/cloud/data-sovereignty-manifesto/index.en.md,5,cloud/s3,/en/cloud/s3/,编辑精选,有些对象存储档位的主要收费发生在取回数据时，正好解释了第三节所说的进平台和离开平台为何代价不同。
+content/cloud/data-sovereignty-manifesto/index.en.md,6,ai/agi-is-coming,/en/ai/agi-is-coming/,编辑精选,作者把土地换成算力与模型权重，把贵族身份换成合作伙伴名单，接着追问第五节的阶层固化如何发生在模型准入这一关。
+content/cloud/dba-vs-rds/index.md,1,cloud/is-dba-good-job,/cloud/is-dba-good-job/,编辑精选,作者在这篇早期文章里已经问过云会不会淘汰 DBA，并借数据库可靠性工程师（DRE）说明日常维护减少后，哪些职责还需要人承担。
+content/cloud/dba-vs-rds/index.md,2,cloud/rds,/cloud/rds/,编辑精选,正文“摇钱树”处引用的这篇文章列出了同规格 PostgreSQL 自建和托管的报价，也指出了自动建索引与推动业务团队改表结构之间的差别。
+content/cloud/dba-vs-rds/index.md,3,cloud/rds-failure,/cloud/rds-failure/,编辑精选,这篇复盘直接引用本文的共享 DBA 设想，并记录了 WAL 堆积时，客户、外部 DBA 和云工单工程师分别怎样参与诊断和处置。
+content/cloud/dba-vs-rds/index.md,4,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,正文介绍 Pigsty 时引用的演讲具体展示了如何从一份配置清单部署 PostgreSQL，以及自动故障切换和时间点恢复如何接手原先由 DBA 完成的工作。
+content/cloud/dba-vs-rds/index.md,5,cloud/smile,/cloud/smile/,编辑精选,沿着正文“智力带宽”的引文，可以看到作者在探探把运维工作自动化的经历，以及他为什么认为公司对岗位的态度会影响 DBA 是否愿意动手做自动化。
+content/cloud/dba-vs-rds/index.md,6,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,当企业担心自建数据库后老师傅一走就没人接手，这篇用标准化的备份、高可用配置和独立技术监理，解释日常交接与专家兜底如何分工。
+content/cloud/dba-vs-rds/index.md,7,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,文末提到的 DHH 在这篇问答里亲自说明了团队何时请 Percona 的 MySQL 专家帮忙，给出了下云后按需购买专家服务的实例。
+content/cloud/dba-vs-rds/index.md,8,ai/dba-agent-body,/ai/dba-agent-body/,编辑精选,本文设想用大模型接手少量剩余的专家工作，后来的 D-Bot 案例展示了模型怎样在 Pigsty 环境里诊断故障、给出根因和处置建议。
+content/cloud/dba-vs-rds/index.en.md,1,cloud/is-dba-good-job,/en/cloud/is-dba-good-job/,编辑精选,作者在这篇早期文章里已经问过云会不会淘汰 DBA，并借数据库可靠性工程师（DRE）说明日常维护减少后，哪些职责还需要人承担。
+content/cloud/dba-vs-rds/index.en.md,2,cloud/rds,/en/cloud/rds/,编辑精选,正文“摇钱树”处引用的这篇文章列出了同规格 PostgreSQL 自建和托管的报价，也指出了自动建索引与推动业务团队改表结构之间的差别。
+content/cloud/dba-vs-rds/index.en.md,3,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,这篇复盘直接引用本文的共享 DBA 设想，并记录了 WAL 堆积时，客户、外部 DBA 和云工单工程师分别怎样参与诊断和处置。
+content/cloud/dba-vs-rds/index.en.md,4,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,正文介绍 Pigsty 时引用的演讲具体展示了如何从一份配置清单部署 PostgreSQL，以及自动故障切换和时间点恢复如何接手原先由 DBA 完成的工作。
+content/cloud/dba-vs-rds/index.en.md,5,cloud/smile,/en/cloud/smile/,编辑精选,沿着正文“智力带宽”的引文，可以看到作者在探探把运维工作自动化的经历，以及他为什么认为公司对岗位的态度会影响 DBA 是否愿意动手做自动化。
+content/cloud/dba-vs-rds/index.en.md,6,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,当企业担心自建数据库后老师傅一走就没人接手，这篇用标准化的备份、高可用配置和独立技术监理，解释日常交接与专家兜底如何分工。
+content/cloud/dba-vs-rds/index.en.md,7,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,文末提到的 DHH 在这篇问答里亲自说明了团队何时请 Percona 的 MySQL 专家帮忙，给出了下云后按需购买专家服务的实例。
+content/cloud/dba-vs-rds/index.en.md,8,ai/dba-agent-body,/en/ai/dba-agent-body/,编辑精选,本文设想用大模型接手少量剩余的专家工作，后来的 D-Bot 案例展示了模型怎样在 Pigsty 环境里诊断故障、给出根因和处置建议。
+content/cloud/debris/index.md,1,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 把两座机房的带宽、电力和五年硬件折旧逐项加回预算，可以看清导读中“五千万元”的估算是怎样得出的。
+content/cloud/debris/index.md,2,cloud/finops,/cloud/finops/,编辑精选,SACC 演讲把探探机房的核月成本和云服务器报价放到一起，解释了为什么即使清掉闲置资源，账单仍可能降不下来。
+content/cloud/debris/index.md,3,cloud/profit,/cloud/profit/,编辑精选,文中云盘卖得贵、国内云厂商却赚得少的疑问，在这里可以从低毛利 IaaS 和高毛利 PaaS 各占多少收入接着算下去。
+content/cloud/debris/index.md,4,cloud/sla,/cloud/sla/,编辑精选,以每月 3 美元的 AWS 实例为例，原文算出了中断数小时能换回多少服务抵扣，也说明用户必须怎样举证。
+content/cloud/debris/index.md,5,cloud/ebs,/cloud/ebs/,编辑精选,原文把 3.2 TB 企业级 SSD 的买断价同 AWS io2 和阿里云 ESSD PL3 的租价对齐，读者可以检验“百倍溢价”的比较基准。
+content/cloud/debris/index.md,6,cloud/rds,/cloud/rds/,编辑精选,自建 PostgreSQL 和托管 RDS 的年费表分别列出了内存、磁盘和高可用配置，可以核对导读里哪些成本确实可比。
+content/cloud/debris/index.md,7,cloud/paradigm,/cloud/paradigm/,编辑精选,沿着文末“垄断不了软件，垄断专家也可以”的论点，这篇以 Pigsty 替代托管 PostgreSQL 为例，讨论运维经验如何做进本地软件。
+content/cloud/debris/index.md,8,cloud/cdn,/cloud/cdn/,编辑精选,作者追查一次软件包预热产生的境外流量账单，发现各 CDN 节点都会回源，补上了导读列出却未展开的网络计费案例。
+content/cloud/debris/index.en.md,1,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 把两座机房的带宽、电力和五年硬件折旧逐项加回预算，可以看清导读中“五千万元”的估算是怎样得出的。
+content/cloud/debris/index.en.md,2,cloud/finops,/en/cloud/finops/,编辑精选,SACC 演讲把探探机房的核月成本和云服务器报价放到一起，解释了为什么即使清掉闲置资源，账单仍可能降不下来。
+content/cloud/debris/index.en.md,3,cloud/profit,/en/cloud/profit/,编辑精选,文中云盘卖得贵、国内云厂商却赚得少的疑问，在这里可以从低毛利 IaaS 和高毛利 PaaS 各占多少收入接着算下去。
+content/cloud/debris/index.en.md,4,cloud/sla,/en/cloud/sla/,编辑精选,以每月 3 美元的 AWS 实例为例，原文算出了中断数小时能换回多少服务抵扣，也说明用户必须怎样举证。
+content/cloud/debris/index.en.md,5,cloud/ebs,/en/cloud/ebs/,编辑精选,原文把 3.2 TB 企业级 SSD 的买断价同 AWS io2 和阿里云 ESSD PL3 的租价对齐，读者可以检验“百倍溢价”的比较基准。
+content/cloud/debris/index.en.md,6,cloud/rds,/en/cloud/rds/,编辑精选,自建 PostgreSQL 和托管 RDS 的年费表分别列出了内存、磁盘和高可用配置，可以核对导读里哪些成本确实可比。
+content/cloud/debris/index.en.md,7,cloud/paradigm,/en/cloud/paradigm/,编辑精选,沿着文末“垄断不了软件，垄断专家也可以”的论点，这篇以 Pigsty 替代托管 PostgreSQL 为例，讨论运维经验如何做进本地软件。
+content/cloud/debris/index.en.md,8,cloud/cdn,/en/cloud/cdn/,编辑精选,作者追查一次软件包预热产生的境外流量账单，发现各 CDN 节点都会回源，补上了导读列出却未展开的网络计费案例。
+content/cloud/deepseek-cert-error/index.md,1,ai/deepseek-db-exposed,/ai/deepseek-db-exposed/,作者手写,文末提到的上一起事件，在 Wiz 的披露中有完整经过：DeepSeek 的 ClickHouse 未要求身份验证，日志中的聊天记录和密钥随之暴露。
+content/cloud/deepseek-cert-error/index.md,2,cloud/zhihu-outage,/cloud/zhihu-outage/,编辑精选,知乎故障一文直接回引了 DeepSeek 的案例，并借 EdgeOne 的 525 错误解释 CDN 回源握手失败与浏览器直接收到无效证书的区别。
+content/cloud/deepseek-cert-error/index.md,3,cloud/apple-music-cert,/cloud/apple-music-cert/,编辑精选,DeepSeek 把测试证书发到了官网，Apple Music 则在证书到期时中断，两篇对照能看出上线前检查和到期续签各管哪一步。
+content/cloud/deepseek-cert-error/index.md,4,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,DeepSeek 出事时 www 子域名仍能访问，阿里云的 aliyuncs.com 解析异常却波及对象存储等多个子域名，两案的影响范围恰好可以对照。
+content/cloud/deepseek-cert-error/index.md,5,cloud/openai-failure,/cloud/openai-failure/,编辑精选,本文结尾谈 AI 公司为何也需要运维，OpenAI 的复盘给了一个具体例子：新监控压垮 Kubernetes 控制面，连回滚也受阻。
+content/cloud/developers-are-db-users/index.md,1,cloud/no-dba-bullshit,/cloud/no-dba-bullshit/,编辑精选,冯若航专文回应马工在文末提到的《再论为什么你不应该招 DBA》，用交付速度与系统稳定性的取舍来质疑他的招聘模型。
+content/cloud/developers-are-db-users/index.md,2,db/need-dba-not-kernel,/db/need-dba-not-kernel/,编辑精选,这篇文章回引本文并接过大巴司机的比喻，解释为什么按手册操作 Oracle 和为 PostgreSQL 组装高可用、备份系统需要不同的本领。
+content/cloud/developers-are-db-users/index.md,3,cloud/rds,/cloud/rds/,编辑精选,这篇针对马工《你怎么还在招聘 DBA》的回应，用自动建索引和推动业务团队改表结构两个例子，讨论自治数据库能接手哪一层工作。
+content/cloud/developers-are-db-users/index.md,4,cloud/dba-vs-rds,/cloud/dba-vs-rds/,编辑精选,马工写到四千多名开发者背后只有两名 DBRE，这篇从建设和维护两个阶段解释了管控软件怎样让少数专家支撑更多数据库。
+content/cloud/developers-are-db-users/index.md,5,db/airport-taxi-db,/db/airport-taxi-db/,编辑精选,马工提到合同采购和线上用库可能是两回事，这篇给出办公 OA 应付检查、生产系统照用 PostgreSQL 的例子。
+content/cloud/developers-are-db-users/index.md,6,cloud/is-dba-good-job,/cloud/is-dba-good-job/,编辑精选,这篇沿着马工结尾的职业问题往下追，具体讨论云平台接手备份、恢复和置备后，查询调优与数据建模由谁承担。
+content/cloud/dhh-s3-migration/index.md,1,cloud/s3,/cloud/s3/,作者手写,想弄清评论里“三个数量级”指什么，可以接着读这里对 S3 首字节延迟和本地 NVMe 读写延迟的比较，以及作者在探探维护 25 PB MinIO 的经历。
+content/cloud/dhh-s3-migration/index.md,2,cloud/odyssey,/cloud/odyssey/,作者手写,从最早把 S3 单列预算，到用 KVM、Docker 和 MRSK 搬回七个应用，这份按日期编排的迁移日志补齐了搬文件以前的工程经过。
+content/cloud/dhh-s3-migration/index.md,3,cloud/uptime,/cloud/uptime/,作者手写,DHH 用 HEY 迁移当年的可用率和 Basecamp 2 的停机记录，回答了读者算完硬件账后还会问的问题：客户能否照常使用服务？
+content/cloud/dhh-s3-migration/index.md,4,cloud/ahrefs-saving,/cloud/ahrefs-saving/,作者手写,Ahrefs 把机柜、电费、网络和硬件折旧摊到每台机器，再按双副本折算可用容量，给想复算本文回本周期的读者提供了另一份账本。
+content/cloud/dhh-s3-migration/index.md,5,cloud/cloud-exit-2026,/cloud/cloud-exit-2026/,编辑精选,这篇后续交代了那批 S3 数据如何在免费迁出窗口搬完，也记下 DHH 一年后再给同一套全闪阵列询价时看到了什么。
+content/cloud/dhh-s3-migration/index.md,6,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,七个应用先迁走后，37signals 剩下的云账单全是 S3，这份上一年度的账本解释了为什么文件必须等四年长约到期才搬。
+content/cloud/dhh-s3-migration/index.md,7,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,本文一句带过两个数据中心之间的同步，FAQ 具体讲了谁负责上架换件，以及任一机房如何独立承接全部负载。
+content/cloud/digoal-leave-aliyun/index.md,1,cloud/qwen-leave,/cloud/qwen-leave/,编辑精选,作者在开头提到的千问旧文记录了林俊旸和多位研究员的离开，也交代了用日活考核基础模型团队的争议。
+content/cloud/digoal-leave-aliyun/index.md,2,pg/pg-turns-30,/pg/pg-turns-30/,编辑精选,离职后的三十周年直播里，德哥亲口回忆当年在 DTCC 给陌生听众讲 PG，也解释了他为什么给国内社区的贡献打负分。
+content/cloud/digoal-leave-aliyun/index.md,3,cloud/rds-failure,/cloud/rds-failure/,编辑精选,一次阿里云 RDS 内存扩容引发主从故障，复盘写到用户为何绕过工单到社区找德哥，正好接上“找德哥管用”这一节。
+content/cloud/digoal-leave-aliyun/index.md,4,pg/pg-vs-mysql-2026,/pg/pg-vs-mysql-2026/,编辑精选,文中分别交代了 MySQL 与 PG 实例比为 10:1 和约 5:1 的说法出自谁，有助于理解本文为何给出一个区间。
+content/cloud/digoal-leave-aliyun/index.md,5,db/ai-dba-job,/db/ai-dba-job/,编辑精选,本文设想德哥独立做咨询，这篇圆桌记录点名以他为例，说明一个顾问怎样用 Pigsty 交付、用 Agent 处理常规问题，再亲自兜底。
+content/cloud/digoal-leave-aliyun/index.md,6,db/domestic-db-any-good,/db/domestic-db-any-good/,编辑精选,作者在 PolarDB 大会上看到向量检索演示和 CXL 内存池，这些具体例子补充了他在国产化资质之外看好这条产品线的理由。
+content/cloud/digoal-leave-aliyun/index.md,7,pg/duckdb-fdw-1-0,/pg/duckdb-fdw-1-0/,编辑精选,扩展作者回忆德哥如何试用并撰文介绍 duckdb_fdw，还最早发现了 glibc 兼容问题，写出了技术布道给一个小项目带来的实际帮助。
+content/cloud/digoal-leave-aliyun/index.en.md,1,cloud/qwen-leave,/en/cloud/qwen-leave/,编辑精选,作者在开头提到的千问旧文记录了林俊旸和多位研究员的离开，也交代了用日活考核基础模型团队的争议。
+content/cloud/digoal-leave-aliyun/index.en.md,2,pg/pg-turns-30,/en/pg/pg-turns-30/,编辑精选,离职后的三十周年直播里，德哥亲口回忆当年在 DTCC 给陌生听众讲 PG，也解释了他为什么给国内社区的贡献打负分。
+content/cloud/digoal-leave-aliyun/index.en.md,3,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,一次阿里云 RDS 内存扩容引发主从故障，复盘写到用户为何绕过工单到社区找德哥，正好接上“找德哥管用”这一节。
+content/cloud/digoal-leave-aliyun/index.en.md,4,pg/pg-vs-mysql-2026,/en/pg/pg-vs-mysql-2026/,编辑精选,文中分别交代了 MySQL 与 PG 实例比为 10:1 和约 5:1 的说法出自谁，有助于理解本文为何给出一个区间。
+content/cloud/digoal-leave-aliyun/index.en.md,5,db/ai-dba-job,/en/db/ai-dba-job/,编辑精选,本文设想德哥独立做咨询，这篇圆桌记录点名以他为例，说明一个顾问怎样用 Pigsty 交付、用 Agent 处理常规问题，再亲自兜底。
+content/cloud/digoal-leave-aliyun/index.en.md,6,db/domestic-db-any-good,/db/domestic-db-any-good/,编辑精选,作者在 PolarDB 大会上看到向量检索演示和 CXL 内存池，这些具体例子补充了他在国产化资质之外看好这条产品线的理由。
+content/cloud/digoal-leave-aliyun/index.en.md,7,pg/duckdb-fdw-1-0,/pg/duckdb-fdw-1-0/,编辑精选,扩展作者回忆德哥如何试用并撰文介绍 duckdb_fdw，还最早发现了 glibc 兼容问题，写出了技术布道给一个小项目带来的实际帮助。
+content/cloud/dior-leak/index.md,1,cloud/china-4b-data-leak,/cloud/china-4b-data-leak/,编辑精选,研究员亲眼见到一个未设密码的数据库暴露在公网上，却未能确认库主是谁，这个案例正好回应迪奥一案里配置失当的猜测需要什么证据。
+content/cloud/dior-leak/index.md,2,cloud/16b-credentials-leak,/cloud/16b-credentials-leak/,编辑精选,这篇在开头推荐了迪奥一文，并从信息窃取木马留下的账号记录解释了本文在 Hot Topic 案例中提到的风险：员工凭据外泄后，多因素认证为何重要。
+content/cloud/dior-leak/index.md,3,cloud/oracle-cloud-leak,/cloud/oracle-cloud-leak/,编辑精选,迪奥一案讨论租户如何管理账号，Oracle 一案则记下客户从泄露样本认出自己的数据、云厂商否认泄露的分歧，把视角转向认证服务提供方。
+content/cloud/dior-leak/index.md,4,pg/pg-anonymizer,/pg/pg-anonymizer/,编辑精选,迪奥列出的外泄字段包括姓名、电话和地址，这篇用 PostgreSQL 的遮罩规则和匿名转储演示了怎样在提供数据副本时隐去个人身份。
+content/cloud/dior-leak/index.md,5,cloud/blackwall,/cloud/blackwall/,编辑精选,文中的 Supabase 案例说明，数据库即使交给云厂商托管，公网端点缺少行级访问控制仍可能让客户记录暴露。
+content/cloud/dior-leak/index.md,6,cloud/exit,/cloud/exit/,编辑精选,本文开头的“阿里云”链接通向这个专栏，其中按日期并列收录了迪奥、硬编码密码泄漏和 Oracle 认证数据事件，方便追读同一时期的报道。
+content/cloud/drop-rds/index.md,1,cloud/is-dba-good-job,/cloud/is-dba-good-job/,编辑精选,开篇点名的上一篇把应急抢救和验证备份列为 DBA 的职责，结尾关于重大云故障会不会让 DBA 再度吃香的设问，正是本文的起点。
+content/cloud/drop-rds/index.md,2,pg/backup-plan,/pg/backup-plan/,编辑精选,本文用延迟从库争取找回误删数据的时间，这篇接着讲如何用 pg_receivewal 接收日志，以及何时从备库取回数据、何时把备库推进到指定位点再升主。
+content/cloud/drop-rds/index.md,3,pg/backup-overview,/pg/backup-overview/,编辑精选,想知道怎样停在误删前的那一刻，可以接着看这篇的连续归档示例，从制作基础备份、检查 WAL 归档一直走到指定恢复时间线。
+content/cloud/drop-rds/index.md,4,pigsty/v3.6,/pigsty/v3.6/,编辑精选,本文介绍了在主库之外找回误删数据的思路，后来的 Pigsty v3.6 演示如何用 pgsql-pitr 在独立实例上恢复，再把需要的数据导回业务库。
+content/cloud/drop-rds/index.md,5,cloud/rds-failure,/cloud/rds-failure/,编辑精选,作者在这篇复盘中再次提到本文向德哥求助的经过，并记录了另一次 RDS 扩容后主从双双宕机、WAL 归档卡住时的工单处理过程。
+content/cloud/drop-rds/index.md,6,db/drop-5tb-polardb,/db/drop-5tb-polardb/,编辑精选,这篇回引本文，记录了一套单机 PolarDB 丢失 5 TB 数据后，专家在没有备份、数据字典也已丢失的情况下如何接手抢救。
+content/cloud/drop-rds/index.md,7,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,本文提到把冷备放到异地，UniSuper 的事故进一步说明备份放在哪里才算独立：同一订阅下两个地区的副本一起被删，另一家供应商的备份才帮上了忙。
+content/cloud/drop-rds/index.en.md,1,cloud/is-dba-good-job,/en/cloud/is-dba-good-job/,编辑精选,开篇点名的上一篇把应急抢救和验证备份列为 DBA 的职责，结尾关于重大云故障会不会让 DBA 再度吃香的设问，正是本文的起点。
+content/cloud/drop-rds/index.en.md,2,pg/backup-plan,/en/pg/backup-plan/,编辑精选,本文用延迟从库争取找回误删数据的时间，这篇接着讲如何用 pg_receivewal 接收日志，以及何时从备库取回数据、何时把备库推进到指定位点再升主。
+content/cloud/drop-rds/index.en.md,3,pg/backup-overview,/en/pg/backup-overview/,编辑精选,想知道怎样停在误删前的那一刻，可以接着看这篇的连续归档示例，从制作基础备份、检查 WAL 归档一直走到指定恢复时间线。
+content/cloud/drop-rds/index.en.md,4,pigsty/v3.6,/en/pigsty/v3.6/,编辑精选,本文介绍了在主库之外找回误删数据的思路，后来的 Pigsty v3.6 演示如何用 pgsql-pitr 在独立实例上恢复，再把需要的数据导回业务库。
+content/cloud/drop-rds/index.en.md,5,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,作者在这篇复盘中再次提到本文向德哥求助的经过，并记录了另一次 RDS 扩容后主从双双宕机、WAL 归档卡住时的工单处理过程。
+content/cloud/drop-rds/index.en.md,6,db/drop-5tb-polardb,/en/db/drop-5tb-polardb/,编辑精选,这篇回引本文，记录了一套单机 PolarDB 丢失 5 TB 数据后，专家在没有备份、数据字典也已丢失的情况下如何接手抢救。
+content/cloud/drop-rds/index.en.md,7,cloud/gcp-unisuper,/en/cloud/gcp-unisuper/,编辑精选,本文提到把冷备放到异地，UniSuper 的事故进一步说明备份放在哪里才算独立：同一订阅下两个地区的副本一起被删，另一家供应商的备份才帮上了忙。
+content/cloud/ebs/index.md,1,cloud/profit,/cloud/profit/,作者手写,云盘可以卖出高溢价，云厂商为什么还会亏钱？这篇接着算 IaaS 价格战和 PaaS 开源替代分别挤掉了哪一部分利润。
+content/cloud/ebs/index.md,2,cloud/rds,/cloud/rds/,编辑精选,本文的 RDS 价格表出自这篇核算，它列出多可用区 PostgreSQL 配上 3.2 TB、8 万 IOPS 的 io1 云盘后，存储占了多少账单。
+content/cloud/ebs/index.md,3,cloud/sla,/cloud/sla/,编辑精选,沿着本文提到的腾讯云创业公司数据丢失事件，可以看清数据能否找回、停机多久能索赔、代金券能赔多少是三个不同的问题。
+content/cloud/ebs/index.md,4,cloud/s3,/cloud/s3/,编辑精选,本文把 S3 当作廉价获客的入口，后续文章用 NVMe 配 MinIO 重算容量单价与读取延迟，重新检验了这个前提。
+content/cloud/ebs/index.md,5,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 把本地双副本折为一半的 gp3 计费容量，并单列未计入的 IOPS 费用，给出了按相同可用容量比较云盘和自购盘的实例。
+content/cloud/ebs/index.md,6,pigsty/v2.0-launch,/pigsty/v2.0-launch/,编辑精选,文中点名的 Pigsty 在这篇发布演讲里交代了两套机制：硬件故障由高可用集群接管，误删数据则靠时间点恢复。
+content/cloud/ebs/index.md,7,cloud/paradigm,/cloud/paradigm/,编辑精选,这篇把 RDS 拆成开源内核、管控软件、托管硬件和共享 DBA，解释了其中哪些能力可以随数据库一起搬回本地。
+content/cloud/ebs/index.md,8,cloud/cdn,/cloud/cdn/,编辑精选,作者给软件包做 CDN 预热后收到了境外流量账单，原先购买的境内流量包无法抵扣，展示了另一种低价上手后才显现的成本。
+content/cloud/ebs/index.en.md,1,cloud/rds,/en/cloud/rds/,编辑精选,本文的 RDS 价格表出自这篇核算，它列出多可用区 PostgreSQL 配上 3.2 TB、8 万 IOPS 的 io1 云盘后，存储占了多少账单。
+content/cloud/ebs/index.en.md,2,cloud/sla,/en/cloud/sla/,编辑精选,沿着本文提到的腾讯云创业公司数据丢失事件，可以看清数据能否找回、停机多久能索赔、代金券能赔多少是三个不同的问题。
+content/cloud/ebs/index.en.md,3,cloud/s3,/en/cloud/s3/,编辑精选,本文把 S3 当作廉价获客的入口，后续文章用 NVMe 配 MinIO 重算容量单价与读取延迟，重新检验了这个前提。
+content/cloud/ebs/index.en.md,4,cloud/ahrefs-saving,/en/cloud/ahrefs-saving/,编辑精选,Ahrefs 把本地双副本折为一半的 gp3 计费容量，并单列未计入的 IOPS 费用，给出了按相同可用容量比较云盘和自购盘的实例。
+content/cloud/ebs/index.en.md,5,pigsty/v2.0-launch,/pigsty/v2.0-launch/,编辑精选,文中点名的 Pigsty 在这篇发布演讲里交代了两套机制：硬件故障由高可用集群接管，误删数据则靠时间点恢复。
+content/cloud/ebs/index.en.md,6,cloud/paradigm,/en/cloud/paradigm/,编辑精选,这篇把 RDS 拆成开源内核、管控软件、托管硬件和共享 DBA，解释了其中哪些能力可以随数据库一起搬回本地。
+content/cloud/ebs/index.en.md,7,cloud/profit,/en/cloud/profit/,编辑精选,云盘可以卖出高溢价，云厂商为什么还会亏钱？这篇接着算 IaaS 价格战和 PaaS 开源替代分别挤掉了哪一部分利润。
+content/cloud/ebs/index.en.md,8,cloud/cdn,/en/cloud/cdn/,编辑精选,作者给软件包做 CDN 预热后收到了境外流量账单，原先购买的境内流量包无法抵扣，展示了另一种低价上手后才显现的成本。
+content/cloud/ecs/index.md,1,cloud/ebs,/cloud/ebs/,编辑精选,本文选 PL3 作为本地 NVMe 的对照，这篇拿同一供应商的企业盘比较延迟、IOPS 和租售成本，也回应了网络块存储多副本值多少钱的问题。
+content/cloud/ecs/index.md,2,cloud/bonus,/cloud/bonus/,编辑精选,这里可以追溯每核每月自建成本的来历，作者分别列出了 DHH 的戴尔采购配置和探探的五年总成本，还交代了机位、网电与代维怎样摊到每个核上。
+content/cloud/ecs/index.md,3,cloud/rds,/cloud/rds/,编辑精选,把本文分开核算的算力和云盘放回生产数据库，这篇用带 3.2 TB PL3 的阿里云高可用 PostgreSQL，对照两三台自建服务器的全年开销。
+content/cloud/ecs/index.md,4,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 用三年预留的 EC2 和按可用容量折算的 gp3 对照五年摊销的物理机，可以检验换一家云、换一种盘后，存储还占多少成本。
+content/cloud/ecs/index.md,5,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,本文用 DHH 的采购价作基准，这篇跟进 37signals 迁出后的实际账单，也解释了为什么算力已经省下钱，S3 的长约还要继续付费。
+content/cloud/ecs/index.md,6,cloud/finops,/cloud/finops/,编辑精选,探探的物理核与容器虚拟核分别算过一笔账，可以接着看本文只在提示框里提到的超卖怎样改变每核成本，以及自建报价如何用来谈商务折扣。
+content/cloud/ecs/index.md,7,cloud/cheap-ecs,/cloud/cheap-ecs/,编辑精选,同是阿里云促销，这篇记录了每年 99 元的 2 核小机器能搭哪些服务，可与本文面向持续大负载的标准实例报价对照。
+content/cloud/ecs/index.md,8,cloud/s3,/cloud/s3/,编辑精选,开头提到 OSS 降价后，正文转向了块存储，这篇则用探探 25 PB 的 MinIO 部署说明对象存储的磁盘和运维成本怎样核算。
+content/cloud/ecs/index.en.md,1,cloud/ebs,/en/cloud/ebs/,编辑精选,本文选 PL3 作为本地 NVMe 的对照，这篇拿同一供应商的企业盘比较延迟、IOPS 和租售成本，也回应了网络块存储多副本值多少钱的问题。
+content/cloud/ecs/index.en.md,2,cloud/bonus,/en/cloud/bonus/,编辑精选,这里可以追溯每核每月自建成本的来历，作者分别列出了 DHH 的戴尔采购配置和探探的五年总成本，还交代了机位、网电与代维怎样摊到每个核上。
+content/cloud/ecs/index.en.md,3,cloud/rds,/en/cloud/rds/,编辑精选,把本文分开核算的算力和云盘放回生产数据库，这篇用带 3.2 TB PL3 的阿里云高可用 PostgreSQL，对照两三台自建服务器的全年开销。
+content/cloud/ecs/index.en.md,4,cloud/ahrefs-saving,/en/cloud/ahrefs-saving/,编辑精选,Ahrefs 用三年预留的 EC2 和按可用容量折算的 gp3 对照五年摊销的物理机，可以检验换一家云、换一种盘后，存储还占多少成本。
+content/cloud/ecs/index.en.md,5,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,本文用 DHH 的采购价作基准，这篇跟进 37signals 迁出后的实际账单，也解释了为什么算力已经省下钱，S3 的长约还要继续付费。
+content/cloud/ecs/index.en.md,6,cloud/finops,/en/cloud/finops/,编辑精选,探探的物理核与容器虚拟核分别算过一笔账，可以接着看本文只在提示框里提到的超卖怎样改变每核成本，以及自建报价如何用来谈商务折扣。
+content/cloud/ecs/index.en.md,7,cloud/cheap-ecs,/en/cloud/cheap-ecs/,编辑精选,同是阿里云促销，这篇记录了每年 99 元的 2 核小机器能搭哪些服务，可与本文面向持续大负载的标准实例报价对照。
+content/cloud/ecs/index.en.md,8,cloud/s3,/en/cloud/s3/,编辑精选,开头提到 OSS 降价后，正文转向了块存储，这篇则用探探 25 PB 的 MinIO 部署说明对象存储的磁盘和运维成本怎样核算。
+content/cloud/exit/index.md,1,cloud/debris,/cloud/debris/,编辑精选,同名专栏的早期导读先交代哪些负载值得租云，再用自建 PostgreSQL 高可用集群和两家云厂商的报价说明作者如何算账。
+content/cloud/exit/index.md,2,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,DHH 把七个应用迁回自有硬件后披露了首个完整年度的账单，也交代了为什么计算服务已经搬走，S3 的长约还在付费。
+content/cloud/exit/index.md,3,cloud/rednote-cloud-exit,/cloud/rednote-cloud-exit/,编辑精选,小红书的联邦集群优先调度自建资源，容量不足时再用公有云兜底，这个案例解释了为什么“有没有下云”会有两种答案。
+content/cloud/exit/index.md,4,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 将新加坡机房的服务器折旧、电费、租金和网络摊到每台机器，再与 AWS 的 EC2、EBS 和传输费逐项比较，读者可以复算标题里的四亿美元。
+content/cloud/exit/index.md,5,cloud/ecs,/cloud/ecs/,编辑精选,想知道云服务器降价后到底便宜多少，可以看作者把不同预付期限折成每核每月的价格，再算一次配上高性能云盘后的单价。
+content/cloud/exit/index.md,6,cloud/rds-failure,/cloud/rds-failure/,编辑精选,一套托管 PostgreSQL 在扩内存时主备先后出问题，随后 WAL 又堆积起来，工单记录呈现了用户在托管服务出故障时还得自己排查什么。
+content/cloud/exit/index.md,7,cloud/sla,/cloud/sla/,编辑精选,接着 RDS 事故读这篇，可以对照停机造成的业务损失和合同按月服务费折算的代金券，看看云厂商到底赔哪一部分。
+content/cloud/exit/index.md,8,cloud/finops,/cloud/finops/,编辑精选,这篇从云账单的用量和单价入手，解释企业即使继续用云，具备自行部署数据库的能力也能改变下一轮续约时的议价条件。
+content/cloud/exit/index.en.md,1,cloud/debris,/en/cloud/debris/,编辑精选,同名专栏的早期导读先交代哪些负载值得租云，再用自建 PostgreSQL 高可用集群和两家云厂商的报价说明作者如何算账。
+content/cloud/exit/index.en.md,2,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,DHH 把七个应用迁回自有硬件后披露了首个完整年度的账单，也交代了为什么计算服务已经搬走，S3 的长约还在付费。
+content/cloud/exit/index.en.md,3,cloud/rednote-cloud-exit,/en/cloud/rednote-cloud-exit/,编辑精选,小红书的联邦集群优先调度自建资源，容量不足时再用公有云兜底，这个案例解释了为什么“有没有下云”会有两种答案。
+content/cloud/exit/index.en.md,4,cloud/ahrefs-saving,/en/cloud/ahrefs-saving/,编辑精选,Ahrefs 将新加坡机房的服务器折旧、电费、租金和网络摊到每台机器，再与 AWS 的 EC2、EBS 和传输费逐项比较，读者可以复算标题里的四亿美元。
+content/cloud/exit/index.en.md,5,cloud/ecs,/en/cloud/ecs/,编辑精选,想知道云服务器降价后到底便宜多少，可以看作者把不同预付期限折成每核每月的价格，再算一次配上高性能云盘后的单价。
+content/cloud/exit/index.en.md,6,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,一套托管 PostgreSQL 在扩内存时主备先后出问题，随后 WAL 又堆积起来，工单记录呈现了用户在托管服务出故障时还得自己排查什么。
+content/cloud/exit/index.en.md,7,cloud/sla,/en/cloud/sla/,编辑精选,接着 RDS 事故读这篇，可以对照停机造成的业务损失和合同按月服务费折算的代金券，看看云厂商到底赔哪一部分。
+content/cloud/exit/index.en.md,8,cloud/finops,/en/cloud/finops/,编辑精选,这篇从云账单的用量和单价入手，解释企业即使继续用云，具备自行部署数据库的能力也能改变下一轮续约时的议价条件。
+content/cloud/fastjson-boom/index.md,1,db/bad-mysql,/db/bad-mysql/,编辑精选,第四节直接引用这篇文章，其中的事务执行记录展示了 MySQL 在默认的可重复读级别下怎样读到先前可见、随后又消失的更新。
+content/cloud/fastjson-boom/index.md,2,ai/ai-machinegun-for-everyone,/ai/ai-machinegun-for-everyone/,编辑精选,第七节一笔带过的三个重写项目在这里都有名字和仓库，作者还记录了蒋老板怎样把其中的数据库用进自己的业务。
+content/cloud/fastjson-boom/index.md,3,ai/google-mcp,/ai/google-mcp/,编辑精选,第七节担心演示时随手给生产库写权限，这篇用一条插入 PostgreSQL 扩展元数据的 SQL 模板，示范如何把 Agent 能写的内容限定在一项任务里。
+content/cloud/fastjson-boom/index.md,4,cloud/openclaw-drama,/cloud/openclaw-drama/,编辑精选,OpenClaw 连续三个月在 npm 安装包上出错，作者用 Pigsty 冒烟测试拦下一次 etcd 升级的经历，说明发布前多装一遍能发现什么。
+content/cloud/fastjson-boom/index.md,5,cloud/netease,/cloud/netease/,编辑精选,网易 Curve 团队解散后，最后一个版本停在候选发布阶段，给本文“关键依赖必须有退出路线”补上了下游用户很难更换底层存储的例子。
+content/cloud/fastjson-boom/index.md,6,cloud/smile,/cloud/smile/,编辑精选,本文写三年无事故很难成为晋升理由，这篇接着问：两支团队都承诺用一半预算保障稳定，管理者怎么分辨谁真有办法，谁只是在赌任内不出事？
+content/cloud/fastjson-boom/index.en.md,1,db/bad-mysql,/en/db/bad-mysql/,编辑精选,第四节直接引用这篇文章，其中的事务执行记录展示了 MySQL 在默认的可重复读级别下怎样读到先前可见、随后又消失的更新。
+content/cloud/fastjson-boom/index.en.md,2,ai/ai-machinegun-for-everyone,/en/ai/ai-machinegun-for-everyone/,编辑精选,第七节一笔带过的三个重写项目在这里都有名字和仓库，作者还记录了蒋老板怎样把其中的数据库用进自己的业务。
+content/cloud/fastjson-boom/index.en.md,3,ai/google-mcp,/en/ai/google-mcp/,编辑精选,第七节担心演示时随手给生产库写权限，这篇用一条插入 PostgreSQL 扩展元数据的 SQL 模板，示范如何把 Agent 能写的内容限定在一项任务里。
+content/cloud/fastjson-boom/index.en.md,4,cloud/openclaw-drama,/en/cloud/openclaw-drama/,编辑精选,OpenClaw 连续三个月在 npm 安装包上出错，作者用 Pigsty 冒烟测试拦下一次 etcd 升级的经历，说明发布前多装一遍能发现什么。
+content/cloud/fastjson-boom/index.en.md,5,cloud/netease,/en/cloud/netease/,编辑精选,网易 Curve 团队解散后，最后一个版本停在候选发布阶段，给本文“关键依赖必须有退出路线”补上了下游用户很难更换底层存储的例子。
+content/cloud/fastjson-boom/index.en.md,6,cloud/smile,/en/cloud/smile/,编辑精选,本文写三年无事故很难成为晋升理由，这篇接着问：两支团队都承诺用一半预算保障稳定，管理者怎么分辨谁真有办法，谁只是在赌任内不出事？
+content/cloud/finops/index.md,1,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,作者手写,同样以探探为例，这篇把演讲中一句带过的数据库高可用展开，说明主库故障后由谁接管，以及如何在恢复时间和数据损失之间取舍。
+content/cloud/finops/index.md,2,cloud/ebs,/cloud/ebs/,编辑精选,本文给出云盘租几天就够买一块 SSD 的结论，原文把 3.2 TB 本地盘、io2 和 ESSD PL3 放在一起比较，还回应了网络存储和多副本是否值得溢价的问题。
+content/cloud/finops/index.md,3,cloud/rds,/cloud/rds/,编辑精选,演讲里的 RDS 报价表在这里交代了怎么算：自建一侧按两三台物理机组高可用集群，AWS 一侧计入多可用区部署和预配 IOPS 的云盘。
+content/cloud/finops/index.md,4,cloud/profit,/cloud/profit/,编辑精选,从厂商一侧看，IDC 压低了算力售价，开源软件又挤压了数据库服务的毛利，这两头的竞争解释了自建能力为什么能变成谈判筹码。
+content/cloud/finops/index.md,5,cloud/paradigm,/cloud/paradigm/,编辑精选,沿着本文把应用留在 Kubernetes、把数据放在对象存储的建议，这篇追问供应商停服后用户手里还有没有能运行的软件和能取回的数据。
+content/cloud/finops/index.md,6,cloud/drop-rds,/cloud/drop-rds/,编辑精选,一次误删数据库的现场说明了迁出 RDS 前该验收什么：误删会立即复制到普通从库，恢复到误操作前还要靠基础备份和 WAL 归档。
+content/cloud/finops/index.md,7,cloud/sla,/cloud/sla/,编辑精选,本文把质量和安全放在降本之前，这篇用云盘条款区分数据可靠性和服务可用性，并说明停机后申请的代金券究竟补偿什么。
+content/cloud/finops/index.md,8,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,本文点名的 DHH 后来公布了七个应用迁回自有硬件后的账单，也解释了为什么计算费用已经降下来，S3 长约却还要继续付。
+content/cloud/finops/index.en.md,1,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,作者手写,同样以探探为例，这篇把演讲中一句带过的数据库高可用展开，说明主库故障后由谁接管，以及如何在恢复时间和数据损失之间取舍。
+content/cloud/finops/index.en.md,2,cloud/ebs,/en/cloud/ebs/,编辑精选,本文给出云盘租几天就够买一块 SSD 的结论，原文把 3.2 TB 本地盘、io2 和 ESSD PL3 放在一起比较，还回应了网络存储和多副本是否值得溢价的问题。
+content/cloud/finops/index.en.md,3,cloud/rds,/en/cloud/rds/,编辑精选,演讲里的 RDS 报价表在这里交代了怎么算：自建一侧按两三台物理机组高可用集群，AWS 一侧计入多可用区部署和预配 IOPS 的云盘。
+content/cloud/finops/index.en.md,4,cloud/profit,/en/cloud/profit/,编辑精选,从厂商一侧看，IDC 压低了算力售价，开源软件又挤压了数据库服务的毛利，这两头的竞争解释了自建能力为什么能变成谈判筹码。
+content/cloud/finops/index.en.md,5,cloud/paradigm,/en/cloud/paradigm/,编辑精选,沿着本文把应用留在 Kubernetes、把数据放在对象存储的建议，这篇追问供应商停服后用户手里还有没有能运行的软件和能取回的数据。
+content/cloud/finops/index.en.md,6,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,一次误删数据库的现场说明了迁出 RDS 前该验收什么：误删会立即复制到普通从库，恢复到误操作前还要靠基础备份和 WAL 归档。
+content/cloud/finops/index.en.md,7,cloud/sla,/en/cloud/sla/,编辑精选,本文把质量和安全放在降本之前，这篇用云盘条款区分数据可靠性和服务可用性，并说明停机后申请的代金券究竟补偿什么。
+content/cloud/finops/index.en.md,8,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,本文点名的 DHH 后来公布了七个应用迁回自有硬件后的账单，也解释了为什么计算费用已经降下来，S3 长约却还要继续付。
+content/cloud/gcp-cf-outage/index.md,1,cloud/aliyun,/cloud/aliyun/,编辑精选,本文两次援引阿里云双十一后的故障，原文从 OSS 请求失败、已有 ECS 实例仍能运行这两种现象，解释了作者为何首先怀疑鉴权服务。
+content/cloud/gcp-cf-outage/index.md,2,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 在另一次故障中让 Workers KV 临时绕过核心代理，Access 的错误率随之下降，复盘由此展示了一个共享组件如何牵连多个产品。
+content/cloud/gcp-cf-outage/index.md,3,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,作者在这篇后续文章里点名回看本次 GCP 故障，并追踪 AWS 一个区域的 DynamoDB 域名解析失效后，影响怎样传到其他服务和客户。
+content/cloud/gcp-cf-outage/index.md,4,cloud/huawei-iam,/cloud/huawei-iam/,编辑精选,华为云国际站的账号异常恰逢 IAM 升级窗口，文中逐项比较官方通知和用户报障，可与本文依据 API 报错推测故障根因的过程对读。
+content/cloud/gcp-cf-outage/index.md,5,cloud/qcloud,/cloud/qcloud/,编辑精选,腾讯云尝试回滚时，重启管控 API 需要容器平台，而容器调度又要调用这套 API，复盘解释了为何最后只能靠人工启动。
+content/cloud/gcp-cf-outage/index.md,6,cloud/uptime,/cloud/uptime/,编辑精选,结尾提出为自有服务器配备运维人员，37signals 则用 Basecamp 2 连续两年零停机的记录，交代了他们选用的技术和团队承担的工作。
+content/cloud/gcp-unisuper/index.md,1,cloud/sla,/cloud/sla/,编辑精选,本文提到的腾讯云案例在“消失的可靠性”一节有详细经过：迁移后未经完整性校验便删除旧存储，一条指令让三份副本一同消失。
+content/cloud/gcp-unisuper/index.md,2,cloud/aliyun,/cloud/aliyun/,编辑精选,本文拿阿里云全球故障作对照，这篇具体说明控制台和对象存储失灵时，为何已在运行的 ECS 和 RDS 实例仍能提供服务。
+content/cloud/gcp-unisuper/index.md,3,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,香港可用区故障时，部分跨区 RDS 实例仍依赖故障区的代理，说明检查两地容灾时还要追踪两地共用的服务。
+content/cloud/gcp-unisuper/index.md,4,cloud/drop-rds,/cloud/drop-rds/,编辑精选,一次数据库误删说明删除操作如何跟着复制传到从库，文中演示了怎样用独立存放的基础备份和 WAL 回到误删前。
+content/cloud/gcp-unisuper/index.md,5,pg/backup-overview,/pg/backup-overview/,编辑精选,要把 UniSuper 的跨供应商备份经验用在 PostgreSQL 上，可接着读远端转储和恢复两节，核对重建业务库时还需要哪些角色和表空间。
+content/cloud/gcp-unisuper/index.en.md,1,cloud/sla,/en/cloud/sla/,编辑精选,本文提到的腾讯云案例在“消失的可靠性”一节有详细经过：迁移后未经完整性校验便删除旧存储，一条指令让三份副本一同消失。
+content/cloud/gcp-unisuper/index.en.md,2,cloud/aliyun,/en/cloud/aliyun/,编辑精选,本文拿阿里云全球故障作对照，这篇具体说明控制台和对象存储失灵时，为何已在运行的 ECS 和 RDS 实例仍能提供服务。
+content/cloud/gcp-unisuper/index.en.md,3,cloud/aliyun-ha,/en/cloud/aliyun-ha/,编辑精选,香港可用区故障时，部分跨区 RDS 实例仍依赖故障区的代理，说明检查两地容灾时还要追踪两地共用的服务。
+content/cloud/gcp-unisuper/index.en.md,4,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,一次数据库误删说明删除操作如何跟着复制传到从库，文中演示了怎样用独立存放的基础备份和 WAL 回到误删前。
+content/cloud/gcp-unisuper/index.en.md,5,pg/backup-overview,/en/pg/backup-overview/,编辑精选,要把 UniSuper 的跨供应商备份经验用在 PostgreSQL 上，可接着读远端转储和恢复两节，核对重建业务库时还需要哪些角色和表空间。
+content/cloud/github-outage/index.md,1,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 的复盘追踪了一次 ClickHouse 权限变更如何让反爬特征文件翻倍，最终拖垮读取该文件的流量代理。
+content/cloud/github-outage/index.md,2,cloud/rds-failure,/cloud/rds-failure/,编辑精选,这起阿里云 PG 案例记录了内存扩容期间从库、主库先后宕机的经过，以及随后出现的 WAL 日志积压问题。
+content/cloud/github-outage/index.md,3,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,AWS 的复盘从 DynamoDB 区域端点的 DNS 记录被清空讲起，解释数据库连接失败为何连带影响了 EC2 新实例的启动。
+content/cloud/github-outage/index.md,4,pg/extension,/pg/extension/,编辑精选,一次 PostgreSQL 扩展配置让所有用户都连不上数据库，连撤销配置所需的管理连接也建不起来，具体说明了有状态服务难在哪里。
+content/cloud/github-outage/index.md,5,cloud/openai-failure,/cloud/openai-failure/,编辑精选,GitHub 通报提到正在回滚变更，OpenAI 的事故则展示了回滚也有前提：新部署的遥测服务压垮了执行回滚所需的 Kubernetes 控制面。
+content/cloud/github-outage/index.md,6,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,阿里云这次故障中，用户无法通过控制台管理数据库，应用却仍可读写，正好用来辨别数据库基础设施究竟是哪一层出了问题。
+content/cloud/huawei-iam/index.md,1,cloud/aliyun,/cloud/aliyun/,作者手写,华为云事件中 IAM 升级仍只是线索，阿里云那次故障提供了检视身份服务与对象存储循环依赖的对照案例。
+content/cloud/huawei-iam/index.md,2,cloud/qcloud,/cloud/qcloud/,作者手写,腾讯云复盘同样区分控制台操作和运行中服务，可对照华为云报障里用户究竟失去了哪种能力。
+content/cloud/huawei-iam/index.md,3,cloud/aws-dns-failure,/cloud/aws-dns-failure/,作者手写,这篇沿 DNS 依赖追踪一次单区故障怎样级联，可对照华为云分布在多个市场的报障信号。
+content/cloud/huawei-iam/index.md,4,cloud/aws-postmotem,/cloud/aws-postmotem/,作者手写,AWS 的官方复盘能把故障链追到具体组件，可与华为云当时仅凭公告和用户报障可确认的范围对读。
+content/cloud/huawei-iam/index.md,5,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,Google Cloud 与 Cloudflare 的故障有时间线和根因分析，可以对照华为云这次的证据：要把 IAM 从嫌疑落实为根因，还需要知道错误怎样传到依赖它的服务。
+content/cloud/huawei-iam/index.md,6,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,编辑精选,腾讯云这次管控面故障也曾被怀疑与认证有关。两篇并读，可以比较控制台操作失败给出的线索，以及仅凭这些线索能判断到哪一步。
+content/cloud/huawei-iam/index.md,7,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,阿里云中美多个区域曾同时出现数据库管控异常。这个案例有助于理解本文为何把“不能管理资源”和“已经运行的服务器无响应”分开记录。
+content/cloud/huawei-iam/index.md,8,cloud/openai-failure,/cloud/openai-failure/,编辑精选,OpenAI 的 Kubernetes 故障复盘专门讨论了紧急访问控制平面和进一步解耦数据平面，可接着读本文末尾提到的循环依赖问题。
+content/cloud/huawei-iam/index.en.md,1,cloud/aliyun,/en/cloud/aliyun/,作者手写,华为云事件中 IAM 升级仍只是线索，阿里云那次故障提供了检视身份服务与对象存储循环依赖的对照案例。
+content/cloud/huawei-iam/index.en.md,2,cloud/qcloud,/en/cloud/qcloud/,作者手写,腾讯云复盘同样区分控制台操作和运行中服务，可对照华为云报障里用户究竟失去了哪种能力。
+content/cloud/huawei-iam/index.en.md,3,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,作者手写,这篇沿 DNS 依赖追踪一次单区故障怎样级联，可对照华为云分布在多个市场的报障信号。
+content/cloud/huawei-iam/index.en.md,4,cloud/aws-postmotem,/en/cloud/aws-postmotem/,作者手写,AWS 的官方复盘能把故障链追到具体组件，可与华为云当时仅凭公告和用户报障可确认的范围对读。
+content/cloud/huawei-iam/index.en.md,5,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,Google Cloud 与 Cloudflare 的故障有时间线和根因分析，可以对照华为云这次的证据：要把 IAM 从嫌疑落实为根因，还需要知道错误怎样传到依赖它的服务。
+content/cloud/huawei-iam/index.en.md,6,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,编辑精选,腾讯云这次管控面故障也曾被怀疑与认证有关。两篇并读，可以比较控制台操作失败给出的线索，以及仅凭这些线索能判断到哪一步。
+content/cloud/huawei-iam/index.en.md,7,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,阿里云中美多个区域曾同时出现数据库管控异常。这个案例有助于理解本文为何把“不能管理资源”和“已经运行的服务器无响应”分开记录。
+content/cloud/huawei-iam/index.en.md,8,cloud/openai-failure,/en/cloud/openai-failure/,编辑精选,OpenAI 的 Kubernetes 故障复盘专门讨论了紧急访问控制平面和进一步解耦数据平面，可接着读本文末尾提到的循环依赖问题。
+content/cloud/is-dba-good-job/index.md,1,cloud/drop-rds,/cloud/drop-rds/,编辑精选,作者在这篇续文开头直接回指本文，用一次云上误删解释为什么主从复制也会复制删除操作，以及 WAL 归档和延迟从库各能救回什么。
+content/cloud/is-dba-good-job/index.md,2,cloud/dba-vs-rds,/cloud/dba-vs-rds/,编辑精选,本文写到自动化会改变 DBA 的岗位数，后文用“DBA 乘数”拆算管控软件、普通运维和专家各自接手多少工作。
+content/cloud/is-dba-good-job/index.md,3,cloud/no-dba-bullshit,/cloud/no-dba-bullshit/,编辑精选,顺着“该不该雇专职 DBA”的问题，作者回应了用 Terraform 快速交付数据库的例子，解释交付速度与长期稳定性为什么需要不同的人负责。
+content/cloud/is-dba-good-job/index.md,4,pg/knn-optimize,/pg/knn-optimize/,编辑精选,本文说表设计和查询能让性能相差几个数量级，这篇逐步更换附近地点查询的数据类型和索引，把耗时从三万毫秒降到一毫秒。
+content/cloud/is-dba-good-job/index.md,5,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,本文写 Pigsty 替作者接过了日常运维，这篇追问 DBA 离职后谁来接手，并具体分配了内部团队和外部顾问的职责。
+content/cloud/is-dba-good-job/index.md,6,db/ai-dba-job,/db/ai-dba-job/,编辑精选,作者在 2025 年的圆桌上重谈 DBA 的职业前景，用故障处置语料稀少、验证结果耗时来解释为什么 AI 写查询比接手生产运维更快。
+content/cloud/is-dba-good-job/index.en.md,1,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,作者在这篇续文开头直接回指本文，用一次云上误删解释为什么主从复制也会复制删除操作，以及 WAL 归档和延迟从库各能救回什么。
+content/cloud/is-dba-good-job/index.en.md,2,cloud/dba-vs-rds,/en/cloud/dba-vs-rds/,编辑精选,本文写到自动化会改变 DBA 的岗位数，后文用“DBA 乘数”拆算管控软件、普通运维和专家各自接手多少工作。
+content/cloud/is-dba-good-job/index.en.md,3,cloud/no-dba-bullshit,/en/cloud/no-dba-bullshit/,编辑精选,顺着“该不该雇专职 DBA”的问题，作者回应了用 Terraform 快速交付数据库的例子，解释交付速度与长期稳定性为什么需要不同的人负责。
+content/cloud/is-dba-good-job/index.en.md,4,pg/knn-optimize,/en/pg/knn-optimize/,编辑精选,本文说表设计和查询能让性能相差几个数量级，这篇逐步更换附近地点查询的数据类型和索引，把耗时从三万毫秒降到一毫秒。
+content/cloud/is-dba-good-job/index.en.md,5,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,本文写 Pigsty 替作者接过了日常运维，这篇追问 DBA 离职后谁来接手，并具体分配了内部团队和外部顾问的职责。
+content/cloud/is-dba-good-job/index.en.md,6,db/ai-dba-job,/en/db/ai-dba-job/,编辑精选,作者在 2025 年的圆桌上重谈 DBA 的职业前景，用故障处置语料稀少、验证结果耗时来解释为什么 AI 写查询比接手生产运维更快。
+content/cloud/jiangxi-drop-db/index.md,1,db/database-really-exploded,/db/database-really-exploded/,编辑精选,一次文件系统误删把单机上的数据库和本地备份一起清空，事后单独架设的 MinIO 备份服务器正好说明本文为何建议把冷备放到另一台机器。
+content/cloud/jiangxi-drop-db/index.md,2,db/drop-5tb-polardb,/db/drop-5tb-polardb/,编辑精选,江教在线的传言提到连表结构都没留下，这篇记录了数据字典丢失后，专家如何面对单机 PolarDB 上没有备份的 5 TB 数据。
+content/cloud/jiangxi-drop-db/index.md,3,cloud/drop-rds,/cloud/drop-rds/,编辑精选,文中用一次云数据库误删解释了为什么普通从库也会执行删除，以及怎样在延迟从库上取回误删前的数据。
+content/cloud/jiangxi-drop-db/index.md,4,pg/backup-overview,/pg/backup-overview/,编辑精选,想弄清本文所说的时间点恢复，可以跟着文中的例子从基础备份重放 WAL，把数据库恢复到脏数据出现前一分钟。
+content/cloud/jiangxi-drop-db/index.md,5,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,UniSuper 在两个地区的备份随同一云订阅一起被删，最终靠另一家供应商的副本恢复，说明选择异地备份位置时还得考虑谁有权一起删除它们。
+content/cloud/jiangxi-drop-db/index.md,6,pigsty/v3.6,/pigsty/v3.6/,编辑精选,本文提到 Pigsty 默认启用 PITR，后续版本展示了怎样在独立实例上恢复到指定时刻，再把需要的数据取回线上库。
+content/cloud/kubesphere-rugpull/index.md,1,pg/pg-mirror-pigsty,/pg/pg-mirror-pigsty/,编辑精选,作者开篇接着 KubeSphere 的断供事件，追踪 PGDG 关闭 rsync 后哪些镜像站停在旧版，以及 Pigsty 为什么要自建 APT 和 YUM 镜像。
+content/cloud/kubesphere-rugpull/index.md,2,db/silo-is-coming,/db/silo-is-coming/,编辑精选,MinIO 删除 Docker Hub 仓库后，部署脚本同样拉不到镜像，这篇具体说明社区分支 Silo 如何让用户保留原有数据卷、替换镜像继续运行。
+content/cloud/kubesphere-rugpull/index.md,3,db/redis-oss,/db/redis-oss/,编辑精选,本文一句带过 Redis 改许可的原因，这篇从 Redis 7.4 的双许可证和云厂商提供托管服务的收入，讲清研发者与分发者在争什么。
+content/cloud/kubesphere-rugpull/index.md,4,cloud/wordpress-drama,/cloud/wordpress-drama/,编辑精选,KubeSphere 可以撤走镜像，WordPress 的插件目录管理者则能让 ACF 原有的插件名指向分叉，两件事都牵涉谁能决定用户下次更新会拿到什么。
+content/cloud/kubesphere-rugpull/index.md,5,pg/proprity-pg,/pg/proprity-pg/,编辑精选,作者在讨论专有 PostgreSQL 产品时直接引了本文，接着用 MongoDB Atlas 的例子说明数据库厂商怎样通过托管服务把用户留在自己的平台上。
+content/cloud/kubesphere-rugpull/index.md,6,pg/pgbackrest-resume,/pg/pgbackrest-resume/,编辑精选,青云用撤下发行版回应盈利压力，pgBackRest 维护者则在归档时说明现有部署仍可运行，七天内就有几家赞助商商谈共同出资。
+content/cloud/kubesphere-rugpull/index.md,7,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,这篇接续文末 Pigsty 的亲历，作者解释了稳定的咨询收入为何让他愿意从 AGPLv3 改回 Apache 2.0，也交代了原先的条款怎样挡住潜在用户。
+content/cloud/kubesphere-rugpull/index.en.md,1,pg/pg-mirror-pigsty,/en/pg/pg-mirror-pigsty/,编辑精选,作者开篇接着 KubeSphere 的断供事件，追踪 PGDG 关闭 rsync 后哪些镜像站停在旧版，以及 Pigsty 为什么要自建 APT 和 YUM 镜像。
+content/cloud/kubesphere-rugpull/index.en.md,2,db/silo-is-coming,/en/db/silo-is-coming/,编辑精选,MinIO 删除 Docker Hub 仓库后，部署脚本同样拉不到镜像，这篇具体说明社区分支 Silo 如何让用户保留原有数据卷、替换镜像继续运行。
+content/cloud/kubesphere-rugpull/index.en.md,3,db/redis-oss,/en/db/redis-oss/,编辑精选,本文一句带过 Redis 改许可的原因，这篇从 Redis 7.4 的双许可证和云厂商提供托管服务的收入，讲清研发者与分发者在争什么。
+content/cloud/kubesphere-rugpull/index.en.md,4,cloud/wordpress-drama,/en/cloud/wordpress-drama/,编辑精选,KubeSphere 可以撤走镜像，WordPress 的插件目录管理者则能让 ACF 原有的插件名指向分叉，两件事都牵涉谁能决定用户下次更新会拿到什么。
+content/cloud/kubesphere-rugpull/index.en.md,5,pg/proprity-pg,/en/pg/proprity-pg/,编辑精选,作者在讨论专有 PostgreSQL 产品时直接引了本文，接着用 MongoDB Atlas 的例子说明数据库厂商怎样通过托管服务把用户留在自己的平台上。
+content/cloud/kubesphere-rugpull/index.en.md,6,pg/pgbackrest-resume,/en/pg/pgbackrest-resume/,编辑精选,青云用撤下发行版回应盈利压力，pgBackRest 维护者则在归档时说明现有部署仍可运行，七天内就有几家赞助商商谈共同出资。
+content/cloud/kubesphere-rugpull/index.en.md,7,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,这篇接续文末 Pigsty 的亲历，作者解释了稳定的咨询收入为何让他愿意从 AGPLv3 改回 Apache 2.0，也交代了原先的条款怎样挡住潜在用户。
+content/cloud/luo-live/index.md,1,cloud/rds-scam,/cloud/rds-scam/,编辑精选,作者明确接续上期直播，按下单企业数、客单价和每家限购一台估算营收，还引出了瑞典马工对“牙膏云”这个绰号的反驳。
+content/cloud/luo-live/index.md,2,cloud/cheap-ecs,/cloud/cheap-ecs/,编辑精选,本文说直播间的 99 元服务器早在双十一就能买到，原文列出了那次活动的配置，并展示这台小机器能怎样跑博客和数据库。
+content/cloud/luo-live/index.md,3,cloud/cloudflare,/cloud/cloudflare/,编辑精选,想知道个人站长为什么连 9 块 9 都不愿花，可以接着看作者怎样把 Git 仓库接到 Pages，推送一次就把网站部署到全球。
+content/cloud/luo-live/index.md,4,cloud/profit,/cloud/profit/,编辑精选,直播卖云把竞争推到了销售端，这篇拆开 IaaS 和 PaaS 的利润来源，解释价格战和开源替代分别挤压了哪一块收入。
+content/cloud/luo-live/index.md,5,cloud/ecs,/cloud/ecs/,编辑精选,判断云服务器到底降了多少价，可以顺着文中的核·月口径，对照按量、包年和预付五年的费用，再看配上云盘后账单如何变化。
+content/cloud/luo-live/index.md,6,cloud/finops,/cloud/finops/,编辑精选,本文提到大企业可以绕过云中间商，探探的案例列出了 PostgreSQL 和 Redis 自建的硬件、网电与人员成本，也交代了为什么仍用公有云做 CDN。
+content/cloud/luo-live/index.md,7,cloud/bonus,/cloud/bonus/,编辑精选,本文一笔带过的硬件红利，在这里可以用 37signals 的戴尔采购单和探探的五年摊销账算到每核每月。
+content/cloud/luo-live/index.en.md,1,cloud/rds-scam,/en/cloud/rds-scam/,编辑精选,作者明确接续上期直播，按下单企业数、客单价和每家限购一台估算营收，还引出了瑞典马工对“牙膏云”这个绰号的反驳。
+content/cloud/luo-live/index.en.md,2,cloud/cheap-ecs,/en/cloud/cheap-ecs/,编辑精选,本文说直播间的 99 元服务器早在双十一就能买到，原文列出了那次活动的配置，并展示这台小机器能怎样跑博客和数据库。
+content/cloud/luo-live/index.en.md,3,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,想知道个人站长为什么连 9 块 9 都不愿花，可以接着看作者怎样把 Git 仓库接到 Pages，推送一次就把网站部署到全球。
+content/cloud/luo-live/index.en.md,4,cloud/profit,/en/cloud/profit/,编辑精选,直播卖云把竞争推到了销售端，这篇拆开 IaaS 和 PaaS 的利润来源，解释价格战和开源替代分别挤压了哪一块收入。
+content/cloud/luo-live/index.en.md,5,cloud/ecs,/en/cloud/ecs/,编辑精选,判断云服务器到底降了多少价，可以顺着文中的核·月口径，对照按量、包年和预付五年的费用，再看配上云盘后账单如何变化。
+content/cloud/luo-live/index.en.md,6,cloud/finops,/en/cloud/finops/,编辑精选,本文提到大企业可以绕过云中间商，探探的案例列出了 PostgreSQL 和 Redis 自建的硬件、网电与人员成本，也交代了为什么仍用公有云做 CDN。
+content/cloud/luo-live/index.en.md,7,cloud/bonus,/en/cloud/bonus/,编辑精选,本文一笔带过的硬件红利，在这里可以用 37signals 的戴尔采购单和探探的五年摊销账算到每核每月。
+content/cloud/meituan-cvv-complaint/index.md,1,cloud/cvv-leak,/cloud/cvv-leak/,编辑精选,这是美团投诉所指的前篇，可以直接看到持卡人如何描述盗刷和绑卡经历，以及原帖里哪些平台名称被打了码。
+content/cloud/meituan-cvv-complaint/index.md,2,cloud/dior-leak,/cloud/dior-leak/,编辑精选,迪奥给客户的通知列出了泄露的个人资料，也单独说明涉事数据库没有保存银行卡信息，正好可以对照两家公司怎样界定支付数据的范围。
+content/cloud/meituan-cvv-complaint/index.md,3,cloud/meituan-purge-photo,/cloud/meituan-purge-photo/,编辑精选,在另一次用户投诉中，美团客服称第三方插件冲突引发异常提示，文章把这份答复与手机记录的删除操作放在一起看，追问应用究竟拿到了哪些权限。
+content/cloud/meituan-cvv-complaint/index.md,4,cloud/china-4b-data-leak,/cloud/china-4b-data-leak/,编辑精选,研究者看到了含有微信和支付宝明细的数据库，却在实例下线前未能查明所有者，这个案例解释了为什么辨认出支付记录仍难以判定泄露源头。
+content/cloud/meituan-cvv-complaint/index.md,5,cloud/oracle-cloud-leak,/cloud/oracle-cloud-leak/,编辑精选,Oracle 否认认证数据泄露后，有客户从公开样本中认出了自己的记录，可对照本文看当事人能用什么证据核实平台声明。
+content/cloud/meituan-purge-photo/index.md,1,misc/wechat-spyware,/misc/wechat-spyware/,编辑精选,作者用 iOS 活动日志查到微信在他熟睡时访问相册近四分钟，可以对照美团事件看系统记录能证明什么、厂商的回应又解释了什么。
+content/cloud/meituan-purge-photo/index.md,2,cloud/aliyun-drive-bug,/cloud/aliyun-drive-bug/,编辑精选,同样是相册出事，阿里云盘用户报告的是能看到别人的照片，正好对照本文所说的隐私泄露与文件被删两种后果。
+content/cloud/meituan-purge-photo/index.md,3,ai/zcode-upload,/ai/zcode-upload/,编辑精选,ZCode 的仓库快照索引开关一直关闭，本机却留下了连 Git 历史一起打包的快照，和美团选一张照片却能碰到整个相册一样，都值得追问用户究竟同意了什么。
+content/cloud/meituan-purge-photo/index.md,4,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,美团用户从回收站捞出的文件又被删了一次，UniSuper 的两地副本也随订阅一同消失，最终帮它恢复的是另一家供应商手里的备份。
+content/cloud/meituan-purge-photo/index.md,5,cloud/drop-rds,/cloud/drop-rds/,编辑精选,普通从库会照样执行主库上的误删，这篇用延迟从库和时间点恢复说明怎样保住删除发生前的那一份数据。
+content/cloud/meituan-purge-photo/index.md,6,misc/ev-experience,/misc/ev-experience/,编辑精选,从给外卖 App 开相册权限转到给车企开放行车数据，作者用远程限车的例子说明，设备能收集什么和厂商能替主人做什么，是两种不同的授权。
+content/cloud/meituan-purge-photo/index.en.md,1,misc/wechat-spyware,/en/misc/wechat-spyware/,编辑精选,作者用 iOS 活动日志查到微信在他熟睡时访问相册近四分钟，可以对照美团事件看系统记录能证明什么、厂商的回应又解释了什么。
+content/cloud/meituan-purge-photo/index.en.md,2,cloud/aliyun-drive-bug,/cloud/aliyun-drive-bug/,编辑精选,同样是相册出事，阿里云盘用户报告的是能看到别人的照片，正好对照本文所说的隐私泄露与文件被删两种后果。
+content/cloud/meituan-purge-photo/index.en.md,3,ai/zcode-upload,/en/ai/zcode-upload/,编辑精选,ZCode 的仓库快照索引开关一直关闭，本机却留下了连 Git 历史一起打包的快照，和美团选一张照片却能碰到整个相册一样，都值得追问用户究竟同意了什么。
+content/cloud/meituan-purge-photo/index.en.md,4,cloud/gcp-unisuper,/en/cloud/gcp-unisuper/,编辑精选,美团用户从回收站捞出的文件又被删了一次，UniSuper 的两地副本也随订阅一同消失，最终帮它恢复的是另一家供应商手里的备份。
+content/cloud/meituan-purge-photo/index.en.md,5,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,普通从库会照样执行主库上的误删，这篇用延迟从库和时间点恢复说明怎样保住删除发生前的那一份数据。
+content/cloud/meituan-purge-photo/index.en.md,6,misc/ev-experience,/en/misc/ev-experience/,编辑精选,从给外卖 App 开相册权限转到给车企开放行车数据，作者用远程限车的例子说明，设备能收集什么和厂商能替主人做什么，是两种不同的授权。
+content/cloud/ms-exchange-down/index.md,1,cloud/aws-postmotem,/cloud/aws-postmotem/,作者手写,AWS 官方复盘记录了网络配置尚未就绪时，NLB 健康检查如何反复摘除健康节点，以及工程师为何要手动停用自动切换才能恢复连接。
+content/cloud/ms-exchange-down/index.md,2,cloud/qcloud,/cloud/qcloud/,作者手写,腾讯云修正配置后，上海的 API 仍因循环依赖无法恢复，直到流量被调往其他地域，可与 Exchange 节点一接回流量就失去响应的困境对读。
+content/cloud/ms-exchange-down/index.md,3,cloud/openai-failure,/cloud/openai-failure/,作者手写,OpenAI 要删除压垮 Kubernetes API 的遥测服务，却必须先访问已经过载的 API，呼应了微软管理员在事故中连管理中心也打不开的处境。
+content/cloud/ms-exchange-down/index.md,4,cloud/aliyun,/cloud/aliyun/,作者手写,阿里云事故中，部分 ECS 和 RDS 实例仍在运行，控制台和管控 API 却已失效，可对照本文中 Teams 聊天可用、会议排期失灵的依赖边界。
+content/cloud/ms-exchange-down/index.md,5,cloud/uptime,/cloud/uptime/,作者手写,37signals 用 Basecamp 2 的可用性记录和实际技术栈，回应了本文关于小规模自管系统如何减少故障环节的讨论。
+content/cloud/ms-exchange-down/index.md,6,cloud/sla,/cloud/sla/,作者手写,作者以腾讯云 COS、CDN 和 CVM 用户的身份实际申请过 SLA 赔付，补足了本文从邮件中断的业务损失谈到账单抵扣时略过的索赔经历。
+content/cloud/ms-exchange-down/index.md,7,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 追溯了一次 ClickHouse 权限调整如何使机器人管理模块的特征文件翻倍，最终让全球流量代理在读取文件时出错。
+content/cloud/ms-exchange-down/index.en.md,1,cloud/aws-postmotem,/en/cloud/aws-postmotem/,作者手写,AWS 官方复盘记录了网络配置尚未就绪时，NLB 健康检查如何反复摘除健康节点，以及工程师为何要手动停用自动切换才能恢复连接。
+content/cloud/ms-exchange-down/index.en.md,2,cloud/qcloud,/en/cloud/qcloud/,作者手写,腾讯云修正配置后，上海的 API 仍因循环依赖无法恢复，直到流量被调往其他地域，可与 Exchange 节点一接回流量就失去响应的困境对读。
+content/cloud/ms-exchange-down/index.en.md,3,cloud/openai-failure,/en/cloud/openai-failure/,作者手写,OpenAI 要删除压垮 Kubernetes API 的遥测服务，却必须先访问已经过载的 API，呼应了微软管理员在事故中连管理中心也打不开的处境。
+content/cloud/ms-exchange-down/index.en.md,4,cloud/aliyun,/en/cloud/aliyun/,作者手写,阿里云事故中，部分 ECS 和 RDS 实例仍在运行，控制台和管控 API 却已失效，可对照本文中 Teams 聊天可用、会议排期失灵的依赖边界。
+content/cloud/ms-exchange-down/index.en.md,5,cloud/uptime,/en/cloud/uptime/,作者手写,37signals 用 Basecamp 2 的可用性记录和实际技术栈，回应了本文关于小规模自管系统如何减少故障环节的讨论。
+content/cloud/ms-exchange-down/index.en.md,6,cloud/sla,/en/cloud/sla/,作者手写,作者以腾讯云 COS、CDN 和 CVM 用户的身份实际申请过 SLA 赔付，补足了本文从邮件中断的业务损失谈到账单抵扣时略过的索赔经历。
+content/cloud/ms-exchange-down/index.en.md,7,cloud/cf-ck-down,/en/cloud/cf-ck-down/,编辑精选,Cloudflare 追溯了一次 ClickHouse 权限调整如何使机器人管理模块的特征文件翻倍，最终让全球流量代理在读取文件时出错。
+content/cloud/net-attack/index.md,1,cloud/blackwall,/cloud/blackwall/,编辑精选,开篇回指的前文交代了 Zeabur 两次入侵和 TiDB Cloud 泄露的来龙去脉，还解释了上游发补丁之后，云客户为什么仍要等灰度发布窗口。
+content/cloud/net-attack/index.md,2,db/minio-promise-kept,/db/minio-promise-kept/,编辑精选,作者用一次 OIDC 修复还原了补丁背后的人如何拍板：收紧签名验证可以堵住漏洞，也可能让老用户的登录配置失效。
+content/cloud/net-attack/index.md,3,db/silo-is-coming,/db/silo-is-coming/,编辑精选,想知道旧 MinIO 怎样平滑迁移到 Silo，可以接着看四节点集群的对象校验、复制和回滚演练，以及哪些镜像和接口差异需要提前检查。
+content/cloud/net-attack/index.md,4,pg/minor-earthquake,/pg/minor-earthquake/,编辑精选,这篇记录了随后 PostgreSQL 集中修复 52 个 CVE 时的升级工作，解释为什么换完数据库内核，还可能需要重编扩展、重建索引和重做全量备份。
+content/cloud/net-attack/index.md,5,db/cve-2024-6387,/db/cve-2024-6387/,编辑精选,这次 OpenSSH 回归恰好绕过了若干老系统，文中按发行版列出受影响的软件包和修复版本，说明运维该怎样判断自己到底要不要打这个补丁。
+content/cloud/net-attack/index.md,6,pg/pgbackrest-resume,/pg/pgbackrest-resume/,编辑精选,pgBackRest 归档后，多家依赖它的机构才开始商谈共同出资，给本文结尾的问题补上了另一半：谁来负担下一轮维护的成本。
+content/cloud/net-attack/index.en.md,1,cloud/blackwall,/en/cloud/blackwall/,编辑精选,开篇回指的前文交代了 Zeabur 两次入侵和 TiDB Cloud 泄露的来龙去脉，还解释了上游发补丁之后，云客户为什么仍要等灰度发布窗口。
+content/cloud/net-attack/index.en.md,2,db/minio-promise-kept,/en/db/minio-promise-kept/,编辑精选,作者用一次 OIDC 修复还原了补丁背后的人如何拍板：收紧签名验证可以堵住漏洞，也可能让老用户的登录配置失效。
+content/cloud/net-attack/index.en.md,3,db/silo-is-coming,/en/db/silo-is-coming/,编辑精选,想知道旧 MinIO 怎样平滑迁移到 Silo，可以接着看四节点集群的对象校验、复制和回滚演练，以及哪些镜像和接口差异需要提前检查。
+content/cloud/net-attack/index.en.md,4,pg/minor-earthquake,/en/pg/minor-earthquake/,编辑精选,这篇记录了随后 PostgreSQL 集中修复 52 个 CVE 时的升级工作，解释为什么换完数据库内核，还可能需要重编扩展、重建索引和重做全量备份。
+content/cloud/net-attack/index.en.md,5,db/cve-2024-6387,/en/db/cve-2024-6387/,编辑精选,这次 OpenSSH 回归恰好绕过了若干老系统，文中按发行版列出受影响的软件包和修复版本，说明运维该怎样判断自己到底要不要打这个补丁。
+content/cloud/net-attack/index.en.md,6,pg/pgbackrest-resume,/en/pg/pgbackrest-resume/,编辑精选,pgBackRest 归档后，多家依赖它的机构才开始商谈共同出资，给本文结尾的问题补上了另一半：谁来负担下一轮维护的成本。
+content/cloud/netease/index.md,1,cloud/github-outage,/cloud/github-outage/,作者手写,GitHub 在多个服务同时中断时公开表示正回滚数据库基础设施变更，可与网易门户和音乐服务同时报错时作者掌握的线索对照。
+content/cloud/netease/index.md,2,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,作者手写,网易云音乐的恢复时间为何会拖长？阿里云光缆故障提供了物理链路中断时另一种恢复路径。
+content/cloud/netease/index.md,3,cloud/bsod-friday,/cloud/bsod-friday/,作者手写,把网易的服务中断和 CrowdStrike 更新事件并读，可以比较一次变更的影响范围怎样扩大。
+content/cloud/netease/index.md,4,cloud/gcp-unisuper,/cloud/gcp-unisuper/,作者手写,UniSuper 两地的备份随同一云订阅一起被删，恢复靠的是另一家供应商的副本，可接着看怎样让备份避开生产存储的故障范围。
+content/cloud/netease/index.md,5,cloud/s3-scam,/cloud/s3-scam/,作者手写,本文关心服务停摆时用户承担的损失，作者所列的 S3 账单案例还呈现了费用争议中的责任边界。
+content/cloud/netease/index.md,6,cloud/sla,/cloud/sla/,作者手写,一次停服落在谁的账上，可以接着查作者对 SLA 可用性口径和补偿上限的拆解。
+content/cloud/netease/index.md,7,cloud/luo-live,/cloud/luo-live/,作者手写,网易事后如何把技术问题讲给公众，与老罗直播间如何把云服务器讲给消费者，提供了对读服务商宣传的两个现场。
+content/cloud/netease/index.md,8,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,作者手写,腾讯云控制面的连锁故障可与网易云音乐事件并读，尤其适合比较已经运行的服务和管理入口怎样受影响。
+content/cloud/netease/index.md,9,db/redis-oss,/db/redis-oss/,作者手写,作者把事故放在公有云行业背景中，这篇追踪另一个运营成本由谁承担的问题：托管 Redis 的收入与上游维护费用。
+content/cloud/netease/index.md,10,cloud/ecs,/cloud/ecs/,作者手写,正文谈到资源与运维的投入，ECS 的算力成本拆账给读者一个估算冗余资源成本的例子。
+content/cloud/netease/index.md,11,cloud/qcloud,/cloud/qcloud/,作者手写,腾讯云回滚后，容器平台和云 API 互相等着对方先启动，最后靠运维手工拉起，具体展示了基础设施故障时需要人来兜底的环节。
+content/cloud/netease/index.md,12,cloud/tencent-disgrace,/cloud/tencent-disgrace/,作者手写,对比网易和腾讯云的对外公告，可以观察用户报障、状态页和厂商解释何时才对得上。
+content/cloud/netease/index.md,13,cloud/smile,/cloud/smile/,作者手写,沿着“智力带宽”的原文往下读，数据库和 Kubernetes 各有专家，跨层故障却仍可能没人能独立诊断，这解释了裁撤存储团队会失去什么。
+content/cloud/netease/index.md,14,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,作者手写,阿里云这个数据库管控面故障，提供了与网易事件对照的时间线及连续事故背景。
+content/cloud/netease/index.md,15,cloud/aliyun,/cloud/aliyun/,作者手写,阿里云故障时已有云主机仍在运行，对象存储却无法正常访问，作者用这种症状差异倒推共同依赖，可对照网易故障中的离线播放与在线报错。
+content/cloud/netease/index.en.md,1,db/db-in-k8s,/en/db/db-in-k8s/,编辑精选,正文里那句“Told you so”指向这里，作者详解把数据库状态放到网络云盘后，故障会落在哪一层，以及换成本地 NVMe 为什么又限制了调度。
+content/cloud/netease/index.en.md,2,cloud/smile,/en/cloud/smile/,编辑精选,沿着“智力带宽”的原文往下读，数据库和 Kubernetes 各有专家，跨层故障却仍可能没人能独立诊断，这解释了裁撤存储团队会失去什么。
+content/cloud/netease/index.en.md,3,cloud/github-outage,/cloud/github-outage/,编辑精选,GitHub 在多个服务同时中断时公开表示正回滚数据库基础设施变更，可与网易门户和音乐服务同时报错时作者掌握的线索对照。
+content/cloud/netease/index.en.md,4,db/minio-silo-1year,/en/db/minio-silo-1year/,编辑精选,Curve 团队解散后谁来维护存储，是本文留下的问题，Silo 接手已归档的 MinIO 后如何修漏洞、维持兼容，给出了一个实际案例。
+content/cloud/netease/index.en.md,5,cloud/qcloud,/en/cloud/qcloud/,编辑精选,腾讯云回滚后，容器平台和云 API 互相等着对方先启动，最后靠运维手工拉起，具体展示了基础设施故障时需要人来兜底的环节。
+content/cloud/netease/index.en.md,6,cloud/aliyun,/en/cloud/aliyun/,编辑精选,阿里云故障时已有云主机仍在运行，对象存储却无法正常访问，作者用这种症状差异倒推共同依赖，可对照网易故障中的离线播放与在线报错。
+content/cloud/netease/index.en.md,7,cloud/gcp-unisuper,/en/cloud/gcp-unisuper/,编辑精选,UniSuper 两地的备份随同一云订阅一起被删，恢复靠的是另一家供应商的副本，可接着看怎样让备份避开生产存储的故障范围。
+content/cloud/no-dba-bullshit/index.md,1,cloud/drop-rds,/cloud/drop-rds/,编辑精选,本文点名的删库案例解释了误删如何立刻传到从库，以及冷备份、WAL 归档和延迟从库各能救回什么。
+content/cloud/no-dba-bullshit/index.md,2,cloud/rds,/cloud/rds/,编辑精选,这是作者与马工的上一轮交锋，文中把 RDS 的租金与自建成本放在一起算，也解释了为什么 SQL 和表设计仍需有人把关。
+content/cloud/no-dba-bullshit/index.md,3,cloud/dba-vs-rds,/cloud/dba-vs-rds/,编辑精选,作者按建设和维护两个阶段拆开 DBA 的工作，可逐项对照哪些交给管控软件后就能省人，哪些仍需人来决策。
+content/cloud/no-dba-bullshit/index.md,4,db/why-learn-database,/db/why-learn-database/,编辑精选,本文借用的“数据表就是数据结构，索引与查询就是算法”出自这里，原文用文件系统与数据库的不同抽象层次解释了这句话。
+content/cloud/no-dba-bullshit/index.md,5,pigsty/v2.0,/pigsty/v2.0/,编辑精选,结尾提到的 2.0 版在这篇发布说明里展开，可以对照声明式配置、自动故障切换和时间点恢复分别怎样兑现。
+content/cloud/no-dba-bullshit/index.md,6,db/distributive-bullshit,/db/distributive-bullshit/,编辑精选,分库分表一节只说单机硬件进步很快，这篇给出 NVMe 容量和 PostgreSQL 单机点查实测，用来判断交易负载何时才需要分布式。
+content/cloud/no-dba-bullshit/index.md,7,cloud/developers-are-db-users,/cloud/developers-are-db-users/,编辑精选,马工在后续文章里回顾两篇招聘 DBA 的争论，用租大巴的司机和乘客解释为什么他把开发者视为数据库的用户。
+content/cloud/no-dba-bullshit/index.en.md,1,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,本文点名的删库案例解释了误删如何立刻传到从库，以及冷备份、WAL 归档和延迟从库各能救回什么。
+content/cloud/no-dba-bullshit/index.en.md,2,cloud/rds,/en/cloud/rds/,编辑精选,这是作者与马工的上一轮交锋，文中把 RDS 的租金与自建成本放在一起算，也解释了为什么 SQL 和表设计仍需有人把关。
+content/cloud/no-dba-bullshit/index.en.md,3,cloud/dba-vs-rds,/en/cloud/dba-vs-rds/,编辑精选,作者按建设和维护两个阶段拆开 DBA 的工作，可逐项对照哪些交给管控软件后就能省人，哪些仍需人来决策。
+content/cloud/no-dba-bullshit/index.en.md,4,db/why-learn-database,/en/db/why-learn-database/,编辑精选,本文借用的“数据表就是数据结构，索引与查询就是算法”出自这里，原文用文件系统与数据库的不同抽象层次解释了这句话。
+content/cloud/no-dba-bullshit/index.en.md,5,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,结尾提到的 2.0 版在这篇发布说明里展开，可以对照声明式配置、自动故障切换和时间点恢复分别怎样兑现。
+content/cloud/no-dba-bullshit/index.en.md,6,db/distributive-bullshit,/en/db/distributive-bullshit/,编辑精选,分库分表一节只说单机硬件进步很快，这篇给出 NVMe 容量和 PostgreSQL 单机点查实测，用来判断交易负载何时才需要分布式。
+content/cloud/no-dba-bullshit/index.en.md,7,cloud/developers-are-db-users,/cloud/developers-are-db-users/,编辑精选,马工在后续文章里回顾两篇招聘 DBA 的争论，用租大巴的司机和乘客解释为什么他把开发者视为数据库的用户。
+content/cloud/odyssey/index.md,1,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,DHH 接着回答了读者追问最多的两件事：谁去机房上架换件，以及为什么原来的运维团队就能管好两个数据中心。
+content/cloud/odyssey/index.md,2,cloud/uptime,/cloud/uptime/,编辑精选,本文写到 HEY 分批搬迁时没出岔子，后续复盘给出了迁移当年 99.99% 的可用率，并说明冗余硬件、备份和团队熟悉的技术各起了什么作用。
+content/cloud/odyssey/index.md,3,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,把本文五年节省 700 万美元的初算与迁移后的第一个完整年度对照，可以看到旧合同何时到期，以及沿用现有机架和供电如何改变实际开支。
+content/cloud/odyssey/index.md,4,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,本文把 S3 留到最后，这篇续报交代了团队怎样用兼容 S3 的闪存阵列承接近 6 PB 数据，以及四年长约的到期日为何决定了搬迁期限。
+content/cloud/odyssey/index.md,5,cloud/bonus,/cloud/bonus/,编辑精选,沿着本文那批戴尔 R7625 的采购单，译者把硬件摊销、网电和代维折成每核每月成本，再用自己在探探采购数据库服务器的账单作对照。
+content/cloud/odyssey/index.md,6,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 用 850 台服务器的机房支出与 AWS 三年预留报价逐项比较，补上了本文五年摊销之外的另一笔账，包括电费、暗光纤和按流量计价的差异。
+content/cloud/odyssey-done/index.md,1,cloud/odyssey,/cloud/odyssey/,作者手写,从决定离开 AWS、订购戴尔服务器到用 KVM 和 Docker 接回七个应用，这组按日期编排的记录补齐了第一年账单背后的迁移过程。
+content/cloud/odyssey-done/index.md,2,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,作者手写,这篇答疑给出了五年省 700 万美元的最初估算，也交代了机房由谁值守，读完便能对照本文看出哪些开销低于预期。
+content/cloud/odyssey-done/index.md,3,db/bio-core-cpu-core,/db/bio-core-cpu-core/,作者手写,同样是看 Hetzner 的报价，DHH 在这里拿一颗 CPU 核的年租金对照程序员的年薪，解释为什么节省工程师时间也值得多花一点算力。
+content/cloud/odyssey-done/index.md,4,cloud/single-tenant-saas,/cloud/single-tenant-saas/,作者手写,DHH 以 HEY 和 Basecamp 为例，解释服务全部客户与只服务一家客户对数据库的要求有何不同，以及为什么后一种情形可以考虑单机 SQLite。
+content/cloud/odyssey-done/index.md,5,cloud/uptime,/cloud/uptime/,作者手写,本文说下云后运维团队没有扩招，DHH 在这篇用 HEY 迁移当年 99.99% 的可用率，说明原班人马如何靠熟悉的技术栈维持服务。
+content/cloud/odyssey-done/index.md,6,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,本文留下的最后一笔 AWS 账单是 S3，后续记录写到两地的 Pure Storage 已经就位，团队得赶在长约到期前把近 6 PB 文件搬过去。
+content/cloud/odyssey-done/index.md,7,cloud/s3,/cloud/s3/,编辑精选,想复算评论中的存储价差，可以跟着这篇把硬盘买断价摊成每 TB 每月的成本，再比较三副本、吞吐量和 S3 的不同存储档位。
+content/cloud/odyssey-done/index.md,8,cloud/finops,/cloud/finops/,编辑精选,评论只点了一句数据库自建的难处，这篇展开讲托管数据库为什么会卡住迁移，以及具备自建能力的团队如何拿它和云厂商谈价。
+content/cloud/odyssey-done/index.en.md,1,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,本文留下的最后一笔 AWS 账单是 S3，后续记录写到两地的 Pure Storage 已经就位，团队得赶在长约到期前把近 6 PB 文件搬过去。
+content/cloud/odyssey-done/index.en.md,2,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,这篇答疑给出了五年省 700 万美元的最初估算，也交代了机房由谁值守，读完便能对照本文看出哪些开销低于预期。
+content/cloud/odyssey-done/index.en.md,3,cloud/odyssey,/cloud/odyssey/,编辑精选,从决定离开 AWS、订购戴尔服务器到用 KVM 和 Docker 接回七个应用，这组按日期编排的记录补齐了第一年账单背后的迁移过程。
+content/cloud/odyssey-done/index.en.md,4,cloud/uptime,/en/cloud/uptime/,编辑精选,本文说下云后运维团队没有扩招，DHH 在这篇用 HEY 迁移当年 99.99% 的可用率，说明原班人马如何靠熟悉的技术栈维持服务。
+content/cloud/odyssey-done/index.en.md,5,cloud/s3,/en/cloud/s3/,编辑精选,想复算评论中的存储价差，可以跟着这篇把硬盘买断价摊成每 TB 每月的成本，再比较三副本、吞吐量和 S3 的不同存储档位。
+content/cloud/odyssey-done/index.en.md,6,db/bio-core-cpu-core,/en/db/bio-core-cpu-core/,编辑精选,同样是看 Hetzner 的报价，DHH 在这里拿一颗 CPU 核的年租金对照程序员的年薪，解释为什么节省工程师时间也值得多花一点算力。
+content/cloud/odyssey-done/index.en.md,7,cloud/single-tenant-saas,/cloud/single-tenant-saas/,编辑精选,DHH 以 HEY 和 Basecamp 为例，解释服务全部客户与只服务一家客户对数据库的要求有何不同，以及为什么后一种情形可以考虑单机 SQLite。
+content/cloud/odyssey-done/index.en.md,8,cloud/finops,/en/cloud/finops/,编辑精选,评论只点了一句数据库自建的难处，这篇展开讲托管数据库为什么会卡住迁移，以及具备自建能力的团队如何拿它和云厂商谈价。
+content/cloud/openai-failure/index.md,1,cloud/aliyun,/cloud/aliyun/,作者手写,本文开头拿阿里云作类比，那篇复盘从仍在运行的 ECS 和已经失灵的 OSS 入手，解释作者为什么怀疑全局认证服务。
+content/cloud/openai-failure/index.md,2,cloud/tencent-disgrace,/cloud/tencent-disgrace/,作者手写,对照腾讯云的事故公告，可看出 OpenAI 在复盘里具体披露了哪些依赖关系与恢复步骤。
+content/cloud/openai-failure/index.md,3,cloud/s3-scam,/cloud/s3-scam/,作者手写,从 OpenAI 因底层依赖受阻的案例读到 S3 的计费争议，可以比较用户在事故和账单上各自能控制哪些环节。
+content/cloud/openai-failure/index.md,4,cloud/gcp-unisuper,/cloud/gcp-unisuper/,作者手写,OpenAI 回滚遥测服务时偏偏需要已经瘫痪的控制面，而 UniSuper 的两地备份随同一云订阅一起被删，最终救场的是另一家供应商的副本。
+content/cloud/openai-failure/index.md,5,cloud/bsod-friday,/cloud/bsod-friday/,作者手写,OpenAI 的预发布集群没能暴露规模问题，蓝屏复盘则举了券商从各网点抽样、观察一周再分批更新的例子，可以对照两次发布何时有机会叫停。
+content/cloud/openai-failure/index.md,6,cloud/aliyun-ha,/cloud/aliyun-ha/,作者手写,OpenAI 的启动依赖拖住了恢复，阿里云新加坡故障则能检验多副本和跨区容灾承诺在恢复阶段怎样兑现。
+content/cloud/openai-failure/index.md,7,cloud/rds-failure,/cloud/rds-failure/,作者手写,阿里云 RDS 的内存扩容遇到主从复制延迟，切换前先停了写入；对照 OpenAI 无法回滚的经过，可以看到维护操作怎样延长用户实际感受到的停机。
+content/cloud/openai-failure/index.md,8,db/db-in-k8s,/db/db-in-k8s/,作者手写,如果云管平台本身依赖一套配置数据库，把这套库也交给 Kubernetes 管理会怎样？文中的部署例子把循环依赖落到了具体组件上。
+content/cloud/openai-failure/index.md,9,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,OpenAI 的 DNS 缓存一度掩盖了故障，而 AWS 修好 DynamoDB 的 DNS 后，EC2 仍在重试过期租约，两份时间线解释了服务为什么会一批批倒下、又一批批恢复。
+content/cloud/openai-failure/index.en.md,1,cloud/aliyun,/en/cloud/aliyun/,编辑精选,本文开头拿阿里云作类比，那篇复盘从仍在运行的 ECS 和已经失灵的 OSS 入手，解释作者为什么怀疑全局认证服务。
+content/cloud/openai-failure/index.en.md,2,db/db-in-k8s,/en/db/db-in-k8s/,编辑精选,如果云管平台本身依赖一套配置数据库，把这套库也交给 Kubernetes 管理会怎样？文中的部署例子把循环依赖落到了具体组件上。
+content/cloud/openai-failure/index.en.md,3,cloud/bsod-friday,/en/cloud/bsod-friday/,编辑精选,OpenAI 的预发布集群没能暴露规模问题，蓝屏复盘则举了券商从各网点抽样、观察一周再分批更新的例子，可以对照两次发布何时有机会叫停。
+content/cloud/openai-failure/index.en.md,4,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,OpenAI 的 DNS 缓存一度掩盖了故障，而 AWS 修好 DynamoDB 的 DNS 后，EC2 仍在重试过期租约，两份时间线解释了服务为什么会一批批倒下、又一批批恢复。
+content/cloud/openai-failure/index.en.md,5,db/openai-pg,/en/db/openai-pg/,编辑精选,本文只用一句话提到 PostgreSQL 和 PgBouncer，OpenAI 后来的技术分享交代了 Kubernetes 里的业务如何通过连接池访问数据库，还复盘了一次缓存故障引起的雪崩。
+content/cloud/openai-failure/index.en.md,6,cloud/gcp-unisuper,/en/cloud/gcp-unisuper/,编辑精选,OpenAI 回滚遥测服务时偏偏需要已经瘫痪的控制面，而 UniSuper 的两地备份随同一云订阅一起被删，最终救场的是另一家供应商的副本。
+content/cloud/openai-failure/index.en.md,7,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,阿里云 RDS 的内存扩容遇到主从复制延迟，切换前先停了写入；对照 OpenAI 无法回滚的经过，可以看到维护操作怎样延长用户实际感受到的停机。
+content/cloud/openclaw-drama/index.md,1,pigsty/v4.2,/pigsty/v4.2/,编辑精选,v4.2.2 更新说明留下了本文所说的锁版记录，明确写出 etcd 的成员列表接口新增认证，以及 Pigsty 因此保留 3.6.8。
+content/cloud/openclaw-drama/index.md,2,pigsty/v4.3,/pigsty/v4.3/,编辑精选,回滚之后何时才能升级，可以接着看 v4.3 如何等到 Patroni 适配新认证，再为 DEB 用户一起更新 Patroni 和 etcd。
+content/cloud/openclaw-drama/index.md,3,db/valkey-bug,/db/valkey-bug/,编辑精选,Valkey 的官方 DEB 通过了安装与启动检查，打包时带入的 Debian 补丁却在存盘失败时出错，说明发包前还该在哪一层跑回归测试。
+content/cloud/openclaw-drama/index.md,4,ai/try-codex,/ai/try-codex/,编辑精选,作者以 Pigsty 的开发过程交代了验收由谁负责：两个 Agent 来回审查和修复，最后由他自己做冒烟测试。
+content/cloud/openclaw-drama/index.md,5,ai/openclaw-hype,/ai/openclaw-hype/,编辑精选,这篇前文从早期的 WhatsApp Relay 讲到连接二十多个聊天渠道的消息网关，解释了为什么本文提到的 WhatsApp 模块对用户要紧。
+content/cloud/openclaw-drama/index.md,6,db/silo-is-coming,/db/silo-is-coming/,编辑精选,本文只简述了 MinIO 的回滚经验，作者后来在维护其分支 Silo 时，记录了如何在四节点 TLS 集群逐一核对对象校验和、演练整套回滚。
+content/cloud/openclaw-drama/index.md,7,cloud/tencent-openclaw,/cloud/tencent-openclaw/,编辑精选,3 月 11 日的 SkillHub 镜像事件记录了 ClawHub 在这次 npm 发版前已经分发技能包的情况，可对照第一节的发布时序。
+content/cloud/openclaw-drama/index.en.md,1,pigsty/v4.2,/en/pigsty/v4.2/,编辑精选,v4.2.2 更新说明留下了本文所说的锁版记录，明确写出 etcd 的成员列表接口新增认证，以及 Pigsty 因此保留 3.6.8。
+content/cloud/openclaw-drama/index.en.md,2,pigsty/v4.3,/en/pigsty/v4.3/,编辑精选,回滚之后何时才能升级，可以接着看 v4.3 如何等到 Patroni 适配新认证，再为 DEB 用户一起更新 Patroni 和 etcd。
+content/cloud/openclaw-drama/index.en.md,3,db/valkey-bug,/en/db/valkey-bug/,编辑精选,Valkey 的官方 DEB 通过了安装与启动检查，打包时带入的 Debian 补丁却在存盘失败时出错，说明发包前还该在哪一层跑回归测试。
+content/cloud/openclaw-drama/index.en.md,4,ai/try-codex,/en/ai/try-codex/,编辑精选,作者以 Pigsty 的开发过程交代了验收由谁负责：两个 Agent 来回审查和修复，最后由他自己做冒烟测试。
+content/cloud/openclaw-drama/index.en.md,5,ai/openclaw-hype,/en/ai/openclaw-hype/,编辑精选,这篇前文从早期的 WhatsApp Relay 讲到连接二十多个聊天渠道的消息网关，解释了为什么本文提到的 WhatsApp 模块对用户要紧。
+content/cloud/openclaw-drama/index.en.md,6,db/silo-is-coming,/en/db/silo-is-coming/,编辑精选,本文只简述了 MinIO 的回滚经验，作者后来在维护其分支 Silo 时，记录了如何在四节点 TLS 集群逐一核对对象校验和、演练整套回滚。
+content/cloud/openclaw-drama/index.en.md,7,cloud/tencent-openclaw,/en/cloud/tencent-openclaw/,编辑精选,3 月 11 日的 SkillHub 镜像事件记录了 ClawHub 在这次 npm 发版前已经分发技能包的情况，可对照第一节的发布时序。
+content/cloud/oracle-cloud-leak/index.md,1,cloud/aliyun,/cloud/aliyun/,编辑精选,本文点名的阿里云复盘解释了为什么鉴权异常时 OSS 可能读不出对象，而使用自身认证机制的 RDS 仍能处理数据库请求。
+content/cloud/oracle-cloud-leak/index.md,2,cloud/16b-credentials-leak,/cloud/16b-credentials-leak/,编辑精选,作者在这篇后续报道中回引了 Oracle 事件，文中用窃密木马日志与旧数据的重叠解释了为什么登录记录总数很难折算成受影响账号数。
+content/cloud/oracle-cloud-leak/index.md,3,cloud/dior-leak,/cloud/dior-leak/,编辑精选,迪奥向客户发出的通知证实了未经授权的访问，而云端账号或配置出错仍是推测，可对照本文区分客户能验证的泄露样本与尚待查明的入侵原因。
+content/cloud/oracle-cloud-leak/index.md,4,cloud/china-4b-data-leak,/cloud/china-4b-data-leak/,编辑精选,这篇回引本文的报道记录了研究员亲眼看到的无密码数据库，也交代了实例下线后为何仍无法确认数据所有者。
+content/cloud/oracle-cloud-leak/index.md,5,cloud/huawei-iam,/cloud/huawei-iam/,编辑精选,华为云账号异常恰逢 IAM 升级，作者逐项区分控制台操作失败和运行中实例失联的报告，可接着看共享认证服务出问题时怎样判断影响范围。
+content/cloud/oracle-cloud-leak/index.md,6,cloud/blackwall,/cloud/blackwall/,编辑精选,从 Oracle 自家的旧中间件读下去，这篇以托管 PostgreSQL 平台共用的 PostGIS 扩展为例，讨论同一组件的补丁滞后怎样波及多家云服务。
+content/cloud/paradigm/index.md,1,cloud/rds,/cloud/rds/,作者手写,这是开头点名的上一篇，按每核每月的费用拆开自建机器、云主机和 RDS 的价差，能读懂本文那张单价表的来历。
+content/cloud/paradigm/index.md,2,db/goodbye-gpl,/db/goodbye-gpl/,编辑精选,这是参考阅读【3】所引 Kleppmann 文章的站内译本，他用服务关停后的文档去向解释了为什么仅有源码还不够。
+content/cloud/paradigm/index.md,3,db/redis-oss,/db/redis-oss/,编辑精选,这篇接着追问 Redis CEO 那句抱怨中的“他们”是谁，并用 Redis 7.4 的许可证变更说明维护者怎样回应云厂商的托管生意。
+content/cloud/paradigm/index.md,4,cloud/single-tenant-saas,/cloud/single-tenant-saas/,编辑精选,DHH 的 ONCE 让客户买下软件，在自己的硬件或云主机上运行专属实例，给本文所说的收费本地软件举了一个实例。
+content/cloud/paradigm/index.md,5,cloud/slack-exit,/cloud/slack-exit/,编辑精选,Slack 工作区停用后，管理员连自助导出入口也进不去，这个案例解释了为什么数据归用户所有仍不等于用户手里有副本。
+content/cloud/paradigm/index.md,6,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,本文把专家稀缺视作 RDS 兴起的原因，这篇接着讲 Pigsty 如何把高可用、监控和备份固化为软件，让换人后仍能接手运维。
+content/cloud/paradigm/index.md,7,cloud/s3,/cloud/s3/,编辑精选,本文把 MinIO 列作 S3 的替代品，这篇具体讲怎样把本地磁盘阵列变成兼容 S3 的服务，并拿它与云端对象存储比较延迟和价格。
+content/cloud/paradigm/index.en.md,1,cloud/rds,/en/cloud/rds/,作者手写,这是开头点名的上一篇，按每核每月的费用拆开自建机器、云主机和 RDS 的价差，能读懂本文那张单价表的来历。
+content/cloud/paradigm/index.en.md,2,db/goodbye-gpl,/db/goodbye-gpl/,编辑精选,这是参考阅读【3】所引 Kleppmann 文章的站内译本，他用服务关停后的文档去向解释了为什么仅有源码还不够。
+content/cloud/paradigm/index.en.md,3,db/redis-oss,/en/db/redis-oss/,编辑精选,这篇接着追问 Redis CEO 那句抱怨中的“他们”是谁，并用 Redis 7.4 的许可证变更说明维护者怎样回应云厂商的托管生意。
+content/cloud/paradigm/index.en.md,4,cloud/single-tenant-saas,/cloud/single-tenant-saas/,编辑精选,DHH 的 ONCE 让客户买下软件，在自己的硬件或云主机上运行专属实例，给本文所说的收费本地软件举了一个实例。
+content/cloud/paradigm/index.en.md,5,cloud/slack-exit,/en/cloud/slack-exit/,编辑精选,Slack 工作区停用后，管理员连自助导出入口也进不去，这个案例解释了为什么数据归用户所有仍不等于用户手里有副本。
+content/cloud/paradigm/index.en.md,6,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,本文把专家稀缺视作 RDS 兴起的原因，这篇接着讲 Pigsty 如何把高可用、监控和备份固化为软件，让换人后仍能接手运维。
+content/cloud/paradigm/index.en.md,7,cloud/s3,/en/cloud/s3/,编辑精选,本文把 MinIO 列作 S3 的替代品，这篇具体讲怎样把本地磁盘阵列变成兼容 S3 的服务，并拿它与云端对象存储比较延迟和价格。
+content/cloud/patsy/index.md,1,cloud/ebs,/cloud/ebs/,编辑精选,顺着客户的 io2 账单，这篇把本地 NVMe 与云盘的延迟、IOPS 和价格并排比较，也解释了昂贵的块存储如何影响自建与购买 RDS 的选择。
+content/cloud/patsy/index.md,2,db/distributive-bullshit,/db/distributive-bullshit/,编辑精选,客户提出上 Citus 时，作者先问数据量和点查吞吐，这篇给出单机 PostgreSQL 的点查、点写测试，说明为什么要先问这两个数。
+content/cloud/patsy/index.md,3,cloud/rds,/cloud/rds/,编辑精选,如果把这套自建库直接换成 RDS，这篇用两三台物理机组成的高可用集群对比阿里云和 AWS 的报价，还交代了托管和代维费用如何计入。
+content/cloud/patsy/index.md,4,cloud/rds-failure,/cloud/rds-failure/,编辑精选,正文提到的售后案例在这里有完整经过，从扩内存时主从库停摆，到 WAL 堆积后售后又建议升级云盘，可以看到每个决策怎样落到客户身上。
+content/cloud/patsy/index.md,5,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 的“租驴还是买驴”原话出自这组迁移实录，结合 37signals 采购服务器的经过，可以看清他指的是哪几类特别不划算的云资源。
+content/cloud/patsy/index.md,6,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,37signals 迁移后的实际账单显示，长期合同到期、沿用机架和供电，怎样让第一个完整年度比预算省得更多。
+content/cloud/patsy/index.md,7,cloud/rds-castrates-pg,/cloud/rds-castrates-pg/,编辑精选,案例中的团队已经使用 TimescaleDB，又想引入 Citus，这篇核对两家云厂商当时的扩展清单，说明改买托管 PG 后还能否使用这两个扩展。
+content/cloud/patsy/index.md,8,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,如果团队决定自建 PG，这篇接着讲怎样把高可用、备份和监控写进配置和操作手册，让换人后的团队也能接手。
+content/cloud/patsy/index.en.md,1,cloud/ebs,/en/cloud/ebs/,编辑精选,顺着客户的 io2 账单，这篇把本地 NVMe 与云盘的延迟、IOPS 和价格并排比较，也解释了昂贵的块存储如何影响自建与购买 RDS 的选择。
+content/cloud/patsy/index.en.md,2,db/distributive-bullshit,/en/db/distributive-bullshit/,编辑精选,客户提出上 Citus 时，作者先问数据量和点查吞吐，这篇给出单机 PostgreSQL 的点查、点写测试，说明为什么要先问这两个数。
+content/cloud/patsy/index.en.md,3,cloud/rds,/en/cloud/rds/,编辑精选,如果把这套自建库直接换成 RDS，这篇用两三台物理机组成的高可用集群对比阿里云和 AWS 的报价，还交代了托管和代维费用如何计入。
+content/cloud/patsy/index.en.md,4,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,正文提到的售后案例在这里有完整经过，从扩内存时主从库停摆，到 WAL 堆积后售后又建议升级云盘，可以看到每个决策怎样落到客户身上。
+content/cloud/patsy/index.en.md,5,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 的“租驴还是买驴”原话出自这组迁移实录，结合 37signals 采购服务器的经过，可以看清他指的是哪几类特别不划算的云资源。
+content/cloud/patsy/index.en.md,6,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,37signals 迁移后的实际账单显示，长期合同到期、沿用机架和供电，怎样让第一个完整年度比预算省得更多。
+content/cloud/patsy/index.en.md,7,cloud/rds-castrates-pg,/cloud/rds-castrates-pg/,编辑精选,案例中的团队已经使用 TimescaleDB，又想引入 Citus，这篇核对两家云厂商当时的扩展清单，说明改买托管 PG 后还能否使用这两个扩展。
+content/cloud/patsy/index.en.md,8,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,如果团队决定自建 PG，这篇接着讲怎样把高可用、备份和监控写进配置和操作手册，让换人后的团队也能接手。
+content/cloud/profit/index.md,1,cloud/ebs,/cloud/ebs/,编辑精选,开篇提到的百倍云盘溢价在这篇有一笔完整的账，也解释了 EBS 的标价为什么会影响用户对 RDS 报价的判断。
+content/cloud/profit/index.md,2,cloud/rds,/cloud/rds/,编辑精选,作者把同一核算力分别放到自建服务器和托管数据库上计价，再追问免费数据库内核之外，管控软件和共享 DBA 究竟值多少钱。
+content/cloud/profit/index.md,3,cloud/sla,/cloud/sla/,编辑精选,本文把 PaaS 溢价的一部分归于“保险”，这篇翻开 SLA 条款，说明停机由谁举证、赔付用什么结算，以及它能覆盖多少业务损失。
+content/cloud/profit/index.md,4,cloud/paradigm,/cloud/paradigm/,编辑精选,正文点到的“本地优先”在这篇有完整推演，从云厂商集中雇用 DBA 开始，一直讲到用户怎样拿回在自己机器上运行数据库的能力。
+content/cloud/profit/index.md,5,cloud/ecs,/cloud/ecs/,编辑精选,要复算开头的云服务器核月价，可以跟着这篇把阿里云按量与预付报价折成同一单位，再看配上 ESSD 后每核要多付多少。
+content/cloud/profit/index.md,6,cloud/s3,/cloud/s3/,编辑精选,文中把 MinIO 列作对象存储的替代，这篇对照 S3 租价与硬盘成本的历年变化，解释自建选项怎样动摇厂商的定价权。
+content/cloud/profit/index.md,7,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,本文主张把专家经验写进管控软件，这篇用一位担心 DBA 离职的老板的疑问，说明高可用、监控和备份标准化后由谁接手，哪些事仍需外部专家。
+content/cloud/profit/index.en.md,1,cloud/ebs,/en/cloud/ebs/,编辑精选,开篇提到的百倍云盘溢价在这篇有一笔完整的账，也解释了 EBS 的标价为什么会影响用户对 RDS 报价的判断。
+content/cloud/profit/index.en.md,2,cloud/rds,/en/cloud/rds/,编辑精选,作者把同一核算力分别放到自建服务器和托管数据库上计价，再追问免费数据库内核之外，管控软件和共享 DBA 究竟值多少钱。
+content/cloud/profit/index.en.md,3,cloud/sla,/en/cloud/sla/,编辑精选,本文把 PaaS 溢价的一部分归于“保险”，这篇翻开 SLA 条款，说明停机由谁举证、赔付用什么结算，以及它能覆盖多少业务损失。
+content/cloud/profit/index.en.md,4,cloud/paradigm,/en/cloud/paradigm/,编辑精选,正文点到的“本地优先”在这篇有完整推演，从云厂商集中雇用 DBA 开始，一直讲到用户怎样拿回在自己机器上运行数据库的能力。
+content/cloud/profit/index.en.md,5,cloud/ecs,/en/cloud/ecs/,编辑精选,要复算开头的云服务器核月价，可以跟着这篇把阿里云按量与预付报价折成同一单位，再看配上 ESSD 后每核要多付多少。
+content/cloud/profit/index.en.md,6,cloud/s3,/en/cloud/s3/,编辑精选,文中把 MinIO 列作对象存储的替代，这篇对照 S3 租价与硬盘成本的历年变化，解释自建选项怎样动摇厂商的定价权。
+content/cloud/profit/index.en.md,7,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,本文主张把专家经验写进管控软件，这篇用一位担心 DBA 离职的老板的疑问，说明高可用、监控和备份标准化后由谁接手，哪些事仍需外部专家。
+content/cloud/qcloud/index.md,1,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,编辑精选,4 月 8 日的现场记录写下了控制台打不开、CVM 和 RDS 仍能运行、状态页却全绿的同一时刻，可以对照复盘辨认哪些是当时能观察到的现象。
+content/cloud/qcloud/index.md,2,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,次日文章逐句对照腾讯云的公告和用户报障，解释了为何把故障写成“控制台异常”会让使用私有 COS 的用户低估影响。
+content/cloud/qcloud/index.md,3,cloud/sla,/cloud/sla/,编辑精选,作者接着写出了这次工单的交涉经过，可以看到 COS、CDN 和 CVM 用户要怎样举证，以及为什么报了故障仍可能拿不到代金券。
+content/cloud/qcloud/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,阿里云双十一故障中，ECS 和 RDS 实例仍在运行，依赖鉴权的 OSS 却连数据读写也受影响，正好对照腾讯云的管控面故障怎样波及业务。
+content/cloud/qcloud/index.md,5,cloud/openai-failure,/cloud/openai-failure/,编辑精选,腾讯云需要运维手工拉起 API，OpenAI 则要在 DNS 缓存过期、Kubernetes API 已经过载的情况下恢复服务，两篇可以对读循环依赖怎样卡住恢复。
+content/cloud/qcloud/index.md,6,cloud/ebs,/cloud/ebs/,编辑精选,本文提到在云盘上跑 MinIO 很难算过账，这篇把云块存储的租金与直接购买磁盘的成本放在一起比较，说明自建对象存储时底层磁盘选在哪里有多要紧。
+content/cloud/qcloud/index.md,7,cloud/finops,/cloud/finops/,编辑精选,文末提出用省下的云账单雇 SRE，这篇给出探探把两名 DBA、一名网工、托管和硬件折旧都计入后的实际账本。
+content/cloud/qcloud/index.en.md,1,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,编辑精选,4 月 8 日的现场记录写下了控制台打不开、CVM 和 RDS 仍能运行、状态页却全绿的同一时刻，可以对照复盘辨认哪些是当时能观察到的现象。
+content/cloud/qcloud/index.en.md,2,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,次日文章逐句对照腾讯云的公告和用户报障，解释了为何把故障写成“控制台异常”会让使用私有 COS 的用户低估影响。
+content/cloud/qcloud/index.en.md,3,cloud/sla,/en/cloud/sla/,编辑精选,作者接着写出了这次工单的交涉经过，可以看到 COS、CDN 和 CVM 用户要怎样举证，以及为什么报了故障仍可能拿不到代金券。
+content/cloud/qcloud/index.en.md,4,cloud/aliyun,/en/cloud/aliyun/,编辑精选,阿里云双十一故障中，ECS 和 RDS 实例仍在运行，依赖鉴权的 OSS 却连数据读写也受影响，正好对照腾讯云的管控面故障怎样波及业务。
+content/cloud/qcloud/index.en.md,5,cloud/openai-failure,/en/cloud/openai-failure/,编辑精选,腾讯云需要运维手工拉起 API，OpenAI 则要在 DNS 缓存过期、Kubernetes API 已经过载的情况下恢复服务，两篇可以对读循环依赖怎样卡住恢复。
+content/cloud/qcloud/index.en.md,6,cloud/ebs,/en/cloud/ebs/,编辑精选,本文提到在云盘上跑 MinIO 很难算过账，这篇把云块存储的租金与直接购买磁盘的成本放在一起比较，说明自建对象存储时底层磁盘选在哪里有多要紧。
+content/cloud/qcloud/index.en.md,7,cloud/finops,/en/cloud/finops/,编辑精选,文末提出用省下的云账单雇 SRE，这篇给出探探把两名 DBA、一名网工、托管和硬件折旧都计入后的实际账本。
+content/cloud/qwen-leave/index.md,1,cloud/digoal-leave-aliyun,/cloud/digoal-leave-aliyun/,编辑精选,作者在德哥离职后回看林俊旸出走，以德哥十年写博客、替用户解答数据库难题的经历，说明阿里云的考核漏算了哪些社区贡献。
+content/cloud/qwen-leave/index.md,2,ai/new-stuff,/ai/new-stuff/,编辑精选,一个多月后，千问开放了 Qwen3.6-27B 的权重，作者把它与上一代旗舰逐项比较，也回应了本文里开发者最关心的开源路线会不会中断。
+content/cloud/qwen-leave/index.md,3,cloud/profit,/cloud/profit/,编辑精选,本文谈模型团队是否应独立运营时引到这篇旧文，其中拆开了卖算力与卖托管数据库的利润账，解释了云厂商为什么盯着交付和营收。
+content/cloud/qwen-leave/index.md,4,ai/tokenmaxxing,/ai/tokenmaxxing/,编辑精选,从用日活考核模型研究转到用 Token 消耗考核工程师，文中拿空转一夜的任务和真正交付的扩展包作对照，说明代理指标会奖励什么行为。
+content/cloud/qwen-leave/index.md,5,ai/open-weight,/ai/open-weight/,编辑精选,英伟达卖卡、Azure 托管模型、开发者自行部署，各方支持开放权重的理由并不相同，也就能理解千问的社区影响力为什么很难折算成阿里云的业绩。
+content/cloud/qwen-leave/index.md,6,cloud/kubesphere-rugpull,/cloud/kubesphere-rugpull/,编辑精选,青云撤走 KubeSphere 的容器镜像后，源码仍在却已有下游用户无法部署，这个案例把千问社区对厂商改变路线的担忧落到了实际后果上。
+content/cloud/qwen-leave/index.en.md,1,cloud/digoal-leave-aliyun,/en/cloud/digoal-leave-aliyun/,编辑精选,作者在德哥离职后回看林俊旸出走，以德哥十年写博客、替用户解答数据库难题的经历，说明阿里云的考核漏算了哪些社区贡献。
+content/cloud/qwen-leave/index.en.md,2,ai/new-stuff,/en/ai/new-stuff/,编辑精选,一个多月后，千问开放了 Qwen3.6-27B 的权重，作者把它与上一代旗舰逐项比较，也回应了本文里开发者最关心的开源路线会不会中断。
+content/cloud/qwen-leave/index.en.md,3,cloud/profit,/en/cloud/profit/,编辑精选,本文谈模型团队是否应独立运营时引到这篇旧文，其中拆开了卖算力与卖托管数据库的利润账，解释了云厂商为什么盯着交付和营收。
+content/cloud/qwen-leave/index.en.md,4,ai/tokenmaxxing,/en/ai/tokenmaxxing/,编辑精选,从用日活考核模型研究转到用 Token 消耗考核工程师，文中拿空转一夜的任务和真正交付的扩展包作对照，说明代理指标会奖励什么行为。
+content/cloud/qwen-leave/index.en.md,5,ai/open-weight,/en/ai/open-weight/,编辑精选,英伟达卖卡、Azure 托管模型、开发者自行部署，各方支持开放权重的理由并不相同，也就能理解千问的社区影响力为什么很难折算成阿里云的业绩。
+content/cloud/qwen-leave/index.en.md,6,cloud/kubesphere-rugpull,/en/cloud/kubesphere-rugpull/,编辑精选,青云撤走 KubeSphere 的容器镜像后，源码仍在却已有下游用户无法部署，这个案例把千问社区对厂商改变路线的担忧落到了实际后果上。
+content/cloud/rds/index.md,1,cloud/paradigm,/cloud/paradigm/,编辑精选,作者把本文点作上一篇，接着解释云厂商怎样把免费的数据库内核、管控软件和稀缺的 DBA 专家打包成 RDS。
+content/cloud/rds/index.md,2,cloud/drop-rds,/cloud/drop-rds/,编辑精选,这是正文两次引用的误删案例，交代了基础版没开 WAL 归档时为什么无法按时间点恢复，以及延迟从库能怎样抢回误删的数据。
+content/cloud/rds/index.md,3,cloud/ebs,/cloud/ebs/,编辑精选,这篇顺着报价表里的 ESSD PL3 和 io1 继续拆账，把延迟、IOPS 和副本数放在一起比较，追问数据库已有主从时还需不需要再买一层存储冗余。
+content/cloud/rds/index.md,4,cloud/is-dba-good-job,/cloud/is-dba-good-job/,编辑精选,参考文献【18】把 DBA 的工作拆成事故兜底和查询优化，并用数据库可靠性工程师这个岗位说明自动化之后还有哪些事要人来做。
+content/cloud/rds/index.md,5,pigsty/v2.0,/pigsty/v2.0/,编辑精选,参考文献【12】的发布说明给出了自建方案的细节，包括 pgBackRest 怎样配合 WAL 归档默认提供时间点恢复，以及备份可放在哪些位置。
+content/cloud/rds/index.md,6,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,开头 DHH 问五十万美元能买多少服务器，后续账单交代了实际采购额、靠哪半年的节省收回硬件成本，以及现有机架和供电额度起了什么作用。
+content/cloud/rds/index.md,7,cloud/sla,/cloud/sla/,编辑精选,沿着文末的工单与 SLA 链接，可以看到云盘宣传的数据可靠性和合同承诺的可用性有何差别，以及停机后由谁举证、怎样赔付。
+content/cloud/rds/index.md,8,db/goodbye-gpl,/db/goodbye-gpl/,编辑精选,参考文献【13】所引的站内译稿以互联网档案馆为例，说明用户手里有一份可运行的软件副本，服务商关门后意味着什么。
+content/cloud/rds/index.en.md,1,cloud/paradigm,/en/cloud/paradigm/,编辑精选,作者把本文点作上一篇，接着解释云厂商怎样把免费的数据库内核、管控软件和稀缺的 DBA 专家打包成 RDS。
+content/cloud/rds/index.en.md,2,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,这是正文两次引用的误删案例，交代了基础版没开 WAL 归档时为什么无法按时间点恢复，以及延迟从库能怎样抢回误删的数据。
+content/cloud/rds/index.en.md,3,cloud/ebs,/en/cloud/ebs/,编辑精选,这篇顺着报价表里的 ESSD PL3 和 io1 继续拆账，把延迟、IOPS 和副本数放在一起比较，追问数据库已有主从时还需不需要再买一层存储冗余。
+content/cloud/rds/index.en.md,4,cloud/is-dba-good-job,/en/cloud/is-dba-good-job/,编辑精选,参考文献【18】把 DBA 的工作拆成事故兜底和查询优化，并用数据库可靠性工程师这个岗位说明自动化之后还有哪些事要人来做。
+content/cloud/rds/index.en.md,5,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,参考文献【12】的发布说明给出了自建方案的细节，包括 pgBackRest 怎样配合 WAL 归档默认提供时间点恢复，以及备份可放在哪些位置。
+content/cloud/rds/index.en.md,6,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,开头 DHH 问五十万美元能买多少服务器，后续账单交代了实际采购额、靠哪半年的节省收回硬件成本，以及现有机架和供电额度起了什么作用。
+content/cloud/rds/index.en.md,7,cloud/sla,/en/cloud/sla/,编辑精选,沿着文末的工单与 SLA 链接，可以看到云盘宣传的数据可靠性和合同承诺的可用性有何差别，以及停机后由谁举证、怎样赔付。
+content/cloud/rds/index.en.md,8,db/goodbye-gpl,/db/goodbye-gpl/,编辑精选,参考文献【13】所引的站内译稿以互联网档案馆为例，说明用户手里有一份可运行的软件副本，服务商关门后意味着什么。
+content/cloud/rds-castrates-pg/index.md,1,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,这是开篇点名的上一篇，拿 PostGIS 配 TimescaleDB、pgvector 配全文检索说明少一个扩展会连带失去哪种组合能力。
+content/cloud/rds-castrates-pg/index.md,2,cloud/dba-vs-rds,/cloud/dba-vs-rds/,编辑精选,文中把管控软件称为云厂商的摇钱树，这篇从 DBA 怎样把日常工作写成脚本讲起，解释云厂商怎样把软件和共享专家服务打包出租。
+content/cloud/rds-castrates-pg/index.md,3,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,顺着附录的扩展清单，这篇追到发行环节，用 pgvector 进入 PGDG 仓库的经过解释一个上游已有的扩展怎样才能让用户直接安装。
+content/cloud/rds-castrates-pg/index.md,4,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,正文提到用 Pigsty 自建 RDS，这篇演讲用 TimescaleDB 的滚动保留和 Citus 的分片再均衡，说明清单上的扩展装好后能做什么。
+content/cloud/rds-castrates-pg/index.md,5,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,作者后来亲历云厂商替客户私有部署 Pigsty，又遇到团队因 AGPL 放弃采用，在这里回顾了自己改回 Apache 2.0 的理由。
+content/cloud/rds-castrates-pg/index.md,6,cloud/paradigm,/cloud/paradigm/,编辑精选,这是管控软件一节末尾单独引出的文章，它借 Kubernetes 的部署位置说明，本地优先的数据库也可以跑在用户选择的云服务器上。
+content/cloud/rds-castrates-pg/index.md,7,cloud/rds,/cloud/rds/,编辑精选,想追溯文中每核每月的价差，可以看作者怎样把物理机折旧、电费和托管费与阿里云、AWS 的高可用实例及云盘报价放在一起比较。
+content/cloud/rds-duckdb/index.md,1,cloud/rds-failure,/cloud/rds-failure/,作者手写,作者在结尾和参考阅读中都提到这起事故，复盘记下了客户从内存扩容、主备停机到 WAL 堆积的经过。
+content/cloud/rds-duckdb/index.md,2,cloud/ebs,/cloud/ebs/,作者手写,本文谈高可用需要付出的额外成本，这篇把账拆到块存储单价、容量和性能这一层。
+content/cloud/rds-duckdb/index.md,3,cloud/rds,/cloud/rds/,作者手写,这篇手写推荐从用户权限说明了为何托管 PG 用户无法自行安装扩展，也解释了谁能决定 RDS 上可用的分析引擎。
+content/cloud/rds-duckdb/index.md,4,cloud/aliyun-ha,/cloud/aliyun-ha/,作者手写,本文质疑托管数据库宣传的技术优势，作者所列的容灾案例让读者检验同一厂商另一项高可用承诺。
+content/cloud/rds-duckdb/index.md,5,cloud/smile,/cloud/smile/,作者手写,扩展功能、服务质量与成本之间如何取舍，可接着看作者用阿里云和滴滴事故讨论降本后的维护投入。
+content/cloud/rds-duckdb/index.md,6,cloud/aliyun,/cloud/aliyun/,作者手写,读过托管 RDS 与上游扩展的争论后，可回看双十一故障从另一个角度考察厂商掌握控制面的代价。
+content/cloud/rds-duckdb/index.md,7,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,作者手写,作者的书目同时列出了平台故障案例；这一篇把托管服务追到上海可用区的物理链路。
+content/cloud/rds-duckdb/index.md,8,cloud/luo-live,/cloud/luo-live/,作者手写,本文从插件宣传词追查技术出处，罗永浩直播则还原了同一厂商如何向普通消费者讲云产品。
+content/cloud/rds-duckdb/index.md,9,cloud/ecs,/cloud/ecs/,作者手写,要估算采购托管服务究竟买到了什么，作者的 ECS 成本拆解给出了底层算力的价格参照。
+content/cloud/rds-duckdb/index.md,10,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,作者手写,本文调查 RDS 插件的来历，这篇追踪同一数据库产品的管控面故障，补上使用者承担的运维风险。
+content/cloud/rds-duckdb/index.md,11,pg/pg-duckdb,/pg/pg-duckdb/,编辑精选,Hydra 从 pg_quack 转向与 MotherDuck 合作的经过，交代了阿里云发布同类插件之前，开源扩展已经能怎样用 DuckDB 查询 PG 表。
+content/cloud/rds-duckdb/index.en.md,1,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,作者在结尾和参考阅读中都提到这起事故，复盘记下了客户从内存扩容、主备停机到 WAL 堆积的经过。
+content/cloud/rds-duckdb/index.en.md,2,pg/pg-duckdb,/en/pg/pg-duckdb/,编辑精选,Hydra 从 pg_quack 转向与 MotherDuck 合作的经过，交代了阿里云发布同类插件之前，开源扩展已经能怎样用 DuckDB 查询 PG 表。
+content/cloud/rds-duckdb/index.en.md,3,db/pg-kiss-duckdb,/en/db/pg-kiss-duckdb/,编辑精选,这篇后续文章把 rds_duckdb 放回同一批项目中比较，解释了接入 DuckDB 计算引擎和进一步把分析存储接入 PG 表接口的区别。
+content/cloud/rds-duckdb/index.en.md,4,cloud/aliyun-supabase,/en/cloud/aliyun-supabase/,编辑精选,阿里云 RDS 后来把 Supabase 纳入产品线，作者直接询问了 Supabase 的 CEO，文中保留了上游对这次商业集成的回应。
+content/cloud/rds-duckdb/index.en.md,5,db/redis-oss,/en/db/redis-oss/,编辑精选,Redis 改用双许可证后，托管商与上游的利益冲突怎样影响软件分发，可以对照本文关于 MIT 署名与社区回馈的争论。
+content/cloud/rds-duckdb/index.en.md,6,cloud/rds,/en/cloud/rds/,编辑精选,这篇手写推荐从用户权限说明了为何托管 PG 用户无法自行安装扩展，也解释了谁能决定 RDS 上可用的分析引擎。
+content/cloud/rds-duckdb/index.en.md,7,pg/fork-pg-mooncake,/en/pg/fork-pg-mooncake/,编辑精选,本文一笔带过的打包难题在后续有了实例，DuckDB 和 pg_duckdb 升级后，作者接手 pg_mooncake，为已有用户恢复了兼容性。
+content/cloud/rds-failure/index.md,1,cloud/aliyun,/cloud/aliyun/,作者手写,同样是阿里云故障，双十一复盘把读者从一个 PG 实例的问题带到多个服务共用的依赖。
+content/cloud/rds-failure/index.md,2,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,作者手写,把这次 PG 实例问题与另一次数据库管控故障对读，可以区分客户端访问和管理操作的影响。
+content/cloud/rds-failure/index.md,3,cloud/qcloud,/cloud/qcloud/,作者手写,腾讯云同类事故提供另一份服务商时间线，可比较检测、公告和恢复分别用了多久。
+content/cloud/rds-failure/index.md,4,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,作者手写,腾讯的第二次管控面故障适合核对类似依赖是否会在不同厂商、不同时间反复出问题。
+content/cloud/rds-failure/index.md,5,cloud/sla,/cloud/sla/,作者手写,上一次从库宕机连控制台都没显示，这篇解释用户怎样用自己的监控和日志举证，以及停机时间为什么往往只换来代金券。
+content/cloud/rds-failure/index.md,6,cloud/gcp-unisuper,/cloud/gcp-unisuper/,作者手写,UniSuper 恢复业务依赖独立备份，可对照本文讨论的托管 PG 用户在服务商之外还保有哪些恢复手段。
+content/cloud/rds-failure/index.md,7,cloud/dba-vs-rds,/cloud/dba-vs-rds/,作者手写,本文开头提到的 DBA 时分共享，在这篇里分成了两种具体工作：日常操作交给管控软件，疑难故障再由专家介入。
+content/cloud/rds-failure/index.md,8,pg/pg-ha-sota,/pg/pg-ha-sota/,编辑精选,主库停写时，从库究竟差多少数据才可以接班？这篇用 Patroni 的复制延迟阈值和同步模式解释何时自动切换、何时必须由人决定。
+content/cloud/rds-failure/index.en.md,1,cloud/ecs,/en/cloud/ecs/,作者手写,客户的两台实例各从 32G 升到 64G，文中“每年万把块”的估算可以沿着这篇同核数、不同内存配比的阿里云报价逐项复算。
+content/cloud/rds-failure/index.en.md,2,cloud/ebs,/en/cloud/ebs/,作者手写,售后建议把 PL1 换成 PL2，客户最后买了本地 NVMe，这篇把两类盘的延迟、IOPS 和单位容量成本放在一起比较。
+content/cloud/rds-failure/index.en.md,3,cloud/sla,/en/cloud/sla/,作者手写,上一次从库宕机连控制台都没显示，这篇解释用户怎样用自己的监控和日志举证，以及停机时间为什么往往只换来代金券。
+content/cloud/rds-failure/index.en.md,4,cloud/dba-vs-rds,/en/cloud/dba-vs-rds/,作者手写,本文开头提到的 DBA 时分共享，在这篇里分成了两种具体工作：日常操作交给管控软件，疑难故障再由专家介入。
+content/cloud/rds-failure/index.en.md,5,pg/pg-ha-sota,/en/pg/pg-ha-sota/,编辑精选,主库停写时，从库究竟差多少数据才可以接班？这篇用 Patroni 的复制延迟阈值和同步模式解释何时自动切换、何时必须由人决定。
+content/cloud/rds-failure/index.en.md,6,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,本文里归档上传卡住，WAL 留在磁盘上；这起误删案例从另一面说明，缺少归档时，用户会失去哪一种按时间点恢复数据的办法。
+content/cloud/rds-failure/index.en.md,7,cloud/rds-mysql-crash,/en/cloud/rds-mysql-crash/,编辑精选,另一个 RDS 客户五天内两次遭遇主备切换，工单与会话曲线还原了厂商自带的监控查询如何把 MySQL 实例拖垮。
+content/cloud/rds-failure/index.en.md,8,cloud/rds,/en/cloud/rds/,编辑精选,文章开头的“天价预制菜”出自这篇成本核算，作者把两三台物理机的采购、托管、代维摊到每年，再与高可用 RDS 的报价对照。
+content/cloud/rds-mysql-crash/index.md,1,cloud/rds-failure,/cloud/rds-failure/,编辑精选,另一次阿里云 RDS 事故从内存告警开始，扩容时主备双双掉线，客户后来用复制延迟和复制槽保留量，把排查方向从升级云盘转回了 WAL 归档。
+content/cloud/rds-mysql-crash/index.md,2,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,AWS 的复盘记录了健康检查怎样反复摘除健康的负载均衡节点，以及工程师为何要手动停用自动切换才能恢复客户连接。
+content/cloud/rds-mysql-crash/index.md,3,pg/pg-ha-sota,/pg/pg-ha-sota/,编辑精选,对照本文的三次探活失败，这篇把故障检测、选主和恢复写入逐段计时，解释为什么一味缩短超时会增加误切。
+content/cloud/rds-mysql-crash/index.md,4,pg/pg-scalability,/pg/pg-scalability/,编辑精选,本文的 1950 个连接让每轮快照都要遍历一条长链表，Cloudflare 的案例展示了怎样用 PgBouncer 限制后端连接，再根据各租户的事务往返时间调整池大小。
+content/cloud/rds-mysql-crash/index.md,5,pg/golden-metrics,/pg/golden-metrics/,编辑精选,读完事故里的会话数和 QPS 曲线，可以接着看为什么一条快查询和一条慢查询在 QPS 里权重相同，以及尾延迟能补上哪部分用户体验。
+content/cloud/rds-mysql-crash/index.md,6,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,投稿人连厂商跑了哪条监控 SQL 都看不到，这篇以 RDS PostgreSQL 和 PolarDB 为例，演示客户如何设置专用监控账号，从自己的 ECS 采集主从库指标。
+content/cloud/rds-mysql-crash/index.en.md,1,cloud/rds-failure,/en/cloud/rds-failure/,编辑精选,另一次阿里云 RDS 事故从内存告警开始，扩容时主备双双掉线，客户后来用复制延迟和复制槽保留量，把排查方向从升级云盘转回了 WAL 归档。
+content/cloud/rds-mysql-crash/index.en.md,2,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,AWS 的复盘记录了健康检查怎样反复摘除健康的负载均衡节点，以及工程师为何要手动停用自动切换才能恢复客户连接。
+content/cloud/rds-mysql-crash/index.en.md,3,pg/pg-ha-sota,/en/pg/pg-ha-sota/,编辑精选,对照本文的三次探活失败，这篇把故障检测、选主和恢复写入逐段计时，解释为什么一味缩短超时会增加误切。
+content/cloud/rds-mysql-crash/index.en.md,4,pg/pg-scalability,/en/pg/pg-scalability/,编辑精选,本文的 1950 个连接让每轮快照都要遍历一条长链表，Cloudflare 的案例展示了怎样用 PgBouncer 限制后端连接，再根据各租户的事务往返时间调整池大小。
+content/cloud/rds-mysql-crash/index.en.md,5,pg/golden-metrics,/en/pg/golden-metrics/,编辑精选,读完事故里的会话数和 QPS 曲线，可以接着看为什么一条快查询和一条慢查询在 QPS 里权重相同，以及尾延迟能补上哪部分用户体验。
+content/cloud/rds-mysql-crash/index.en.md,6,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,投稿人连厂商跑了哪条监控 SQL 都看不到，这篇以 RDS PostgreSQL 和 PolarDB 为例，演示客户如何设置专用监控账号，从自己的 ECS 采集主从库指标。
+content/cloud/rds-scam/index.md,1,cloud/rds,/cloud/rds/,编辑精选,探探那套 64 核、256GB 的高可用数据库在这里有完整报价，可以对照阿里云和 AWS 各自把多少钱花在实例和磁盘上。
+content/cloud/rds-scam/index.md,2,cloud/ecs,/cloud/ecs/,编辑精选,把 ECS 从按量到预付五年的核月单价排在一起，再加上 ESSD PL3，就能复算本文引用的两组算力溢价。
+content/cloud/rds-scam/index.md,3,cloud/rds-castrates-pg,/cloud/rds-castrates-pg/,编辑精选,文中逐项对照托管 PostgreSQL 对 TimescaleDB、Citus 和 wal2json 的支持，还区分了 AWS 与阿里云在 PG 16 上的差异。
+content/cloud/rds-scam/index.md,4,cloud/dba-vs-rds,/cloud/dba-vs-rds/,编辑精选,部署、备份、SQL 审核和查询优化被分到不同层次，可以据此判断购买 RDS 究竟替团队省去了哪些 DBA 工作。
+content/cloud/rds-scam/index.md,5,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 的迁移记录把第一台应用搬走、订购服务器和估算五年节省额放回各自的时间点，也交代了运维团队是否扩编。
+content/cloud/rds-scam/index.md,6,cloud/sla,/cloud/sla/,编辑精选,作者用 AWS 的停机赔付档位和自己向腾讯云索赔的经历，解释为何按月返还的代金券填不上业务中断的损失。
+content/cloud/rds-scam/index.md,7,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,接着末尾“人怎么解决”的问题，这篇写明怎样把 DBA 的经验留在配置、恢复演练和变更回滚步骤里，让其他人也能接手。
+content/cloud/rds-scam/index.md,8,cloud/luo-live,/cloud/luo-live/,编辑精选,这是本文回顾的上一期，扫地机与牙膏之间那场带货直播还引出了一个问题：直播间的低价云服务器究竟卖给谁？
+content/cloud/rds-scam/index.en.md,1,cloud/rds,/en/cloud/rds/,编辑精选,探探那套 64 核、256GB 的高可用数据库在这里有完整报价，可以对照阿里云和 AWS 各自把多少钱花在实例和磁盘上。
+content/cloud/rds-scam/index.en.md,2,cloud/ecs,/en/cloud/ecs/,编辑精选,把 ECS 从按量到预付五年的核月单价排在一起，再加上 ESSD PL3，就能复算本文引用的两组算力溢价。
+content/cloud/rds-scam/index.en.md,3,cloud/rds-castrates-pg,/cloud/rds-castrates-pg/,编辑精选,文中逐项对照托管 PostgreSQL 对 TimescaleDB、Citus 和 wal2json 的支持，还区分了 AWS 与阿里云在 PG 16 上的差异。
+content/cloud/rds-scam/index.en.md,4,cloud/dba-vs-rds,/en/cloud/dba-vs-rds/,编辑精选,部署、备份、SQL 审核和查询优化被分到不同层次，可以据此判断购买 RDS 究竟替团队省去了哪些 DBA 工作。
+content/cloud/rds-scam/index.en.md,5,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 的迁移记录把第一台应用搬走、订购服务器和估算五年节省额放回各自的时间点，也交代了运维团队是否扩编。
+content/cloud/rds-scam/index.en.md,6,cloud/sla,/en/cloud/sla/,编辑精选,作者用 AWS 的停机赔付档位和自己向腾讯云索赔的经历，解释为何按月返还的代金券填不上业务中断的损失。
+content/cloud/rds-scam/index.en.md,7,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,接着末尾“人怎么解决”的问题，这篇写明怎样把 DBA 的经验留在配置、恢复演练和变更回滚步骤里，让其他人也能接手。
+content/cloud/rds-scam/index.en.md,8,cloud/luo-live,/en/cloud/luo-live/,编辑精选,这是本文回顾的上一期，扫地机与牙膏之间那场带货直播还引出了一个问题：直播间的低价云服务器究竟卖给谁？
+content/cloud/rednote-cloud-exit/index.md,1,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区 N 的同期故障记录点名小红书，还区分了网络中断与部分数据库可跨区切换的情况，可以对照本文所说的单区风险。
+content/cloud/rednote-cloud-exit/index.md,2,cloud/ecs,/cloud/ecs/,编辑精选,作者用同一份 1 核 4 GB 算力比较按量、包年、五年预付和自购服务器的成本，可以据此分别给小红书的日常负载和临时扩容算账。
+content/cloud/rednote-cloud-exit/index.md,3,cloud/ebs,/cloud/ebs/,编辑精选,本文提到存储差价可达百倍，云盘一文给出了具体的 ESSD PL3 和本地 NVMe 盘规格，读者可以对照容量、IOPS 与租期。
+content/cloud/rednote-cloud-exit/index.md,4,cloud/s3,/cloud/s3/,编辑精选,小红书的数据湖涉及长期存储，这篇把 S3 按 GB·月的历年价格与同期硬盘价格并列，能接着看数据存得越久，租买差价如何累积。
+content/cloud/rednote-cloud-exit/index.md,5,cloud/rds,/cloud/rds/,编辑精选,小红书选择自管数据库，这篇用生产级 PostgreSQL 的两三台物理机同高可用 RDS 报价对照，还列出了估算里未计入的 DBA 人力。
+content/cloud/rednote-cloud-exit/index.md,6,cloud/finops,/cloud/finops/,编辑精选,本文把自建能力称为谈判筹码，FinOps 演讲接着解释为什么即使保留云上业务，有能力自己运行数据库的客户也更容易谈下折扣。
+content/cloud/rednote-cloud-exit/index.md,7,cloud/ahrefs-saving,/cloud/ahrefs-saving/,编辑精选,Ahrefs 把机房租金、电力、带宽和硬件摊销归到每台服务器，再与 AWS 报价对照，能看清本文所引四亿美元差额的算法。
+content/cloud/rednote-cloud-exit/index.md,8,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,37signals 迁走应用后仍因长期合约保留 S3，它公布的年度账单让读者看到业务重心已经迁走时，哪些云费用还会继续发生。
+content/cloud/rednote-cloud-exit/index.en.md,1,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,上海可用区 N 的同期故障记录点名小红书，还区分了网络中断与部分数据库可跨区切换的情况，可以对照本文所说的单区风险。
+content/cloud/rednote-cloud-exit/index.en.md,2,cloud/ecs,/en/cloud/ecs/,编辑精选,作者用同一份 1 核 4 GB 算力比较按量、包年、五年预付和自购服务器的成本，可以据此分别给小红书的日常负载和临时扩容算账。
+content/cloud/rednote-cloud-exit/index.en.md,3,cloud/ebs,/en/cloud/ebs/,编辑精选,本文提到存储差价可达百倍，云盘一文给出了具体的 ESSD PL3 和本地 NVMe 盘规格，读者可以对照容量、IOPS 与租期。
+content/cloud/rednote-cloud-exit/index.en.md,4,cloud/s3,/en/cloud/s3/,编辑精选,小红书的数据湖涉及长期存储，这篇把 S3 按 GB·月的历年价格与同期硬盘价格并列，能接着看数据存得越久，租买差价如何累积。
+content/cloud/rednote-cloud-exit/index.en.md,5,cloud/rds,/en/cloud/rds/,编辑精选,小红书选择自管数据库，这篇用生产级 PostgreSQL 的两三台物理机同高可用 RDS 报价对照，还列出了估算里未计入的 DBA 人力。
+content/cloud/rednote-cloud-exit/index.en.md,6,cloud/finops,/en/cloud/finops/,编辑精选,本文把自建能力称为谈判筹码，FinOps 演讲接着解释为什么即使保留云上业务，有能力自己运行数据库的客户也更容易谈下折扣。
+content/cloud/rednote-cloud-exit/index.en.md,7,cloud/ahrefs-saving,/en/cloud/ahrefs-saving/,编辑精选,Ahrefs 把机房租金、电力、带宽和硬件摊销归到每台服务器，再与 AWS 报价对照，能看清本文所引四亿美元差额的算法。
+content/cloud/rednote-cloud-exit/index.en.md,8,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,37signals 迁走应用后仍因长期合约保留 S3，它公布的年度账单让读者看到业务重心已经迁走时，哪些云费用还会继续发生。
+content/cloud/robo-clog/index.md,1,cloud/bsod-friday,/cloud/bsod-friday/,编辑精选,本文把有缺陷的 OTA 更新列为一种可能，CrowdStrike 事件则记录了一次配置推送如何让航班停飞、医院取消手术，以及分批更新本可在哪一步截住故障。
+content/cloud/robo-clog/index.md,2,db/car-autopilot-test,/db/car-autopilot-test/,编辑精选,本文追问车辆能否独立安全停车，懂车帝的封闭高速横评提供了一个参照，看不同车型在同一场景下实际做了什么。
+content/cloud/robo-clog/index.md,3,misc/ev-experience,/misc/ev-experience/,编辑精选,作者从上海开到黄山时亲自为辅助驾驶兜底，又谈到车企远程限制车辆的能力，正好接上本文关于司机和平台各握有什么控制权的讨论。
+content/cloud/robo-clog/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,阿里云管控面失灵时，已有 ECS 实例还能运行，依赖鉴权的对象存储却受影响，两者的差别说明了为什么要追问车队失联后还能做什么。
+content/cloud/robo-clog/index.md,5,cloud/smile,/cloud/smile/,编辑精选,同样是打车平台出故障，这篇从滴滴停服后订单转向高德讲到运维预案，可以对照武汉乘客滞留快车道时面临的处境。
+content/cloud/robo-clog/index.md,6,cloud/aws-postmotem,/cloud/aws-postmotem/,编辑精选,AWS 的官方复盘追到了两个 DNS 执行器之间的竞态，可以顺着故障时间线看清，分布在多个可用区的组件为何仍会在同一个端点上出问题。
+content/cloud/robo-clog/index.en.md,1,cloud/bsod-friday,/en/cloud/bsod-friday/,编辑精选,本文把有缺陷的 OTA 更新列为一种可能，CrowdStrike 事件则记录了一次配置推送如何让航班停飞、医院取消手术，以及分批更新本可在哪一步截住故障。
+content/cloud/robo-clog/index.en.md,2,db/car-autopilot-test,/en/db/car-autopilot-test/,编辑精选,本文追问车辆能否独立安全停车，懂车帝的封闭高速横评提供了一个参照，看不同车型在同一场景下实际做了什么。
+content/cloud/robo-clog/index.en.md,3,misc/ev-experience,/en/misc/ev-experience/,编辑精选,作者从上海开到黄山时亲自为辅助驾驶兜底，又谈到车企远程限制车辆的能力，正好接上本文关于司机和平台各握有什么控制权的讨论。
+content/cloud/robo-clog/index.en.md,4,cloud/aliyun,/en/cloud/aliyun/,编辑精选,阿里云管控面失灵时，已有 ECS 实例还能运行，依赖鉴权的对象存储却受影响，两者的差别说明了为什么要追问车队失联后还能做什么。
+content/cloud/robo-clog/index.en.md,5,cloud/smile,/en/cloud/smile/,编辑精选,同样是打车平台出故障，这篇从滴滴停服后订单转向高德讲到运维预案，可以对照武汉乘客滞留快车道时面临的处境。
+content/cloud/robo-clog/index.en.md,6,cloud/aws-postmotem,/en/cloud/aws-postmotem/,编辑精选,AWS 的官方复盘追到了两个 DNS 执行器之间的竞态，可以顺着故障时间线看清，分布在多个可用区的组件为何仍会在同一个端点上出问题。
+content/cloud/s3/index.md,1,cloud/ebs,/cloud/ebs/,编辑精选,本文的云盘对照表取材于这篇文章，它把本地 NVMe、阿里云 ESSD 和 AWS io2 的容量、IOPS 与租金逐项拆开，也交代了作者为何曾把 S3 看作云上便宜的那一端。
+content/cloud/s3/index.md,2,cloud/bonus,/cloud/bonus/,编辑精选,想弄清 14 GB/s 和 55µs 分别衡量什么，可以接着看作者怎样把 NVMe 的顺序读写带宽、4K 随机读写延迟与机械盘的寻道时间分开比较。
+content/cloud/s3/index.md,3,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,DHH 后来为近 6 PB 的文件选了原生支持 S3 API 的 Pure Storage，四年长约到期日和免费出站窗口决定了这批数据必须何时搬完。
+content/cloud/s3/index.md,4,cloud/cloudflare,/cloud/cloudflare/,编辑精选,本文建议小站长用 R2，那篇给出了作者自己网站一个月 300 GB 流量的账单，说明出站流量费怎样改变按容量估算的结果。
+content/cloud/s3/index.md,5,db/minio-resurrect,/db/minio-resurrect/,编辑精选,作者从探探的 25 PB 部署讲到 Pigsty 的备份仓库，交代了 MinIO 上游归档后，谁来维护控制台和可直接部署的二进制包。
+content/cloud/s3/index.md,6,cloud/odyssey,/cloud/odyssey/,编辑精选,本文结尾提到的 DHH 在这篇迁移手记里把跨区复制的 S3 文件与应用、数据库分开算账，解释了为什么对象存储留到最后再搬。
+content/cloud/s3/index.en.md,1,cloud/ebs,/en/cloud/ebs/,编辑精选,本文的云盘对照表取材于这篇文章，它把本地 NVMe、阿里云 ESSD 和 AWS io2 的容量、IOPS 与租金逐项拆开，也交代了作者为何曾把 S3 看作云上便宜的那一端。
+content/cloud/s3/index.en.md,2,cloud/bonus,/en/cloud/bonus/,编辑精选,想弄清 14 GB/s 和 55µs 分别衡量什么，可以接着看作者怎样把 NVMe 的顺序读写带宽、4K 随机读写延迟与机械盘的寻道时间分开比较。
+content/cloud/s3/index.en.md,3,cloud/dhh-s3-migration,/cloud/dhh-s3-migration/,编辑精选,DHH 后来为近 6 PB 的文件选了原生支持 S3 API 的 Pure Storage，四年长约到期日和免费出站窗口决定了这批数据必须何时搬完。
+content/cloud/s3/index.en.md,4,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,本文建议小站长用 R2，那篇给出了作者自己网站一个月 300 GB 流量的账单，说明出站流量费怎样改变按容量估算的结果。
+content/cloud/s3/index.en.md,5,db/minio-resurrect,/en/db/minio-resurrect/,编辑精选,作者从探探的 25 PB 部署讲到 Pigsty 的备份仓库，交代了 MinIO 上游归档后，谁来维护控制台和可直接部署的二进制包。
+content/cloud/s3/index.en.md,6,cloud/odyssey,/cloud/odyssey/,编辑精选,本文结尾提到的 DHH 在这篇迁移手记里把跨区复制的 S3 文件与应用、数据库分开算账，解释了为什么对象存储留到最后再搬。
+content/cloud/s3-scam/index.md,1,cloud/cf-interview,/cloud/cf-interview/,编辑精选,文末引语出自这场圆桌，访谈还原了站长换服务商后异常流量消失的经过，也交代了作者为什么把账单能否预估看作安全问题。
+content/cloud/s3-scam/index.md,2,cloud/baidu-cloud-bill,/cloud/baidu-cloud-bill/,编辑精选,同样是对象存储的小用量大账单，百度案例中仅 261.8 KB 下载就被计费两千余万元，追查结果指向计费系统上线故障。
+content/cloud/s3-scam/index.md,3,cloud/cdn,/cloud/cdn/,编辑精选,作者从腾讯云 CDN 的异常账单追到一次软件包预热，发现各节点分别回源，还产生了境内流量包无法抵扣的境外费用。
+content/cloud/s3-scam/index.md,4,cloud/cloudflare,/cloud/cloudflare/,编辑精选,作者把 R2 与 S3 的读请求、写请求和流量费逐项列在一张表里，再用自己网站的月用量解释为什么只看每 GB 存储单价算不出账单。
+content/cloud/s3-scam/index.md,5,cloud/s3,/cloud/s3/,编辑精选,这篇把对象存储的容量费与取回流量费分开讨论，解释为什么有些看似便宜的存储档位，一旦频繁取回数据就会变贵。
+content/cloud/s3-scam/index.md,6,cloud/aliyun-dns,/cloud/aliyun-dns/,编辑精选,本文在 Route 53 处提了一笔 DNS 查询成本，这篇从阿里云一封超限邮件算起，把每天十万次解析折算成小站实际面对的每秒请求量。
+content/cloud/s3-scam/index.en.md,1,cloud/cf-interview,/en/cloud/cf-interview/,编辑精选,文末引语出自这场圆桌，访谈还原了站长换服务商后异常流量消失的经过，也交代了作者为什么把账单能否预估看作安全问题。
+content/cloud/s3-scam/index.en.md,2,cloud/baidu-cloud-bill,/en/cloud/baidu-cloud-bill/,编辑精选,同样是对象存储的小用量大账单，百度案例中仅 261.8 KB 下载就被计费两千余万元，追查结果指向计费系统上线故障。
+content/cloud/s3-scam/index.en.md,3,cloud/cdn,/en/cloud/cdn/,编辑精选,作者从腾讯云 CDN 的异常账单追到一次软件包预热，发现各节点分别回源，还产生了境内流量包无法抵扣的境外费用。
+content/cloud/s3-scam/index.en.md,4,cloud/cloudflare,/en/cloud/cloudflare/,编辑精选,作者把 R2 与 S3 的读请求、写请求和流量费逐项列在一张表里，再用自己网站的月用量解释为什么只看每 GB 存储单价算不出账单。
+content/cloud/s3-scam/index.en.md,5,cloud/s3,/en/cloud/s3/,编辑精选,这篇把对象存储的容量费与取回流量费分开讨论，解释为什么有些看似便宜的存储档位，一旦频繁取回数据就会变贵。
+content/cloud/s3-scam/index.en.md,6,cloud/aliyun-dns,/en/cloud/aliyun-dns/,编辑精选,本文在 Route 53 处提了一笔 DNS 查询成本，这篇从阿里云一封超限邮件算起，把每天十万次解析折算成小站实际面对的每秒请求量。
+content/cloud/self-hosting-industrialized/index.md,1,cloud/dba-vs-rds,/cloud/dba-vs-rds/,编辑精选,把 DBA 的工作拆成建设和维护两个阶段，就能看清哪些经验可以写进管控软件，哪些疑难故障还需要请专家出手。
+content/cloud/self-hosting-industrialized/index.md,2,cloud/rds-scam,/cloud/rds-scam/,编辑精选,“一般企业没有这个条件，怎么办”一问沿着李总的顾虑追下去，分别交代了管控软件从哪里来、机器怎么租、专家怎么找。
+content/cloud/self-hosting-industrialized/index.md,3,pg/what-is-pg-distro,/pg/what-is-pg-distro/,编辑精选,从主库故障后谁接管，到备份损坏后谁发现，这篇拆解了 PostgreSQL 发行版要做哪些集成和编排才能交付生产服务。
+content/cloud/self-hosting-industrialized/index.md,4,pigsty/v3.6,/pigsty/v3.6/,编辑精选,时间点恢复剧本把暂停高可用切换、恢复到指定位点、校验并重新启用切换串成一次操作，具体展示了团队如何接手老 DBA 的手艺。
+content/cloud/self-hosting-industrialized/index.md,5,cloud/uptime,/cloud/uptime/,编辑精选,37signals 搬迁 HEY 的经历给出了云下可用性的实绩，也解释了他们为什么选团队熟悉的 Linux、KVM 和 MySQL。
+content/cloud/self-hosting-industrialized/index.md,6,db/sovereign-dbos,/db/sovereign-dbos/,编辑精选,用“供应商消失后，数据库还能不能运行”来检验控制权，可以接着追问开源、掌握源码和本地自治各自解决了什么问题。
+content/cloud/self-hosting-industrialized/index.en.md,1,cloud/dba-vs-rds,/en/cloud/dba-vs-rds/,编辑精选,把 DBA 的工作拆成建设和维护两个阶段，就能看清哪些经验可以写进管控软件，哪些疑难故障还需要请专家出手。
+content/cloud/self-hosting-industrialized/index.en.md,2,cloud/rds-scam,/en/cloud/rds-scam/,编辑精选,“一般企业没有这个条件，怎么办”一问沿着李总的顾虑追下去，分别交代了管控软件从哪里来、机器怎么租、专家怎么找。
+content/cloud/self-hosting-industrialized/index.en.md,3,pg/what-is-pg-distro,/en/pg/what-is-pg-distro/,编辑精选,从主库故障后谁接管，到备份损坏后谁发现，这篇拆解了 PostgreSQL 发行版要做哪些集成和编排才能交付生产服务。
+content/cloud/self-hosting-industrialized/index.en.md,4,pigsty/v3.6,/en/pigsty/v3.6/,编辑精选,时间点恢复剧本把暂停高可用切换、恢复到指定位点、校验并重新启用切换串成一次操作，具体展示了团队如何接手老 DBA 的手艺。
+content/cloud/self-hosting-industrialized/index.en.md,5,cloud/uptime,/en/cloud/uptime/,编辑精选,37signals 搬迁 HEY 的经历给出了云下可用性的实绩，也解释了他们为什么选团队熟悉的 Linux、KVM 和 MySQL。
+content/cloud/self-hosting-industrialized/index.en.md,6,db/sovereign-dbos,/en/db/sovereign-dbos/,编辑精选,用“供应商消失后，数据库还能不能运行”来检验控制权，可以接着追问开源、掌握源码和本地自治各自解决了什么问题。
+content/cloud/single-tenant-saas/index.md,1,cloud/odyssey,/cloud/odyssey/,编辑精选,正文提到云没能让运维变简单，DHH 在这篇迁移手记里解释了为什么一台新服务器就装得下 Basecamp Classic、数据库和 Redis，以及他们为什么仍保留冗余。
+content/cloud/single-tenant-saas/index.md,2,db/7-week-7-db,/db/7-week-7-db/,编辑精选,可直接读 SQLite 一节，里面既有 37signals 在 Rails 中使用 SQLite 的做法，也有 Bluesky 为每位用户单设数据库的实例。
+content/cloud/single-tenant-saas/index.md,3,cloud/paradigm,/cloud/paradigm/,编辑精选,译者在这里展开了对软件所有权的讨论，解释为何数据存在自己的硬件上，用户依然可以享有实时协作和跨设备同步。
+content/cloud/single-tenant-saas/index.md,4,cloud/slack-exit,/cloud/slack-exit/,编辑精选,Slack 大中华区的小团队收到停服通知后，得赶在工作区停用前自行导出消息，这个期限让租用协作软件的代价变得具体。
+content/cloud/single-tenant-saas/index.md,5,db/supabase,/db/supabase/,编辑精选,想试试由用户自己部署 Web 服务，可以跟着单节点教程在自己的机器上搭起 Supabase，再读后面的安全加固步骤。
+content/cloud/single-tenant-saas/index.md,6,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,这篇后续回顾链接了本文，也用七个应用迁出 AWS 后的账单说明，已有机架和供电条件怎样影响购买硬件的回本时间。
+content/cloud/sla/index.md,1,cloud/ebs,/cloud/ebs/,编辑精选,正文让读者参见这篇云盘成本分析，其中逐项比较 ESSD、本地 SSD 和 EBS，解释多付的存储费究竟买到了哪些写进协议的保障。
+content/cloud/sla/index.md,2,cloud/qcloud,/cloud/qcloud/,编辑精选,本文那张腾讯云索赔工单对应的正是这次故障，复盘交代了为什么虚拟机仍在运行，依赖 COS 的快照和备份却会受影响。
+content/cloud/sla/index.md,3,cloud/aliyun,/cloud/aliyun/,编辑精选,阿里云故障中，OSS 无法访问，部分 ECS 实例却只是不能通过控制台管理，正好可以比较同一场事故怎样落入不同服务的赔付口径。
+content/cloud/sla/index.md,4,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,作者用阿里云 CDN 的中断分钟数算出月可用性和对应的代金券档位，还列出了受影响用户最早何时能申请、最迟何时受理。
+content/cloud/sla/index.md,5,cloud/aliyun-ha,/cloud/aliyun-ha/,编辑精选,新加坡机房火灾把本文区分的两个问题摆在一起：跨区 RDS 花了多久才切换，单区实例的数据又能否找回来。
+content/cloud/sla/index.md,6,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,有用户报告 COS 异常时，部分可用区在状态页上仍未标红，这解释了客户为什么得自己保存故障证据。
+content/cloud/sla/index.md,7,cloud/uptime,/cloud/uptime/,编辑精选,37signals 记录了 HEY 迁出公有云那一年的实际可用时间，可以拿来对照本文区分的两种数字：服务跑出来的成绩和合同写下的门槛。
+content/cloud/sla/index.en.md,1,cloud/ebs,/en/cloud/ebs/,编辑精选,正文让读者参见这篇云盘成本分析，其中逐项比较 ESSD、本地 SSD 和 EBS，解释多付的存储费究竟买到了哪些写进协议的保障。
+content/cloud/sla/index.en.md,2,cloud/qcloud,/en/cloud/qcloud/,编辑精选,本文那张腾讯云索赔工单对应的正是这次故障，复盘交代了为什么虚拟机仍在运行，依赖 COS 的快照和备份却会受影响。
+content/cloud/sla/index.en.md,3,cloud/aliyun,/en/cloud/aliyun/,编辑精选,阿里云故障中，OSS 无法访问，部分 ECS 实例却只是不能通过控制台管理，正好可以比较同一场事故怎样落入不同服务的赔付口径。
+content/cloud/sla/index.en.md,4,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,作者用阿里云 CDN 的中断分钟数算出月可用性和对应的代金券档位，还列出了受影响用户最早何时能申请、最迟何时受理。
+content/cloud/sla/index.en.md,5,cloud/aliyun-ha,/en/cloud/aliyun-ha/,编辑精选,新加坡机房火灾把本文区分的两个问题摆在一起：跨区 RDS 花了多久才切换，单区实例的数据又能否找回来。
+content/cloud/sla/index.en.md,6,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,有用户报告 COS 异常时，部分可用区在状态页上仍未标红，这解释了客户为什么得自己保存故障证据。
+content/cloud/sla/index.en.md,7,cloud/uptime,/en/cloud/uptime/,编辑精选,37signals 记录了 HEY 迁出公有云那一年的实际可用时间，可以拿来对照本文区分的两种数字：服务跑出来的成绩和合同写下的门槛。
+content/cloud/slack-exit/index.md,1,ai/secretary-era,/ai/secretary-era/,编辑精选,作者在 Manus 一节直接回引本文：用户只有不到两周备份部分地区即将删除的数据，而拿平台手机号注册其他服务的人还得考虑怎样保住那些账号。
+content/cloud/slack-exit/index.md,2,ai/bye-claude,/ai/bye-claude/,编辑精选,作者封号前能导出完整的 Claude 对话，封号后下载的文件只剩一个 ID，正好说明为什么要趁账号还能用时留存副本。
+content/cloud/slack-exit/index.md,3,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,UniSuper 的两地备份随同一份 Google Cloud 订阅一起被删，另一家供应商保存的副本才帮它恢复了服务。
+content/cloud/slack-exit/index.md,4,cloud/clawcloud-gone,/cloud/clawcloud-gone/,编辑精选,ClawCloud 宣布关停 VPS 产品线后，作者把自己的博客和另外两个站点搬到大阪，写出了能自行搬走服务的团队如何度过撤场窗口。
+content/cloud/slack-exit/index.md,5,db/supabase,/db/supabase/,编辑精选,沿着印度开发者无法连接 Supabase 后端的例子，这篇演示如何用自己的域名提供服务，把无状态容器和保存数据的 PostgreSQL 分开部署。
+content/cloud/slack-exit/index.md,6,cloud/kubesphere-rugpull,/cloud/kubesphere-rugpull/,编辑精选,KubeSphere 撤下容器镜像后，已经自行部署的团队也遇到了节点无法更新的问题，说明选择自建时还要查清重装和升级依赖谁。
+content/cloud/slack-exit/index.md,7,cloud/data-sovereignty-manifesto,/cloud/data-sovereignty-manifesto/,编辑精选,本文发表四天后，作者把工作区停用引出的迁移问题展开了一层，具体讨论私有数据格式、服务集成和团队运维能力怎样影响离开的成本。
+content/cloud/slack-exit/index.en.md,1,ai/secretary-era,/en/ai/secretary-era/,编辑精选,作者在 Manus 一节直接回引本文：用户只有不到两周备份部分地区即将删除的数据，而拿平台手机号注册其他服务的人还得考虑怎样保住那些账号。
+content/cloud/slack-exit/index.en.md,2,ai/bye-claude,/en/ai/bye-claude/,编辑精选,作者封号前能导出完整的 Claude 对话，封号后下载的文件只剩一个 ID，正好说明为什么要趁账号还能用时留存副本。
+content/cloud/slack-exit/index.en.md,3,cloud/gcp-unisuper,/en/cloud/gcp-unisuper/,编辑精选,UniSuper 的两地备份随同一份 Google Cloud 订阅一起被删，另一家供应商保存的副本才帮它恢复了服务。
+content/cloud/slack-exit/index.en.md,4,cloud/clawcloud-gone,/en/cloud/clawcloud-gone/,编辑精选,ClawCloud 宣布关停 VPS 产品线后，作者把自己的博客和另外两个站点搬到大阪，写出了能自行搬走服务的团队如何度过撤场窗口。
+content/cloud/slack-exit/index.en.md,5,db/supabase,/en/db/supabase/,编辑精选,沿着印度开发者无法连接 Supabase 后端的例子，这篇演示如何用自己的域名提供服务，把无状态容器和保存数据的 PostgreSQL 分开部署。
+content/cloud/slack-exit/index.en.md,6,cloud/kubesphere-rugpull,/en/cloud/kubesphere-rugpull/,编辑精选,KubeSphere 撤下容器镜像后，已经自行部署的团队也遇到了节点无法更新的问题，说明选择自建时还要查清重装和升级依赖谁。
+content/cloud/slack-exit/index.en.md,7,cloud/data-sovereignty-manifesto,/en/cloud/data-sovereignty-manifesto/,编辑精选,本文发表四天后，作者把工作区停用引出的迁移问题展开了一层，具体讨论私有数据格式、服务集成和团队运维能力怎样影响离开的成本。
+content/cloud/smile/index.md,1,cloud/aliyun,/cloud/aliyun/,编辑精选,作者此前按 OSS 无法访问、ECS 和 RDS 仍在运行两条线索推断 Auth 出了问题，可用来分清本文开头哪些是故障现象、哪些是根因猜测。
+content/cloud/smile/index.md,2,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,这就是开篇提到的第二次阿里云故障，文中具体交代了为什么中美七个区域的用户没法用控制台管理数据库，却仍能连接已有实例。
+content/cloud/smile/index.md,3,db/db-in-k8s,/db/db-in-k8s/,编辑精选,作者在这篇后文里直接引用本文的“双料专家”论点，用数据库与 Kubernetes 互相依赖的例子说明两位专家为什么很难各查各的。
+content/cloud/smile/index.md,4,cloud/openai-failure,/cloud/openai-failure/,编辑精选,OpenAI 的遥测服务压垮了 Kubernetes API，而撤掉遥测服务又要经过同一个 API，正是本文所担心的连回滚都走不通的循环依赖。
+content/cloud/smile/index.md,5,pigsty/v2.2,/pigsty/v2.2/,编辑精选,本文说点两三下就能定位数据库故障，这篇展示了具体操作：从总览里标黑的失效实例或集群面板的异常色块点进故障现场。
+content/cloud/smile/index.md,6,pigsty/v2.0,/pigsty/v2.0/,编辑精选,作者在探探把 DBA 工作自动化后做出了什么，可以从这个版本看起：在多个节点部署同一个 PGSQL 模块，就能自动组起主从复制的高可用集群。
+content/cloud/smile/index.md,7,cloud/uptime,/cloud/uptime/,编辑精选,37signals 迁出七个核心应用时保留了团队熟悉的技术栈，HEY 全年可用性达到 99.99%，给本文“降低复杂度成本”的主张提供了一个实际对照。
+content/cloud/smile/index.en.md,1,cloud/aliyun,/en/cloud/aliyun/,编辑精选,作者此前按 OSS 无法访问、ECS 和 RDS 仍在运行两条线索推断 Auth 出了问题，可用来分清本文开头哪些是故障现象、哪些是根因猜测。
+content/cloud/smile/index.en.md,2,cloud/aliyun-weekly-crash,/cloud/aliyun-weekly-crash/,编辑精选,这就是开篇提到的第二次阿里云故障，文中具体交代了为什么中美七个区域的用户没法用控制台管理数据库，却仍能连接已有实例。
+content/cloud/smile/index.en.md,3,db/db-in-k8s,/en/db/db-in-k8s/,编辑精选,作者在这篇后文里直接引用本文的“双料专家”论点，用数据库与 Kubernetes 互相依赖的例子说明两位专家为什么很难各查各的。
+content/cloud/smile/index.en.md,4,cloud/openai-failure,/en/cloud/openai-failure/,编辑精选,OpenAI 的遥测服务压垮了 Kubernetes API，而撤掉遥测服务又要经过同一个 API，正是本文所担心的连回滚都走不通的循环依赖。
+content/cloud/smile/index.en.md,5,pigsty/v2.2,/en/pigsty/v2.2/,编辑精选,本文说点两三下就能定位数据库故障，这篇展示了具体操作：从总览里标黑的失效实例或集群面板的异常色块点进故障现场。
+content/cloud/smile/index.en.md,6,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,作者在探探把 DBA 工作自动化后做出了什么，可以从这个版本看起：在多个节点部署同一个 PGSQL 模块，就能自动组起主从复制的高可用集群。
+content/cloud/smile/index.en.md,7,cloud/uptime,/en/cloud/uptime/,编辑精选,37signals 迁出七个核心应用时保留了团队熟悉的技术栈，HEY 全年可用性达到 99.99%，给本文“降低复杂度成本”的主张提供了一个实际对照。
+content/cloud/telecom-outage/index.md,1,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,作者手写,文末点名的就是这篇，作者按六月 CDN 故障的起止时间计算可用性，说明受影响客户何时能申请代金券。
+content/cloud/telecom-outage/index.md,2,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,六月另一场故障发生在 aliyuncs.com，作者在官方宣布修复后仍从海外测到异常解析，可以和联通用户看到的回环地址对照着读。
+content/cloud/telecom-outage/index.md,3,cloud/aliyun-fiber-cut,/cloud/aliyun-fiber-cut/,编辑精选,北京移动的通告只说访问阿里云异常，上海可用区这篇则列出了同类症状波及的云产品，也交代了专线被挖断这一说法的来源。
+content/cloud/telecom-outage/index.md,4,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,联通用户描述了域名解析异常时在手机上看到的现象，AWS 这篇则沿着 DynamoDB、EC2 和 Lambda 的依赖关系追踪一次 DNS 故障如何向下游扩散。
+content/cloud/telecom-outage/index.md,5,cloud/sla,/cloud/sla/,编辑精选,接着文末的赔付提醒，可以看作者向腾讯云客服申请赔付的经过，了解为什么客户需要留存监控记录、自己举证。
+content/cloud/tencent-2yuan/index.md,1,cloud/cdn,/cloud/cdn/,编辑精选,本文两次提到作者放弃腾讯云 CDN 的经历，那篇记录了他如何从没有来源 IP 的流量账单追查到各节点预热时分别回源。
+content/cloud/tencent-2yuan/index.md,2,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,UniSuper 在两个地区的备份随同一份云订阅一起被删，最后靠另一家供应商的副本恢复，说明备份放在哪里会直接改变结局。
+content/cloud/tencent-2yuan/index.md,3,cloud/drop-rds,/cloud/drop-rds/,编辑精选,本文追问开发者为何拿不出备份，那篇用一次 PostgreSQL 误删解释了为什么主从复制也会同步删除，以及 WAL 归档怎样支持时间点恢复。
+content/cloud/tencent-2yuan/index.md,4,cloud/baidu-cloud-bill,/cloud/baidu-cloud-bill/,编辑精选,百度对象存储的一笔错账也触发了停机和限期删数据的通知，可以对照两元欠费事件，看计费系统的结果怎样影响数据保留。
+content/cloud/tencent-2yuan/index.md,5,cloud/sla,/cloud/sla/,编辑精选,作者以腾讯云前沿数控数据丢失案对照可靠性宣传、SLA 条款和实际赔偿，接着追问数据真丢了由谁承担损失。
+content/cloud/tencent-2yuan/index.md,6,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,本文质疑“问题解决”究竟指什么，那篇把腾讯云宣布故障恢复的时间与状态页、用户报障逐一对照，追问用户凭什么判断服务已经恢复。
+content/cloud/tencent-2yuan/index.md,7,cloud/cloudflare,/cloud/cloudflare/,编辑精选,作者在这里展开了本文略过的迁移经过，写到自己怎样用 Pages 部署 Pigsty 网站，以及 HTTPS 证书和流量费如何处理。
+content/cloud/tencent-2yuan/index.md,8,cloud/cf-interview,/cloud/cf-interview/,编辑精选,访谈谈到中国大陆用户访问 Cloudflare 时流量为何会绕到北美，正好接上本文里为大陆用户单独维护下载镜像的经历。
+content/cloud/tencent-disgrace/index.md,1,cloud/tencent-epic-fail-2,/cloud/tencent-epic-fail-2/,编辑精选,这是故障当天下午的现场记录，作者登不上控制台时，腾讯云健康状态页仍显示服务正常。
+content/cloud/tencent-disgrace/index.md,2,cloud/qcloud,/cloud/qcloud/,编辑精选,这篇后续复盘列出各地域的恢复时间，并解释错误配置如何扩散、上海的容器调度为何被云 API 的循环依赖卡住。
+content/cloud/tencent-disgrace/index.md,3,cloud/sla,/cloud/sla/,编辑精选,同一次故障后，作者以 COS、CDN 和 CVM 用户身份申请 SLA 赔付，记录了客服怎样认定哪些服务受到了影响。
+content/cloud/tencent-disgrace/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,本文对 Auth 的怀疑源于阿里云双十一故障，这篇用私有 OSS 访问失败、公开桶和已有数据库仍可用的差别还原了当时的推断。
+content/cloud/tencent-disgrace/index.md,5,cloud/cdn,/cloud/cdn/,编辑精选,文末瑞典马工的评语出自这篇文章，作者从腾讯云客服起初怀疑遭到攻击，一直追查到各 CDN 节点预热回源产生的 1 TB 流量。
+content/cloud/tencent-disgrace/index.md,6,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 在另一次事故中连独立托管的状态页也一度打不开，其公开复盘解释了这件巧合为什么让排障人员一度误判为攻击。
+content/cloud/tencent-disgrace/index.md,7,cloud/huawei-iam,/cloud/huawei-iam/,编辑精选,这篇把华为云的账号异常通知、IAM 升级窗口和用户报障时间放在一起，说明哪些证据能确认影响、哪些还不足以认定根因。
+content/cloud/tencent-epic-fail-2/index.md,1,cloud/tencent-disgrace,/cloud/tencent-disgrace/,编辑精选,这篇次日追记把用户上报的 COS 异常与腾讯云状态页逐项对照，接着回答了现场快讯留下的疑问：故障发生后，状态页何时变色，又漏报了什么？
+content/cloud/tencent-epic-fail-2/index.md,2,cloud/qcloud,/cloud/qcloud/,编辑精选,作者拿到事后复盘后，追到了云 API 读取旧配置时崩溃的环节，也解释了为什么 CVM 和 RDS 还能跑，快照和备份却可能受影响。
+content/cloud/tencent-epic-fail-2/index.md,3,cloud/aliyun,/cloud/aliyun/,编辑精选,本文两次提到的阿里云复盘从全球多地同时出错、已有实例仍可运行这两条线索入手，交代了作者这次为何首先怀疑 Auth。
+content/cloud/tencent-epic-fail-2/index.md,4,cloud/cdn,/cloud/cdn/,编辑精选,作者此前在腾讯云给软件包做 CDN 预热，发现境外节点的回源费用无法用境内流量包抵扣，补足了他在控制台宕机前就想迁走的缘由。
+content/cloud/tencent-epic-fail-2/index.md,5,cloud/cloudflare,/cloud/cloudflare/,编辑精选,顺着作者想把 CDN 迁到 Cloudflare 的打算，可以看他怎样用 R2 分发软件包，以及他为何看重免流量费这一点。
+content/cloud/tencent-epic-fail-2/index.md,6,cloud/rds,/cloud/rds/,编辑精选,这是文末直播讨论的底稿，作者把自管 PostgreSQL 的机器、托管和运维成本，与云上高可用 RDS 的报价放在一起算。
+content/cloud/tencent-openclaw/index.md,1,ai/openclaw-hype,/ai/openclaw-hype/,编辑精选,第四节说大厂看中了用户入口，这篇顺着一次手机聊天指令追下去，讲清云厂商收服务器费、模型厂商收 Token 费、搭建方收服务费的分工。
+content/cloud/tencent-openclaw/index.md,2,db/tuna-mirror-site,/db/tuna-mirror-site/,编辑精选,评论区有人问国内镜像站是否都有同一个问题，TUNA 管理员与作者围绕 PostgreSQL 仓库停更的交锋，正好给出了志愿镜像维护者和下游用户各自的理由。
+content/cloud/tencent-openclaw/index.md,3,pg/pgbackrest-resume,/pg/pgbackrest-resume/,编辑精选,Peter 请受益厂商帮付账单，pgBackRest 的维护者则在资金断档后归档项目，促使多家依赖它的厂商坐下来商谈如何分摊维护费。
+content/cloud/tencent-openclaw/index.md,4,ai/dify-humiliated,/ai/dify-humiliated/,编辑精选,SkillHub 在页面角落注明了数据来源，Dify 遇到的却是企业把替换上游 Logo 的改动两次提交回来，项目方在 PR 和律师函中援引了具体授权条款。
+content/cloud/tencent-openclaw/index.md,5,db/redis-oss,/db/redis-oss/,编辑精选,Redis 改协议的争议把同一个成本问题推进了一步：当云厂商靠托管服务收费、上游承担研发费用时，维护方试图用许可证改变这种分工。
+content/cloud/tencent-openclaw/index.md,6,pg/pg-mirror-pigsty,/pg/pg-mirror-pigsty/,编辑精选,要判断镜像究竟替上游省了什么，可以看 PGDG 把仓库迁到 CDN、关闭 rsync 之后，国内镜像的同步时间戳和用户能拿到的软件包怎样变化。
+content/cloud/tencent-openclaw/index.md,7,pg/pg-center,/pg/pg-center/,编辑精选,腾讯以本地化说明 SkillHub 的价值，作者自己镜像 PostgreSQL 官网时则列出了具体交付，包括翻译 PG 18.3 手册和在侧栏补上生态组件文档。
+content/cloud/tencent-openclaw/index.en.md,1,ai/openclaw-hype,/en/ai/openclaw-hype/,编辑精选,第四节说大厂看中了用户入口，这篇顺着一次手机聊天指令追下去，讲清云厂商收服务器费、模型厂商收 Token 费、搭建方收服务费的分工。
+content/cloud/tencent-openclaw/index.en.md,2,db/tuna-mirror-site,/en/db/tuna-mirror-site/,编辑精选,评论区有人问国内镜像站是否都有同一个问题，TUNA 管理员与作者围绕 PostgreSQL 仓库停更的交锋，正好给出了志愿镜像维护者和下游用户各自的理由。
+content/cloud/tencent-openclaw/index.en.md,3,pg/pgbackrest-resume,/en/pg/pgbackrest-resume/,编辑精选,Peter 请受益厂商帮付账单，pgBackRest 的维护者则在资金断档后归档项目，促使多家依赖它的厂商坐下来商谈如何分摊维护费。
+content/cloud/tencent-openclaw/index.en.md,4,ai/dify-humiliated,/en/ai/dify-humiliated/,编辑精选,SkillHub 在页面角落注明了数据来源，Dify 遇到的却是企业把替换上游 Logo 的改动两次提交回来，项目方在 PR 和律师函中援引了具体授权条款。
+content/cloud/tencent-openclaw/index.en.md,5,db/redis-oss,/en/db/redis-oss/,编辑精选,Redis 改协议的争议把同一个成本问题推进了一步：当云厂商靠托管服务收费、上游承担研发费用时，维护方试图用许可证改变这种分工。
+content/cloud/tencent-openclaw/index.en.md,6,pg/pg-mirror-pigsty,/en/pg/pg-mirror-pigsty/,编辑精选,要判断镜像究竟替上游省了什么，可以看 PGDG 把仓库迁到 CDN、关闭 rsync 之后，国内镜像的同步时间戳和用户能拿到的软件包怎样变化。
+content/cloud/tencent-openclaw/index.en.md,7,pg/pg-center,/en/pg/pg-center/,编辑精选,腾讯以本地化说明 SkillHub 的价值，作者自己镜像 PostgreSQL 官网时则列出了具体交付，包括翻译 PG 18.3 手册和在侧栏补上生态组件文档。
+content/cloud/uptime/index.md,1,db/db-in-k8s,/db/db-in-k8s/,作者手写,译者在这里详述了探探评估 Kubernetes Operator 后选择裸机的经过，并解释数据库绑定本地数据卷后为何难以自由调度。
+content/cloud/uptime/index.md,2,cloud/smile,/cloud/smile/,作者手写,译者用数据库与 Kubernetes 同时出问题的例子解释，为什么各有一名专家也可能迟迟定位不了横跨两套系统的故障。
+content/cloud/uptime/index.md,3,db/pg-in-docker,/db/pg-in-docker/,作者手写,从建一个 PostgreSQL 从库入手，这篇逐步拆开复制数据目录和启动数据库两个动作，说明一次容器启动为何省不掉恢复数据的工夫。
+content/cloud/uptime/index.md,4,db/microservice-bad-idea,/db/microservice-bad-idea/,作者手写,DHH 以 Prime Video 的案例接着谈过早设计：本想让各组件独立伸缩，实际却在约 5% 的预期负载下先碰到了伸缩上限。
+content/cloud/uptime/index.md,5,db/distributive-bullshit,/db/distributive-bullshit/,作者手写,顺着探探只用 PostgreSQL 的例子，这篇解释分布式事务为何引入额外的网络往返与协调节点，以及买到的吞吐量何时才值得这些代价。
+content/cloud/uptime/index.md,6,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 记下了 HEY 迁移时怎样分批搬数据库、缓存、邮件服务和应用实例，补全了本文年度可用性数字背后的操作过程。
+content/cloud/uptime/index.md,7,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,DHH 解释了冗余硬件具体怎么配：两地机房各自都能承担全部负载，每个关键组件都有副本。
+content/cloud/uptime/index.md,8,pg/pg-ha-sota,/pg/pg-ha-sota/,编辑精选,想把冗余硬件上的 PostgreSQL 做到高可用，可以从这篇追踪主库失效后，故障检测、从库接任和流量切换各占多少恢复时间。
+content/cloud/uptime/index.en.md,1,db/db-in-k8s,/en/db/db-in-k8s/,作者手写,译者在这里详述了探探评估 Kubernetes Operator 后选择裸机的经过，并解释数据库绑定本地数据卷后为何难以自由调度。
+content/cloud/uptime/index.en.md,2,cloud/smile,/en/cloud/smile/,作者手写,译者用数据库与 Kubernetes 同时出问题的例子解释，为什么各有一名专家也可能迟迟定位不了横跨两套系统的故障。
+content/cloud/uptime/index.en.md,3,db/pg-in-docker,/en/db/pg-in-docker/,作者手写,从建一个 PostgreSQL 从库入手，这篇逐步拆开复制数据目录和启动数据库两个动作，说明一次容器启动为何省不掉恢复数据的工夫。
+content/cloud/uptime/index.en.md,4,db/microservice-bad-idea,/db/microservice-bad-idea/,作者手写,DHH 以 Prime Video 的案例接着谈过早设计：本想让各组件独立伸缩，实际却在约 5% 的预期负载下先碰到了伸缩上限。
+content/cloud/uptime/index.en.md,5,db/distributive-bullshit,/en/db/distributive-bullshit/,作者手写,顺着探探只用 PostgreSQL 的例子，这篇解释分布式事务为何引入额外的网络往返与协调节点，以及买到的吞吐量何时才值得这些代价。
+content/cloud/uptime/index.en.md,6,cloud/odyssey,/cloud/odyssey/,编辑精选,DHH 记下了 HEY 迁移时怎样分批搬数据库、缓存、邮件服务和应用实例，补全了本文年度可用性数字背后的操作过程。
+content/cloud/uptime/index.en.md,7,cloud/cloud-exit-faq,/cloud/cloud-exit-faq/,编辑精选,DHH 解释了冗余硬件具体怎么配：两地机房各自都能承担全部负载，每个关键组件都有副本。
+content/cloud/uptime/index.en.md,8,pg/pg-ha-sota,/en/pg/pg-ha-sota/,编辑精选,想把冗余硬件上的 PostgreSQL 做到高可用，可以从这篇追踪主库失效后，故障检测、从库接任和流量切换各占多少恢复时间。
+content/cloud/waste/index.md,1,cloud/cloud-exit-2026,/cloud/cloud-exit-2026/,编辑精选,这就是引出“下云只是老板想省钱”那条评论的原文，37signals 在 S3 合同到期前备好存储的经过，解释了自建能力怎样变成续约时的议价权。
+content/cloud/waste/index.md,2,ai/ai-native-org,/ai/ai-native-org/,编辑精选,从“这事该谁批”接着往下看，这篇追踪一项决策怎样沿汇报线逐级等签字，也解释了为什么让 AI 代写周报并不能缩短等待。
+content/cloud/waste/index.md,3,db/ontology-again,/db/ontology-again/,编辑精选,这篇把 Palantir 驻场工程师的活落到写 ETL、调 Kafka 连接器和清洗脏数据上，可以对照本文看一张企业运转图究竟是怎样拼出来的。
+content/cloud/waste/index.md,4,cloud/uptime,/cloud/uptime/,编辑精选,37signals 把邮件服务 HEY 搬下云时沿用团队熟悉的 Linux、KVM 和 MySQL，迁移当年的可用性记录给本文的“复杂度预算”提供了实绩。
+content/cloud/waste/index.md,5,ai/tacit-knowledge,/ai/tacit-knowledge/,编辑精选,作者回忆自己看一眼 Grafana 就觉得不对劲，却很难把依据写进值班手册，这个例子解释了为什么模型读完文档后仍需要人来判断。
+content/cloud/waste/index.md,6,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,当整套数据库只有一位 DBA 懂时，这篇用公开配置、标准化备份和接班人培训，回答了怎样让个人摸索出的知识在他离职后留在团队里。
+content/cloud/waste/index.en.md,1,cloud/cloud-exit-2026,/en/cloud/cloud-exit-2026/,编辑精选,这就是引出“下云只是老板想省钱”那条评论的原文，37signals 在 S3 合同到期前备好存储的经过，解释了自建能力怎样变成续约时的议价权。
+content/cloud/waste/index.en.md,2,ai/ai-native-org,/en/ai/ai-native-org/,编辑精选,从“这事该谁批”接着往下看，这篇追踪一项决策怎样沿汇报线逐级等签字，也解释了为什么让 AI 代写周报并不能缩短等待。
+content/cloud/waste/index.en.md,3,db/ontology-again,/en/db/ontology-again/,编辑精选,这篇把 Palantir 驻场工程师的活落到写 ETL、调 Kafka 连接器和清洗脏数据上，可以对照本文看一张企业运转图究竟是怎样拼出来的。
+content/cloud/waste/index.en.md,4,cloud/uptime,/en/cloud/uptime/,编辑精选,37signals 把邮件服务 HEY 搬下云时沿用团队熟悉的 Linux、KVM 和 MySQL，迁移当年的可用性记录给本文的“复杂度预算”提供了实绩。
+content/cloud/waste/index.en.md,5,ai/tacit-knowledge,/en/ai/tacit-knowledge/,编辑精选,作者回忆自己看一眼 Grafana 就觉得不对劲，却很难把依据写进值班手册，这个例子解释了为什么模型读完文档后仍需要人来判断。
+content/cloud/waste/index.en.md,6,cloud/self-hosting-industrialized,/en/cloud/self-hosting-industrialized/,编辑精选,当整套数据库只有一位 DBA 懂时，这篇用公开配置、标准化备份和接班人培训，回答了怎样让个人摸索出的知识在他离职后留在团队里。
+content/cloud/wordpress-drama/index.md,1,db/redis-oss,/db/redis-oss/,编辑精选,本文开头借用 Redis CEO 的抱怨，这篇追到引语背后的争执，解释 Redis 为什么试图用 RSAL 和 SSPL 要求托管商回馈。
+content/cloud/wordpress-drama/index.md,2,cloud/kubesphere-rugpull,/cloud/kubesphere-rugpull/,编辑精选,从 WordPress 插件目录接着看 KubeSphere 镜像仓库被清空后用户为何连部署脚本都跑不通，可以看清维护者控制分发渠道意味着什么。
+content/cloud/wordpress-drama/index.md,3,db/linus-ban-ru,/db/linus-ban-ru/,编辑精选,作者在讨论 Linux 移除维护者时把本文列入参考阅读，借 Linus 掌握发布权、其他人可以另起分支的例子，再问谁有权划定社区边界。
+content/cloud/wordpress-drama/index.md,4,pg/pg-license,/pg/pg-license/,编辑精选,针对本文点名的 PostgreSQL，核心组成员 Jonathan Katz 讲明项目为何坚持宽松许可，以及防止单一机构控制项目如何影响这个选择。
+content/cloud/wordpress-drama/index.md,5,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,作者后来亲历了同一个取舍：Pigsty 的 AGPLv3 挡住了企业采用，却很难约束顾问代客户部署，最终他决定改回 Apache 2.0。
+content/cloud/wordpress-drama/index.md,6,db/elasticsearch-reopen,/db/elasticsearch-reopen/,编辑精选,Elastic 创始人回顾了与 AWS 的市场混淆、随后出现的分叉以及重新加入 AGPLv3 选项的经过，补全本文一句带过的改许可案例。
+content/cloud/wordpress-drama/index.md,7,cloud/rds-duckdb,/cloud/rds-duckdb/,编辑精选,作者对照两个 DuckDB 扩展的公开接口和文档署名，区分能观察到的借鉴与无法证实的代码复用，给“云厂商该怎样回馈”提供了具体例子。
+content/cloud/wordpress-drama/index.en.md,1,db/redis-oss,/en/db/redis-oss/,编辑精选,本文开头借用 Redis CEO 的抱怨，这篇追到引语背后的争执，解释 Redis 为什么试图用 RSAL 和 SSPL 要求托管商回馈。
+content/cloud/wordpress-drama/index.en.md,2,cloud/kubesphere-rugpull,/en/cloud/kubesphere-rugpull/,编辑精选,从 WordPress 插件目录接着看 KubeSphere 镜像仓库被清空后用户为何连部署脚本都跑不通，可以看清维护者控制分发渠道意味着什么。
+content/cloud/wordpress-drama/index.en.md,3,db/linus-ban-ru,/en/db/linus-ban-ru/,编辑精选,作者在讨论 Linux 移除维护者时把本文列入参考阅读，借 Linus 掌握发布权、其他人可以另起分支的例子，再问谁有权划定社区边界。
+content/cloud/wordpress-drama/index.en.md,4,pg/pg-license,/pg/pg-license/,编辑精选,针对本文点名的 PostgreSQL，核心组成员 Jonathan Katz 讲明项目为何坚持宽松许可，以及防止单一机构控制项目如何影响这个选择。
+content/cloud/wordpress-drama/index.en.md,5,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,作者后来亲历了同一个取舍：Pigsty 的 AGPLv3 挡住了企业采用，却很难约束顾问代客户部署，最终他决定改回 Apache 2.0。
+content/cloud/wordpress-drama/index.en.md,6,db/elasticsearch-reopen,/db/elasticsearch-reopen/,编辑精选,Elastic 创始人回顾了与 AWS 的市场混淆、随后出现的分叉以及重新加入 AGPLv3 选项的经过，补全本文一句带过的改许可案例。
+content/cloud/wordpress-drama/index.en.md,7,cloud/rds-duckdb,/en/cloud/rds-duckdb/,编辑精选,作者对照两个 DuckDB 扩展的公开接口和文档署名，区分能观察到的借鉴与无法证实的代码复用，给“云厂商该怎样回馈”提供了具体例子。
+content/cloud/zhihu-outage/index.md,1,cloud/deepseek-cert-error,/cloud/deepseek-cert-error/,编辑精选,本文点名的 DeepSeek 案例里，裸域名出示自签名证书，www 子域名却能正常访问，提供了定位证书配置问题的对照。
+content/cloud/zhihu-outage/index.md,2,cloud/apple-music-cert,/cloud/apple-music-cert/,编辑精选,本文点名的 Apple Music 案例从客户端报错追到一张已过期的证书，接着讨论证书有效期缩短后如何及时续期。
+content/cloud/zhihu-outage/index.md,3,cloud/cdn,/cloud/cdn/,编辑精选,作者在腾讯云预热文件时遇到所有 CDN 节点分别回源的情况，可与知乎文中按单个节点计算失败次数的策略对照。
+content/cloud/zhihu-outage/index.md,4,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 的复盘把忽高忽低的 5xx 错误追到交替下发的正常和异常配置文件，展示了怎样从用户侧的报错查到边缘代理内部的故障。
+content/cloud/zhihu-outage/index.md,5,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,阿里云的通报区分了异常节点下线和受影响产品全部恢复两个时刻，文章据此讨论 CDN 客户怎样计算中断时长并申请赔付。
+content/cloud/zhihu-outage/index.md,6,cloud/cloudflare,/cloud/cloudflare/,编辑精选,作者用自己迁移 Pigsty 网站的经历说明 Cloudflare 免费套餐如何处理 HTTPS 证书、内容分发和防护，解释了文末用户拿它与 EdgeOne 比较的缘由。

@@ -1,0 +1,597 @@
+文章相对路径,序号,目标文章包,目标链接,位置,推荐理由
+content/pigsty/better-rds-alternative/index.md,1,db/demand-pyramid,/db/demand-pyramid/,编辑精选,演讲把主从切换归入“归属”、把声明式管理归入“审美”，这篇原文解释了两层的含义，还接着写了演讲未展开的标准化与自治。
+content/pigsty/better-rds-alternative/index.md,2,pigsty/v2.0,/pigsty/v2.0/,编辑精选,演讲说误删后可以回到指定时间，版本说明把这件事拆成 pgBackRest 基础备份、WAL 归档，以及本地磁盘或 MinIO/S3 上的备份仓库。
+content/pigsty/better-rds-alternative/index.md,3,cloud/rds,/cloud/rds/,编辑精选,演讲里一带而过的年均一万五，在这篇有服务器配置、五年摊销和机房托管费用，还能看到高可用部署为什么要算两到三台机器。
+content/pigsty/better-rds-alternative/index.md,4,cloud/ebs,/cloud/ebs/,编辑精选,要追问数据库账单里云盘究竟贵在哪，这篇把本地 NVMe 与云块存储的延迟、IOPS 和价格放在一起算。
+content/pigsty/better-rds-alternative/index.md,5,pg/pg-performence,/pg/pg-performence/,编辑精选,“单机点查两百万”的出处给出了 pgbench 的硬件、并发曲线和极限优化条件，可以对照普通生产机器上的结果来读这个峰值。
+content/pigsty/better-rds-alternative/index.md,6,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,演讲用探探说明故障自愈，这篇记录了最后一套旧库下线，以及随机停掉主库或从库时业务各受了什么影响。
+content/pigsty/better-rds-alternative/index.md,7,pg/pg-is-good,/pg/pg-is-good/,编辑精选,演讲用一行 SQL 的最近邻查询介绍 PostGIS，这篇把它放回探探的实际需求，还说明了空间索引怎样帮 PostgreSQL 胜任普通关系表以外的工作。
+content/pigsty/better-rds-alternative/index.md,8,pg/pg-is-best,/pg/pg-is-best/,编辑精选,开场断言现有内核已经足够好，作者在这篇列出六年的开发者调查，分别讨论使用率、使用者是否愿意继续用，以及新用户是否想试。
+content/pigsty/db-allrounder/index.md,1,pg/pg-filedump,/pg/pg-filedump/,编辑精选,这就是文中预告的 GitLab 抢救实录，作者从残存的系统目录定位表文件，再解释怎样拼回 TOAST 长字段、补解数组。
+content/pigsty/db-allrounder/index.md,2,pigsty/v2.4,/pigsty/v2.4/,编辑精选,上一版的发布注记列出了 AGE、zhparser 和 pg_embedding 的打包范围，还交代了为什么 EL7 用户当时装不上其中的向量扩展。
+content/pigsty/db-allrounder/index.md,3,pg/llm-and-pgvector,/pg/llm-and-pgvector/,编辑精选,作者在向量小节点名了这篇知识库实战，从把中文段落编码成向量一直讲到如何用一条最近邻查询找回相关段落。
+content/pigsty/db-allrounder/index.md,4,db/supabase,/db/supabase/,编辑精选,这篇接着演示如何用 Docker Compose 拉起 Supabase 无状态服务，以及从单机扩到多节点时为什么要同时改 PostgreSQL 和 MinIO 的接入点。
+content/pigsty/db-allrounder/index.md,5,pg/ferretdb,/pg/ferretdb/,编辑精选,用 mongosh 连上 FerretDB、创建集合再回到 PostgreSQL 看对应的 JSONB 表，就能看到本文所说的协议兼容具体发生在哪一层。
+content/pigsty/db-allrounder/index.md,6,pg/pg-is-no1,/pg/pg-is-no1/,编辑精选,文末把 PostgreSQL 比作 Linux，这篇用开发者调查里的使用率、喜爱度和需求度解释作者为什么认为它已占据相似的位置。
+content/pigsty/db-allrounder/index.md,7,misc/modb-interview-vonng,/misc/modb-interview-vonng/,编辑精选,文末提到的访谈接着回答了为什么要做 Pigsty：当内核已经够用，DBA 怎样把部署、监控和运维经验交付给用户。
+content/pigsty/first-release/index.md,1,pigsty/website-launch,/pigsty/website-launch/,编辑精选,首发前两天的建站记写到，作者怎样为几十个 Grafana 面板逐个截图配文，再把使用说明做成本文提到的双语文档。
+content/pigsty/first-release/index.md,2,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,想知道怎样从全局大盘一路查到单个实例，可以看早期架构图里 Consul 如何给采集目标加标签，以及 Grafana 如何按集群、实例和节点组织视图。
+content/pigsty/first-release/index.md,3,pigsty/v0.3,/pigsty/v0.3/,编辑精选,首个公开测试版逐项列出了开放的八个面板，还附上 CentOS 离线安装包，可以和这次正式亮相时的监控范围对照着看。
+content/pigsty/first-release/index.md,4,pigsty/v0.5,/pigsty/v0.5/,编辑精选,本文说填一张表就能创建集群，v0.5 的配置样例具体写出了怎样把用户加入读写角色，并为新数据库装上 PostGIS。
+content/pigsty/first-release/index.md,5,pigsty/v0.7,/pigsty/v0.7/,编辑精选,首发时作者为了演示监控而把数据库也一并部署，v0.7 则给已有 PostgreSQL 实例提供了专用剧本，可以跳过大部分数据库初始化步骤。
+content/pigsty/first-release/index.md,6,pigsty/v0.8,/pigsty/v0.8/,编辑精选,本文把流量代理和连接池列在一起，v0.8 的服务配置展示了读写入口如何通过健康检查选出主库，再把连接交给 PgBouncer。
+content/pigsty/first-release/index.md,7,pigsty/v1.0,/pigsty/v1.0/,编辑精选,同年七月的 v1.0 GA 把高可用部署、监控告警和日志采集一起纳入发行版，接上了一月以监控系统和供给方案亮相时的故事。
+content/pigsty/monitor-existing-pg/index.md,1,pigsty/v2.4,/pigsty/v2.4/,编辑精选,这篇发布说明用同样的一主一从 PolarDB 集群展示 v2.4 新增的 PGRDS 面板，交代了本教程所用功能的版本背景。
+content/pigsty/monitor-existing-pg/index.md,2,pigsty/v1.2,/pigsty/v1.2/,编辑精选,本文给每个远程实例分配一个本地端口，v1.2 的部署说明解释了背后的做法：在同一台机器的不同端口运行 pg_exporter，只需只读连接串就能采集数据。
+content/pigsty/monitor-existing-pg/index.md,3,pg/golden-metrics,/pg/golden-metrics/,编辑精选,打开首屏后，可以接着看为什么两套库的 QPS 不能直接横比，以及平均响应时间上升时为什么要留意资源饱和。
+content/pigsty/monitor-existing-pg/index.md,4,pg/pgss,/pg/pgss/,编辑精选,这篇从 pg_stat_statements 的调用次数和累计执行时间推导出面板上的 QPS 和 RT，并说明如何按总耗时筛出值得优化的查询。
+content/pigsty/monitor-existing-pg/index.md,5,pg/slow-query,/pg/slow-query/,编辑精选,跟着文中的实例，从集群面板找到异常实例，再按查询 ID 定位 SQL、查看表访问统计，就能把本篇演示的面板跳转用到一次慢查询诊断上。
+content/pigsty/monitor-existing-pg/index.md,6,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,本文只点到系统视图里的锁等待，监控概述进一步讲解如何按等待事件和连接状态查看后端进程，排查堆积的会话。
+content/pigsty/monitoring-intro/index.md,1,pg/pg-load,/pg/pg-load/,编辑精选,这是实例概览点名的前篇，解释了怎样从连接池的事务总时长算出 PG Load，以及为什么要考虑实例的可用并行数。
+content/pigsty/monitoring-intro/index.md,2,pg/golden-metrics,/pg/golden-metrics/,编辑精选,这篇解释了哪些指标该在什么时候看，包括为什么连接池排队适合告警，以及 DBA 做日常水位评估时为什么更关心数据库饱和度。
+content/pigsty/monitoring-intro/index.md,3,pg/slow-query,/pg/slow-query/,编辑精选,一次移除主键的演练串起了本文的几个面板，从集群找到异常实例，按查询 ID 找到 SQL，再用索引扫描归零和顺序扫描上升验证原因。
+content/pigsty/monitoring-intro/index.md,4,pg/pgss,/pg/pgss/,编辑精选,慢查询列表同时给出平均响应时间与总耗时，这篇说明了两种排名各自回答什么问题，以及怎样从 pg_stat_statements 取得这些数据。
+content/pigsty/monitoring-intro/index.md,5,pg/download-failure,/pg/download-failure/,编辑精选,这次分库后发生的雪崩把连接池排队、事务吞吐和复制延迟放在同一条时间线上，解释了为什么切走一半流量后从库反而过载。
+content/pigsty/monitoring-intro/index.md,6,pigsty/v2.2,/pigsty/v2.2/,编辑精选,对照这里的集群导航，可以看出后来的面板为何把异常服务放到首屏色块上，以及怎样沿服务时间线分辨后端节点下线和整个只读服务中断。
+content/pigsty/monitoring-intro/index.md,7,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,想把这些面板用到现有数据库上，可以跟着一主一从的 PolarDB 示例配置远程实例，再从集群总览追到各类查询的 QPS 和响应时间。
+content/pigsty/pigsty-apache-license/index.md,1,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,维护者在同日直接回应德哥这篇评论，讲到企业因 AGPL 放弃采用的经历，也解释了为何欢迎集成商转售 Pigsty。
+content/pigsty/pigsty-apache-license/index.md,2,pigsty/v4.0,/pigsty/v4.0/,编辑精选,开篇英文消息提到的三件事在发布说明里都有交代，尤其能看清这次 Docker 支持具体是让 Pigsty 本身跑进容器。
+content/pigsty/pigsty-apache-license/index.md,3,pigsty/v2.0,/pigsty/v2.0/,编辑精选,往前读到 2.0 的变更记录，可以看到 Pigsty 当年受 Grafana 和 MinIO 影响，从 Apache 转向 AGPL 的那次决定。
+content/pigsty/pigsty-apache-license/index.md,4,db/redis-oss,/db/redis-oss/,编辑精选,文中提到 Redis 放弃 BSD，这篇追到 Redis 改约后 AWS 员工发起分叉的经过，解释了单靠许可证约束云托管的难处。
+content/pigsty/pigsty-apache-license/index.md,5,db/elasticsearch-reopen,/db/elasticsearch-reopen/,编辑精选,关于 Elasticsearch 改约的那句调侃，在这里可以接着读到后续：Elastic 保留 ELv2 和 SSPL，又把 AGPLv3 加回可选许可。
+content/pigsty/pigsty-apache-license/index.md,6,pg/pg-license,/pg/pg-license/,编辑精选,PostgreSQL 核心组成员从社区治理和用户信任解释上游为何坚持宽松许可，补足本文所说的第一个前提。
+content/pigsty/pigsty-apache-license/index.md,7,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,私募迁回机房时缺的那套“管家”在这里有具体分工：Patroni、etcd 和 HAProxy 负责故障切换，INFRA 模块提供监控。
+content/pigsty/pigsty-apache-license/index.md,8,misc/pigsty-opc,/misc/pigsty-opc/,编辑精选,关于放宽许可后靠什么养活项目，维护者后来公开了自己的经营情况，写到咨询收入已能覆盖开支。
+content/pigsty/shanghai-oss-award/index.md,1,pg/pg-summit-2025,/pg/pg-summit-2025/,编辑精选,和上海颁奖撞期的那两天，老冯在济南先讲怎样用 Pigsty 搭企业级数据库服务，第二天又演示怎样用扩展仓库和包管理器分发插件。
+content/pigsty/shanghai-oss-award/index.md,2,pigsty/v3.5,/pigsty/v3.5/,编辑精选,这篇同期发布说明从 421 个扩展中挑了两个例子，讲清楚 pgsentinel 怎样记录会话等待事件，以及 spat 怎样在 PG 里提供类似 Redis 的接口。
+content/pigsty/shanghai-oss-award/index.md,3,pigsty/star-5000,/pigsty/star-5000/,编辑精选,从 4K Star 接着读到 5000，可以看作者把 Pigsty 和哪些发行版放在一起比较，以及他为什么特别在意 Linux 原生部署这条路线。
+content/pigsty/shanghai-oss-award/index.md,4,db/db-for-ai,/db/db-for-ai/,编辑精选,作者说自己赶上了数据库的“二次崛起”，这篇以 Databricks 收购 Neon 和 Snowflake 收购 CrunchyData 为例，解释他为什么看好做 PostgreSQL 的公司。
+content/pigsty/shanghai-oss-award/index.md,5,pigsty/v3.7,/pigsty/v3.7/,编辑精选,上海领奖之后的另一项社区荣誉是“PostgreSQL 万磁王”，发布说明写清了背后的打包工作，以及用户怎样绕过整套 Pigsty、直接用 YUM 或 APT 安装扩展。
+content/pigsty/shanghai-oss-award/index.md,6,misc/2025,/misc/2025/,编辑精选,七月还在谈用户变客户，年底复盘里作者写清了企业愿意为什么付钱，也解释了自己决定靠专业咨询挣钱的原因。
+content/pigsty/shanghai-oss-award/index.md,7,ai/agent-traffic-100x,/ai/agent-traffic-100x/,编辑精选,本文注意到 GPT 搜索常引用 Pigsty，后续的海外站流量分析则从客户端标识和访问路径入手，区分了搜索爬虫、AI 爬虫和主动查文档的 Agent。
+content/pigsty/star-5000/index.md,1,pigsty/v3.5,/pigsty/v3.5/,编辑精选,上一个整千里程碑留在 v3.5 的发布记录里，当时 Pigsty 刚过 4000 星，已能在十个 Linux 发行版上直接运行，并开始支持 PostgreSQL 18 Beta。
+content/pigsty/star-5000/index.md,2,pg/what-is-pg-distro,/pg/what-is-pg-distro/,编辑精选,想读懂本文为何把排行榜分成两条路线，可以看 CloudNativePG 如何靠 Kubernetes Operator 管集群，以及 Pigsty 如何在 Linux 主机上用原生包、systemd 和 Ansible 完成编排。
+content/pigsty/star-5000/index.md,3,pg/forge-a-pg-distro,/pg/forge-a-pg-distro/,编辑精选,这篇大会演讲列出了国内 PG 项目在 Pigsty 约 4300 星时的榜单，也交代了作者从哪一年开始全职、自己承担了多少开发工作。
+content/pigsty/star-5000/index.md,4,misc/2025,/misc/2025/,编辑精选,在 4448 星时写下的年终复盘里，作者解释了为什么选择靠专业咨询挣钱，以及他的扩展仓库怎样成了海外同行的上游。
+content/pigsty/star-5000/index.md,5,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,本文末尾同时感谢生产用户和奇绩创坛，这篇早期近况恰好记下探探最后一套旧库迁入 Pigsty、项目通过奇绩创坛面试的经过。
+content/pigsty/star-5000/index.md,6,db/sow,/db/sow/,编辑精选,本文只用 Debian/RPM 几个字带过原生部署，这篇仓库维护记具体解释了怎样在十多万件制品里只更新一个包，同时避免用户读到新旧混杂的索引。
+content/pigsty/star-5000/index.md,7,pg/pgconfdev-china-keynote,/pg/pgconfdev-china-keynote/,编辑精选,在 Pigsty 达到 4600 星时，作者第三次投稿终于进入 PGConf.dev 主会场，演讲选题正是他为社区做的 PostgreSQL 扩展分发工作。
+content/pigsty/star-5000/index.en.md,1,pigsty/v3.5,/en/pigsty/v3.5/,编辑精选,上一个整千里程碑留在 v3.5 的发布记录里，当时 Pigsty 刚过 4000 星，已能在十个 Linux 发行版上直接运行，并开始支持 PostgreSQL 18 Beta。
+content/pigsty/star-5000/index.en.md,2,pg/what-is-pg-distro,/en/pg/what-is-pg-distro/,编辑精选,想读懂本文为何把排行榜分成两条路线，可以看 CloudNativePG 如何靠 Kubernetes Operator 管集群，以及 Pigsty 如何在 Linux 主机上用原生包、systemd 和 Ansible 完成编排。
+content/pigsty/star-5000/index.en.md,3,pg/forge-a-pg-distro,/en/pg/forge-a-pg-distro/,编辑精选,这篇大会演讲列出了国内 PG 项目在 Pigsty 约 4300 星时的榜单，也交代了作者从哪一年开始全职、自己承担了多少开发工作。
+content/pigsty/star-5000/index.en.md,4,misc/2025,/en/misc/2025/,编辑精选,在 4448 星时写下的年终复盘里，作者解释了为什么选择靠专业咨询挣钱，以及他的扩展仓库怎样成了海外同行的上游。
+content/pigsty/star-5000/index.en.md,5,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,本文末尾同时感谢生产用户和奇绩创坛，这篇早期近况恰好记下探探最后一套旧库迁入 Pigsty、项目通过奇绩创坛面试的经过。
+content/pigsty/star-5000/index.en.md,6,db/sow,/en/db/sow/,编辑精选,本文只用 Debian/RPM 几个字带过原生部署，这篇仓库维护记具体解释了怎样在十多万件制品里只更新一个包，同时避免用户读到新旧混杂的索引。
+content/pigsty/star-5000/index.en.md,7,pg/pgconfdev-china-keynote,/en/pg/pgconfdev-china-keynote/,编辑精选,在 Pigsty 达到 4600 星时，作者第三次投稿终于进入 PGConf.dev 主会场，演讲选题正是他为社区做的 PostgreSQL 扩展分发工作。
+content/pigsty/user-survey-2022/index.md,1,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,探探在生产集群里随机停掉主库和从库，记录了业务写入中断多久、读流量如何接管，为问卷中排在首位的高可用需求提供了实测案例。
+content/pigsty/user-survey-2022/index.md,2,db/so2022-db,/db/so2022-db/,编辑精选,同年的 Stack Overflow 调查分别列出职业开发者和初学者使用 PostgreSQL、MySQL 的比例，可以对照本文的 90%，看受访者来自哪个社区会怎样影响排名。
+content/pigsty/user-survey-2022/index.md,3,db/demand-pyramid,/db/demand-pyramid/,编辑精选,作者把监控、告警和故障切换放在同一层，解释了为什么数据库有了备份，用户仍会把高可用和监控一起列为首要需求。
+content/pigsty/user-survey-2022/index.md,4,pigsty/v1.2,/pigsty/v1.2/,编辑精选,对于最看重监控、手头又已有数据库的受访者，v1.2 的最小部署模式给出了具体做法：在本地运行 pg_exporter，用只读连接串采集远端实例的指标。
+content/pigsty/user-survey-2022/index.md,5,pigsty/v0.9,/pigsty/v0.9/,编辑精选,问卷把一键安装和命令行列在第二梯队，v0.9 的发布记录给出了当时的一键安装命令，也说明了 pigsty-cli 怎样封装常用的 Ansible 命令。
+content/pigsty/user-survey-2022/index.md,6,pg/pg-survey-2024,/pg/pg-survey-2024/,编辑精选,这份后续社区调查交代了欧洲受访者居多的样本背景，并单独问用户最喜欢 PostgreSQL 的什么特性，可与本文关于扩展插件的需求排名对读。
+content/pigsty/v0.3/index.md,1,pigsty/v0.4,/pigsty/v0.4/,编辑精选,第二个公开测试版列出了 10 个开源面板，可与本文的 8 项逐一对照，看 PG Query 和 PG Table Detail 何时进入清单。
+content/pigsty/v0.3/index.md,2,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,作者用复制拓扑和事务延迟的实例解释了 PG Cluster 与 PG Instance 两种视图各能看出什么。
+content/pigsty/v0.3/index.md,3,pg/golden-metrics,/pg/golden-metrics/,编辑精选,打开数据库或节点面板后，可以用文中的指标表区分来自连接池的查询延迟、来自数据库的复制延迟和来自主机的 CPU 使用率。
+content/pigsty/v0.3/index.md,4,pg/mon-table-size,/pg/mon-table-size/,编辑精选,从 PG Table Overview 追问一张表究竟占多少空间，这篇用 PostgreSQL 的大小统计函数拆开计算表本体、索引和 TOAST。
+content/pigsty/v0.3/index.md,5,pigsty/v0.7,/pigsty/v0.7/,编辑精选,如果想在已有实例上用这些面板，v0.7 解释了仅部署监控时要运行哪个剧本，以及可以跳过哪些数据库初始化步骤。
+content/pigsty/v0.3/index.md,6,pigsty/v1.4,/pigsty/v1.4/,编辑精选,沿着文末的 pkg.tgz 追下去，v1.4 交代了为何增设 CDN 下载入口，以及如何把 MatrixDB 等额外组件拆到单独的离线包里。
+content/pigsty/v0.3/index.en.md,1,pigsty/v0.4,/en/pigsty/v0.4/,编辑精选,第二个公开测试版列出了 10 个开源面板，可与本文的 8 项逐一对照，看 PG Query 和 PG Table Detail 何时进入清单。
+content/pigsty/v0.3/index.en.md,2,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,作者用复制拓扑和事务延迟的实例解释了 PG Cluster 与 PG Instance 两种视图各能看出什么。
+content/pigsty/v0.3/index.en.md,3,pg/golden-metrics,/en/pg/golden-metrics/,编辑精选,打开数据库或节点面板后，可以用文中的指标表区分来自连接池的查询延迟、来自数据库的复制延迟和来自主机的 CPU 使用率。
+content/pigsty/v0.3/index.en.md,4,pg/mon-table-size,/en/pg/mon-table-size/,编辑精选,从 PG Table Overview 追问一张表究竟占多少空间，这篇用 PostgreSQL 的大小统计函数拆开计算表本体、索引和 TOAST。
+content/pigsty/v0.3/index.en.md,5,pigsty/v0.7,/en/pigsty/v0.7/,编辑精选,如果想在已有实例上用这些面板，v0.7 解释了仅部署监控时要运行哪个剧本，以及可以跳过哪些数据库初始化步骤。
+content/pigsty/v0.3/index.en.md,6,pigsty/v1.4,/en/pigsty/v1.4/,编辑精选,沿着文末的 pkg.tgz 追下去，v1.4 交代了为何增设 CDN 下载入口，以及如何把 MatrixDB 等额外组件拆到单独的离线包里。
+content/pigsty/v0.4/index.md,1,pigsty/v0.3,/pigsty/v0.3/,编辑精选,把上一个测试版的八项清单与本文逐项对照，就能看出 PG Query 和 PG Table Detail 是何时进入开源版的。
+content/pigsty/v0.4/index.md,2,pigsty/v0.5,/pigsty/v0.5/,编辑精选,紧接着的 v0.5 把复制监控面板加入开源版，也改掉了直接复制 grafana.db 来安装面板的做法。
+content/pigsty/v0.4/index.md,3,pg/slow-query,/pg/slow-query/,编辑精选,这次发布列出的 PG Cluster、PG Query 和 PG Table Detail，在一个慢查询案例里分别用来找到出问题的实例、锁定查询编号和核对表访问。
+content/pigsty/v0.4/index.md,4,pigsty/website-launch,/pigsty/website-launch/,编辑精选,标题提到的文档站在这篇上线记里有了具体模样，作者讲了如何给几十个 Dashboard 逐一截图配文，再整理出英文版。
+content/pigsty/v0.4/index.md,5,pigsty/v0.7,/pigsty/v0.7/,编辑精选,想把本文的监控面板用在已有 PostgreSQL 实例上，可以接着看 v0.7 如何用仅监控部署剧本跳过数据库初始化。
+content/pigsty/v0.4/index.md,6,pigsty/v1.0,/pigsty/v1.0/,编辑精选,沿着本文适配 Grafana 7.3 的工作读到正式版，可以看到 Grafana 8.0 仪表盘如何支持点击图形逐层下钻，以及告警规则和衍生指标有哪些改动。
+content/pigsty/v0.4/index.en.md,1,pigsty/v0.3,/en/pigsty/v0.3/,编辑精选,把上一个测试版的八项清单与本文逐项对照，就能看出 PG Query 和 PG Table Detail 是何时进入开源版的。
+content/pigsty/v0.4/index.en.md,2,pigsty/v0.5,/en/pigsty/v0.5/,编辑精选,紧接着的 v0.5 把复制监控面板加入开源版，也改掉了直接复制 grafana.db 来安装面板的做法。
+content/pigsty/v0.4/index.en.md,3,pg/slow-query,/en/pg/slow-query/,编辑精选,这次发布列出的 PG Cluster、PG Query 和 PG Table Detail，在一个慢查询案例里分别用来找到出问题的实例、锁定查询编号和核对表访问。
+content/pigsty/v0.4/index.en.md,4,pigsty/website-launch,/pigsty/website-launch/,编辑精选,标题提到的文档站在这篇上线记里有了具体模样，作者讲了如何给几十个 Dashboard 逐一截图配文，再整理出英文版。
+content/pigsty/v0.4/index.en.md,5,pigsty/v0.7,/en/pigsty/v0.7/,编辑精选,想把本文的监控面板用在已有 PostgreSQL 实例上，可以接着看 v0.7 如何用仅监控部署剧本跳过数据库初始化。
+content/pigsty/v0.4/index.en.md,6,pigsty/v1.0,/en/pigsty/v1.0/,编辑精选,沿着本文适配 Grafana 7.3 的工作读到正式版，可以看到 Grafana 8.0 仪表盘如何支持点击图形逐层下钻，以及告警规则和衍生指标有哪些改动。
+content/pigsty/v0.5/index.md,1,pigsty/v0.6,/pigsty/v0.6/,编辑精选,v0.5 将 HBA 交给 Pigsty 生成，下一版记录了 Patroni 重启仍会重置规则的问题，并用新增的 dbrole_offline 限定慢查询和 ETL 可以连接哪些实例。
+content/pigsty/v0.5/index.md,2,pigsty/v0.7,/pigsty/v0.7/,编辑精选,对照新旧 YAML 可以看到本文示例里的 username 和 groups 如何改名，以及怎样用专用剧本在运行中的集群里新增用户和数据库。
+content/pigsty/v0.5/index.md,3,pg/pg-convention-2018,/pg/pg-convention-2018/,编辑精选,这份早期开发规约用生产账号继承基础角色的例子解释了为何要把用户与权限分开，也交代了 monitor 模式在命名约定中的用途。
+content/pigsty/v0.5/index.md,4,pigsty/v0.4,/pigsty/v0.4/,编辑精选,上一版列全了适配 Grafana 7.3 后开放的十个面板，可以据此看出 v0.5 单独加入的集群复制面板补在了哪里。
+content/pigsty/v0.5/index.md,5,pigsty/v2.0,/pigsty/v2.0/,编辑精选,v2.0 把本文的模板授权延伸到读、写、管理、离线四类角色，并解释了新对象如何继承默认权限、客户端连接如何另受 HBA 限制。
+content/pigsty/v0.5/index.en.md,1,pigsty/v0.6,/en/pigsty/v0.6/,编辑精选,v0.5 将 HBA 交给 Pigsty 生成，下一版记录了 Patroni 重启仍会重置规则的问题，并用新增的 dbrole_offline 限定慢查询和 ETL 可以连接哪些实例。
+content/pigsty/v0.5/index.en.md,2,pigsty/v0.7,/en/pigsty/v0.7/,编辑精选,对照新旧 YAML 可以看到本文示例里的 username 和 groups 如何改名，以及怎样用专用剧本在运行中的集群里新增用户和数据库。
+content/pigsty/v0.5/index.en.md,3,pg/pg-convention-2018,/en/pg/pg-convention-2018/,编辑精选,这份早期开发规约用生产账号继承基础角色的例子解释了为何要把用户与权限分开，也交代了 monitor 模式在命名约定中的用途。
+content/pigsty/v0.5/index.en.md,4,pigsty/v0.4,/en/pigsty/v0.4/,编辑精选,上一版列全了适配 Grafana 7.3 后开放的十个面板，可以据此看出 v0.5 单独加入的集群复制面板补在了哪里。
+content/pigsty/v0.5/index.en.md,5,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,v2.0 把本文的模板授权延伸到读、写、管理、离线四类角色，并解释了新对象如何继承默认权限、客户端连接如何另受 HBA 限制。
+content/pigsty/v0.6/index.md,1,pigsty/v0.7,/pigsty/v0.7/,编辑精选,v0.6 让监控可以接入已有集群，下一版给出了专用剧本 pgsql-monitor.yml，并列明数据库节点可以跳过哪些初始化步骤。
+content/pigsty/v0.6/index.md,2,pigsty/v0.5,/pigsty/v0.5/,编辑精选,上一版把 HBA 规则的生成从 Patroni 移交给 Pigsty，交代了本次修复 Patroni 重启重置 HBA 问题的背景。
+content/pigsty/v0.6/index.md,3,pigsty/v0.8,/pigsty/v0.8/,编辑精选,v0.8 的只读服务配置用 selector_backup 把主库标为后备节点，可以直接对照本文所说的从库全部宕机时由主库接管读流量。
+content/pigsty/v0.6/index.md,4,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,早期架构图画出了 Consul 如何帮助 Prometheus 发现三类 Exporter，便于看懂 v0.6 改用静态清单时替换的是哪一步。
+content/pigsty/v0.6/index.md,5,pigsty/v1.2,/pigsty/v1.2/,编辑精选,v1.2 并列比较三种监控部署方式，说明了为什么只拿到只读连接串、没有远程主机登录权限也能采集数据库指标。
+content/pigsty/v0.6/index.md,6,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,想把文中的云数据库接入思路用于实际部署，可以跟着 PolarDB 和 RDS 示例配置监控账号、白名单与主从节点的连接参数。
+content/pigsty/v0.6/index.en.md,1,pigsty/v0.7,/en/pigsty/v0.7/,编辑精选,v0.6 让监控可以接入已有集群，下一版给出了专用剧本 pgsql-monitor.yml，并列明数据库节点可以跳过哪些初始化步骤。
+content/pigsty/v0.6/index.en.md,2,pigsty/v0.5,/en/pigsty/v0.5/,编辑精选,上一版把 HBA 规则的生成从 Patroni 移交给 Pigsty，交代了本次修复 Patroni 重启重置 HBA 问题的背景。
+content/pigsty/v0.6/index.en.md,3,pigsty/v0.8,/en/pigsty/v0.8/,编辑精选,v0.8 的只读服务配置用 selector_backup 把主库标为后备节点，可以直接对照本文所说的从库全部宕机时由主库接管读流量。
+content/pigsty/v0.6/index.en.md,4,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,早期架构图画出了 Consul 如何帮助 Prometheus 发现三类 Exporter，便于看懂 v0.6 改用静态清单时替换的是哪一步。
+content/pigsty/v0.6/index.en.md,5,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,v1.2 并列比较三种监控部署方式，说明了为什么只拿到只读连接串、没有远程主机登录权限也能采集数据库指标。
+content/pigsty/v0.6/index.en.md,6,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,想把文中的云数据库接入思路用于实际部署，可以跟着 PolarDB 和 RDS 示例配置监控账号、白名单与主从节点的连接参数。
+content/pigsty/v0.7/index.md,1,pigsty/v0.6,/pigsty/v0.6/,编辑精选,上一版展示了如何从 Inventory 生成 Prometheus 静态目标列表，并把 Consul 注册改成可选项，解释了 v0.7 为何能单独给现有集群部署监控。
+content/pigsty/v0.7/index.md,2,pigsty/v0.8,/pigsty/v0.8/,编辑精选,下一版沿用本文的 pg_databases 示例，再把 locale 细分为 lc_ctype 和 lc_collate，并用 pg_trgm 的中文支持解释改动缘由。
+content/pigsty/v0.7/index.md,3,pigsty/v1.2,/pigsty/v1.2/,编辑精选,沿着仅监控模式往后读，v1.2 展示了怎样把 pg_exporter 集中到元节点，仅凭只读连接串监控没有主机登录权限的数据库。
+content/pigsty/v0.7/index.md,4,pigsty/v0.5,/pigsty/v0.5/,编辑精选,早期模板列出了用户属性、角色组和数据库默认权限，对照这些定义，就能看懂 v0.7 为什么要拆开 options，又给数据库增加 revokeconn。
+content/pigsty/v0.7/index.md,5,pigsty/v1.0,/pigsty/v1.0/,编辑精选,接入现有实例后能看到什么，这篇用监控面板演示了怎样从全局大盘一路下钻到表、索引和查询。
+content/pigsty/v0.7/index.md,6,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,这篇用阿里云 ECS 接入实际的 PolarDB 和 RDS 实例，逐步说明如何准备监控账号、设置访问白名单并为远程实例分配采集端口。
+content/pigsty/v0.7/index.en.md,1,pigsty/v0.6,/en/pigsty/v0.6/,编辑精选,上一版展示了如何从 Inventory 生成 Prometheus 静态目标列表，并把 Consul 注册改成可选项，解释了 v0.7 为何能单独给现有集群部署监控。
+content/pigsty/v0.7/index.en.md,2,pigsty/v0.8,/en/pigsty/v0.8/,编辑精选,下一版沿用本文的 pg_databases 示例，再把 locale 细分为 lc_ctype 和 lc_collate，并用 pg_trgm 的中文支持解释改动缘由。
+content/pigsty/v0.7/index.en.md,3,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,沿着仅监控模式往后读，v1.2 展示了怎样把 pg_exporter 集中到元节点，仅凭只读连接串监控没有主机登录权限的数据库。
+content/pigsty/v0.7/index.en.md,4,pigsty/v0.5,/en/pigsty/v0.5/,编辑精选,早期模板列出了用户属性、角色组和数据库默认权限，对照这些定义，就能看懂 v0.7 为什么要拆开 options，又给数据库增加 revokeconn。
+content/pigsty/v0.7/index.en.md,5,pigsty/v1.0,/en/pigsty/v1.0/,编辑精选,接入现有实例后能看到什么，这篇用监控面板演示了怎样从全局大盘一路下钻到表、索引和查询。
+content/pigsty/v0.7/index.en.md,6,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,这篇用阿里云 ECS 接入实际的 PolarDB 和 RDS 实例，逐步说明如何准备监控账号、设置访问白名单并为远程实例分配采集端口。
+content/pigsty/v0.8/index.md,1,pigsty/v0.9,/pigsty/v0.9/,编辑精选,下一版修复了 HAProxy 健康检查让 PostgreSQL 和 Patroni 反复记录连接重置的问题，可以接着看本文的探测配置在运行时留下了什么日志。
+content/pigsty/v0.8/index.md,2,pigsty/v0.7,/pigsty/v0.7/,编辑精选,本文列作旧接口的 pg_databases 定义正是上一版引入的，回看 v0.7 还能看到如何用 pgsql-createdb.yml 把这份定义应用到运行中的集群。
+content/pigsty/v0.8/index.md,3,pg/pg-ha-design,/pg/pg-ha-design/,编辑精选,跟着架构图走一遍四个服务端口的流量路径，再看 L4 VIP 如何绕过 HAProxy，把请求直接送到数据库或连接池。
+content/pigsty/v0.8/index.md,4,pigsty/v0.6,/pigsty/v0.6/,编辑精选,v0.6 用 HAProxy 权重让主库在所有从库宕机时承接只读流量，对照本文的 selector_backup 可以看清同一条回退规则在两版配置里各怎么写。
+content/pigsty/v0.8/index.md,5,pg/fuzzymatch,/pg/fuzzymatch/,编辑精选,文中的中文应用名模糊搜索解释了 LC_CTYPE 为 C 时 pg_trgm 为什么提取不出中文词素，也说明了 v0.8 为什么要让字符分类与排序规则分别配置。
+content/pigsty/v0.8/index.md,6,pg/pg-ha-sota,/pg/pg-ha-sota/,编辑精选,本文的 HAProxy 示例写了 rise、fall 和 inter，这篇把健康检查与 Patroni 选主放进同一次故障切换，解释这些等待怎样计入恢复时间。
+content/pigsty/v0.8/index.md,7,pg/pgbouncer-usage,/pg/pgbouncer-usage/,编辑精选,本文的 primary 和 replica 服务默认把连接送到 PgBouncer，这篇通过会话池和事务池的区别解释一个客户端会在什么时候交还后端连接。
+content/pigsty/v0.8/index.en.md,1,pigsty/v0.9,/en/pigsty/v0.9/,编辑精选,下一版修复了 HAProxy 健康检查让 PostgreSQL 和 Patroni 反复记录连接重置的问题，可以接着看本文的探测配置在运行时留下了什么日志。
+content/pigsty/v0.8/index.en.md,2,pigsty/v0.7,/en/pigsty/v0.7/,编辑精选,本文列作旧接口的 pg_databases 定义正是上一版引入的，回看 v0.7 还能看到如何用 pgsql-createdb.yml 把这份定义应用到运行中的集群。
+content/pigsty/v0.8/index.en.md,3,pg/pg-ha-design,/pg/pg-ha-design/,编辑精选,跟着架构图走一遍四个服务端口的流量路径，再看 L4 VIP 如何绕过 HAProxy，把请求直接送到数据库或连接池。
+content/pigsty/v0.8/index.en.md,4,pigsty/v0.6,/en/pigsty/v0.6/,编辑精选,v0.6 用 HAProxy 权重让主库在所有从库宕机时承接只读流量，对照本文的 selector_backup 可以看清同一条回退规则在两版配置里各怎么写。
+content/pigsty/v0.8/index.en.md,5,pg/fuzzymatch,/en/pg/fuzzymatch/,编辑精选,文中的中文应用名模糊搜索解释了 LC_CTYPE 为 C 时 pg_trgm 为什么提取不出中文词素，也说明了 v0.8 为什么要让字符分类与排序规则分别配置。
+content/pigsty/v0.8/index.en.md,6,pg/pg-ha-sota,/en/pg/pg-ha-sota/,编辑精选,本文的 HAProxy 示例写了 rise、fall 和 inter，这篇把健康检查与 Patroni 选主放进同一次故障切换，解释这些等待怎样计入恢复时间。
+content/pigsty/v0.8/index.en.md,7,pg/pgbouncer-usage,/en/pg/pgbouncer-usage/,编辑精选,本文的 primary 和 replica 服务默认把连接送到 PgBouncer，这篇通过会话池和事务池的区别解释一个客户端会在什么时候交还后端连接。
+content/pigsty/v0.9/index.md,1,pigsty/v0.8,/pigsty/v0.8/,编辑精选,上一版列出 HAProxy 通过 Patroni 的 /primary 和 /read-only 端点检查后端的配置，有助于理解 v0.9 为什么专门处理健康检查产生的日志噪声。
+content/pigsty/v0.9/index.md,2,pigsty/v1.0,/pigsty/v1.0/,编辑精选,正式版把 v0.9 接入的日志做成 PGLOG 应用，既可实时搜索，也能分析 PostgreSQL 的 CSV 日志。
+content/pigsty/v0.9/index.md,3,pg/logging,/pg/logging/,编辑精选,文中给出 log_min_duration_statement 的配置示例，还演示如何把 CSV 日志导入表中，用 SQL 提取每条语句的耗时。
+content/pigsty/v0.9/index.md,4,pigsty/v1.1,/pigsty/v1.1/,编辑精选,想从集中收集的日志里读出某一天发生了什么，可以接着看如何用 pgBadger 按节点和日期生成分析报告。
+content/pigsty/v0.9/index.md,5,pigsty/v1.5,/pigsty/v1.5/,编辑精选,顺着“飞升模式”往下读，这篇展示了怎样把配置文件载入 CMDB，再在 Grafana 中查看 PostgreSQL、Redis 和 Greenplum 的集群成员。
+content/pigsty/v0.9/index.md,6,pigsty/v3.2,/pigsty/v3.2/,编辑精选,v0.9 的 pigsty-cli 封装了常用 Ansible 命令，v3.2 则介绍了独立工具 pig 如何调用 yum、dnf 或 apt 安装 PostgreSQL 和扩展。
+content/pigsty/v0.9/index.en.md,1,pigsty/v0.8,/en/pigsty/v0.8/,编辑精选,上一版列出 HAProxy 通过 Patroni 的 /primary 和 /read-only 端点检查后端的配置，有助于理解 v0.9 为什么专门处理健康检查产生的日志噪声。
+content/pigsty/v0.9/index.en.md,2,pigsty/v1.0,/en/pigsty/v1.0/,编辑精选,正式版把 v0.9 接入的日志做成 PGLOG 应用，既可实时搜索，也能分析 PostgreSQL 的 CSV 日志。
+content/pigsty/v0.9/index.en.md,3,pg/logging,/en/pg/logging/,编辑精选,文中给出 log_min_duration_statement 的配置示例，还演示如何把 CSV 日志导入表中，用 SQL 提取每条语句的耗时。
+content/pigsty/v0.9/index.en.md,4,pigsty/v1.1,/en/pigsty/v1.1/,编辑精选,想从集中收集的日志里读出某一天发生了什么，可以接着看如何用 pgBadger 按节点和日期生成分析报告。
+content/pigsty/v0.9/index.en.md,5,pigsty/v1.5,/en/pigsty/v1.5/,编辑精选,顺着“飞升模式”往下读，这篇展示了怎样把配置文件载入 CMDB，再在 Grafana 中查看 PostgreSQL、Redis 和 Greenplum 的集群成员。
+content/pigsty/v0.9/index.en.md,6,pigsty/v3.2,/en/pigsty/v3.2/,编辑精选,v0.9 的 pigsty-cli 封装了常用 Ansible 命令，v3.2 则介绍了独立工具 pig 如何调用 yum、dnf 或 apt 安装 PostgreSQL 和扩展。
+content/pigsty/v1.0/index.md,1,pigsty/v1.0-beta,/pigsty/v1.0-beta/,编辑精选,同版预览用一次排障演示了 PGLOG 如何从错误日志的 Session ID 追到会话上下文，补足正式版对日志分析的一行介绍。
+content/pigsty/v1.0/index.md,2,pigsty/v1.1,/pigsty/v1.1/,编辑精选,紧随 GA 的 v1.1 把已经打包的 JupyterLab 接入新主页，并解释为何在演示配置中默认启用、在生产配置中默认关闭。
+content/pigsty/v1.0/index.md,3,pigsty/v0.9,/pigsty/v0.9/,编辑精选,前一版记录了 Loki 和 Promtail 开始采集 Postgres、PgBouncer 与 Patroni 日志的过程，可以追溯 v1.0 实时日志搜索的数据来源。
+content/pigsty/v1.0/index.md,4,pigsty/v1.2,/pigsty/v1.2/,编辑精选,v1.2 用本地 pg_exporter 和只读连接串演示了怎样把已有实例接入监控，无需登录数据库所在的机器。
+content/pigsty/v1.0/index.md,5,pigsty/v1.3,/pigsty/v1.3/,编辑精选,v1.0 把 PGCAT 定位为系统目录浏览器，v1.3 用实例、数据库和表的面板展示了它可查哪些信息，包括活动会话和逐列统计。
+content/pigsty/v1.0/index.md,6,pigsty/v0.8,/pigsty/v0.8/,编辑精选,对照 v0.8 的服务配置，可以看清同一节点上的 5433 和 5434 端口如何通过不同的健康检查选择读写和只读后端。
+content/pigsty/v1.0/index.en.md,1,pigsty/v1.0-beta,/pigsty/v1.0-beta/,编辑精选,同版预览用一次排障演示了 PGLOG 如何从错误日志的 Session ID 追到会话上下文，补足正式版对日志分析的一行介绍。
+content/pigsty/v1.0/index.en.md,2,pigsty/v1.1,/en/pigsty/v1.1/,编辑精选,紧随 GA 的 v1.1 把已经打包的 JupyterLab 接入新主页，并解释为何在演示配置中默认启用、在生产配置中默认关闭。
+content/pigsty/v1.0/index.en.md,3,pigsty/v0.9,/en/pigsty/v0.9/,编辑精选,前一版记录了 Loki 和 Promtail 开始采集 Postgres、PgBouncer 与 Patroni 日志的过程，可以追溯 v1.0 实时日志搜索的数据来源。
+content/pigsty/v1.0/index.en.md,4,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,v1.2 用本地 pg_exporter 和只读连接串演示了怎样把已有实例接入监控，无需登录数据库所在的机器。
+content/pigsty/v1.0/index.en.md,5,pigsty/v1.3,/en/pigsty/v1.3/,编辑精选,v1.0 把 PGCAT 定位为系统目录浏览器，v1.3 用实例、数据库和表的面板展示了它可查哪些信息，包括活动会话和逐列统计。
+content/pigsty/v1.0/index.en.md,6,pigsty/v0.8,/en/pigsty/v0.8/,编辑精选,对照 v0.8 的服务配置，可以看清同一节点上的 5433 和 5434 端口如何通过不同的健康检查选择读写和只读后端。
+content/pigsty/v1.0-beta/index.md,1,pg/pigsty-intro,/pg/pigsty-intro/,编辑精选,作者在列出五个核心特性后亲自推荐这篇介绍，其中用本地沙箱和生产集群说明了同一套部署方案怎样服务新手和 DBA。
+content/pigsty/v1.0-beta/index.md,2,pigsty/v1.0,/pigsty/v1.0/,编辑精选,Beta 公告预告了正式发布，GA 的更新日志可以逐项对照哪些监控改动最终交付，包括 Grafana 数据源自动注册和 CSV 日志分析。
+content/pigsty/v1.0-beta/index.md,3,pigsty/v0.9,/pigsty/v0.9/,编辑精选,上一版已经用 Loki 和 Promtail 汇集 Postgres、PgBouncer 和 Patroni 的日志，读完就能分清原有的实时搜索与 Beta 新增的 SQL 样本分析。
+content/pigsty/v1.0-beta/index.md,4,pg/slow-query,/pg/slow-query/,编辑精选,文中用一次删除索引的实验演示如何从查询 ID 找回 SQL，再对照表的索引扫描和顺序扫描指标验证慢查询的原因。
+content/pigsty/v1.0-beta/index.md,5,pg/pg-ha-design,/pg/pg-ha-design/,编辑精选,本文说 pg-test 的任一成员都能提供读写服务，架构篇沿着同一套三节点沙箱的流量路径讲清了 HAProxy 怎样把请求转给 Patroni 选出的主库。
+content/pigsty/v1.0-beta/index.md,6,pigsty/v1.3,/pigsty/v1.3/,编辑精选,Beta 演示了从表指标跳到系统目录，v1.3 接着展示了重做的 PGCAT 表面板如何查看逐列统计，以及外部实例怎样接入。
+content/pigsty/v1.1/index.md,1,misc/wechat-spyware,/misc/wechat-spyware/,编辑精选,这是作者在 APPLOG 段点名的前篇，展示了怎样把 iOS 的相册访问开始和结束事件画在 Grafana 时间线上，读出微信那次访问持续了多久。
+content/pigsty/v1.1/index.md,2,pigsty/v1.2,/pigsty/v1.2/,编辑精选,v1.1 因 TimescaleDB 尚未适配而暂缓切换默认数据库，下一版记载了 PostgreSQL 14 成为默认版本时配套安装的 TimescaleDB 2.5。
+content/pigsty/v1.1/index.md,3,pigsty/v1.0,/pigsty/v1.0/,编辑精选,上一版介绍了 PostgreSQL、JupyterLab、Grafana 与 Echarts 如何配合处理和展示数据，可以对照理解 v1.1 怎样把已打包的 JupyterLab 纳入部署模板。
+content/pigsty/v1.1/index.md,4,pg/logical-replication,/pg/logical-replication/,编辑精选,v1.1 的迁移剧本依靠逻辑复制，这篇解释订阅端怎样先复制表快照，再按源库的顺序应用后续变更。
+content/pigsty/v1.1/index.md,5,pg/migration-without-downtime,/pg/migration-without-downtime/,编辑精选,本文讲剧本怎样生成脚本，这篇用应用双写的实例展开另一个迁移难点：怎样先切读、再切写，以及出问题时退回哪一步。
+content/pigsty/v1.1/index.md,6,pg/slow-query,/pg/slow-query/,编辑精选,在把执行计划交给 PEV2 前，可以先用这篇的方法筛选查询：从慢日志追查单次超时，从 pg_stat_statements 找出累计耗时高的语句。
+content/pigsty/v1.1/index.md,7,pg/logging,/pg/logging/,编辑精选,pgBadger 的报告以 CSV 日志为输入，这篇给出启用 csvlog 的配置，还演示了怎样把同一份日志导入表中用 SQL 分析。
+content/pigsty/v1.1/index.en.md,1,misc/wechat-spyware,/en/misc/wechat-spyware/,编辑精选,这是作者在 APPLOG 段点名的前篇，展示了怎样把 iOS 的相册访问开始和结束事件画在 Grafana 时间线上，读出微信那次访问持续了多久。
+content/pigsty/v1.1/index.en.md,2,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,v1.1 因 TimescaleDB 尚未适配而暂缓切换默认数据库，下一版记载了 PostgreSQL 14 成为默认版本时配套安装的 TimescaleDB 2.5。
+content/pigsty/v1.1/index.en.md,3,pigsty/v1.0,/en/pigsty/v1.0/,编辑精选,上一版介绍了 PostgreSQL、JupyterLab、Grafana 与 Echarts 如何配合处理和展示数据，可以对照理解 v1.1 怎样把已打包的 JupyterLab 纳入部署模板。
+content/pigsty/v1.1/index.en.md,4,pg/logical-replication,/en/pg/logical-replication/,编辑精选,v1.1 的迁移剧本依靠逻辑复制，这篇解释订阅端怎样先复制表快照，再按源库的顺序应用后续变更。
+content/pigsty/v1.1/index.en.md,5,pg/migration-without-downtime,/en/pg/migration-without-downtime/,编辑精选,本文讲剧本怎样生成脚本，这篇用应用双写的实例展开另一个迁移难点：怎样先切读、再切写，以及出问题时退回哪一步。
+content/pigsty/v1.1/index.en.md,6,pg/slow-query,/en/pg/slow-query/,编辑精选,在把执行计划交给 PEV2 前，可以先用这篇的方法筛选查询：从慢日志追查单次超时，从 pg_stat_statements 找出累计耗时高的语句。
+content/pigsty/v1.1/index.en.md,7,pg/logging,/en/pg/logging/,编辑精选,pgBadger 的报告以 CSV 日志为输入，这篇给出启用 csvlog 的配置，还演示了怎样把同一份日志导入表中用 SQL 分析。
+content/pigsty/v1.2/index.md,1,pigsty/v1.3,/pigsty/v1.3/,编辑精选,下一版兑现了文末的三项预告，可以看到 PGCAT 怎样展示列统计信息、PGSQL 面板增加了哪些指标，以及新建的 Redis 集群怎样自动纳入监控。
+content/pigsty/v1.2/index.md,2,pigsty/v0.7,/pigsty/v0.7/,编辑精选,对照早期在数据库节点运行监控剧本的步骤，就能看清 v1.2 把 pg_exporter 放到本地后，为什么只给数据库连接串也能接入。
+content/pigsty/v1.2/index.md,3,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,这篇用 PolarDB 主从集群和 RDS 实例演示最小部署的实际配置，从给监控账号授予读取权限，一直讲到为每个实例分配本地采集端口。
+content/pigsty/v1.2/index.md,4,pg/logical-replication,/pg/logical-replication/,编辑精选,升级说明建议用逻辑复制迁出 PG13，这篇解释订阅端如何先拷贝快照，再按顺序应用源库的增量变更。
+content/pigsty/v1.2/index.md,5,pigsty/v1.1,/pigsty/v1.1/,编辑精选,本文的升级清单只列了 Pev2 和 PgWeb 的版本号，前一版用执行计划树和浏览器查询界面展示了这两个工具各自的用途。
+content/pigsty/v1.2/index.md,6,pg/timescale-install,/pg/timescale-install/,编辑精选,想试用默认启用的 TimescaleDB，可以从这篇的超表开始，看它怎样按时间分块，以及怎样用 time_bucket 汇总行情数据。
+content/pigsty/v1.2/index.md,7,pigsty/v1.4,/pigsty/v1.4/,编辑精选,本文提到 MatrixDB 已能接入监控，v1.4 进一步解释如何用 PGSQL 模块部署它的主控与数据节点，并复用已有面板。
+content/pigsty/v1.2/index.en.md,1,pigsty/v1.3,/en/pigsty/v1.3/,编辑精选,下一版兑现了文末的三项预告，可以看到 PGCAT 怎样展示列统计信息、PGSQL 面板增加了哪些指标，以及新建的 Redis 集群怎样自动纳入监控。
+content/pigsty/v1.2/index.en.md,2,pigsty/v0.7,/en/pigsty/v0.7/,编辑精选,对照早期在数据库节点运行监控剧本的步骤，就能看清 v1.2 把 pg_exporter 放到本地后，为什么只给数据库连接串也能接入。
+content/pigsty/v1.2/index.en.md,3,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,这篇用 PolarDB 主从集群和 RDS 实例演示最小部署的实际配置，从给监控账号授予读取权限，一直讲到为每个实例分配本地采集端口。
+content/pigsty/v1.2/index.en.md,4,pg/logical-replication,/en/pg/logical-replication/,编辑精选,升级说明建议用逻辑复制迁出 PG13，这篇解释订阅端如何先拷贝快照，再按顺序应用源库的增量变更。
+content/pigsty/v1.2/index.en.md,5,pigsty/v1.1,/en/pigsty/v1.1/,编辑精选,本文的升级清单只列了 Pev2 和 PgWeb 的版本号，前一版用执行计划树和浏览器查询界面展示了这两个工具各自的用途。
+content/pigsty/v1.2/index.en.md,6,pg/timescale-install,/en/pg/timescale-install/,编辑精选,想试用默认启用的 TimescaleDB，可以从这篇的超表开始，看它怎样按时间分块，以及怎样用 time_bucket 汇总行情数据。
+content/pigsty/v1.2/index.en.md,7,pigsty/v1.4,/en/pigsty/v1.4/,编辑精选,本文提到 MatrixDB 已能接入监控，v1.4 进一步解释如何用 PGSQL 模块部署它的主控与数据节点，并复用已有面板。
+content/pigsty/v1.3/index.md,1,pigsty/v1.2,/pigsty/v1.2/,编辑精选,上一版已经展示了 Redis 测试面板，并说明如何仅凭连接串监控已有 PG 实例，读完就能分清 v1.3 新增的 Redis 部署和 PGCAT 自动注册各自接续了什么。
+content/pigsty/v1.3/index.md,2,pigsty/v1.4,/pigsty/v1.4/,编辑精选,下一版把 Redis 集群的部署拆成 NODES 与 REDIS 两个模块，还把节点指标接入 Redis 仪表盘，延续了本文从集群查看实例的监控流程。
+content/pigsty/v1.3/index.md,3,pg/bloat,/pg/bloat/,编辑精选,v1.3.1 将表与索引膨胀面板并入 PGCAT Database，这篇用压实前后的大小解释膨胀率，并比较用 pgstattuple 实测和用系统目录统计估算的代价。
+content/pigsty/v1.3/index.md,4,pigsty/v2.2,/pigsty/v2.2/,编辑精选,这篇用同一张表演示如何从 PGCAT 的列统计切到 PGSQL 的历史指标，让本文日志里提到的仪表盘交叉导航有了具体用法。
+content/pigsty/v1.3/index.md,5,pigsty/v2.3,/pigsty/v2.3/,编辑精选,本文的 PGCAT Instance 能列出活动会话，v2.3 的 PGCAT Locks 进一步把锁等待画成树，方便看清究竟是哪个会话阻塞了其他会话。
+content/pigsty/v1.3/index.md,6,pigsty/v4.5,/pigsty/v4.5/,编辑精选,沿着本文的 Redis 声明式配置往后看，v4.5 展示了怎样按集群选择 Valkey 引擎，并沿用已有的清单、监控面板和告警规则。
+content/pigsty/v1.3/index.en.md,1,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,上一版已经展示了 Redis 测试面板，并说明如何仅凭连接串监控已有 PG 实例，读完就能分清 v1.3 新增的 Redis 部署和 PGCAT 自动注册各自接续了什么。
+content/pigsty/v1.3/index.en.md,2,pigsty/v1.4,/en/pigsty/v1.4/,编辑精选,下一版把 Redis 集群的部署拆成 NODES 与 REDIS 两个模块，还把节点指标接入 Redis 仪表盘，延续了本文从集群查看实例的监控流程。
+content/pigsty/v1.3/index.en.md,3,pg/bloat,/en/pg/bloat/,编辑精选,v1.3.1 将表与索引膨胀面板并入 PGCAT Database，这篇用压实前后的大小解释膨胀率，并比较用 pgstattuple 实测和用系统目录统计估算的代价。
+content/pigsty/v1.3/index.en.md,4,pigsty/v2.2,/en/pigsty/v2.2/,编辑精选,这篇用同一张表演示如何从 PGCAT 的列统计切到 PGSQL 的历史指标，让本文日志里提到的仪表盘交叉导航有了具体用法。
+content/pigsty/v1.3/index.en.md,5,pigsty/v2.3,/en/pigsty/v2.3/,编辑精选,本文的 PGCAT Instance 能列出活动会话，v2.3 的 PGCAT Locks 进一步把锁等待画成树，方便看清究竟是哪个会话阻塞了其他会话。
+content/pigsty/v1.3/index.en.md,6,pigsty/v4.5,/en/pigsty/v4.5/,编辑精选,沿着本文的 Redis 声明式配置往后看，v4.5 展示了怎样按集群选择 Valkey 引擎，并沿用已有的清单、监控面板和告警规则。
+content/pigsty/v1.4/index.md,1,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,发布前的三条用户提问交代了为什么要拆出 NODES，而 node.yml 从 pgsql.yml 接走的初始化工作说明了单机多实例监控怎样成为可能。
+content/pigsty/v1.4/index.md,2,pigsty/v1.5,/pigsty/v1.5/,编辑精选,本文预告的 Bytebase 集成在下一版有了可启动的 Docker 模板，同一版还让 CMDB 能列出 Redis 和 MatrixDB 的集群成员。
+content/pigsty/v1.4/index.md,3,pigsty/v1.3,/pigsty/v1.3/,编辑精选,要看 REDIS 成为独立模块前已经能做什么，可以回看上一版怎样用声明式配置部署主从、哨兵和原生集群，并把实例自动纳入监控。
+content/pigsty/v1.4/index.md,4,pigsty/user-survey-2022,/pigsty/user-survey-2022/,编辑精选,文末问卷一周后公布了结果，77 份有效答卷里，用户最看重的两项能力正是探探案例里的高可用和本文大幅调整的监控系统。
+content/pigsty/v1.4/index.md,5,pigsty/v1.2,/pigsty/v1.2/,编辑精选,在 v1.4 能部署 MatrixDB 之前，v1.2 已用只读连接串监控既有 MatrixDB 实例，便于分清复用 PG 指标和管理整套数仓是两步工作。
+content/pigsty/v1.4/index.md,6,pigsty/v0.9,/pigsty/v0.9/,编辑精选,要追溯 Loki 和 Promtail 成为默认组件之前的用法，可以看最早的两个部署剧本如何收集 Postgres、Pgbouncer 和 Patroni 日志，并从日志生成指标。
+content/pigsty/v1.4/index.md,7,pigsty/v2.0,/pigsty/v2.0/,编辑精选,v1.4 路线图把 MinIO 列为备份存储，到了 v2.0，pgBackRest 已能把基础备份和 WAL 归档放入 MinIO，用于按时间点恢复。
+content/pigsty/v1.4/index.en.md,1,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,发布前的三条用户提问交代了为什么要拆出 NODES，而 node.yml 从 pgsql.yml 接走的初始化工作说明了单机多实例监控怎样成为可能。
+content/pigsty/v1.4/index.en.md,2,pigsty/v1.5,/en/pigsty/v1.5/,编辑精选,本文预告的 Bytebase 集成在下一版有了可启动的 Docker 模板，同一版还让 CMDB 能列出 Redis 和 MatrixDB 的集群成员。
+content/pigsty/v1.4/index.en.md,3,pigsty/v1.3,/en/pigsty/v1.3/,编辑精选,要看 REDIS 成为独立模块前已经能做什么，可以回看上一版怎样用声明式配置部署主从、哨兵和原生集群，并把实例自动纳入监控。
+content/pigsty/v1.4/index.en.md,4,pigsty/user-survey-2022,/pigsty/user-survey-2022/,编辑精选,文末问卷一周后公布了结果，77 份有效答卷里，用户最看重的两项能力正是探探案例里的高可用和本文大幅调整的监控系统。
+content/pigsty/v1.4/index.en.md,5,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,在 v1.4 能部署 MatrixDB 之前，v1.2 已用只读连接串监控既有 MatrixDB 实例，便于分清复用 PG 指标和管理整套数仓是两步工作。
+content/pigsty/v1.4/index.en.md,6,pigsty/v0.9,/en/pigsty/v0.9/,编辑精选,要追溯 Loki 和 Promtail 成为默认组件之前的用法，可以看最早的两个部署剧本如何收集 Postgres、Pgbouncer 和 Patroni 日志，并从日志生成指标。
+content/pigsty/v1.4/index.en.md,7,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,v1.4 路线图把 MinIO 列为备份存储，到了 v2.0，pgBackRest 已能把基础备份和 WAL 归档放入 MinIO，用于按时间点恢复。
+content/pigsty/v1.4-preview/index.md,1,pigsty/v1.4,/pigsty/v1.4/,编辑精选,正式发布稿给出了只用 INFRA 和 NODES 搭建主机监控的组合，也交代了奇绩创坛面试之后的种子轮融资结果。
+content/pigsty/v1.4-preview/index.md,2,pg/pg-ha-sota,/pg/pg-ha-sota/,编辑精选,探探演练里从主库宕机到写入恢复的这段时间，可以沿着文中拆解的故障检测、Patroni 提升从库和 HAProxy 切换流量三个环节理解。
+content/pigsty/v1.4-preview/index.md,3,pigsty/v1.3,/pigsty/v1.3/,编辑精选,探探迁移完成时用的正是 v1.3 系列，这篇展示了当时已能部署和监控的 Redis 主从、哨兵与原生集群三种模式。
+content/pigsty/v1.4-preview/index.md,4,pigsty/v1.5,/pigsty/v1.5/,编辑精选,前瞻希望让 CMDB 管理多种数据库，下一版展示了如何在同一份配置清单里查看 PostgreSQL、Redis 和 Greenplum 的集群成员。
+content/pigsty/v1.4-preview/index.md,5,pg/pgss,/pg/pgss/,编辑精选,在 PGSQL Database 面板上发现某类查询 QPS 偏高之后，这篇解释了怎样结合每秒执行时长和平均响应时间判断它是否值得优化。
+content/pigsty/v1.4-preview/index.md,6,pg/migration-without-downtime,/pg/migration-without-downtime/,编辑精选,本文记下了探探最后一套旧库下线的时刻，这篇则用一个表迁移实例说明新旧库如何双写、何时切读，以及发现问题后如何回退。
+content/pigsty/v1.5/index.md,1,pigsty/v1.4,/pigsty/v1.4/,编辑精选,上一版把 CMDB 适配多种数据库列为近期计划，并展示了 MatrixDB 如何复用 PGSQL 集群配置，解释了 v1.5 为什么要重做配置清单。
+content/pigsty/v1.5/index.md,2,pigsty/v2.0,/pigsty/v2.0/,编辑精选,下一次大版本把本文仍属备选的 etcd 设为默认 DCS，并把预告中的异地备份做成了可写入 MinIO 或 S3 的 pgBackRest 仓库。
+content/pigsty/v1.5/index.md,3,cloud/drop-rds,/cloud/drop-rds/,编辑精选,一次云数据库误删引出了一套具体的恢复演示，展示延迟从库如何实时接收 WAL、推迟重放，再追赶到误删前一刻。
+content/pigsty/v1.5/index.md,4,db/no-docker-pg,/db/no-docker-pg/,编辑精选,本文主张应用进容器、数据库单独部署，这篇用一次镜像更新连带升级 glibc、改变排序规则并影响既有索引的事故解释了其中的取舍。
+content/pigsty/v1.5/index.md,5,db/bad-etcd,/db/bad-etcd/,编辑精选,选择 etcd 给 Patroni 做 DCS 后，这篇解释历史版本如何累积到默认空间上限、触发维护模式，以及自动压缩配置为何值得检查。
+content/pigsty/v1.5/index.md,6,pigsty/v0.9,/pigsty/v0.9/,编辑精选,v0.9 记录了 Promtail 收集 Postgres、PgBouncer 和 Patroni 日志并交给 Loki 的最初配置，可以对照看 v1.5 如何把同一套日志系统用到 Nginx 访问分析上。
+content/pigsty/v1.5/index.md,7,pigsty/v2.3,/pigsty/v2.3/,编辑精选,v1.5.1 末尾只用一行介绍 FerretDB，v2.3 给出了将它连到现有 PostgreSQL 服务、用 Compose 启动并从 mongosh 访问的完整示例。
+content/pigsty/v1.5/index.en.md,1,pigsty/v1.4,/en/pigsty/v1.4/,编辑精选,上一版把 CMDB 适配多种数据库列为近期计划，并展示了 MatrixDB 如何复用 PGSQL 集群配置，解释了 v1.5 为什么要重做配置清单。
+content/pigsty/v1.5/index.en.md,2,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,下一次大版本把本文仍属备选的 etcd 设为默认 DCS，并把预告中的异地备份做成了可写入 MinIO 或 S3 的 pgBackRest 仓库。
+content/pigsty/v1.5/index.en.md,3,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,一次云数据库误删引出了一套具体的恢复演示，展示延迟从库如何实时接收 WAL、推迟重放，再追赶到误删前一刻。
+content/pigsty/v1.5/index.en.md,4,db/no-docker-pg,/en/db/no-docker-pg/,编辑精选,本文主张应用进容器、数据库单独部署，这篇用一次镜像更新连带升级 glibc、改变排序规则并影响既有索引的事故解释了其中的取舍。
+content/pigsty/v1.5/index.en.md,5,db/bad-etcd,/en/db/bad-etcd/,编辑精选,选择 etcd 给 Patroni 做 DCS 后，这篇解释历史版本如何累积到默认空间上限、触发维护模式，以及自动压缩配置为何值得检查。
+content/pigsty/v1.5/index.en.md,6,pigsty/v0.9,/en/pigsty/v0.9/,编辑精选,v0.9 记录了 Promtail 收集 Postgres、PgBouncer 和 Patroni 日志并交给 Loki 的最初配置，可以对照看 v1.5 如何把同一套日志系统用到 Nginx 访问分析上。
+content/pigsty/v1.5/index.en.md,7,pigsty/v2.3,/en/pigsty/v2.3/,编辑精选,v1.5.1 末尾只用一行介绍 FerretDB，v2.3 给出了将它连到现有 PostgreSQL 服务、用 Compose 启动并从 mongosh 访问的完整示例。
+content/pigsty/v2.0/index.md,1,pigsty/v2.0-outlook,/pigsty/v2.0-outlook/,编辑精选,发布前的展望解释了 pgBackRest 为什么默认只往主库上的仓库写 WAL 和基础备份，以及什么时候需要把备份集中到 S3。
+content/pigsty/v2.0/index.md,2,pigsty/v2.0-launch,/pigsty/v2.0-launch/,编辑精选,同次发布的大会讲稿用滚动升级、逻辑复制迁移和故障自愈举例，解释作者为何把 v2 定位为本地 RDS 替代品。
+content/pigsty/v2.0/index.md,3,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,DTC 演讲拿探探的两万五千核部署算账，把 DBA 工资也计入自建成本，补足本文生产案例的经济账。
+content/pigsty/v2.0/index.md,4,cloud/rds,/cloud/rds/,编辑精选,本文两次点名的成本分析用同规格服务器和带云盘的高可用 PostgreSQL 报价，拆解 RDS 的运维溢价。
+content/pigsty/v2.0/index.md,5,pigsty/v1.5,/pigsty/v1.5/,编辑精选,上一版还把 etcd 列为 Consul 的备选，并用定时冷备和延迟从库应对误删，可以对照 v2 更换默认 DCS 和备份工具前的做法。
+content/pigsty/v2.0/index.md,6,pigsty/v2.1,/pigsty/v2.1/,编辑精选,下一版接着讲 v2.0.2 纳入的 pgvector 怎样在数据库中启用，也交代了扩展和高可用监控如何适配更多 PostgreSQL 主版本。
+content/pigsty/v2.0/index.md,7,db/bad-etcd,/db/bad-etcd/,编辑精选,这篇复盘追踪了 v2.0 启用 etcd 后遇到的故障，解释历史版本不断积累为何会让高可用集群的配置存储进入维护模式。
+content/pigsty/v2.0/index.en.md,1,pigsty/v2.0-outlook,/pigsty/v2.0-outlook/,编辑精选,发布前的展望解释了 pgBackRest 为什么默认只往主库上的仓库写 WAL 和基础备份，以及什么时候需要把备份集中到 S3。
+content/pigsty/v2.0/index.en.md,2,pigsty/v2.0-launch,/pigsty/v2.0-launch/,编辑精选,同次发布的大会讲稿用滚动升级、逻辑复制迁移和故障自愈举例，解释作者为何把 v2 定位为本地 RDS 替代品。
+content/pigsty/v2.0/index.en.md,3,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,DTC 演讲拿探探的两万五千核部署算账，把 DBA 工资也计入自建成本，补足本文生产案例的经济账。
+content/pigsty/v2.0/index.en.md,4,cloud/rds,/en/cloud/rds/,编辑精选,本文两次点名的成本分析用同规格服务器和带云盘的高可用 PostgreSQL 报价，拆解 RDS 的运维溢价。
+content/pigsty/v2.0/index.en.md,5,pigsty/v1.5,/en/pigsty/v1.5/,编辑精选,上一版还把 etcd 列为 Consul 的备选，并用定时冷备和延迟从库应对误删，可以对照 v2 更换默认 DCS 和备份工具前的做法。
+content/pigsty/v2.0/index.en.md,6,pigsty/v2.1,/en/pigsty/v2.1/,编辑精选,下一版接着讲 v2.0.2 纳入的 pgvector 怎样在数据库中启用，也交代了扩展和高可用监控如何适配更多 PostgreSQL 主版本。
+content/pigsty/v2.0/index.en.md,7,db/bad-etcd,/en/db/bad-etcd/,编辑精选,这篇复盘追踪了 v2.0 启用 etcd 后遇到的故障，解释历史版本不断积累为何会让高可用集群的配置存储进入维护模式。
+content/pigsty/v2.0-launch/index.md,1,pigsty/v2.0,/pigsty/v2.0/,编辑精选,讲者说完“抽取六个亮点”便跳到“念稿时间”，正文所指的发布说明补全了这段内容，还解释了误删后如何用基础备份和 WAL 归档恢复。
+content/pigsty/v2.0-launch/index.md,2,cloud/rds,/cloud/rds/,编辑精选,沿着演讲中“20 块钱的硬件”那处链接，可以看到作者怎样按每核每月折算机房成本，再与云服务器和托管数据库的报价相比较。
+content/pigsty/v2.0-launch/index.md,3,pigsty/v2.0-outlook,/pigsty/v2.0-outlook/,编辑精选,想看 v2 发布前怎样设计备份，可以从这篇预告读到 pgBackRest 默认使用哪个节点做 WAL 归档，以及怎样换成集中的 S3 备份仓库。
+content/pigsty/v2.0-launch/index.md,4,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,编辑精选,作者在另一场演讲里沿用八卦讲数据库，把这里一句带过的“可控制性”展开到具体配置，用不到十行描述一个三节点集群。
+content/pigsty/v2.0-launch/index.md,5,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,演讲说可靠性经过生产演练检验，探探的这次记录具体交代了随机停掉主库和从库时，写入各受了多大影响。
+content/pigsty/v2.0-launch/index.md,6,pigsty/user-survey-2022,/pigsty/user-survey-2022/,编辑精选,讲者说甲方关心能解决什么问题，这份发布前的社区问卷让用户亲自选五项最要紧的能力，高可用与监控排在最前。
+content/pigsty/v2.0-launch/index.md,7,db/need-dba-not-kernel,/db/need-dba-not-kernel/,编辑精选,开场用造车和开赛车区分内核开发与运维，这篇用 Patroni 补足原生 PostgreSQL 高可用能力的例子讲清了 DBA 的工作。
+content/pigsty/v2.0-outlook/index.md,1,pigsty/v2.0,/pigsty/v2.0/,编辑精选,正式发布稿可以对照这份预告逐项看：etcd 最终取代了 Consul，pgBackRest 的备份既可落在本地磁盘，也可放到 MinIO 或 S3。
+content/pigsty/v2.0-outlook/index.md,2,pigsty/v1.5,/pigsty/v1.5/,编辑精选,上一版已把 etcd 列为 Consul 的备选，并提供定时冷备和延迟从库，回看它能分清哪些是 2.0 新增的能力、哪些是默认方案的更替。
+content/pigsty/v2.0-outlook/index.md,3,pigsty/v2.0-launch,/pigsty/v2.0-launch/,编辑精选,发布演讲用硬件故障和误删数据库两个场景，讲清了高可用切换与时间点恢复在这套开源 RDS 里各管什么。
+content/pigsty/v2.0-outlook/index.md,4,pg/pgbouncer-usage,/pg/pgbouncer-usage/,编辑精选,预告说改用会话池可以提高兼容性，这篇用三种池化模式对照说明服务端连接何时归还，以及客户端能保留哪些会话状态。
+content/pigsty/v2.0-outlook/index.md,5,db/bad-etcd,/db/bad-etcd/,编辑精选,etcd 成为 Patroni 的默认协调服务后，它自身的容量也关系到集群可用性，这篇追溯了历史版本累积触及配额、写入受阻的过程。
+content/pigsty/v2.0-outlook/index.md,6,pigsty/v2.5,/pigsty/v2.5/,编辑精选,文末把 Ubuntu 列为将来的兼容目标，v2.5 记录了实现它时为什么要重写本地软件源构建逻辑、调整软件包名和默认配置。
+content/pigsty/v2.0-outlook/index.md,7,pigsty/v3.6,/pigsty/v3.6/,编辑精选,沿着本文的原地时间点恢复往后读，v3.6 展示了如何把半自动脚本变成一键恢复剧本，以及怎样在摘下的从库上恢复误删数据。
+content/pigsty/v2.1/index.md,1,pg/llm-and-pgvector,/pg/llm-and-pgvector/,编辑精选,这是中文正文点名的前篇，用中文知识库演示怎样把句子编码为向量、存入 pgvector，再用最近邻查询找回相关文本。
+content/pigsty/v2.1/index.md,2,pigsty/v2.0,/pigsty/v2.0/,编辑精选,v2.0.2 的变更记录列出了引入 pgvector 的 issue，交代了本文读者为什么已经可以省去手动下载、编译和安装的步骤。
+content/pigsty/v2.1/index.md,3,pigsty/v2.2,/pigsty/v2.2/,编辑精选,紧接本版的 Grafana 适配，下一版用集群和实例面板举例，展示如何借助 Grafana 10 的导航和配色定位异常实例。
+content/pigsty/v2.1/index.md,4,pigsty/v2.4,/pigsty/v2.4/,编辑精选,PG16 从 Beta 走到正式版后，这篇列出了已经能装的扩展、PGDG 仓库里仍缺的 Citus 和 TimescaleDB，以及使用 EL7 时遇到的限制。
+content/pigsty/v2.1/index.md,5,pg/slow-query,/pg/slow-query/,编辑精选,文中移除测试表主键后，索引扫描归零、顺序扫描上升，正好演示怎样用本文提到的扫描统计图追查慢查询。
+content/pigsty/v2.1/index.md,6,pg/migration-without-downtime,/pg/migration-without-downtime/,编辑精选,本文提到用 Pigsty 托管的备库迁移旧集群，这篇展开了物理复制时建立从库、切换读流量、提升从库并切换写流量的顺序。
+content/pigsty/v2.1/index.md,7,pigsty/v2.6,/pigsty/v2.6/,编辑精选,PG16 升为默认版本时，作者回顾了等待关键扩展适配的过程，也解释了同时支持多个数据库大版本和操作系统给测试带来的成本。
+content/pigsty/v2.1/index.en.md,1,pg/llm-and-pgvector,/en/pg/llm-and-pgvector/,编辑精选,这是中文正文点名的前篇，用中文知识库演示怎样把句子编码为向量、存入 pgvector，再用最近邻查询找回相关文本。
+content/pigsty/v2.1/index.en.md,2,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,v2.0.2 的变更记录列出了引入 pgvector 的 issue，交代了本文读者为什么已经可以省去手动下载、编译和安装的步骤。
+content/pigsty/v2.1/index.en.md,3,pigsty/v2.2,/en/pigsty/v2.2/,编辑精选,紧接本版的 Grafana 适配，下一版用集群和实例面板举例，展示如何借助 Grafana 10 的导航和配色定位异常实例。
+content/pigsty/v2.1/index.en.md,4,pigsty/v2.4,/en/pigsty/v2.4/,编辑精选,PG16 从 Beta 走到正式版后，这篇列出了已经能装的扩展、PGDG 仓库里仍缺的 Citus 和 TimescaleDB，以及使用 EL7 时遇到的限制。
+content/pigsty/v2.1/index.en.md,5,pg/slow-query,/en/pg/slow-query/,编辑精选,文中移除测试表主键后，索引扫描归零、顺序扫描上升，正好演示怎样用本文提到的扫描统计图追查慢查询。
+content/pigsty/v2.1/index.en.md,6,pg/migration-without-downtime,/en/pg/migration-without-downtime/,编辑精选,本文提到用 Pigsty 托管的备库迁移旧集群，这篇展开了物理复制时建立从库、切换读流量、提升从库并切换写流量的顺序。
+content/pigsty/v2.1/index.en.md,7,pigsty/v2.6,/en/pigsty/v2.6/,编辑精选,PG16 升为默认版本时，作者回顾了等待关键扩展适配的过程，也解释了同时支持多个数据库大版本和操作系统给测试带来的成本。
+content/pigsty/v2.2/index.md,1,pigsty/v2.3,/pigsty/v2.3/,编辑精选,下一版给 v2.2 的集群面板加上了 VIP 的 PING 指标和锁等待树，还解释了专用 HAProxy 集群怎样用 VRRP 在入口故障时接管流量。
+content/pigsty/v2.2/index.md,2,pigsty/v2.1,/pigsty/v2.1/,编辑精选,上一版展示了 Grafana 9.5 导航改版和 PG16 新增的扫描统计，可以对照看监控界面重做前，哪些数据已经能用来识别闲置索引。
+content/pigsty/v2.2/index.md,3,pigsty/v1.3,/pigsty/v1.3/,编辑精选,想弄清本文的 PGCAT 面板为何能直接查看角色、会话和列统计，可以回看这次重构中 Grafana 仅凭数据库连接串读取系统目录的设计。
+content/pigsty/v2.2/index.md,4,pg/pgss,/pg/pgss/,编辑精选,从面板点进一组活跃查询后，这篇用相邻快照里的调用次数和执行耗时算出吞吐与延迟，帮助判断该优先优化哪组 SQL。
+content/pigsty/v2.2/index.md,5,pigsty/v2.4,/pigsty/v2.4/,编辑精选,本文从主机一直监控到库内对象，v2.4 接着说明只有一条远程数据库连接串时，怎样用 PGRDS 面板监控 RDS 或 PolarDB。
+content/pigsty/v2.2/index.md,6,pg/mysql-pg-live-drama,/pg/mysql-pg-live-drama/,编辑精选,开头预告的 8 月 9 日直播在这篇有了下文，作者回顾了开源中国这场辩论的起因、现场争议，并附上回放。
+content/pigsty/v2.2/index.en.md,1,pigsty/v2.3,/en/pigsty/v2.3/,编辑精选,下一版给 v2.2 的集群面板加上了 VIP 的 PING 指标和锁等待树，还解释了专用 HAProxy 集群怎样用 VRRP 在入口故障时接管流量。
+content/pigsty/v2.2/index.en.md,2,pigsty/v2.1,/en/pigsty/v2.1/,编辑精选,上一版展示了 Grafana 9.5 导航改版和 PG16 新增的扫描统计，可以对照看监控界面重做前，哪些数据已经能用来识别闲置索引。
+content/pigsty/v2.2/index.en.md,3,pigsty/v1.3,/en/pigsty/v1.3/,编辑精选,想弄清本文的 PGCAT 面板为何能直接查看角色、会话和列统计，可以回看这次重构中 Grafana 仅凭数据库连接串读取系统目录的设计。
+content/pigsty/v2.2/index.en.md,4,pg/pgss,/en/pg/pgss/,编辑精选,从面板点进一组活跃查询后，这篇用相邻快照里的调用次数和执行耗时算出吞吐与延迟，帮助判断该优先优化哪组 SQL。
+content/pigsty/v2.2/index.en.md,5,pigsty/v2.4,/en/pigsty/v2.4/,编辑精选,本文从主机一直监控到库内对象，v2.4 接着说明只有一条远程数据库连接串时，怎样用 PGRDS 面板监控 RDS 或 PolarDB。
+content/pigsty/v2.2/index.en.md,6,pg/mysql-pg-live-drama,/pg/mysql-pg-live-drama/,编辑精选,开头预告的 8 月 9 日直播在这篇有了下文，作者回顾了开源中国这场辩论的起因、现场争议，并附上回放。
+content/pigsty/v2.3/index.md,1,pigsty/v2.2,/pigsty/v2.2/,编辑精选,本文在监控段回引上一版；对照 v2.2 的 PGSQL Cluster 色块导航与实例列表，可以看出 v2.3 把 VIP 入口和节点可达性放在了哪里。
+content/pigsty/v2.3/index.md,2,pg/ferretdb,/pg/ferretdb/,编辑精选,这篇把本文分别介绍的 FerretDB 和 L2 VIP 用在同一套部署中，展示多个 FerretDB 副本如何共享入口，并解释 mongosh 连接串为何指定 PLAIN 认证。
+content/pigsty/v2.3/index.md,3,pigsty/v2.4,/pigsty/v2.4/,编辑精选,紧接 v2.3.1 的 PostgreSQL 16 RC1，下一版跟进了 16 正式版，也为刚改版的 Redis 面板加入 Sentinel 指标和主从自动切换配置。
+content/pigsty/v2.3/index.md,4,pg/mongo_fdw-install,/pg/mongo_fdw-install/,编辑精选,本文只用一句话提到从 PostgreSQL 反向查询已有 MongoDB，这篇记录了编译 mongo_fdw 时怎样选驱动、处理 libbson 和 libmongoc 依赖并加载扩展。
+content/pigsty/v2.3/index.md,5,pg/pg-lock,/pg/pg-lock/,编辑精选,读过 PGCAT Locks 等待树，再看 pg_locks 的 pid、mode 和 granted 字段，就能理解为什么等待另一事务释放行锁时，视图里显示的是事务 ID。
+content/pigsty/v2.3/index.md,6,pigsty/v4.4,/pigsty/v4.4/,编辑精选,本文的 VIP 网卡参数默认取 eth0，v4.4 解释了网卡名不匹配为何会导致部署失败，以及如何用清单中的节点 IP 自动找到对应网卡。
+content/pigsty/v2.3/index.en.md,1,pigsty/v2.2,/en/pigsty/v2.2/,编辑精选,本文在监控段回引上一版；对照 v2.2 的 PGSQL Cluster 色块导航与实例列表，可以看出 v2.3 把 VIP 入口和节点可达性放在了哪里。
+content/pigsty/v2.3/index.en.md,2,pg/ferretdb,/en/pg/ferretdb/,编辑精选,这篇把本文分别介绍的 FerretDB 和 L2 VIP 用在同一套部署中，展示多个 FerretDB 副本如何共享入口，并解释 mongosh 连接串为何指定 PLAIN 认证。
+content/pigsty/v2.3/index.en.md,3,pigsty/v2.4,/en/pigsty/v2.4/,编辑精选,紧接 v2.3.1 的 PostgreSQL 16 RC1，下一版跟进了 16 正式版，也为刚改版的 Redis 面板加入 Sentinel 指标和主从自动切换配置。
+content/pigsty/v2.3/index.en.md,4,pg/mongo_fdw-install,/en/pg/mongo_fdw-install/,编辑精选,本文只用一句话提到从 PostgreSQL 反向查询已有 MongoDB，这篇记录了编译 mongo_fdw 时怎样选驱动、处理 libbson 和 libmongoc 依赖并加载扩展。
+content/pigsty/v2.3/index.en.md,5,pg/pg-lock,/en/pg/pg-lock/,编辑精选,读过 PGCAT Locks 等待树，再看 pg_locks 的 pid、mode 和 granted 字段，就能理解为什么等待另一事务释放行锁时，视图里显示的是事务 ID。
+content/pigsty/v2.3/index.en.md,6,pigsty/v4.4,/en/pigsty/v4.4/,编辑精选,本文的 VIP 网卡参数默认取 eth0，v4.4 解释了网卡名不匹配为何会导致部署失败，以及如何用清单中的节点 IP 自动找到对应网卡。
+content/pigsty/v2.4/index.md,1,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,本文只展示了一主一从 PolarDB 接入后的面板，实操篇接着说明怎样授权监控用户、打通 ECS 到主从节点的连接，并在 pg_exporters 中登记实例。
+content/pigsty/v2.4/index.md,2,pigsty/db-allrounder,/pigsty/db-allrounder/,编辑精选,本文预告的扩展用法在这里有了具体例子，包括 zhparser 怎样用 scws 给中文分词，以及 Apache AGE 怎样把 Cypher 图查询和 SQL 放在一起执行。
+content/pigsty/v2.4/index.md,3,pigsty/v2.5,/pigsty/v2.5/,编辑精选,下一版解释了刚刚收录的 pg_embedding 为何因上游停止维护而移除，也记录了作者建议改用哪个向量扩展。
+content/pigsty/v2.4/index.md,4,pigsty/v2.3,/pigsty/v2.3/,编辑精选,上一篇的 v2.3.1 小节同时记录了 PG16 RC1 支持和 pgvector 0.5 引入 HNSW，交代了本次跟进正式版和加入另一款 HNSW 扩展时的起点。
+content/pigsty/v2.4/index.md,5,pigsty/v2.1,/pigsty/v2.1/,编辑精选,v2.4 一笔带过的 PG16 I/O 统计在 Beta1 发布时已有细讲，可以对照 pg_stat_io 如何按后端进程、关系和操作类型拆解读写活动。
+content/pigsty/v2.4/index.md,6,pigsty/v1.2,/pigsty/v1.2/,编辑精选,要理解为什么没有云主机登录权限也能监控数据库，可以回看最小部署模式如何在本机不同端口运行 pg_exporter，只用只读连接串采集远端指标。
+content/pigsty/v2.4/index.en.md,1,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,本文只展示了一主一从 PolarDB 接入后的面板，实操篇接着说明怎样授权监控用户、打通 ECS 到主从节点的连接，并在 pg_exporters 中登记实例。
+content/pigsty/v2.4/index.en.md,2,pigsty/db-allrounder,/pigsty/db-allrounder/,编辑精选,本文预告的扩展用法在这里有了具体例子，包括 zhparser 怎样用 scws 给中文分词，以及 Apache AGE 怎样把 Cypher 图查询和 SQL 放在一起执行。
+content/pigsty/v2.4/index.en.md,3,pigsty/v2.5,/en/pigsty/v2.5/,编辑精选,下一版解释了刚刚收录的 pg_embedding 为何因上游停止维护而移除，也记录了作者建议改用哪个向量扩展。
+content/pigsty/v2.4/index.en.md,4,pigsty/v2.3,/en/pigsty/v2.3/,编辑精选,上一篇的 v2.3.1 小节同时记录了 PG16 RC1 支持和 pgvector 0.5 引入 HNSW，交代了本次跟进正式版和加入另一款 HNSW 扩展时的起点。
+content/pigsty/v2.4/index.en.md,5,pigsty/v2.1,/en/pigsty/v2.1/,编辑精选,v2.4 一笔带过的 PG16 I/O 统计在 Beta1 发布时已有细讲，可以对照 pg_stat_io 如何按后端进程、关系和操作类型拆解读写活动。
+content/pigsty/v2.4/index.en.md,6,pigsty/v1.2,/en/pigsty/v1.2/,编辑精选,要理解为什么没有云主机登录权限也能监控数据库，可以回看最小部署模式如何在本机不同端口运行 pg_exporter，只用只读连接串采集远端指标。
+content/pigsty/v2.5/index.md,1,pigsty/v2.4,/pigsty/v2.4/,编辑精选,上一篇记录了 PG16 正式发布时 PGDG 还缺 TimescaleDB，正好接上本文 v2.5.1 宣布补齐该扩展的时间点。
+content/pigsty/v2.5/index.md,2,pigsty/v2.6,/pigsty/v2.6/,编辑精选,下一版解释了 PG16 为何从备选变成默认版本，以及 Hydra、PostgresML 和 AGE 跟进 PG16 对这个决定有什么影响。
+content/pigsty/v2.5/index.md,3,pg/pgss,/pg/pgss/,编辑精选,想知道 PGSQL Query 面板上该先看哪条查询，这篇用 pg_stat_statements 演示怎样按总消耗筛选，再看每次调用的开销。
+content/pigsty/v2.5/index.md,4,db/rhel-compatibility,/db/rhel-compatibility/,编辑精选,本文只用一行宣布支持 Anolis 8.8，作者的适配记录交代了为什么 EL8 的 RPM 包能直接装，以及识别系统时还要处理哪个文件。
+content/pigsty/v2.5/index.md,5,pigsty/v3.0,/pigsty/v3.0/,编辑精选,v2.5 的 Debian 用户还缺 Supabase 专用扩展，v3.0 记录了这些扩展何时补齐，以及 Debian 和 EL 的配置模板如何合并。
+content/pigsty/v2.5/index.md,6,pigsty/db-allrounder,/pigsty/db-allrounder/,编辑精选,本文提到可以用 SQL 训练和调用模型，这篇继续演示 PostgresML 怎样从 Hugging Face 下载模型、生成嵌入，再交给 pgvector 存储。
+content/pigsty/v2.5/index.md,7,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,要在已有的 RDS 或 PolarDB 实例上看到本文讨论的 QPS 和 RT，可以跟着这篇在 pg_exporters 中登记连接信息，再从实例面板下钻到查询。
+content/pigsty/v2.5/index.md,8,pigsty/v2.2,/pigsty/v2.2/,编辑精选,本文从组件指示块跳到 Patroni 详情页，此前的面板改版则从集群一路下钻到实例，再从 PGSQL Database 找出最活跃的表和查询。
+content/pigsty/v2.5/index.en.md,1,pigsty/v2.4,/en/pigsty/v2.4/,编辑精选,上一篇记录了 PG16 正式发布时 PGDG 还缺 TimescaleDB，正好接上本文 v2.5.1 宣布补齐该扩展的时间点。
+content/pigsty/v2.5/index.en.md,2,pigsty/v2.6,/en/pigsty/v2.6/,编辑精选,下一版解释了 PG16 为何从备选变成默认版本，以及 Hydra、PostgresML 和 AGE 跟进 PG16 对这个决定有什么影响。
+content/pigsty/v2.5/index.en.md,3,pg/pgss,/en/pg/pgss/,编辑精选,想知道 PGSQL Query 面板上该先看哪条查询，这篇用 pg_stat_statements 演示怎样按总消耗筛选，再看每次调用的开销。
+content/pigsty/v2.5/index.en.md,4,db/rhel-compatibility,/en/db/rhel-compatibility/,编辑精选,本文只用一行宣布支持 Anolis 8.8，作者的适配记录交代了为什么 EL8 的 RPM 包能直接装，以及识别系统时还要处理哪个文件。
+content/pigsty/v2.5/index.en.md,5,pigsty/v3.0,/en/pigsty/v3.0/,编辑精选,v2.5 的 Debian 用户还缺 Supabase 专用扩展，v3.0 记录了这些扩展何时补齐，以及 Debian 和 EL 的配置模板如何合并。
+content/pigsty/v2.5/index.en.md,6,pigsty/db-allrounder,/pigsty/db-allrounder/,编辑精选,本文提到可以用 SQL 训练和调用模型，这篇继续演示 PostgresML 怎样从 Hugging Face 下载模型、生成嵌入，再交给 pgvector 存储。
+content/pigsty/v2.5/index.en.md,7,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,要在已有的 RDS 或 PolarDB 实例上看到本文讨论的 QPS 和 RT，可以跟着这篇在 pg_exporters 中登记连接信息，再从实例面板下钻到查询。
+content/pigsty/v2.5/index.en.md,8,pigsty/v2.2,/en/pigsty/v2.2/,编辑精选,本文从组件指示块跳到 Patroni 详情页，此前的面板改版则从集群一路下钻到实例，再从 PGSQL Database 找出最活跃的表和查询。
+content/pigsty/v2.6/index.md,1,pg/paradedb,/pg/paradedb/,编辑精选,作者在这篇预告中点名已经打包的 pg_bm25、pg_analytics 和 pg_sparse，正好交代 v2.6 新增的三个扩展各自做什么。
+content/pigsty/v2.6/index.md,2,pigsty/v2.5,/pigsty/v2.5/,编辑精选,前一版的 v2.5.1 小节记录了 PG 16.1 补齐 pg_repack 和 TimescaleDB 支持的时间点，解释了 v2.6 为什么敢把 PG 16 设为默认。
+content/pigsty/v2.6/index.md,3,pigsty/v2.7,/pigsty/v2.7/,编辑精选,下一版直接接续本文尚未定案的开源版与专业版划分，用表格列出各档支持的 PG 版本、操作系统和服务响应时间。
+content/pigsty/v2.6/index.md,4,pg/pg-duckdb,/pg/pg-duckdb/,编辑精选,这篇后续对照了 duckdb_fdw 的外部表路线、Hydra 的 pg_quack 和后来入场的 pg_duckdb，交代本文点名的几条集成路线如何演变。
+content/pigsty/v2.6/index.md,5,pg/pg-filedump,/pg/pg-filedump/,编辑精选,商业订阅一节略过的 GitLab 抢救案例在这里有完整经过，可以看到作者如何在没有备份时从 PostgreSQL 数据页重建数据。
+content/pigsty/v2.6/index.md,6,cloud/cdn,/cloud/cdn/,编辑精选,本文只用引号形容腾讯云 CDN 的“便宜”，这篇账单复盘追到了节点预热触发的大量回源请求，解释了迁往 Cloudflare 的背景。
+content/pigsty/v2.6/index.md,7,pigsty/v3.0,/pigsty/v3.0/,编辑精选,v2.6 展望里承诺补齐 Debian 系的扩展包，v3.0 记录了 EL 与 Debian 之间如何互移独有扩展，也列明专业版新增的模块。
+content/pigsty/v2.6/index.md,8,pg/duckdb-fdw-1-0,/pg/duckdb-fdw-1-0/,编辑精选,文中出面致谢的 duckdb_fdw 作者亲自回顾了如何从 sqlite_fdw 起步，以及为何增加 duckdb_execute 来从 PostgreSQL 执行 DuckDB 命令。
+content/pigsty/v2.6/index.en.md,1,pg/paradedb,/en/pg/paradedb/,编辑精选,作者在这篇预告中点名已经打包的 pg_bm25、pg_analytics 和 pg_sparse，正好交代 v2.6 新增的三个扩展各自做什么。
+content/pigsty/v2.6/index.en.md,2,pigsty/v2.5,/en/pigsty/v2.5/,编辑精选,前一版的 v2.5.1 小节记录了 PG 16.1 补齐 pg_repack 和 TimescaleDB 支持的时间点，解释了 v2.6 为什么敢把 PG 16 设为默认。
+content/pigsty/v2.6/index.en.md,3,pigsty/v2.7,/en/pigsty/v2.7/,编辑精选,下一版直接接续本文尚未定案的开源版与专业版划分，用表格列出各档支持的 PG 版本、操作系统和服务响应时间。
+content/pigsty/v2.6/index.en.md,4,pg/pg-duckdb,/en/pg/pg-duckdb/,编辑精选,这篇后续对照了 duckdb_fdw 的外部表路线、Hydra 的 pg_quack 和后来入场的 pg_duckdb，交代本文点名的几条集成路线如何演变。
+content/pigsty/v2.6/index.en.md,5,pg/pg-filedump,/en/pg/pg-filedump/,编辑精选,商业订阅一节略过的 GitLab 抢救案例在这里有完整经过，可以看到作者如何在没有备份时从 PostgreSQL 数据页重建数据。
+content/pigsty/v2.6/index.en.md,6,cloud/cdn,/en/cloud/cdn/,编辑精选,本文只用引号形容腾讯云 CDN 的“便宜”，这篇账单复盘追到了节点预热触发的大量回源请求，解释了迁往 Cloudflare 的背景。
+content/pigsty/v2.6/index.en.md,7,pigsty/v3.0,/en/pigsty/v3.0/,编辑精选,v2.6 展望里承诺补齐 Debian 系的扩展包，v3.0 记录了 EL 与 Debian 之间如何互移独有扩展，也列明专业版新增的模块。
+content/pigsty/v2.6/index.en.md,8,pg/duckdb-fdw-1-0,/pg/duckdb-fdw-1-0/,编辑精选,文中出面致谢的 duckdb_fdw 作者亲自回顾了如何从 sqlite_fdw 起步，以及为何增加 duckdb_execute 来从 PostgreSQL 执行 DuckDB 命令。
+content/pigsty/v2.7/index.md,1,pigsty/v2.6,/pigsty/v2.6/,编辑精选,上一版用 ClickBench 对照 pg_analytics 与 DuckDB 的表现，交代了 v2.7 收录湖仓扩展之前，Pigsty 已经解决了哪些分析查询问题。
+content/pigsty/v2.7/index.md,2,pigsty/v3.0,/pigsty/v3.0/,编辑精选,v2.7 分别统计 RPM 和 DEB 可用扩展，v3.0 讲述两边怎样互相移植补齐，还交代了 PolarDB 如何从容器部署走到可替换内核。
+content/pigsty/v2.7/index.md,3,pigsty/v3.6,/pigsty/v3.6/,编辑精选,v2.7 把恢复信息集中到 PITR 面板，v3.6 接着展示了恢复剧本如何暂停高可用切换、调用 pgBackRest 并在校验后重新拉起实例。
+content/pigsty/v2.7/index.md,4,db/sovereign-dbos,/db/sovereign-dbos/,编辑精选,信创一节提到客户想用原生 PG 却难以立项，这篇用断供后能否继续本地运行来区分运维自主与研发自主，解释了作者判断采购需求的尺度。
+content/pigsty/v2.7/index.md,5,db/db-china,/db/db-china/,编辑精选,文中用“含 P 量”形容 PolarDB，这篇把老 Polar、后来的 PolarDB 和其他国产分支放回各自采用的 PG 内核版本中比较。
+content/pigsty/v2.7/index.md,6,db/great-leap-db,/db/great-leap-db/,编辑精选,作者在信创一节举了俄罗斯企业受制裁的例子，这篇具体谈到 Postgres Pro 和 ClickHouse，也解释了为什么他对 PolarDB 单独作出较高评价。
+content/pigsty/v2.7/index.md,7,pg/china-pg-contribution,/pg/china-pg-contribution/,编辑精选,本版收录的 duckdb_fdw、zhparser 和 pg_roaringbitmap 都出现在作者核查过的项目名单里，可以继续追溯这些扩展背后的中国开发者。
+content/pigsty/v2.7/index.md,8,db/rhel-compatibility,/db/rhel-compatibility/,编辑精选,作者比较了为客户适配 OpenAnolis 和 OpenEuler 时遇到的兼容问题，解释了为什么有些国产系统能免费支持，有些要列为收费定制。
+content/pigsty/v2.7/index.en.md,1,pigsty/v2.6,/en/pigsty/v2.6/,编辑精选,上一版用 ClickBench 对照 pg_analytics 与 DuckDB 的表现，交代了 v2.7 收录湖仓扩展之前，Pigsty 已经解决了哪些分析查询问题。
+content/pigsty/v2.7/index.en.md,2,pigsty/v3.0,/en/pigsty/v3.0/,编辑精选,v2.7 分别统计 RPM 和 DEB 可用扩展，v3.0 讲述两边怎样互相移植补齐，还交代了 PolarDB 如何从容器部署走到可替换内核。
+content/pigsty/v2.7/index.en.md,3,pigsty/v3.6,/en/pigsty/v3.6/,编辑精选,v2.7 把恢复信息集中到 PITR 面板，v3.6 接着展示了恢复剧本如何暂停高可用切换、调用 pgBackRest 并在校验后重新拉起实例。
+content/pigsty/v2.7/index.en.md,4,db/sovereign-dbos,/en/db/sovereign-dbos/,编辑精选,信创一节提到客户想用原生 PG 却难以立项，这篇用断供后能否继续本地运行来区分运维自主与研发自主，解释了作者判断采购需求的尺度。
+content/pigsty/v2.7/index.en.md,5,db/db-china,/en/db/db-china/,编辑精选,文中用“含 P 量”形容 PolarDB，这篇把老 Polar、后来的 PolarDB 和其他国产分支放回各自采用的 PG 内核版本中比较。
+content/pigsty/v2.7/index.en.md,6,db/great-leap-db,/db/great-leap-db/,编辑精选,作者在信创一节举了俄罗斯企业受制裁的例子，这篇具体谈到 Postgres Pro 和 ClickHouse，也解释了为什么他对 PolarDB 单独作出较高评价。
+content/pigsty/v2.7/index.en.md,7,pg/china-pg-contribution,/pg/china-pg-contribution/,编辑精选,本版收录的 duckdb_fdw、zhparser 和 pg_roaringbitmap 都出现在作者核查过的项目名单里，可以继续追溯这些扩展背后的中国开发者。
+content/pigsty/v2.7/index.en.md,8,db/rhel-compatibility,/en/db/rhel-compatibility/,编辑精选,作者比较了为客户适配 OpenAnolis 和 OpenEuler 时遇到的兼容问题，解释了为什么有些国产系统能免费支持，有些要列为收费定制。
+content/pigsty/v3.0/index.md,1,pigsty/v2.7,/pigsty/v2.7/,编辑精选,上一版已经收录 255 个扩展，并用 Docker 部署和监控 PolarDB，对照可看出 v3.0 的原生部署补上了哪一步。
+content/pigsty/v3.0/index.md,2,pigsty/v3.1,/pigsty/v3.1/,编辑精选,下一版把 v3.0 在 Debian 上凑齐的 Supabase 依赖变成裸机一键部署流程，并将默认数据库从 PG16 升到 PG17。
+content/pigsty/v3.0/index.md,3,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,作者讲述了 PGDG 的 APT 与 YUM 仓库为何各缺一些扩展，还回顾了亲自协助 ParadeDB 解决 RPM 和 DEB 打包问题的经过。
+content/pigsty/v3.0/index.md,4,pg/pg-replace-mssql,/pg/pg-replace-mssql/,编辑精选,顺着 mssql 模式读下去，可以看到 sqlcmd 怎样经 1433 端口连接 Babelfish，以及主库切换后 Pigsty 如何转发 TDS 流量。
+content/pigsty/v3.0/index.md,5,pg/ivorysql,/pg/ivorysql/,编辑精选,一个只剩 JAR、SQL 里写死了 SYSDATE 的迁移案例，说明了为什么本文的 ivory 模式即使仍需 PostgreSQL 驱动，也能解决实际兼容问题。
+content/pigsty/v3.0/index.md,6,db/supabase,/db/supabase/,编辑精选,这篇自建教程拆开了 Supabase 的有状态和无状态部分，说明 PostgreSQL 与 MinIO 分别承担什么，以及如何用 Docker Compose 启动其余服务。
+content/pigsty/v3.0/index.md,7,db/cve-2024-6387,/db/cve-2024-6387/,编辑精选,本文在参数变更和修复清单中两次提到这个漏洞，原文列出各发行版修补前后的包版本，可用来核对安装时升级 openssh-server 的效果。
+content/pigsty/v3.0/index.en.md,1,pigsty/v2.7,/en/pigsty/v2.7/,编辑精选,上一版已经收录 255 个扩展，并用 Docker 部署和监控 PolarDB，对照可看出 v3.0 的原生部署补上了哪一步。
+content/pigsty/v3.0/index.en.md,2,pigsty/v3.1,/en/pigsty/v3.1/,编辑精选,下一版把 v3.0 在 Debian 上凑齐的 Supabase 依赖变成裸机一键部署流程，并将默认数据库从 PG16 升到 PG17。
+content/pigsty/v3.0/index.en.md,3,pg/pg-ext-repo,/en/pg/pg-ext-repo/,编辑精选,作者讲述了 PGDG 的 APT 与 YUM 仓库为何各缺一些扩展，还回顾了亲自协助 ParadeDB 解决 RPM 和 DEB 打包问题的经过。
+content/pigsty/v3.0/index.en.md,4,pg/pg-replace-mssql,/en/pg/pg-replace-mssql/,编辑精选,顺着 mssql 模式读下去，可以看到 sqlcmd 怎样经 1433 端口连接 Babelfish，以及主库切换后 Pigsty 如何转发 TDS 流量。
+content/pigsty/v3.0/index.en.md,5,pg/ivorysql,/en/pg/ivorysql/,编辑精选,一个只剩 JAR、SQL 里写死了 SYSDATE 的迁移案例，说明了为什么本文的 ivory 模式即使仍需 PostgreSQL 驱动，也能解决实际兼容问题。
+content/pigsty/v3.0/index.en.md,6,db/supabase,/en/db/supabase/,编辑精选,这篇自建教程拆开了 Supabase 的有状态和无状态部分，说明 PostgreSQL 与 MinIO 分别承担什么，以及如何用 Docker Compose 启动其余服务。
+content/pigsty/v3.0/index.en.md,7,db/cve-2024-6387,/en/db/cve-2024-6387/,编辑精选,本文在参数变更和修复清单中两次提到这个漏洞，原文列出各发行版修补前后的包版本，可用来核对安装时升级 openssh-server 的效果。
+content/pigsty/v3.1/index.md,1,db/supabase,/db/supabase/,编辑精选,本文预告的自建教程从单机部署写起，解释哪些 Supabase 服务跑在 Docker 里，以及如何把数据库备份和对象存储接到外部 S3。
+content/pigsty/v3.1/index.md,2,pigsty/v3.2,/pigsty/v3.2/,编辑精选,v3.1 的 ARM 支持还缺一批扩展，下一版交代了如何补齐五个发行版的 ARM64 软件包，让 AMD64 配置也能直接复用。
+content/pigsty/v3.1/index.md,3,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,作者在扩展章节指向这篇仓库详解，举例说明 PGDG 的 APT 与 YUM 仓库各缺哪些包，以及 Pigsty 如何在两个生态之间补齐扩展。
+content/pigsty/v3.1/index.md,4,pg/pg12-eol-pg17-up,/pg/pg12-eol-pg17-up/,编辑精选,这篇前文解释了作者何时愿意切换默认大版本，既要等首轮小版本修复，也要看常用扩展在 PG 17 上的适配进度。
+content/pigsty/v3.1/index.md,5,pg/pg-performence,/pg/pg-performence/,编辑精选,这是 WAL 吞吐对比引用的 PG 14 评测，给出了 pgbench 的数据规模、并发递增方法和标准配置，可据此理解旧版测试条件。
+content/pigsty/v3.1/index.md,6,pigsty/v3.0,/pigsty/v3.0/,编辑精选,上一版逐项说明 Babelfish、IvorySQL 和 PolarDB 各自兼容什么，补足了 v3.1 为什么要给这三种内核做仓库镜像的背景。
+content/pigsty/v3.1/index.md,7,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,MinIO 成本段引用的 DHH 案例详列近 10 PB 的 S3 数据、剩余合约和双机房硬件预算，可以逐项对照作者的自建估算。
+content/pigsty/v3.1/index.md,8,db/cheap-polar,/db/cheap-polar/,编辑精选,服务定价段引用的原文把 Oracle 许可与年度支持费拆开，再把富士通的物理核报价折算成每 vCPU 年费，说明 Pigsty 的定价参照从何而来。
+content/pigsty/v3.1/index.en.md,1,db/supabase,/en/db/supabase/,编辑精选,本文预告的自建教程从单机部署写起，解释哪些 Supabase 服务跑在 Docker 里，以及如何把数据库备份和对象存储接到外部 S3。
+content/pigsty/v3.1/index.en.md,2,pigsty/v3.2,/en/pigsty/v3.2/,编辑精选,v3.1 的 ARM 支持还缺一批扩展，下一版交代了如何补齐五个发行版的 ARM64 软件包，让 AMD64 配置也能直接复用。
+content/pigsty/v3.1/index.en.md,3,pg/pg-ext-repo,/en/pg/pg-ext-repo/,编辑精选,作者在扩展章节指向这篇仓库详解，举例说明 PGDG 的 APT 与 YUM 仓库各缺哪些包，以及 Pigsty 如何在两个生态之间补齐扩展。
+content/pigsty/v3.1/index.en.md,4,pg/pg12-eol-pg17-up,/en/pg/pg12-eol-pg17-up/,编辑精选,这篇前文解释了作者何时愿意切换默认大版本，既要等首轮小版本修复，也要看常用扩展在 PG 17 上的适配进度。
+content/pigsty/v3.1/index.en.md,5,pg/pg-performence,/en/pg/pg-performence/,编辑精选,这是 WAL 吞吐对比引用的 PG 14 评测，给出了 pgbench 的数据规模、并发递增方法和标准配置，可据此理解旧版测试条件。
+content/pigsty/v3.1/index.en.md,6,pigsty/v3.0,/en/pigsty/v3.0/,编辑精选,上一版逐项说明 Babelfish、IvorySQL 和 PolarDB 各自兼容什么，补足了 v3.1 为什么要给这三种内核做仓库镜像的背景。
+content/pigsty/v3.1/index.en.md,7,cloud/odyssey-done,/en/cloud/odyssey-done/,编辑精选,MinIO 成本段引用的 DHH 案例详列近 10 PB 的 S3 数据、剩余合约和双机房硬件预算，可以逐项对照作者的自建估算。
+content/pigsty/v3.1/index.en.md,8,db/cheap-polar,/en/db/cheap-polar/,编辑精选,服务定价段引用的原文把 Oracle 许可与年度支持费拆开，再把富士通的物理核报价折算成每 vCPU 年费，说明 Pigsty 的定价参照从何而来。
+content/pigsty/v3.2/index.md,1,pg/pig,/pg/pig/,编辑精选,这篇用安装 pg_duckdb 演示 pig 怎样识别当前使用的 PostgreSQL，再交给系统包管理器安装对应版本的扩展。
+content/pigsty/v3.2/index.md,2,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,作者比较了现场编译、下载共享库和安装签名二进制包三种做法，解释了为什么 pig 背后需要一个补充 PGDG 的 RPM/DEB 仓库。
+content/pigsty/v3.2/index.md,3,pigsty/v3.1,/pigsty/v3.1/,编辑精选,上一版已经能在 ARM64 上运行 Pigsty，但扩展包仍以 x86_64 为主，对照可见 v3.2 补齐的是哪一部分。
+content/pigsty/v3.2/index.md,4,pigsty/v3.3,/pigsty/v3.3/,编辑精选,下一版将可用扩展增至 404 个，还记下了 Omnigres 如何成为仓库的下游，给本文所说的独立分发找到了实例。
+content/pigsty/v3.2/index.md,5,db/supabase,/db/supabase/,编辑精选,本文提到的自建教程给出了单节点部署步骤，并解释了为什么让 Docker Compose 拉起无状态服务、由外部 PostgreSQL 保存数据。
+content/pigsty/v3.2/index.md,6,pg/orioledb-is-coming,/pg/orioledb-is-coming/,编辑精选,这篇解释了 OrioleDB 的存储引擎为什么还需要打过补丁的 PostgreSQL 内核，也交代了作者为两者分别制作 RPM 包的经过。
+content/pigsty/v3.2/index.md,7,pigsty/v3.5,/pigsty/v3.5/,编辑精选,沿着本文准备打包 OrioleDB 的计划往下读，可以看到它从 v3.4 仅提供 RPM 包，到 v3.5 覆盖全部十个受支持系统的进展。
+content/pigsty/v3.2/index.md,8,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,本文说扩展值得随取随用，那篇用 PostGIS 搭配 TimescaleDB 处理时空数据，说明把不同扩展装进同一个实例有什么用。
+content/pigsty/v3.2/index.en.md,1,pg/pig,/en/pg/pig/,编辑精选,这篇用安装 pg_duckdb 演示 pig 怎样识别当前使用的 PostgreSQL，再交给系统包管理器安装对应版本的扩展。
+content/pigsty/v3.2/index.en.md,2,pg/pg-ext-repo,/en/pg/pg-ext-repo/,编辑精选,作者比较了现场编译、下载共享库和安装签名二进制包三种做法，解释了为什么 pig 背后需要一个补充 PGDG 的 RPM/DEB 仓库。
+content/pigsty/v3.2/index.en.md,3,pigsty/v3.1,/en/pigsty/v3.1/,编辑精选,上一版已经能在 ARM64 上运行 Pigsty，但扩展包仍以 x86_64 为主，对照可见 v3.2 补齐的是哪一部分。
+content/pigsty/v3.2/index.en.md,4,pigsty/v3.3,/en/pigsty/v3.3/,编辑精选,下一版将可用扩展增至 404 个，还记下了 Omnigres 如何成为仓库的下游，给本文所说的独立分发找到了实例。
+content/pigsty/v3.2/index.en.md,5,db/supabase,/en/db/supabase/,编辑精选,本文提到的自建教程给出了单节点部署步骤，并解释了为什么让 Docker Compose 拉起无状态服务、由外部 PostgreSQL 保存数据。
+content/pigsty/v3.2/index.en.md,6,pg/orioledb-is-coming,/en/pg/orioledb-is-coming/,编辑精选,这篇解释了 OrioleDB 的存储引擎为什么还需要打过补丁的 PostgreSQL 内核，也交代了作者为两者分别制作 RPM 包的经过。
+content/pigsty/v3.2/index.en.md,7,pigsty/v3.5,/en/pigsty/v3.5/,编辑精选,沿着本文准备打包 OrioleDB 的计划往下读，可以看到它从 v3.4 仅提供 RPM 包，到 v3.5 覆盖全部十个受支持系统的进展。
+content/pigsty/v3.2/index.en.md,8,pg/pg-eat-db-world,/en/pg/pg-eat-db-world/,编辑精选,本文说扩展值得随取随用，那篇用 PostGIS 搭配 TimescaleDB 处理时空数据，说明把不同扩展装进同一个实例有什么用。
+content/pigsty/v3.3/index.md,1,pigsty/v3.4,/pigsty/v3.4/,编辑精选,下一版记录了自建 Dify、Odoo 和 Supabase 的用户为何还要手动申请证书，以及 make cert 和 certbot_sign 分别把哪一步自动化。
+content/pigsty/v3.3/index.md,2,db/pdf-in-db,/db/pdf-in-db/,编辑精选,本文“搭积木”指向的实例用 http_get 取回远程 PDF，交给 pgpdf 提取文本，再用 GIN 索引检索，正好串起扩展表里的几个动作。
+content/pigsty/v3.3/index.md,3,pg/pg-frontier,/pg/pg-frontier/,编辑精选,这篇发版前的手记解释了 FerretDB 2.0 为何错过 v3.2.2，也说明了 Mooncake 怎样把 Parquet 元数据放进 PostgreSQL 来加速分析查询。
+content/pigsty/v3.3/index.md,4,pigsty/v3.2,/pigsty/v3.2/,编辑精选,上一篇发布注记交代了 pig 如何借用 APT、YUM 和 DNF 在不同平台安装扩展，读完再看 v3.3 的 pig build，就能分清装包和构建包的两条流程。
+content/pigsty/v3.3/index.md,5,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,开头回顾的这篇文章用 PostGIS 配 TimescaleDB 做时空查询、BM25 配向量做混合检索，解释了为什么值得把这么多扩展放进同一个发行版。
+content/pigsty/v3.3/index.md,6,pg/dify-setup,/pg/dify-setup/,编辑精选,Dify 教程拆开了应用模板，说明为何移出自带的数据库容器，让元数据和向量复用同一套带 pgvector 的 PostgreSQL 实例。
+content/pigsty/v3.3/index.md,7,db/supabase,/db/supabase/,编辑精选,Supabase 自建教程把本文一张截图里的部署展开，说明哪些服务可以随 Docker Compose 扩容，以及数据库备份和上传文件如何使用对象存储。
+content/pigsty/v3.3/index.md,8,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,扩展仓库的建设记录列出了 PGDG 在 APT 和 YUM 两端各自缺的包，说明作者为何要亲自移植、编译和维护二进制包。
+content/pigsty/v3.3/index.en.md,1,pigsty/v3.4,/en/pigsty/v3.4/,编辑精选,下一版记录了自建 Dify、Odoo 和 Supabase 的用户为何还要手动申请证书，以及 make cert 和 certbot_sign 分别把哪一步自动化。
+content/pigsty/v3.3/index.en.md,2,db/pdf-in-db,/db/pdf-in-db/,编辑精选,本文“搭积木”指向的实例用 http_get 取回远程 PDF，交给 pgpdf 提取文本，再用 GIN 索引检索，正好串起扩展表里的几个动作。
+content/pigsty/v3.3/index.en.md,3,pg/pg-frontier,/en/pg/pg-frontier/,编辑精选,这篇发版前的手记解释了 FerretDB 2.0 为何错过 v3.2.2，也说明了 Mooncake 怎样把 Parquet 元数据放进 PostgreSQL 来加速分析查询。
+content/pigsty/v3.3/index.en.md,4,pigsty/v3.2,/en/pigsty/v3.2/,编辑精选,上一篇发布注记交代了 pig 如何借用 APT、YUM 和 DNF 在不同平台安装扩展，读完再看 v3.3 的 pig build，就能分清装包和构建包的两条流程。
+content/pigsty/v3.3/index.en.md,5,pg/pg-eat-db-world,/en/pg/pg-eat-db-world/,编辑精选,开头回顾的这篇文章用 PostGIS 配 TimescaleDB 做时空查询、BM25 配向量做混合检索，解释了为什么值得把这么多扩展放进同一个发行版。
+content/pigsty/v3.3/index.en.md,6,pg/dify-setup,/en/pg/dify-setup/,编辑精选,Dify 教程拆开了应用模板，说明为何移出自带的数据库容器，让元数据和向量复用同一套带 pgvector 的 PostgreSQL 实例。
+content/pigsty/v3.3/index.en.md,7,db/supabase,/en/db/supabase/,编辑精选,Supabase 自建教程把本文一张截图里的部署展开，说明哪些服务可以随 Docker Compose 扩容，以及数据库备份和上传文件如何使用对象存储。
+content/pigsty/v3.3/index.en.md,8,pg/pg-ext-repo,/en/pg/pg-ext-repo/,编辑精选,扩展仓库的建设记录列出了 PGDG 在 APT 和 YUM 两端各自缺的包，说明作者为何要亲自移植、编译和维护二进制包。
+content/pigsty/v3.4/index.md,1,pg/collate,/pg/collate/,编辑精选,这是作者在排序小节亲自推荐的文章，用 LIKE 前缀查询说明排序规则为何会影响普通索引的使用，以及何时可以改用 text_pattern_ops。
+content/pigsty/v3.4/index.md,2,pigsty/v3.3,/pigsty/v3.3/,编辑精选,上一版把 Nginx 站点配置、Certbot 签证和 app.yml 应用模板串起来，交代了 v3.4 为什么还要把申请证书这一步接进安装流程。
+content/pigsty/v3.4/index.md,3,pigsty/v3.5,/pigsty/v3.5/,编辑精选,v3.4.1 先给 EL 用户提供 OpenHalo 和 OrioleDB 的 RPM，下一版补齐 Debian 与 Ubuntu 的包，让这两个内核覆盖全部十个受支持的系统。
+content/pigsty/v3.4/index.md,4,pigsty/v3.6,/pigsty/v3.6/,编辑精选,沿着本版的 pg-restore 往下读，可以看到 pgsql-pitr 剧本怎样暂停高可用切换、恢复到目标位点，再从独立实例取回数据。
+content/pigsty/v3.4/index.md,5,pg/pgfs,/pg/pgfs/,编辑精选,这篇把本版新增的 JuiceFS 和时间点恢复用在同一个 Odoo 场景中，通过文件时间戳和数据库心跳验证附件与业务记录能否回到同一时刻。
+content/pigsty/v3.4/index.md,6,pg/openhalo-mysql,/pg/openhalo-mysql/,编辑精选,v3.4.1 的发布清单只点了 OpenHalo 的名字，这篇实际用 MySQL 客户端连接 3306 端口，并解释 USE 选中的库如何对应到 PostgreSQL 的 schema。
+content/pigsty/v3.4/index.md,7,pg/ivorysql,/pg/ivorysql/,编辑精选,读过启用 IvorySQL 的四个参数后，可以看一个 JAR 里写死 SYSDATE 又找不到源码的迁移案例，理解为何连自定义函数也替代不了 Oracle 语法兼容。
+content/pigsty/v3.4/index.en.md,1,pg/collate,/en/pg/collate/,编辑精选,这是作者在排序小节亲自推荐的文章，用 LIKE 前缀查询说明排序规则为何会影响普通索引的使用，以及何时可以改用 text_pattern_ops。
+content/pigsty/v3.4/index.en.md,2,pigsty/v3.3,/en/pigsty/v3.3/,编辑精选,上一版把 Nginx 站点配置、Certbot 签证和 app.yml 应用模板串起来，交代了 v3.4 为什么还要把申请证书这一步接进安装流程。
+content/pigsty/v3.4/index.en.md,3,pigsty/v3.5,/en/pigsty/v3.5/,编辑精选,v3.4.1 先给 EL 用户提供 OpenHalo 和 OrioleDB 的 RPM，下一版补齐 Debian 与 Ubuntu 的包，让这两个内核覆盖全部十个受支持的系统。
+content/pigsty/v3.4/index.en.md,4,pigsty/v3.6,/en/pigsty/v3.6/,编辑精选,沿着本版的 pg-restore 往下读，可以看到 pgsql-pitr 剧本怎样暂停高可用切换、恢复到目标位点，再从独立实例取回数据。
+content/pigsty/v3.4/index.en.md,5,pg/pgfs,/en/pg/pgfs/,编辑精选,这篇把本版新增的 JuiceFS 和时间点恢复用在同一个 Odoo 场景中，通过文件时间戳和数据库心跳验证附件与业务记录能否回到同一时刻。
+content/pigsty/v3.4/index.en.md,6,pg/openhalo-mysql,/en/pg/openhalo-mysql/,编辑精选,v3.4.1 的发布清单只点了 OpenHalo 的名字，这篇实际用 MySQL 客户端连接 3306 端口，并解释 USE 选中的库如何对应到 PostgreSQL 的 schema。
+content/pigsty/v3.4/index.en.md,7,pg/ivorysql,/en/pg/ivorysql/,编辑精选,读过启用 IvorySQL 的四个参数后，可以看一个 JAR 里写死 SYSDATE 又找不到源码的迁移案例，理解为何连自定义函数也替代不了 Oracle 语法兼容。
+content/pigsty/v3.5/index.md,1,pigsty/v3.4,/pigsty/v3.4/,编辑精选,上一篇在 v3.4.1 的注记里记下了 OpenHalo 和 OrioleDB 首先支持 EL 的经过，接上本文补齐 Debian 和 Ubuntu 软件包的进展。
+content/pigsty/v3.5/index.md,2,pigsty/v3.6,/pigsty/v3.6/,编辑精选,v3.5 把删库拆到专用剧本，下一版把同样的做法用到了 Etcd，并演示了 PostgreSQL 如何通过独立剧本做时间点恢复。
+content/pigsty/v3.5/index.md,3,db/supabase,/db/supabase/,编辑精选,本文提到的自建教程演示如何用 Docker Compose 拉起无状态服务、把数据存在外部 PostgreSQL 中，也列出了 pgsodium 在这套部署里的用途。
+content/pigsty/v3.5/index.md,4,pg/openhalo-mysql,/pg/openhalo-mysql/,编辑精选,文中用 mysql 客户端连接 OpenHalo，并以 use mysql 为例解释 MySQL 的数据库名如何对应到 PostgreSQL 的 schema。
+content/pigsty/v3.5/index.md,5,pg/orioledb-is-coming,/pg/orioledb-is-coming/,编辑精选,这篇从旧行版本的存放方式解释 OrioleDB 为何能避免表膨胀，也交代了 Pigsty 为什么要把补丁版 PG 内核和存储引擎扩展一起打包。
+content/pigsty/v3.5/index.md,6,pg/pg18-production-ready,/pg/pg18-production-ready/,编辑精选,本文提醒 PG 18 Beta1 只宜尝鲜，后文结合 18.1 的缺陷修复和扩展适配进度，解释作者何时才把生产默认版本从 17 升到 18。
+content/pigsty/v3.5/index.en.md,1,pigsty/v3.4,/en/pigsty/v3.4/,编辑精选,上一篇在 v3.4.1 的注记里记下了 OpenHalo 和 OrioleDB 首先支持 EL 的经过，接上本文补齐 Debian 和 Ubuntu 软件包的进展。
+content/pigsty/v3.5/index.en.md,2,pigsty/v3.6,/en/pigsty/v3.6/,编辑精选,v3.5 把删库拆到专用剧本，下一版把同样的做法用到了 Etcd，并演示了 PostgreSQL 如何通过独立剧本做时间点恢复。
+content/pigsty/v3.5/index.en.md,3,db/supabase,/en/db/supabase/,编辑精选,本文提到的自建教程演示如何用 Docker Compose 拉起无状态服务、把数据存在外部 PostgreSQL 中，也列出了 pgsodium 在这套部署里的用途。
+content/pigsty/v3.5/index.en.md,4,pg/openhalo-mysql,/en/pg/openhalo-mysql/,编辑精选,文中用 mysql 客户端连接 OpenHalo，并以 use mysql 为例解释 MySQL 的数据库名如何对应到 PostgreSQL 的 schema。
+content/pigsty/v3.5/index.en.md,5,pg/orioledb-is-coming,/en/pg/orioledb-is-coming/,编辑精选,这篇从旧行版本的存放方式解释 OrioleDB 为何能避免表膨胀，也交代了 Pigsty 为什么要把补丁版 PG 内核和存储引擎扩展一起打包。
+content/pigsty/v3.5/index.en.md,6,pg/pg18-production-ready,/en/pg/pg18-production-ready/,编辑精选,本文提醒 PG 18 Beta1 只宜尝鲜，后文结合 18.1 的缺陷修复和扩展适配进度，解释作者何时才把生产默认版本从 17 升到 18。
+content/pigsty/v3.6/index.md,1,pigsty/v3.5,/pigsty/v3.5/,编辑精选,上一版解释了 logflare 复制槽为何滞留 WAL，以及 supa-kick 怎样用每分钟一次的“假更新”推动消费进度。
+content/pigsty/v3.6/index.md,2,pigsty/v3.7,/pigsty/v3.7/,编辑精选,v3.6.1 还只给 EL 10 和 Debian 13 留了适配存根，下一版就补齐了两者的双架构支持，并在扩展跟上后把 PG 18 设为默认版本。
+content/pigsty/v3.6/index.md,3,pigsty/v3.4,/pigsty/v3.4/,编辑精选,这篇演示如何从集中仓库选取另一集群的物理备份并原地增量恢复，交代了本文全自动 PITR 剧本所承接的操作流程。
+content/pigsty/v3.6/index.md,4,pg/pg-mirror-break,/pg/pg-mirror-break/,编辑精选,作者从离线包意外装出旧版 PostgreSQL 追查到上游关闭 rsync，同一事件解释了 v3.6.1 为什么在中国大陆切换 PGDG 镜像。
+content/pigsty/v3.6/index.md,5,db/supabase,/db/supabase/,编辑精选,自建教程拆开展示 Docker Compose 运行的无状态服务、负责保存数据的 PostgreSQL 和 MinIO 对象存储，补足本文几行部署命令背后的架构。
+content/pigsty/v3.6/index.md,6,pg/orioledb-is-coming,/pg/orioledb-is-coming/,编辑精选,这篇用建表示例说明怎样逐表选用 OrioleDB，并指出存储引擎所需的哪些接口尚未进入 PG 主干，解释了本文为何同时提供补丁内核与扩展。
+content/pigsty/v3.6/index.md,7,pigsty/v4.0,/pigsty/v4.0/,编辑精选,沿着文末的监控路线图读到 v4.0，可以看到作者为何换掉 Loki，以及 Vector 和 VictoriaLogs 如何接手日志采集与查询。
+content/pigsty/v3.6/index.en.md,1,pigsty/v3.5,/en/pigsty/v3.5/,编辑精选,上一版解释了 logflare 复制槽为何滞留 WAL，以及 supa-kick 怎样用每分钟一次的“假更新”推动消费进度。
+content/pigsty/v3.6/index.en.md,2,pigsty/v3.7,/en/pigsty/v3.7/,编辑精选,v3.6.1 还只给 EL 10 和 Debian 13 留了适配存根，下一版就补齐了两者的双架构支持，并在扩展跟上后把 PG 18 设为默认版本。
+content/pigsty/v3.6/index.en.md,3,pigsty/v3.4,/en/pigsty/v3.4/,编辑精选,这篇演示如何从集中仓库选取另一集群的物理备份并原地增量恢复，交代了本文全自动 PITR 剧本所承接的操作流程。
+content/pigsty/v3.6/index.en.md,4,pg/pg-mirror-break,/en/pg/pg-mirror-break/,编辑精选,作者从离线包意外装出旧版 PostgreSQL 追查到上游关闭 rsync，同一事件解释了 v3.6.1 为什么在中国大陆切换 PGDG 镜像。
+content/pigsty/v3.6/index.en.md,5,db/supabase,/en/db/supabase/,编辑精选,自建教程拆开展示 Docker Compose 运行的无状态服务、负责保存数据的 PostgreSQL 和 MinIO 对象存储，补足本文几行部署命令背后的架构。
+content/pigsty/v3.6/index.en.md,6,pg/orioledb-is-coming,/en/pg/orioledb-is-coming/,编辑精选,这篇用建表示例说明怎样逐表选用 OrioleDB，并指出存储引擎所需的哪些接口尚未进入 PG 主干，解释了本文为何同时提供补丁内核与扩展。
+content/pigsty/v3.6/index.en.md,7,pigsty/v4.0,/en/pigsty/v4.0/,编辑精选,沿着文末的监控路线图读到 v4.0，可以看到作者为何换掉 Loki，以及 Vector 和 VictoriaLogs 如何接手日志采集与查询。
+content/pigsty/v3.7/index.md,1,pg/pg18-production-ready,/pg/pg18-production-ready/,编辑精选,作者结合 18.1 的缺陷修复和仍未适配的 Citus，解释了为什么 Pigsty 从 Beta 就能部署 PG 18，却等到这次才把它设为生产默认版本。
+content/pigsty/v3.7/index.md,2,pg/pgext-cloud,/pg/pgext-cloud/,编辑精选,沿着文中的可用性矩阵，这篇用实际安装命令展示了扩展目录、二进制仓库和 pig 包管理器怎样配合，让用户在裸 Linux 上也能装齐扩展。
+content/pigsty/v3.7/index.md,3,db/tuna-mirror-site,/db/tuna-mirror-site/,编辑精选,正文“上游变更”指向的这篇文章记录了 PGDG 切断 rsync 后国内镜像长期停留在旧版本的经过，也交代了 Pigsty 为什么要自建镜像。
+content/pigsty/v3.7/index.md,4,pigsty/v3.6,/pigsty/v3.6/,编辑精选,上一篇记录了 Pigsty 首次集成 Percona PG TDE 和已经正式发布的 pg_tde，补上了本文透明加密内核升级前的起点。
+content/pigsty/v3.7/index.md,5,pigsty/v4.0,/pigsty/v4.0/,编辑精选,v3.7 因 Citus 尚未适配 PG 18 而调整了默认模板，下一版的扩展更新交代了 Citus 何时补上支持。
+content/pigsty/v3.7/index.md,6,pg/forge-a-pg-distro,/pg/forge-a-pg-distro/,编辑精选,在颁发“万磁王”奖的同一届生态大会上，作者用 Debian 和 Ubuntu 的历史解释了为什么要把数据库内核、扩展、高可用、监控和备份一起交付。
+content/pigsty/v3.7/index.md,7,pigsty/v3.5,/pigsty/v3.5/,编辑精选,这份早期发布说明展示了用 pg18 模板部署 Beta 1 高可用集群和采集新增监控指标的做法，可与 v3.7 的生产支持逐项对照。
+content/pigsty/v3.7/index.en.md,1,pg/pg18-production-ready,/en/pg/pg18-production-ready/,编辑精选,作者结合 18.1 的缺陷修复和仍未适配的 Citus，解释了为什么 Pigsty 从 Beta 就能部署 PG 18，却等到这次才把它设为生产默认版本。
+content/pigsty/v3.7/index.en.md,2,pg/pgext-cloud,/en/pg/pgext-cloud/,编辑精选,沿着文中的可用性矩阵，这篇用实际安装命令展示了扩展目录、二进制仓库和 pig 包管理器怎样配合，让用户在裸 Linux 上也能装齐扩展。
+content/pigsty/v3.7/index.en.md,3,db/tuna-mirror-site,/en/db/tuna-mirror-site/,编辑精选,正文“上游变更”指向的这篇文章记录了 PGDG 切断 rsync 后国内镜像长期停留在旧版本的经过，也交代了 Pigsty 为什么要自建镜像。
+content/pigsty/v3.7/index.en.md,4,pigsty/v3.6,/en/pigsty/v3.6/,编辑精选,上一篇记录了 Pigsty 首次集成 Percona PG TDE 和已经正式发布的 pg_tde，补上了本文透明加密内核升级前的起点。
+content/pigsty/v3.7/index.en.md,5,pigsty/v4.0,/en/pigsty/v4.0/,编辑精选,v3.7 因 Citus 尚未适配 PG 18 而调整了默认模板，下一版的扩展更新交代了 Citus 何时补上支持。
+content/pigsty/v3.7/index.en.md,6,pg/forge-a-pg-distro,/en/pg/forge-a-pg-distro/,编辑精选,在颁发“万磁王”奖的同一届生态大会上，作者用 Debian 和 Ubuntu 的历史解释了为什么要把数据库内核、扩展、高可用、监控和备份一起交付。
+content/pigsty/v3.7/index.en.md,7,pigsty/v3.5,/en/pigsty/v3.5/,编辑精选,这份早期发布说明展示了用 pg18 模板部署 Beta 1 高可用集群和采集新增监控指标的做法，可与 v3.7 的生产支持逐项对照。
+content/pigsty/v4.0/index.md,1,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,作者用云上团队因 AGPL 放弃采用的经历，以及从 Pigsty 派生 PIGLET.RUN 的例子，解释了 v4.0 为何回到 Apache 2.0。
+content/pigsty/v4.0/index.md,2,pg/pgfs,/pg/pgfs/,编辑精选,JUICE 声称文件和数据库能一起回滚，这篇用持续写入的时间戳文件和数据库心跳表验证了两者确实停在同一秒。
+content/pigsty/v4.0/index.md,3,pg/pg-clone,/pg/pg-clone/,编辑精选,沿着本文的毫秒级克隆示例，可以看到 reflink 如何让两份库共享磁盘块，以及在线克隆整个实例时为何还要调用 PostgreSQL 的备份 API。
+content/pigsty/v4.0/index.md,4,pg/pg-ha-sota,/pg/pg-ha-sota/,编辑精选,这篇分别拆解主库无法续租和 Patroni 尝试修复 PostgreSQL 两条故障路径，说明本文四档 RTO 的上界是怎么算出来的。
+content/pigsty/v4.0/index.md,5,db/victoria-stack,/db/victoria-stack/,编辑精选,监控迁移中，原有 Grafana 面板为何可以保留 PromQL，而 Loki 的日志查询却要改写成 LogsQL，这篇给出了具体例子。
+content/pigsty/v4.0/index.md,6,pigsty/v3.7,/pigsty/v3.7/,编辑精选,上一版已把 PG 18 设为默认版本，却仍缺 Citus，对照两版的扩展清单就能看清 v4.0 补上的生产依赖。
+content/pigsty/v4.0/index.md,7,pigsty/v4.1,/pigsty/v4.1/,编辑精选,下一版兑现了本文对 DBA Agent 命令行的预告，具体展示 pig 如何向 Agent 暴露能力列表、提供环境信息并返回 JSON 或 YAML。
+content/pigsty/v4.0/index.md,8,db/demand-pyramid,/db/demand-pyramid/,编辑精选,这是结尾所说的三年前的伏笔，作者当时把数据库自治拆成感知、决策和执行三步，可以对照本文的监控、DBA Agent 与 CLI 来读。
+content/pigsty/v4.0/index.en.md,1,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,作者用云上团队因 AGPL 放弃采用的经历，以及从 Pigsty 派生 PIGLET.RUN 的例子，解释了 v4.0 为何回到 Apache 2.0。
+content/pigsty/v4.0/index.en.md,2,pg/pgfs,/en/pg/pgfs/,编辑精选,JUICE 声称文件和数据库能一起回滚，这篇用持续写入的时间戳文件和数据库心跳表验证了两者确实停在同一秒。
+content/pigsty/v4.0/index.en.md,3,pg/pg-clone,/en/pg/pg-clone/,编辑精选,沿着本文的毫秒级克隆示例，可以看到 reflink 如何让两份库共享磁盘块，以及在线克隆整个实例时为何还要调用 PostgreSQL 的备份 API。
+content/pigsty/v4.0/index.en.md,4,pg/pg-ha-sota,/en/pg/pg-ha-sota/,编辑精选,这篇分别拆解主库无法续租和 Patroni 尝试修复 PostgreSQL 两条故障路径，说明本文四档 RTO 的上界是怎么算出来的。
+content/pigsty/v4.0/index.en.md,5,db/victoria-stack,/en/db/victoria-stack/,编辑精选,监控迁移中，原有 Grafana 面板为何可以保留 PromQL，而 Loki 的日志查询却要改写成 LogsQL，这篇给出了具体例子。
+content/pigsty/v4.0/index.en.md,6,pigsty/v3.7,/en/pigsty/v3.7/,编辑精选,上一版已把 PG 18 设为默认版本，却仍缺 Citus，对照两版的扩展清单就能看清 v4.0 补上的生产依赖。
+content/pigsty/v4.0/index.en.md,7,pigsty/v4.1,/en/pigsty/v4.1/,编辑精选,下一版兑现了本文对 DBA Agent 命令行的预告，具体展示 pig 如何向 Agent 暴露能力列表、提供环境信息并返回 JSON 或 YAML。
+content/pigsty/v4.0/index.en.md,8,db/demand-pyramid,/en/db/demand-pyramid/,编辑精选,这是结尾所说的三年前的伏笔，作者当时把数据库自治拆成感知、决策和执行三步，可以对照本文的监控、DBA Agent 与 CLI 来读。
+content/pigsty/v4.1/index.md,1,pg/pg-out-of-sync-202602,/pg/pg-out-of-sync-202602/,编辑精选,一周后的升级预警点名 v4.1 离线包，解释 18.2 为何会在截取非 ASCII 文本或回放旧 WAL 时出错，以及哪些用户应暂缓部署。
+content/pigsty/v4.1/index.md,2,pg/pg-emergency-patch,/pg/pg-emergency-patch/,编辑精选,2 月 26 日的紧急补丁修复了上述回归，也记录了上游已经公告、Pigsty 仍在等待 PGDG 二进制包制作离线包的时间差。
+content/pigsty/v4.1/index.md,3,pigsty/v4.2,/pigsty/v4.2/,编辑精选,下一版交代了 18.3 紧急发布后，团队如何在次日备好离线包、重新编译验证扩展并同步文档。
+content/pigsty/v4.1/index.md,4,pigsty/v4.0,/pigsty/v4.0/,编辑精选,上一版记录了防火墙默认值从 zone 改为 none 的决定，对照本文的 EL9 用户反馈，就能看清为什么又改了回来。
+content/pigsty/v4.1/index.md,5,pg/pg18-production-ready,/pg/pg18-production-ready/,编辑精选,作者在 18.1 发布时逐项盘点修复和扩展适配情况，解释了 Pigsty 为什么选在那个时候把生产默认版本从 PG 17 切到 18。
+content/pigsty/v4.1/index.md,6,pg/pg-pig-clone,/pg/pg-pig-clone/,编辑精选,后续的 pig pg clone 演示了 Agent 如何先用 --plan 查看克隆计划与风险，再用 JSON 或 YAML 读取结果，把本文的 CLI 设计落在一次具体操作上。
+content/pigsty/v4.1/index.md,7,pg/pig,/pg/pig/,编辑精选,pig 的首发介绍展示了怎样用同一个包管理器在 Debian、Ubuntu 和 EL 上安装扩展，交代了 v4.1 给 Agent 开放的能力从何而来。
+content/pigsty/v4.1/index.en.md,1,pg/pg-out-of-sync-202602,/en/pg/pg-out-of-sync-202602/,编辑精选,一周后的升级预警点名 v4.1 离线包，解释 18.2 为何会在截取非 ASCII 文本或回放旧 WAL 时出错，以及哪些用户应暂缓部署。
+content/pigsty/v4.1/index.en.md,2,pg/pg-emergency-patch,/en/pg/pg-emergency-patch/,编辑精选,2 月 26 日的紧急补丁修复了上述回归，也记录了上游已经公告、Pigsty 仍在等待 PGDG 二进制包制作离线包的时间差。
+content/pigsty/v4.1/index.en.md,3,pigsty/v4.2,/en/pigsty/v4.2/,编辑精选,下一版交代了 18.3 紧急发布后，团队如何在次日备好离线包、重新编译验证扩展并同步文档。
+content/pigsty/v4.1/index.en.md,4,pigsty/v4.0,/en/pigsty/v4.0/,编辑精选,上一版记录了防火墙默认值从 zone 改为 none 的决定，对照本文的 EL9 用户反馈，就能看清为什么又改了回来。
+content/pigsty/v4.1/index.en.md,5,pg/pg18-production-ready,/en/pg/pg18-production-ready/,编辑精选,作者在 18.1 发布时逐项盘点修复和扩展适配情况，解释了 Pigsty 为什么选在那个时候把生产默认版本从 PG 17 切到 18。
+content/pigsty/v4.1/index.en.md,6,pg/pg-pig-clone,/en/pg/pg-pig-clone/,编辑精选,后续的 pig pg clone 演示了 Agent 如何先用 --plan 查看克隆计划与风险，再用 JSON 或 YAML 读取结果，把本文的 CLI 设计落在一次具体操作上。
+content/pigsty/v4.1/index.en.md,7,pg/pig,/en/pg/pig/,编辑精选,pig 的首发介绍展示了怎样用同一个包管理器在 Debian、Ubuntu 和 EL 上安装扩展，交代了 v4.1 给 Agent 开放的能力从何而来。
+content/pigsty/v4.2/index.md,1,db/insforge,/db/insforge/,编辑精选,v4.2.2 的自建模板直接指向这篇介绍，文中用五个容器跑起 InsForge，再通过 MCP 让 Agent 读取表结构和 RLS 规则。
+content/pigsty/v4.2/index.md,2,pigsty/v4.1,/pigsty/v4.1/,编辑精选,上一版在 PG 18.2 发布当天就提供了生产支持，还解释了为什么同属 EL 9 的不同小版本也不能混用离线包。
+content/pigsty/v4.2/index.md,3,pg/pg-out-of-sync-202602,/pg/pg-out-of-sync-202602/,编辑精选,这份暂缓升级通知具体解释了为什么对列里的中文长文本调用 substring 会报错，以及为什么新版本回放旧 WAL 会中断。
+content/pigsty/v4.2/index.md,4,pg/pg-emergency-patch,/pg/pg-emergency-patch/,编辑精选,接着暂缓升级通知读这篇，可以看到 PG 18.3 一批补丁实际修复了哪些回归，以及作者何时预告为 Pigsty v4.2 提供离线包。
+content/pigsty/v4.2/index.md,5,pigsty/v4.3,/pigsty/v4.3/,编辑精选,下一版记下了 Spock 支持 PG 18 后重新构建 pgEdge 的过程，可以接着看本版引入的多主内核怎样跟进 PostgreSQL 大版本。
+content/pigsty/v4.2/index.md,6,pg/pg-replace-mssql,/pg/pg-replace-mssql/,编辑精选,这篇说明 Babelfish 的四个扩展怎样分担 T-SQL、TDS、类型和函数兼容工作，也交代了 v4.2 自行打包前 WiltonDB 承担的角色。
+content/pigsty/v4.2/index.md,7,pg/orioledb-is-coming,/pg/orioledb-is-coming/,编辑精选,本文只用一句话带过 OrioleDB 的膨胀治理，这篇从 UNDO 回滚段和行级 WAL 解释它怎样保存旧版本、记录行变更。
+content/pigsty/v4.2/index.md,8,pg/openhalo-mysql,/pg/openhalo-mysql/,编辑精选,OpenHalo 的实测演示了 MySQL 客户端连到 3306 端口后，USE 选中的数据库如何对应 PostgreSQL 的 schema。
+content/pigsty/v4.2/index.en.md,1,db/insforge,/en/db/insforge/,编辑精选,v4.2.2 的自建模板直接指向这篇介绍，文中用五个容器跑起 InsForge，再通过 MCP 让 Agent 读取表结构和 RLS 规则。
+content/pigsty/v4.2/index.en.md,2,pigsty/v4.1,/en/pigsty/v4.1/,编辑精选,上一版在 PG 18.2 发布当天就提供了生产支持，还解释了为什么同属 EL 9 的不同小版本也不能混用离线包。
+content/pigsty/v4.2/index.en.md,3,pg/pg-out-of-sync-202602,/en/pg/pg-out-of-sync-202602/,编辑精选,这份暂缓升级通知具体解释了为什么对列里的中文长文本调用 substring 会报错，以及为什么新版本回放旧 WAL 会中断。
+content/pigsty/v4.2/index.en.md,4,pg/pg-emergency-patch,/en/pg/pg-emergency-patch/,编辑精选,接着暂缓升级通知读这篇，可以看到 PG 18.3 一批补丁实际修复了哪些回归，以及作者何时预告为 Pigsty v4.2 提供离线包。
+content/pigsty/v4.2/index.en.md,5,pigsty/v4.3,/en/pigsty/v4.3/,编辑精选,下一版记下了 Spock 支持 PG 18 后重新构建 pgEdge 的过程，可以接着看本版引入的多主内核怎样跟进 PostgreSQL 大版本。
+content/pigsty/v4.2/index.en.md,6,pg/pg-replace-mssql,/en/pg/pg-replace-mssql/,编辑精选,这篇说明 Babelfish 的四个扩展怎样分担 T-SQL、TDS、类型和函数兼容工作，也交代了 v4.2 自行打包前 WiltonDB 承担的角色。
+content/pigsty/v4.2/index.en.md,7,pg/orioledb-is-coming,/en/pg/orioledb-is-coming/,编辑精选,本文只用一句话带过 OrioleDB 的膨胀治理，这篇从 UNDO 回滚段和行级 WAL 解释它怎样保存旧版本、记录行变更。
+content/pigsty/v4.2/index.en.md,8,pg/openhalo-mysql,/en/pg/openhalo-mysql/,编辑精选,OpenHalo 的实测演示了 MySQL 客户端连到 3306 端口后，USE 选中的数据库如何对应 PostgreSQL 的 schema。
+content/pigsty/v4.3/index.md,1,db/minio-promise-kept,/db/minio-promise-kept/,编辑精选,作者在 MinIO 段点名推荐这篇补丁记录，其中写到 Codex 和 Claude Code 如何交叉审查改动，以及维护者怎样测试并验收随后进入 v4.3 的修复。
+content/pigsty/v4.3/index.md,2,pg/extension-504,/pg/extension-504/,编辑精选,一位用户发现 RDKit 缺少 InChI 支持，作者用 Coding Agent 补齐构建选项，又接连打包了 32 个扩展，交代了 v4.3 达到 510 个之前的那轮扩容。
+content/pigsty/v4.3/index.md,3,pigsty/v4.2,/pigsty/v4.2/,编辑精选,上一版解释了 pgEdge 为何要将 Spock 与补丁内核一起发布，也列出了当时的 PG 17 基线，读者由此可以看懂 v4.3 为什么要随 Spock 重建整套包。
+content/pigsty/v4.3/index.md,4,pigsty/v4.4,/pigsty/v4.4/,编辑精选,v4.3 还提醒用户手填 VIP 网卡名，下一版就能从清单中的节点 IP 反查网卡，并将结果交给 Keepalived 或 VIP Manager。
+content/pigsty/v4.3/index.md,5,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,作者以 Rust 扩展在 PGDG 的 YUM 仓库缺包为例，解释了为什么要自己分发 RPM 和 DEB，补足本文一行 CREATE EXTENSION 背后的打包工作。
+content/pigsty/v4.3/index.md,6,pigsty/v4.5,/pigsty/v4.5/,编辑精选,沿着本文对 RustFS 的替换设想往后读，可以看到 v4.5 为何在发布前撤回 RustFS 后端，以及 MINIO 模块最终换用 Silo 后保留了哪些接口与数据格式。
+content/pigsty/v4.3/index.en.md,1,db/minio-promise-kept,/en/db/minio-promise-kept/,编辑精选,作者在 MinIO 段点名推荐这篇补丁记录，其中写到 Codex 和 Claude Code 如何交叉审查改动，以及维护者怎样测试并验收随后进入 v4.3 的修复。
+content/pigsty/v4.3/index.en.md,2,pg/extension-504,/en/pg/extension-504/,编辑精选,一位用户发现 RDKit 缺少 InChI 支持，作者用 Coding Agent 补齐构建选项，又接连打包了 32 个扩展，交代了 v4.3 达到 510 个之前的那轮扩容。
+content/pigsty/v4.3/index.en.md,3,pigsty/v4.2,/en/pigsty/v4.2/,编辑精选,上一版解释了 pgEdge 为何要将 Spock 与补丁内核一起发布，也列出了当时的 PG 17 基线，读者由此可以看懂 v4.3 为什么要随 Spock 重建整套包。
+content/pigsty/v4.3/index.en.md,4,pigsty/v4.4,/en/pigsty/v4.4/,编辑精选,v4.3 还提醒用户手填 VIP 网卡名，下一版就能从清单中的节点 IP 反查网卡，并将结果交给 Keepalived 或 VIP Manager。
+content/pigsty/v4.3/index.en.md,5,pg/pg-ext-repo,/en/pg/pg-ext-repo/,编辑精选,作者以 Rust 扩展在 PGDG 的 YUM 仓库缺包为例，解释了为什么要自己分发 RPM 和 DEB，补足本文一行 CREATE EXTENSION 背后的打包工作。
+content/pigsty/v4.3/index.en.md,6,pigsty/v4.5,/en/pigsty/v4.5/,编辑精选,沿着本文对 RustFS 的替换设想往后读，可以看到 v4.5 为何在发布前撤回 RustFS 后端，以及 MINIO 模块最终换用 Silo 后保留了哪些接口与数据格式。
+content/pigsty/v4.4/index.md,1,pg/pg-pig-clone,/pg/pg-pig-clone/,编辑精选,作者在克隆示例后点名推荐这篇实操，里面演示了快速克隆不可用时 pig 如何提示并退回普通复制，以及误删后怎样先在分叉实例上验证恢复目标。
+content/pigsty/v4.4/index.md,2,pigsty/v4.5,/pigsty/v4.5/,编辑精选,本文提到 pgBackRest 2.58 还认不出 PG19 的控制文件，下一版记录了升级到 2.59 后，PG19 测试模板如何补上备份支持。
+content/pigsty/v4.4/index.md,3,pigsty/v4.3,/pigsty/v4.3/,编辑精选,上一版的 Vagrant 镜像换了默认网卡名，作者还得提醒测试 VIP 的读者手工改配置，正是 v4.4 根据节点 IP 自动查找网卡所解决的问题。
+content/pigsty/v4.4/index.md,4,db/sow,/db/sow/,编辑精选,结尾预告的仓库工具在这里有了完整例子：多代快照怎样共用同一份包体，发布新索引时又怎样避免 APT 或 DNF 客户端读到半成品。
+content/pigsty/v4.4/index.md,5,pg/pg-clone,/pg/pg-clone/,编辑精选,想知道分支为什么几乎不占空间，可以接着看 PG18 的 FILE_COPY 如何调用文件系统的 reflink，以及单库克隆为何需要先断开模板库的连接。
+content/pigsty/v4.4/index.md,6,pg/what-is-pg-distro,/pg/what-is-pg-distro/,编辑精选,本文统一了 PolarDB 和 IvorySQL 的包名与安装目录，这篇进一步用两种内核的配置模板解释了它们如何共用一套编排和管控工具。
+content/pigsty/v4.4/index.md,7,db/supabase,/db/supabase/,编辑精选,自建教程画清了容器和数据的分界：Supabase 服务由 Docker Compose 拉起，状态交给外部 PostgreSQL 和 MinIO，便于对照本版分别调整 Kong 路由和 Analytics 存储的原因。
+content/pigsty/v4.4/index.en.md,1,pg/pg-pig-clone,/en/pg/pg-pig-clone/,编辑精选,作者在克隆示例后点名推荐这篇实操，里面演示了快速克隆不可用时 pig 如何提示并退回普通复制，以及误删后怎样先在分叉实例上验证恢复目标。
+content/pigsty/v4.4/index.en.md,2,pigsty/v4.5,/en/pigsty/v4.5/,编辑精选,本文提到 pgBackRest 2.58 还认不出 PG19 的控制文件，下一版记录了升级到 2.59 后，PG19 测试模板如何补上备份支持。
+content/pigsty/v4.4/index.en.md,3,pigsty/v4.3,/en/pigsty/v4.3/,编辑精选,上一版的 Vagrant 镜像换了默认网卡名，作者还得提醒测试 VIP 的读者手工改配置，正是 v4.4 根据节点 IP 自动查找网卡所解决的问题。
+content/pigsty/v4.4/index.en.md,4,db/sow,/en/db/sow/,编辑精选,结尾预告的仓库工具在这里有了完整例子：多代快照怎样共用同一份包体，发布新索引时又怎样避免 APT 或 DNF 客户端读到半成品。
+content/pigsty/v4.4/index.en.md,5,pg/pg-clone,/en/pg/pg-clone/,编辑精选,想知道分支为什么几乎不占空间，可以接着看 PG18 的 FILE_COPY 如何调用文件系统的 reflink，以及单库克隆为何需要先断开模板库的连接。
+content/pigsty/v4.4/index.en.md,6,pg/what-is-pg-distro,/en/pg/what-is-pg-distro/,编辑精选,本文统一了 PolarDB 和 IvorySQL 的包名与安装目录，这篇进一步用两种内核的配置模板解释了它们如何共用一套编排和管控工具。
+content/pigsty/v4.4/index.en.md,7,db/supabase,/en/db/supabase/,编辑精选,自建教程画清了容器和数据的分界：Supabase 服务由 Docker Compose 拉起，状态交给外部 PostgreSQL 和 MinIO，便于对照本版分别调整 Kong 路由和 Analytics 存储的原因。
+content/pigsty/v4.5/index.md,1,pigsty/v4.4,/pigsty/v4.4/,编辑精选,上一版交代了为什么要用 sow 统一管理 APT 和 DNF 仓库，也解释了当时的 pgBackRest 为什么还不能给 PG19 beta 做备份。
+content/pigsty/v4.5/index.md,2,pg/pg-186-cve,/pg/pg-186-cve/,编辑精选,这篇上游更新解读说明了逻辑解码插件加载为何需要收紧，并在文中预告 Pigsty 次日就会交付含 PG 18.6 的离线包。
+content/pigsty/v4.5/index.md,3,db/minio-is-dead,/db/minio-is-dead/,编辑精选,这篇按时间记下 MinIO 移除管理控制台、中断二进制分发、进入维护模式的经过，交代了 Pigsty 自建分支的起因。
+content/pigsty/v4.5/index.md,4,db/minio-promise-kept,/db/minio-promise-kept/,编辑精选,这篇记录了 Silo 更名前的第一次集中补丁发布，包括修复对象复制后无法读取的问题，解释了作者所说的“续命”具体做了什么。
+content/pigsty/v4.5/index.md,5,db/redis-oss,/db/redis-oss/,编辑精选,作者从 Redis 7.4 改用 RSALv2 与 SSPLv1 说起，解释了云厂商为什么有动力维持一个使用宽松许可证的替代实现。
+content/pigsty/v4.5/index.md,6,db/valkey-bug,/db/valkey-bug/,编辑精选,作者追踪一份从 Debian Redis 进入 Valkey 官方 DEB 的补丁，说明了为什么同一份上游代码，打包以后却会把内存用量算错。
+content/pigsty/v4.5/index.md,7,pg/openhalo-mysql,/pg/openhalo-mysql/,编辑精选,OpenHalo 的演示用 MySQL 客户端连到 PostgreSQL，再用 USE 选择对应的 schema，接着读可以区分协议兼容与本版直接托管 MySQL 两种需求。
+content/pigsty/v4.5/index.md,8,pg/pg-vs-mysql-2026,/pg/pg-vs-mysql-2026/,编辑精选,英文版点名的这篇比较把中国云上的 MySQL 实例存量和新项目采用 PostgreSQL 的趋势放在一起，解释了为何迁移期间还得运维两套数据库。
+content/pigsty/v4.5/index.en.md,1,pigsty/v4.4,/en/pigsty/v4.4/,编辑精选,上一版交代了为什么要用 sow 统一管理 APT 和 DNF 仓库，也解释了当时的 pgBackRest 为什么还不能给 PG19 beta 做备份。
+content/pigsty/v4.5/index.en.md,2,pg/pg-186-cve,/pg/pg-186-cve/,编辑精选,这篇上游更新解读说明了逻辑解码插件加载为何需要收紧，并在文中预告 Pigsty 次日就会交付含 PG 18.6 的离线包。
+content/pigsty/v4.5/index.en.md,3,db/minio-is-dead,/en/db/minio-is-dead/,编辑精选,这篇按时间记下 MinIO 移除管理控制台、中断二进制分发、进入维护模式的经过，交代了 Pigsty 自建分支的起因。
+content/pigsty/v4.5/index.en.md,4,db/minio-promise-kept,/en/db/minio-promise-kept/,编辑精选,这篇记录了 Silo 更名前的第一次集中补丁发布，包括修复对象复制后无法读取的问题，解释了作者所说的“续命”具体做了什么。
+content/pigsty/v4.5/index.en.md,5,db/redis-oss,/en/db/redis-oss/,编辑精选,作者从 Redis 7.4 改用 RSALv2 与 SSPLv1 说起，解释了云厂商为什么有动力维持一个使用宽松许可证的替代实现。
+content/pigsty/v4.5/index.en.md,6,db/valkey-bug,/en/db/valkey-bug/,编辑精选,作者追踪一份从 Debian Redis 进入 Valkey 官方 DEB 的补丁，说明了为什么同一份上游代码，打包以后却会把内存用量算错。
+content/pigsty/v4.5/index.en.md,7,pg/openhalo-mysql,/en/pg/openhalo-mysql/,编辑精选,OpenHalo 的演示用 MySQL 客户端连到 PostgreSQL，再用 USE 选择对应的 schema，接着读可以区分协议兼容与本版直接托管 MySQL 两种需求。
+content/pigsty/v4.5/index.en.md,8,pg/pg-vs-mysql-2026,/en/pg/pg-vs-mysql-2026/,编辑精选,英文版点名的这篇比较把中国云上的 MySQL 实例存量和新项目采用 PostgreSQL 的趋势放在一起，解释了为何迁移期间还得运维两套数据库。
+content/pigsty/website-launch/index.md,1,trip/20210116-guangzhou,/trip/20210116-guangzhou/,编辑精选,文末预告了广州大会的监控分享，会后的游记接着讲作者怎样帮忙签到、做分会场场控，并上台介绍 Pigsty。
+content/pigsty/website-launch/index.md,2,pigsty/first-release,/pigsty/first-release/,编辑精选,上线公告只用一句话介绍数据库供给，正式发布文展开讲了 Pigsty 怎样把主从复制、故障切换和连接池打包交付。
+content/pigsty/website-launch/index.md,3,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,想知道那些逐个截图配文的面板从哪里取数，可以跟着这篇从 Exporter 读到 Consul 服务发现，再看指标怎样经 Prometheus 进入 Grafana。
+content/pigsty/website-launch/index.md,4,pigsty/v0.4,/pigsty/v0.4/,编辑精选,这份早期发布注记列出了开源版选定的十个面板，从集群概览到单表详情，可以对照理解文档站要讲解哪些界面。
+content/pigsty/website-launch/index.md,5,pigsty/v3.6,/pigsty/v3.6/,编辑精选,初版靠 DeepL 辅助写英文，到了 v3.6，用 Fumadocs 重建的新站先完成了英文版，再着手翻译中文。
+content/pigsty/website-launch/index.md,6,db/oink-release,/db/oink-release/,编辑精选,作者从本文建站用的 Docsy 讲起，回顾后来试过的文档框架，解释为什么做 OINK 时又选了 Hugo。
+content/pigsty/what-is-pigsty/index.md,1,pg/pg-ha-design,/pg/pg-ha-design/,编辑精选,跟着一次读请求从 VIP 走到 HAProxy，再看 HAProxy 怎样辨认主从，就能理解为什么连任意节点都能访问同一组服务。
+content/pigsty/what-is-pigsty/index.md,2,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,探探迁完最后一套旧库后随机让数据库机器宕机，记录了主库和从库分别掉线时对业务的影响，给“自动驾驶”提供了生产演练实例。
+content/pigsty/what-is-pigsty/index.md,3,pigsty/v1.4,/pigsty/v1.4/,编辑精选,对照单机数据库和大规模主机监控两种安装方式，可以看清哪些场景只需 INFRA 和 NODES，何时才需要叠加 PGSQL。
+content/pigsty/what-is-pigsty/index.md,4,pigsty/monitor-existing-pg,/pigsty/monitor-existing-pg/,编辑精选,如果手头已有 RDS 或 PolarDB，这篇从监控账号、访问白名单讲到连接串，说明怎样单独接入本文展示的监控面板。
+content/pigsty/what-is-pigsty/index.md,5,pigsty/v0.5,/pigsty/v0.5/,编辑精选,本文用几行配置声明一套集群，数据库定制模板则展示如何把角色、权限组、数据库属主和扩展也写进配置。
+content/pigsty/what-is-pigsty/index.md,6,pigsty/v1.5,/pigsty/v1.5/,编辑精选,Gitea 示例用 Docker Compose 启动应用，把元数据存进外部 PostgreSQL，具体展示了本文所说的无状态应用与持久化数据如何分开部署。
+content/pigsty/what-is-pigsty/index.md,7,cloud/rds-scam,/cloud/rds-scam/,编辑精选,想看自建究竟省在哪些项目，可以接着看这篇如何按核月对比计算和块存储，并把代理、监控和备份费用列入 RDS 账单。
+content/pigsty/year-2024/index.md,1,misc/2023,/misc/2023/,编辑精选,前一年的复盘记下了 Pigsty v2、首批自行打包的扩展、年底的 2200 颗 Star 和 OSS Rank 第 37 名，正好接上本文的年初起点。
+content/pigsty/year-2024/index.md,2,misc/2025,/misc/2025/,编辑精选,下一年的复盘交代了几家海外同行采用扩展仓库的后续，也解释了作者为什么把 Pigsty 主体改回 Apache 2.0，靠专业咨询挣钱。
+content/pigsty/year-2024/index.md,3,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,这篇给官网带来流量尖峰的原文用 ClickBench 成绩比较原生 PostgreSQL 和分析扩展，解释了作者为什么看好 PG 做实时数仓。
+content/pigsty/year-2024/index.md,4,pigsty/v3.0,/pigsty/v3.0/,编辑精选,v3.0 的发布记录列出 340 个扩展，讲清了 Debian 和 EL 如何互补缺包，以及用 WiltonDB 或 IvorySQL 替换内核后还能沿用哪些运维能力。
+content/pigsty/year-2024/index.md,5,pg/llm-and-pgvector,/pg/llm-and-pgvector/,编辑精选,作者用知识库检索演示 pgvector 的用途，还记下了自己提 Issue 将它送入 PGDG 官方仓库的经过。
+content/pigsty/year-2024/index.md,6,pg/pig,/pg/pig/,编辑精选,从添加仓库到安装 pg_duckdb，这篇用实际命令演示了用户怎样跨 Linux 发行版拿到年终盘点中那批打好的扩展包。
+content/pigsty/year-2024/index.md,7,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,这篇追踪扩展仓库扩大到 390 个插件后的分发实践，解释了作者为什么选用 yum 和 apt 安装签名包，以及两套仓库各自缺哪些扩展。

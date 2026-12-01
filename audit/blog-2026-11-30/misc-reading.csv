@@ -1,0 +1,659 @@
+文章相对路径,序号,目标文章包,目标链接,位置,推荐理由
+content/misc/2013/index.md,1,misc/2014,/misc/2014/,编辑精选,这篇在跨年前的最后半小时写下新年目标；下一篇写于2014年的最后一小时，正好可以接着读作者自己如何回顾这一年。
+content/misc/2013/index.md,2,misc/nature-number,/misc/nature-number/,编辑精选,作者说苦学离散数学让自己想问题的方式变了。《自然数到底是什么？》给了一个课堂上的例子：到了大学，他才重新追问小学学过的自然数究竟如何定义。
+content/misc/2013/index.md,3,misc/values-views,/misc/values-views/,编辑精选,这里用一句话说自己确立了世界观、人生观和价值观；《世界观、价值观、人生观》把三者分开来谈，还单列了方法论，可以对照着读。
+content/misc/2013/index.md,4,misc/sort-algorithm,/misc/sort-algorithm/,编辑精选,新年书单点名要啃下《算法导论》。作者的排序笔记从插入排序讲到归并排序和堆排序，既看实现，也比较性能，适合沿着这个读书目标往下读。
+content/misc/2013/index.md,5,misc/learn-knowledge,/misc/learn-knowledge/,编辑精选,本文用专业课成绩和编程实践衡量自己学会了多少；《学习知识的几个层次》追问什么才算学会，区分了知识、理解、意识和悟性。
+content/misc/2013/index.md,6,misc/2023,/misc/2023/,编辑精选,二十岁时，作者用成绩、实验室里的两个月和来年的学习清单盘点一年；十年后的总结写到成家、开源和创业，可以对照他在两个年纪各自看重什么。
+content/misc/2013/index.en.md,1,misc/2014,/en/misc/2014/,编辑精选,这篇在跨年前的最后半小时写下新年目标；下一篇写于2014年的最后一小时，正好可以接着读作者自己如何回顾这一年。
+content/misc/2013/index.en.md,2,misc/nature-number,/en/misc/nature-number/,编辑精选,作者说苦学离散数学让自己想问题的方式变了。《自然数到底是什么？》给了一个课堂上的例子：到了大学，他才重新追问小学学过的自然数究竟如何定义。
+content/misc/2013/index.en.md,3,misc/values-views,/en/misc/values-views/,编辑精选,这里用一句话说自己确立了世界观、人生观和价值观；《世界观、价值观、人生观》把三者分开来谈，还单列了方法论，可以对照着读。
+content/misc/2013/index.en.md,4,misc/sort-algorithm,/en/misc/sort-algorithm/,编辑精选,新年书单点名要啃下《算法导论》。作者的排序笔记从插入排序讲到归并排序和堆排序，既看实现，也比较性能，适合沿着这个读书目标往下读。
+content/misc/2013/index.en.md,5,misc/learn-knowledge,/en/misc/learn-knowledge/,编辑精选,本文用专业课成绩和编程实践衡量自己学会了多少；《学习知识的几个层次》追问什么才算学会，区分了知识、理解、意识和悟性。
+content/misc/2013/index.en.md,6,misc/2023,/en/misc/2023/,编辑精选,二十岁时，作者用成绩、实验室里的两个月和来年的学习清单盘点一年；十年后的总结写到成家、开源和创业，可以对照他在两个年纪各自看重什么。
+content/misc/2014/index.md,1,misc/2013,/misc/2013/,编辑精选,开篇翻到的就是这份上年总结，里面逐项写下了重学微积分、线性代数、概率论和系统学习 Linux 的计划，可以拿来对照作者说的“达成了一半多”。
+content/misc/2014/index.md,2,misc/alibaba-baiji,/misc/alibaba-baiji/,编辑精选,实习时在工位上突击学的爬虫后来派上了用场，作者在阿里百技课堂上靠这段经验答出了用五句话描述搜索引擎工作过程的问题。
+content/misc/2014/index.md,3,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,回顾里只说经典教材远胜学校用书，同年五月的课程论文则拿自己读《托马斯微积分》和《线性代数及其应用》做的笔记，解释两种教材教法差在哪儿。
+content/misc/2014/index.md,4,misc/sort-algorithm,/misc/sort-algorithm/,编辑精选,作者在阿里面试时忘了怎么手写快排，后来在排序笔记里亲自写出 Python 实现，还解释了选枢轴和划分数组时要保证什么。
+content/misc/2014/index.md,5,misc/learn-knowledge,/misc/learn-knowledge/,编辑精选,作者终于能读完大部头，靠的是先通读再把概念串起来，这篇用看到进程就想到文件描述符、调度和信号的例子解释了他所说的“理解”。
+content/misc/2014/index.md,6,misc/entrepreneur-vs-rds,/misc/entrepreneur-vs-rds/,编辑精选,在实验室待了两个月后，作者认定自己想做工程师，这篇访谈接着讲他毕业回到阿里做数据分析，又怎样从写 SQL、做可视化一路走到 PostgreSQL。
+content/misc/2014/index.en.md,1,misc/2013,/en/misc/2013/,编辑精选,开篇翻到的就是这份上年总结，里面逐项写下了重学微积分、线性代数、概率论和系统学习 Linux 的计划，可以拿来对照作者说的“达成了一半多”。
+content/misc/2014/index.en.md,2,misc/alibaba-baiji,/en/misc/alibaba-baiji/,编辑精选,实习时在工位上突击学的爬虫后来派上了用场，作者在阿里百技课堂上靠这段经验答出了用五句话描述搜索引擎工作过程的问题。
+content/misc/2014/index.en.md,3,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,回顾里只说经典教材远胜学校用书，同年五月的课程论文则拿自己读《托马斯微积分》和《线性代数及其应用》做的笔记，解释两种教材教法差在哪儿。
+content/misc/2014/index.en.md,4,misc/sort-algorithm,/en/misc/sort-algorithm/,编辑精选,作者在阿里面试时忘了怎么手写快排，后来在排序笔记里亲自写出 Python 实现，还解释了选枢轴和划分数组时要保证什么。
+content/misc/2014/index.en.md,5,misc/learn-knowledge,/en/misc/learn-knowledge/,编辑精选,作者终于能读完大部头，靠的是先通读再把概念串起来，这篇用看到进程就想到文件描述符、调度和信号的例子解释了他所说的“理解”。
+content/misc/2014/index.en.md,6,misc/entrepreneur-vs-rds,/en/misc/entrepreneur-vs-rds/,编辑精选,在实验室待了两个月后，作者认定自己想做工程师，这篇访谈接着讲他毕业回到阿里做数据分析，又怎样从写 SQL、做可视化一路走到 PostgreSQL。
+content/misc/2023/index.md,1,pigsty/year-2024,/pigsty/year-2024/,编辑精选,次年的项目复盘从本文的全球 Star 排名第 483 位写起，接着交代排名升至第 457 位、Pigsty 发布 v3，两年的开源成绩可以逐项对照。
+content/misc/2023/index.md,2,misc/2025,/misc/2025/,编辑精选,本文说一个人靠开源和 GPT 也能做发行版，两年后的年记给出了工作现场：作者写年终总结时，Claude Code 正在逐模块审代码、核对并翻译 Pigsty 文档。
+content/misc/2023/index.md,3,pg/llm-and-pgvector,/pg/llm-and-pgvector/,编辑精选,年记只用一段交代 DB4AI，这篇把它做成了可以跟着走的例子：先把知识库文档切段、编码成向量，再用 pgvector 找出离提问最近的段落。
+content/misc/2023/index.md,4,db/db-in-k8s,/db/db-in-k8s/,编辑精选,作者说宁可多适配几种操作系统也要让 Pigsty 跑在裸机上，这篇解释了背后的取舍：本地 NVMe 会把数据库绑在节点上，换成网络盘又要付出延迟代价。
+content/misc/2023/index.md,5,pigsty/v2.0,/pigsty/v2.0/,编辑精选,年记把第二个大版本浓缩成一句话，发布说明则写明了它怎样替代 RDS，包括用离线软件包部署主从高可用集群，以及用同一套监控观察已有数据库。
+content/misc/2023/index.md,6,cloud/debris,/cloud/debris/,编辑精选,这正是文中点名的《云计算泥石流》，可以沿云盘、RDS 定价和 SLA 三个问题追读作者当年倡导下云时算的账。
+content/misc/2023/index.md,7,misc/wechat-year-2023,/misc/wechat-year-2023/,编辑精选,年记写公众号涨到了多少粉丝，随后收到的微信年度回顾又列出 69 篇原创、4 万次分享和 6064 名常读用户，补上了有多少人持续阅读这一面。
+content/misc/2023/index.md,8,trip/2017-lock,/trip/2017-lock/,编辑精选,结尾那句“70公斤的我可以单人重装Solo洛克线”在这篇游记里有了现场：三天半的穿越快结束时，感冒药吃完了，连日大雨又打湿了衣服和帐篷。
+content/misc/2023/index.en.md,1,pigsty/year-2024,/pigsty/year-2024/,编辑精选,次年的项目复盘从本文的全球 Star 排名第 483 位写起，接着交代排名升至第 457 位、Pigsty 发布 v3，两年的开源成绩可以逐项对照。
+content/misc/2023/index.en.md,2,misc/2025,/en/misc/2025/,编辑精选,本文说一个人靠开源和 GPT 也能做发行版，两年后的年记给出了工作现场：作者写年终总结时，Claude Code 正在逐模块审代码、核对并翻译 Pigsty 文档。
+content/misc/2023/index.en.md,3,pg/llm-and-pgvector,/en/pg/llm-and-pgvector/,编辑精选,年记只用一段交代 DB4AI，这篇把它做成了可以跟着走的例子：先把知识库文档切段、编码成向量，再用 pgvector 找出离提问最近的段落。
+content/misc/2023/index.en.md,4,db/db-in-k8s,/en/db/db-in-k8s/,编辑精选,作者说宁可多适配几种操作系统也要让 Pigsty 跑在裸机上，这篇解释了背后的取舍：本地 NVMe 会把数据库绑在节点上，换成网络盘又要付出延迟代价。
+content/misc/2023/index.en.md,5,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,年记把第二个大版本浓缩成一句话，发布说明则写明了它怎样替代 RDS，包括用离线软件包部署主从高可用集群，以及用同一套监控观察已有数据库。
+content/misc/2023/index.en.md,6,cloud/debris,/en/cloud/debris/,编辑精选,这正是文中点名的《云计算泥石流》，可以沿云盘、RDS 定价和 SLA 三个问题追读作者当年倡导下云时算的账。
+content/misc/2023/index.en.md,7,misc/wechat-year-2023,/misc/wechat-year-2023/,编辑精选,年记写公众号涨到了多少粉丝，随后收到的微信年度回顾又列出 69 篇原创、4 万次分享和 6064 名常读用户，补上了有多少人持续阅读这一面。
+content/misc/2023/index.en.md,8,trip/2017-lock,/en/trip/2017-lock/,编辑精选,结尾那句“70公斤的我可以单人重装Solo洛克线”在这篇游记里有了现场：三天半的穿越快结束时，感冒药吃完了，连日大雨又打湿了衣服和帐篷。
+content/misc/2025/index.md,1,pigsty/year-2024,/pigsty/year-2024/,编辑精选,上一年的盘点写到 AutoBase 和 Omnigres 开始采用 Pigsty 的扩展仓库，给今年一句“成为几家海外同行的上游”补上了项目名和起点。
+content/misc/2025/index.md,2,ai/mcp-hidden-truth,/ai/mcp-hidden-truth/,编辑精选,年末只用一句话回顾对 Claude Code 的预判，春天的原文则追问 MCP 为何发布数月后才走红，并解释一个可供模仿的编码 Agent 怎样改变了开发者的兴趣。
+content/misc/2025/index.md,3,pg/forge-a-pg-distro,/pg/forge-a-pg-distro/,编辑精选,年终总结提出要做面向世界的发行版，这篇大会演讲讲到作者怎样把扩展编成 RPM 和 DEB 包，又怎样让其他发行版直接从他的仓库取包。
+content/misc/2025/index.md,4,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,这里宣布把 Pigsty 主体改回 Apache 2.0，协议变更专文补述了当初选 AGPLv3 的创业背景，以及稳定的咨询收入怎样让作者有余地重新开放授权。
+content/misc/2025/index.md,5,pigsty/v4.0,/pigsty/v4.0/,编辑精选,年末设想让 Claude 接手更多 DBA 工作，随后的 v4.0 发布文给出了实际例子：读取 pigsty.yml 了解部署环境，再用命令行完成巡检。
+content/misc/2025/index.md,6,db/db-year-review-2025,/db/db-year-review-2025/,编辑精选,想弄清作者为何称这一年为 PostgreSQL 的大年，可以接着读 Pavlo 和 Stonebraker 如何从 Neon、Crunchy Data 两起收购谈到数据库厂商对 Postgres 的押注。
+content/misc/2025/index.md,7,cloud/rednote-cloud-exit,/cloud/rednote-cloud-exit/,编辑精选,围绕小红书的“辟谣”究竟在争什么，这篇重发稿从稳态业务放在哪儿、谁掌握调度权两方面解释了为什么保留公有云也可以叫下云。
+content/misc/2025/index.md,8,trip/20250924-kanas-autumn,/trip/20250924-kanas-autumn/,编辑精选,结尾只留下秋天自驾的剪影，北疆游记写到夫妻俩沿禾木至贾登峪的公路重访三叉河口，当年作者徒步一整天才走到的营地，如今停车后十分钟就能望见。
+content/misc/2025/index.en.md,1,pigsty/year-2024,/pigsty/year-2024/,编辑精选,上一年的盘点写到 AutoBase 和 Omnigres 开始采用 Pigsty 的扩展仓库，给今年一句“成为几家海外同行的上游”补上了项目名和起点。
+content/misc/2025/index.en.md,2,ai/mcp-hidden-truth,/ai/mcp-hidden-truth/,编辑精选,年末只用一句话回顾对 Claude Code 的预判，春天的原文则追问 MCP 为何发布数月后才走红，并解释一个可供模仿的编码 Agent 怎样改变了开发者的兴趣。
+content/misc/2025/index.en.md,3,pg/forge-a-pg-distro,/en/pg/forge-a-pg-distro/,编辑精选,年终总结提出要做面向世界的发行版，这篇大会演讲讲到作者怎样把扩展编成 RPM 和 DEB 包，又怎样让其他发行版直接从他的仓库取包。
+content/misc/2025/index.en.md,4,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,这里宣布把 Pigsty 主体改回 Apache 2.0，协议变更专文补述了当初选 AGPLv3 的创业背景，以及稳定的咨询收入怎样让作者有余地重新开放授权。
+content/misc/2025/index.en.md,5,pigsty/v4.0,/en/pigsty/v4.0/,编辑精选,年末设想让 Claude 接手更多 DBA 工作，随后的 v4.0 发布文给出了实际例子：读取 pigsty.yml 了解部署环境，再用命令行完成巡检。
+content/misc/2025/index.en.md,6,db/db-year-review-2025,/en/db/db-year-review-2025/,编辑精选,想弄清作者为何称这一年为 PostgreSQL 的大年，可以接着读 Pavlo 和 Stonebraker 如何从 Neon、Crunchy Data 两起收购谈到数据库厂商对 Postgres 的押注。
+content/misc/2025/index.en.md,7,cloud/rednote-cloud-exit,/en/cloud/rednote-cloud-exit/,编辑精选,围绕小红书的“辟谣”究竟在争什么，这篇重发稿从稳态业务放在哪儿、谁掌握调度权两方面解释了为什么保留公有云也可以叫下云。
+content/misc/2025/index.en.md,8,trip/20250924-kanas-autumn,/trip/20250924-kanas-autumn/,编辑精选,结尾只留下秋天自驾的剪影，北疆游记写到夫妻俩沿禾木至贾登峪的公路重访三叉河口，当年作者徒步一整天才走到的营地，如今停车后十分钟就能望见。
+content/misc/account-rename/index.md,1,cloud/exit,/cloud/exit/,编辑精选,“云数”的“云”取自作者在文末推荐的《云计算泥石流》，其中把 DHH 搬离公有云和 Ahrefs 自购硬件的成本账放在一起，正好接着读“下云”究竟省在哪里。
+content/misc/account-rename/index.md,2,db/guru,/db/guru/,编辑精选,“数”取自文末另一条主线《数据库老司机》，从“数据库应该放入 K8S 里吗”到“DBA 会被云淘汰吗”，可以直接看到作者热衷于争论哪些数据库问题。
+content/misc/account-rename/index.md,3,misc/wechat-year-2023,/misc/wechat-year-2023/,编辑精选,作者用“非法加冯”这个旧号名写年度回顾时，两条专栏才刚开张，他还算了打赏和广告收入，解释了为什么愿意把时间花在写公众号上。
+content/misc/account-rename/index.md,4,misc/wechat-year-2024,/misc/wechat-year-2024/,编辑精选,"改名前几个月的回顾记下了 36,300 名关注者，也列出了当年的两个专栏书目，给本文的“马上四万关注了”添了一个可对照的时间点。"
+content/misc/account-rename/index.md,5,pigsty/year-2024,/pigsty/year-2024/,编辑精选,作者介绍主业时链接的这篇年报写到 Pigsty 一年发了九个版本，还解释了为什么他要亲自为 PostgreSQL 扩展编译打包。
+content/misc/account-rename/index.md,6,misc/2023,/misc/2023/,编辑精选,想知道“非法加冯”最早是个什么号，可以接着读年度总结的“影响力”一节，作者从 2018 年开号分享 PG 技术、Pigsty 消息和游记说起。
+content/misc/alibaba-baiji/index.md,1,misc/2014,/misc/2014/,编辑精选,百技课上作者凭爬虫经验抢答搜索引擎问题，前一年的实习回忆写到了这份经验的来处：刚学一星期 Python，他就开始写线上爬虫。
+content/misc/alibaba-baiji/index.md,2,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,沈询按淘宝每次升级前遇到的问题讲架构，《论计算思维》把同一种教法用到本科课堂，主张让学生沿时间线重走理论形成的过程。
+content/misc/alibaba-baiji/index.md,3,misc/values-views,/misc/values-views/,编辑精选,作者在玄难课后只提了一句自己的真善美价值体系，这篇随笔展开了真、善、美各用来评价什么，以及它们与法、理、情的区别。
+content/misc/alibaba-baiji/index.md,4,pg/pg-recsys,/pg/pg-recsys/,编辑精选,本文只提到实习时做过推荐系统，作者后来用 MovieLens 评分演示如何在 PostgreSQL 里找出常被同一批人喜欢的电影，再据此给用户推荐。
+content/misc/alibaba-baiji/index.md,5,misc/modb-interview-vonng,/misc/modb-interview-vonng/,编辑精选,玄难建议程序员练成“一专多长”，后来的访谈里作者回顾自己怎样从友盟的数据研发转到前后端，又在负责架构选型时选定 PostgreSQL 为专长。
+content/misc/alibaba-baiji/index.md,6,ai/thu-opc-talk,/ai/thu-opc-talk/,编辑精选,南天谈到加人也解不了的协同瓶颈，作者多年后在清华重读《人月神话》，用一人负责设计和验收、多名 AI 助手分头实现的实践讨论沟通成本。
+content/misc/alibaba-baiji/index.md,7,cloud/alipay-crash,/cloud/alipay-crash/,编辑精选,南天从用户买东西的双十一讲起，故障复盘则从钱已扣、订单却仍待付款的现象入手，对照两次故障追问支付结果怎样传回订单系统。
+content/misc/alibaba-baiji/index.en.md,1,misc/2014,/en/misc/2014/,编辑精选,百技课上作者凭爬虫经验抢答搜索引擎问题，前一年的实习回忆写到了这份经验的来处：刚学一星期 Python，他就开始写线上爬虫。
+content/misc/alibaba-baiji/index.en.md,2,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,沈询按淘宝每次升级前遇到的问题讲架构，《论计算思维》把同一种教法用到本科课堂，主张让学生沿时间线重走理论形成的过程。
+content/misc/alibaba-baiji/index.en.md,3,misc/values-views,/en/misc/values-views/,编辑精选,作者在玄难课后只提了一句自己的真善美价值体系，这篇随笔展开了真、善、美各用来评价什么，以及它们与法、理、情的区别。
+content/misc/alibaba-baiji/index.en.md,4,pg/pg-recsys,/en/pg/pg-recsys/,编辑精选,本文只提到实习时做过推荐系统，作者后来用 MovieLens 评分演示如何在 PostgreSQL 里找出常被同一批人喜欢的电影，再据此给用户推荐。
+content/misc/alibaba-baiji/index.en.md,5,misc/modb-interview-vonng,/en/misc/modb-interview-vonng/,编辑精选,玄难建议程序员练成“一专多长”，后来的访谈里作者回顾自己怎样从友盟的数据研发转到前后端，又在负责架构选型时选定 PostgreSQL 为专长。
+content/misc/alibaba-baiji/index.en.md,6,ai/thu-opc-talk,/ai/thu-opc-talk/,编辑精选,南天谈到加人也解不了的协同瓶颈，作者多年后在清华重读《人月神话》，用一人负责设计和验收、多名 AI 助手分头实现的实践讨论沟通成本。
+content/misc/alibaba-baiji/index.en.md,7,cloud/alipay-crash,/en/cloud/alipay-crash/,编辑精选,南天从用户买东西的双十一讲起，故障复盘则从钱已扣、订单却仍待付款的现象入手，对照两次故障追问支付结果怎样传回订单系统。
+content/misc/alibaba-vs-wangshen/index.md,1,cloud/exit,/cloud/exit/,编辑精选,作者在评论中点名这个专栏，其中的云服务器、云盘和对象存储成本拆解，可以接着用来分析创业公司的云账单。
+content/misc/alibaba-vs-wangshen/index.md,2,cloud/aliyun-domain-seized,/cloud/aliyun-domain-seized/,编辑精选,本文文末点名的 6 月 6 日故障记录了 aliyuncs.com 解析异常如何波及对象存储等核心服务，能具体说明把关键业务放在单一云厂商上的依赖。
+content/misc/alibaba-vs-wangshen/index.md,3,cloud/aliyun-cdn-sla,/cloud/aliyun-cdn-sla/,编辑精选,本文文末点名的 6 月 26 日 CDN 故障继续讨论可用性计算、赔付比例和申请时限，正好接上本文对 SLA 与赔偿的评论。
+content/misc/alibaba-vs-wangshen/index.md,4,cloud/aliyun,/cloud/aliyun/,编辑精选,双十一后那次故障中，淘宝商品图还能从 CDN 缓存取出，聊天图片却无法访问，作者据此追查了淘宝与阿里云对象存储之间的依赖。
+content/misc/alibaba-vs-wangshen/index.md,5,pg/pg-anonymizer,/pg/pg-anonymizer/,编辑精选,生意参谋想让卖家比大小又看不到原数，这篇以个人信息为例，讲清了用动态遮罩限制谁能看到原值，以及向数据加噪声会改变什么。
+content/misc/alibaba-vs-wangshen/index.md,6,cloud/sla,/cloud/sla/,编辑精选,这篇拆解云 SLA 的可用性口径、代金券赔付和用户举证流程，能继续追读本文关于故障后如何主张权益的部分。
+content/misc/alibaba-vs-wangshen/index.md,7,cloud/self-hosting-industrialized,/cloud/self-hosting-industrialized/,编辑精选,这篇讨论如何用标准化工具、文档和审计降低自建数据库的组织风险，为本文提出的避免把数据和代码交给竞争对手提供可执行的后续方案。
+content/misc/alibaba-vs-wangshen/index.md,8,cloud/aliyun-rotten,/cloud/aliyun-rotten/,编辑精选,这篇从阿里云数据库缺陷、密钥泄漏和 RDS 使用体验切入，补充本文对云厂商软件工程与信任边界的质疑。
+content/misc/amd-yes/index.md,1,ai/local-200b,/ai/local-200b/,编辑精选,这是退掉幻 X 后的直接续篇，老冯最终买了同芯片的零刻 GTR9 Pro，在上面拉起 36 台虚拟机，又试了本地大模型。
+content/misc/amd-yes/index.md,2,misc/laptop-soy-sauce,/misc/laptop-soy-sauce/,编辑精选,开篇提到的酱油事故在这里有完整经过，从高铁上写 DuckLake 写到天才吧检修，也交代了 AppleCare+ 和 NAS 备份分别救回了什么。
+content/misc/amd-yes/index.md,3,misc/apple-m5-max,/misc/apple-m5-max/,编辑精选,本文还在犹豫要不要等 M5，后来老冯真下单了 M5 Max，并用旧 M1 Max 的内存瓶颈解释了为什么这次要上 128GB。
+content/misc/amd-yes/index.md,4,db/homelab-10g,/db/homelab-10g/,编辑精选,文末买的 ROG 魔盒后来成了家庭网络升级的起点，这篇接着写老冯如何把 NAS、AMD 小主机和那台 2018 年的 Intel MacBook 接上万兆内网。
+content/misc/amd-yes/index.md,5,cloud/bonus,/cloud/bonus/,编辑精选,本文惦记着用 Gen5 SSD 跑数据库，这篇拿铠侠 CM7 的顺序读带宽、随机 IOPS 和读写延迟说明数据库究竟能从新盘得到什么。
+content/misc/amd-yes/index.md,6,db/barn-intro,/db/barn-intro/,编辑精选,想知道维护 Pigsty 为什么非得拉起多台 Linux 虚拟机，可以接着看作者怎样测试 Patroni 故障切换、虚拟 IP 漂移和独立数据盘挂载。
+content/misc/amd-yes/index.md,7,pigsty/v3.6,/pigsty/v3.6/,编辑精选,结尾预告的 Pigsty 3.6 四天后正式发布，发布记逐项介绍了新增的 Percona 透明加密内核和一键时间点恢复剧本。
+content/misc/apple-m5-max/index.md,1,db/apple-m5-ultra,/db/apple-m5-ultra/,编辑精选,这是本文之后直接承接的 Mac Studio 篇，实写 512GB 统一内存为何重要，并把容量、带宽和单机运行大模型的机制拆开讲清楚。
+content/misc/apple-m5-max/index.md,2,ai/local-200b,/ai/local-200b/,编辑精选,本文正文直接链接到这篇实测，它用一万多元的 AMD 小主机跑 GPT-OSS-120B，并同时验证数据库、虚拟化和本地 AI 的实际表现。
+content/misc/apple-m5-max/index.md,3,ai/local-ai-inference,/ai/local-ai-inference/,编辑精选,这篇把本地 AI 分成端侧、桌面和 SOTA 三层，具体解释 70B 模型的内存带宽瓶颈，能补足本文对本地推理的判断依据。
+content/misc/apple-m5-max/index.md,4,db/barn-intro,/db/barn-intro/,编辑精选,它介绍了在 Apple Silicon 上按秒克隆 macOS 虚拟机和搭建 Linux 集群的 Barn，正好对应本文同时运行多台虚拟机与 Agent 的工作流。
+content/misc/apple-m5-max/index.md,5,ai/10x-subscription,/ai/10x-subscription/,编辑精选,本文把六万元购机款折算成订阅费用，这篇继续展开同一套账，记录多订阅、多设备和并行 AI 任务怎样转化为实际产出。
+content/misc/apple-m5-max/index.md,6,ai/local-ai-movement,/ai/local-ai-movement/,编辑精选,这篇从订阅收紧、模型中转和数据外流解释为什么要保留本地算力，为本文关于个人工作站和数据自主的判断补上事件机制。
+content/misc/apple-m5-max/index.md,7,ai/bad-apple,/ai/bad-apple/,编辑精选,这是后续的苹果硬件追踪，实算 512GB Mac Studio 的内存溢价、双机 RDMA 并联和本地 AI 性价比，回应本文对 M5 Ultra 的期待。
+content/misc/apple-m5-max/index.en.md,1,db/apple-m5-ultra,/en/db/apple-m5-ultra/,编辑精选,这是本文之后直接承接的 Mac Studio 篇，实写 512GB 统一内存为何重要，并把容量、带宽和单机运行大模型的机制拆开讲清楚。
+content/misc/apple-m5-max/index.en.md,2,ai/local-200b,/ai/local-200b/,编辑精选,本文正文直接链接到这篇实测，它用一万多元的 AMD 小主机跑 GPT-OSS-120B，并同时验证数据库、虚拟化和本地 AI 的实际表现。
+content/misc/apple-m5-max/index.en.md,3,ai/local-ai-inference,/en/ai/local-ai-inference/,编辑精选,这篇把本地 AI 分成端侧、桌面和 SOTA 三层，具体解释 70B 模型的内存带宽瓶颈，能补足本文对本地推理的判断依据。
+content/misc/apple-m5-max/index.en.md,4,db/barn-intro,/en/db/barn-intro/,编辑精选,它介绍了在 Apple Silicon 上按秒克隆 macOS 虚拟机和搭建 Linux 集群的 Barn，正好对应本文同时运行多台虚拟机与 Agent 的工作流。
+content/misc/apple-m5-max/index.en.md,5,ai/10x-subscription,/en/ai/10x-subscription/,编辑精选,本文把六万元购机款折算成订阅费用，这篇继续展开同一套账，记录多订阅、多设备和并行 AI 任务怎样转化为实际产出。
+content/misc/apple-m5-max/index.en.md,6,ai/local-ai-movement,/en/ai/local-ai-movement/,编辑精选,这篇从订阅收紧、模型中转和数据外流解释为什么要保留本地算力，为本文关于个人工作站和数据自主的判断补上事件机制。
+content/misc/apple-m5-max/index.en.md,7,ai/bad-apple,/en/ai/bad-apple/,编辑精选,这是后续的苹果硬件追踪，实算 512GB Mac Studio 的内存溢价、双机 RDMA 并联和本地 AI 性价比，回应本文对 M5 Ultra 的期待。
+content/misc/bcachefs-linus/index.md,1,db/linus-ban-ru,/db/linus-ban-ru/,作者手写,文末手写推荐的这篇从俄罗斯维护者被移出名单说起，解释 Linus 手中的内核发布权为什么也能决定谁的补丁进主线。
+content/misc/bcachefs-linus/index.md,2,pg/pg-filedump,/pg/pg-filedump/,编辑精选,这是老冯提到的那次 BCACHE 断电事故的完整复盘，记录了漏挂缓存盘后 GitLab 如何重新初始化数据库，以及最后怎样逐页抢救表数据。
+content/misc/bcachefs-linus/index.md,3,pg/new-storage-engine-risk,/pg/new-storage-engine-risk/,编辑精选,老冯对生产存储的顾虑在 Hypercore 上有个具体例子：VACUUM 处理不了几个数据块表，事务 ID 逼近回卷，用户只好把业务迁到新集群。
+content/misc/bcachefs-linus/index.md,4,pg/orioledb-is-coming,/pg/orioledb-is-coming/,编辑精选,OrioleDB 把存储引擎做成了可选扩展，却仍要等一组接口补丁进入 PostgreSQL 主干，正好接着看主线外开发究竟能独立到哪一步。
+content/misc/bcachefs-linus/index.md,5,misc/linus-russia-maintainers,/misc/linus-russia-maintainers/,编辑精选,这篇摘述了另一场内核邮件列表争议中 Linus 对撤销补丁请求的答复，可与他这次接受补丁却警告维护者的做法对照。
+content/misc/bcachefs-linus/index.md,6,pg/pg-emergency-patch,/pg/pg-emergency-patch/,编辑精选,PostgreSQL 为修复备库停机等回归问题做了一次计划外发布，提供了另一个看待“哪些改动值得打破发布节奏”的实例。
+content/misc/capslock/index.md,1,ai/yield-with-agents,/ai/yield-with-agents/,编辑精选,这篇写 CapsLock Enhancement 的第二春，说明十年前的 Karabiner 配置如何发展成仍在制作中的原生 macOS 应用。
+content/misc/capslock/index.md,2,pg/eco-update-202611,/pg/eco-update-202611/,编辑精选,这篇记录 CapsLock 从 Karabiner 配置堆到专用 macOS 原生工具的转折，并交代了快捷键与应用切换规则为何更易维护。
+content/misc/capslock/index.md,3,misc/site-renovation,/misc/site-renovation/,编辑精选,这篇直接介绍 Capslock 文档站和原方案的长期使用体验，是本文发布背景与项目网站建设的上下篇关联。
+content/misc/capslock/index.md,4,db/omarchy-desktop,/db/omarchy-desktop/,编辑精选,这篇从切换到 Linux 后效率下降的亲身经历，具体解释了本文强调的 Hyper 键、肌肉记忆和跨系统操作习惯。
+content/misc/capslock/index.md,5,misc/year-28,/misc/year-28/,编辑精选,这篇回到 2013 年第三次重大修订和官方网站上线的阶段，补足本文缘起与项目早期用户反馈的时间线。
+content/misc/capslock/index.md,6,ai/typeless,/ai/typeless/,编辑精选,这篇从 F19 快捷键和语音输入切入，延伸讨论键盘输入瓶颈与更顺滑的个人操作工作流。
+content/misc/capslock/index.md,7,ai/oink-intro2,/ai/oink-intro2/,编辑精选,这篇把 OINK 的单手热键表、布局兼容和快捷键开关讲得很具体，适合继续看作者如何设计一套可迁移的键盘操作系统。
+content/misc/centos7-eol/index.md,1,db/rhel-compatibility,/db/rhel-compatibility/,编辑精选,文末点名的前作把 EL 兼容性拆成三个层次：Rocky 和龙蜥能直接装包，Alma 等需要补缺包，欧拉则要为不同的 LLVM 版本重编扩展。
+content/misc/centos7-eol/index.md,2,pigsty/v3.0,/pigsty/v3.0/,编辑精选,本文预告开源版将放弃 EL7，随后发布的 v3.0 列出了接替它的四个首选系统，也交代了仍要在 EL7 上部署的用户如何获得支持。
+content/misc/centos7-eol/index.md,3,pigsty/v2.7,/pigsty/v2.7/,编辑精选,要弄清过保前夕“支持七个系统”具体指什么，可以看 v2.7 怎样区分能直接用离线包装机的三个系统，以及首次部署需要联网的另外四个系统。
+content/misc/centos7-eol/index.md,4,pigsty/v2.5,/pigsty/v2.5/,编辑精选,作者在这篇适配记录里解释了迁到 Debian 和 Ubuntu 为何要重写本地软件源的构建逻辑，也举出了值得单选 Ubuntu 的 PostgresML 加 CUDA 场景。
+content/misc/centos7-eol/index.md,5,db/cve-2024-6387,/db/cve-2024-6387/,编辑精选,紧接着发生的 OpenSSH 漏洞给了这份选型清单一个意外的对照：CentOS 7.9 避开了这次回归，推荐的 Rocky 9.3、Debian 12 和 Ubuntu 22.04 却都要打补丁。
+content/misc/centos7-eol/index.md,6,db/sow,/db/sow/,编辑精选,本文说每次发布都先下载依赖以免安装时翻车，SOW 一文接着解释了这些 RPM 和 DEB 下载后怎样生成离线仓库索引，以及怎样用快照保留当时的包集合。
+content/misc/centos7-eol/index.md,7,db/sakila-where-are-you-going,/db/sakila-where-are-you-going/,编辑精选,作者拿坚守 MySQL 5.7 的用户类比留在 CentOS 7.9 的运维人员，所引的 Percona 文章给出了走访老用户的缘由和同一负载下新旧版本的性能对照。
+content/misc/character-encoding/index.md,1,pg/collate,/pg/collate/,编辑精选,同一对汉字“阿”和“波”按码位与按拼音比较会得出相反结果，文中的 SQL 把编码之外的排序规则单独演示了出来。
+content/misc/character-encoding/index.md,2,pg/pg-out-of-sync-202602,/pg/pg-out-of-sync-202602/,编辑精选,一次 PostgreSQL 小版本回归让 substring 在多字节字符中间截断切片，具体展示了按字符取子串时为什么仍须留意字节边界。
+content/misc/character-encoding/index.md,3,pg/fuzzymatch,/pg/fuzzymatch/,编辑精选,中文应用名往往只有一两个字，这篇用实际查询解释三字符匹配为何漏查，以及如何把双字词和拼音首字母纳入检索。
+content/misc/character-encoding/index.md,4,pg/wire-protocol,/pg/wire-protocol/,编辑精选,跟着 Go 示例读取 PostgreSQL 握手消息，可以直接看到 client_encoding 和 server_encoding 作为两个独立参数传回客户端。
+content/misc/character-encoding/index.md,5,pg/pg-go-driver,/pg/pg-go-driver/,编辑精选,接着 Go 小节看 rows.Scan 怎样把同一列文本读进 string、字节切片或整数，字节的含义在接收变量上有了具体区别。
+content/misc/character-encoding/index.md,6,db/no-docker-pg,/db/no-docker-pg/,编辑精选,一次 Debian 容器镜像升级改变了 glibc 的排序规则，留下仍按旧规则排列的文本索引，说明字符串比较规则的变化如何影响已有数据。
+content/misc/character-encoding/index.en.md,1,pg/collate,/en/pg/collate/,编辑精选,同一对汉字“阿”和“波”按码位与按拼音比较会得出相反结果，文中的 SQL 把编码之外的排序规则单独演示了出来。
+content/misc/character-encoding/index.en.md,2,pg/pg-out-of-sync-202602,/en/pg/pg-out-of-sync-202602/,编辑精选,一次 PostgreSQL 小版本回归让 substring 在多字节字符中间截断切片，具体展示了按字符取子串时为什么仍须留意字节边界。
+content/misc/character-encoding/index.en.md,3,pg/fuzzymatch,/en/pg/fuzzymatch/,编辑精选,中文应用名往往只有一两个字，这篇用实际查询解释三字符匹配为何漏查，以及如何把双字词和拼音首字母纳入检索。
+content/misc/character-encoding/index.en.md,4,pg/wire-protocol,/en/pg/wire-protocol/,编辑精选,跟着 Go 示例读取 PostgreSQL 握手消息，可以直接看到 client_encoding 和 server_encoding 作为两个独立参数传回客户端。
+content/misc/character-encoding/index.en.md,5,pg/pg-go-driver,/en/pg/pg-go-driver/,编辑精选,接着 Go 小节看 rows.Scan 怎样把同一列文本读进 string、字节切片或整数，字节的含义在接收变量上有了具体区别。
+content/misc/character-encoding/index.en.md,6,db/no-docker-pg,/en/db/no-docker-pg/,编辑精选,一次 Debian 容器镜像升级改变了 glibc 的排序规则，留下仍按旧规则排列的文本索引，说明字符串比较规则的变化如何影响已有数据。
+content/misc/cn-admin-division/index.md,1,pg/adcode-geodecode,/pg/adcode-geodecode/,编辑精选,作者在主键设计一节直接引用本文，用十二位区划码从县回查所属地市和省，还解释了为何用身份证前六位查旧区划时需要历史记录。
+content/misc/cn-admin-division/index.md,2,pg/geoip,/pg/geoip/,编辑精选,这篇把归属查询向前推了一步：先查请求的 IP 落在哪个地址段取得经纬度，再接上区划边界查询，得到访问者所在的省市区县。
+content/misc/cn-admin-division/index.md,3,trip/20200722-westward-hexi,/trip/20200722-westward-hexi/,编辑精选,敦煌和酒泉都叫“市”，游记用金华和义乌作类比，说明敦煌作为县级市为何会出现在酒泉的辖区里。
+content/misc/cn-admin-division/index.md,4,trip/20210613-manchuria,/trip/20210613-manchuria/,编辑精选,文中写到呼伦贝尔行政上属内蒙古，地理上又常被算进广义的东北，正好说明读大区表时为什么要区分地域称呼和行政隶属。
+content/misc/cn-admin-division/index.md,5,misc/isd,/misc/isd/,编辑精选,气象数据集把观测站位置放在 isd.station，把中国行政区划放在 isd.china，展示了整理气象观测时如何分别保存站点和区划资料。
+content/misc/cn-admin-division/index.md,6,pg/sql-exclude,/pg/sql-exclude/,编辑精选,录入相邻城市的辖区边界时，区划代码各不相同也可能出现区域重叠，这篇以此引出互斥约束，再用 IP 网段演示数据库怎样拒绝冲突的记录。
+content/misc/cn-admin-division/index.en.md,1,pg/adcode-geodecode,/en/pg/adcode-geodecode/,编辑精选,作者在主键设计一节直接引用本文，用十二位区划码从县回查所属地市和省，还解释了为何用身份证前六位查旧区划时需要历史记录。
+content/misc/cn-admin-division/index.en.md,2,pg/geoip,/en/pg/geoip/,编辑精选,这篇把归属查询向前推了一步：先查请求的 IP 落在哪个地址段取得经纬度，再接上区划边界查询，得到访问者所在的省市区县。
+content/misc/cn-admin-division/index.en.md,3,trip/20200722-westward-hexi,/trip/20200722-westward-hexi/,编辑精选,敦煌和酒泉都叫“市”，游记用金华和义乌作类比，说明敦煌作为县级市为何会出现在酒泉的辖区里。
+content/misc/cn-admin-division/index.en.md,4,trip/20210613-manchuria,/en/trip/20210613-manchuria/,编辑精选,文中写到呼伦贝尔行政上属内蒙古，地理上又常被算进广义的东北，正好说明读大区表时为什么要区分地域称呼和行政隶属。
+content/misc/cn-admin-division/index.en.md,5,misc/isd,/en/misc/isd/,编辑精选,气象数据集把观测站位置放在 isd.station，把中国行政区划放在 isd.china，展示了整理气象观测时如何分别保存站点和区划资料。
+content/misc/cn-admin-division/index.en.md,6,pg/sql-exclude,/en/pg/sql-exclude/,编辑精选,录入相邻城市的辖区边界时，区划代码各不相同也可能出现区域重叠，这篇以此引出互斥约束，再用 IP 网段演示数据库怎样拒绝冲突的记录。
+content/misc/computataional-thinking/index.md,1,misc/knowledge-hierarchy,/misc/knowledge-hierarchy/,编辑精选,第五节只列出“知识、理解、意识、悟性”，这篇早一年的文章逐层说明，为什么能听懂老师讲的道理，离自己遇事时用得出来还有一步。
+content/misc/computataional-thinking/index.md,2,misc/nature-number,/misc/nature-number/,编辑精选,用非负整数定义自然数会绕回原点，这篇从这个循环追问到用空集构造自然数，给本文所说的公理化提供了一个可以跟着推的例子。
+content/misc/computataional-thinking/index.md,3,misc/sort-algorithm,/misc/sort-algorithm/,编辑精选,同样是把一组数排好序，元素交换昂贵时可以少做交换，数据本来就接近有序时可以用插入排序，正好说明工程约束怎样影响算法选择。
+content/misc/computataional-thinking/index.md,4,db/why-learn-database,/db/why-learn-database/,编辑精选,一个学生追问会增删改查为什么还要学数据库原理，作者从单表放不进内存、并发访问增多讲起，示范了本文主张的从问题讲起的教法。
+content/misc/computataional-thinking/index.md,5,misc/game-theory-mad-pirate,/misc/game-theory-mad-pirate/,编辑精选,海盗分金可以从最后两个人开始倒推，但只要有人宁可不拿金币也要投反对票，分法就会改变，正好用来区分推理过程和推理前提。
+content/misc/computataional-thinking/index.md,6,ai/neuron-network,/ai/neuron-network/,编辑精选,本文用“黑魔法”形容神经元之间的连接，这篇从感知机入手，把输入、权重、偏置和激活函数逐一写成可计算的模型。
+content/misc/computataional-thinking/index.en.md,1,misc/knowledge-hierarchy,/en/misc/knowledge-hierarchy/,编辑精选,第五节只列出“知识、理解、意识、悟性”，这篇早一年的文章逐层说明，为什么能听懂老师讲的道理，离自己遇事时用得出来还有一步。
+content/misc/computataional-thinking/index.en.md,2,misc/nature-number,/en/misc/nature-number/,编辑精选,用非负整数定义自然数会绕回原点，这篇从这个循环追问到用空集构造自然数，给本文所说的公理化提供了一个可以跟着推的例子。
+content/misc/computataional-thinking/index.en.md,3,misc/sort-algorithm,/en/misc/sort-algorithm/,编辑精选,同样是把一组数排好序，元素交换昂贵时可以少做交换，数据本来就接近有序时可以用插入排序，正好说明工程约束怎样影响算法选择。
+content/misc/computataional-thinking/index.en.md,4,db/why-learn-database,/en/db/why-learn-database/,编辑精选,一个学生追问会增删改查为什么还要学数据库原理，作者从单表放不进内存、并发访问增多讲起，示范了本文主张的从问题讲起的教法。
+content/misc/computataional-thinking/index.en.md,5,misc/game-theory-mad-pirate,/en/misc/game-theory-mad-pirate/,编辑精选,海盗分金可以从最后两个人开始倒推，但只要有人宁可不拿金币也要投反对票，分法就会改变，正好用来区分推理过程和推理前提。
+content/misc/computataional-thinking/index.en.md,6,ai/neuron-network,/en/ai/neuron-network/,编辑精选,本文用“黑魔法”形容神经元之间的连接，这篇从感知机入手，把输入、权重、偏置和激活函数逐一写成可计算的模型。
+content/misc/computer-network/index.md,1,pg/wireshark-capture,/pg/wireshark-capture/,编辑精选,跟着一次本地 SELECT 抓包，可以看到多条 PostgreSQL 启动消息装进同一个 TCP 报文，正好对照门店把邮件打包的比喻。
+content/misc/computer-network/index.md,2,pg/wire-protocol,/pg/wire-protocol/,编辑精选,Go 示例先拨通 TCP 连接，再发送 StartupMessage、等候 ReadyForQuery，可以分清运输通道何时接通、数据库何时愿意接单。
+content/misc/computer-network/index.md,3,db/homelab-10g,/db/homelab-10g/,编辑精选,从八个 2.5G 路由器端口换到万兆交换机，作者还得给三台 MacBook 各接一块网卡，才能让整条局域网链路都跑上万兆。
+content/misc/computer-network/index.md,4,pg/golden-metrics,/pg/golden-metrics/,编辑精选,拿查询响应时间和每秒事务数对照文末的货车例子，就能分清一件货走多久和单位时间送达多少件。
+content/misc/computer-network/index.md,5,cloud/aws-dns-failure,/cloud/aws-dns-failure/,编辑精选,本文写邮局等不到回信就补寄，AWS 故障复盘则展示许多请求同时重试时，积压的流量怎样拖慢服务恢复。
+content/misc/computer-network/index.en.md,1,pg/wireshark-capture,/en/pg/wireshark-capture/,编辑精选,跟着一次本地 SELECT 抓包，可以看到多条 PostgreSQL 启动消息装进同一个 TCP 报文，正好对照门店把邮件打包的比喻。
+content/misc/computer-network/index.en.md,2,pg/wire-protocol,/en/pg/wire-protocol/,编辑精选,Go 示例先拨通 TCP 连接，再发送 StartupMessage、等候 ReadyForQuery，可以分清运输通道何时接通、数据库何时愿意接单。
+content/misc/computer-network/index.en.md,3,db/homelab-10g,/en/db/homelab-10g/,编辑精选,从八个 2.5G 路由器端口换到万兆交换机，作者还得给三台 MacBook 各接一块网卡，才能让整条局域网链路都跑上万兆。
+content/misc/computer-network/index.en.md,4,pg/golden-metrics,/en/pg/golden-metrics/,编辑精选,拿查询响应时间和每秒事务数对照文末的货车例子，就能分清一件货走多久和单位时间送达多少件。
+content/misc/computer-network/index.en.md,5,cloud/aws-dns-failure,/en/cloud/aws-dns-failure/,编辑精选,本文写邮局等不到回信就补寄，AWS 故障复盘则展示许多请求同时重试时，积压的流量怎样拖慢服务恢复。
+content/misc/covid-official-data/index.md,1,pigsty/v1.0,/pigsty/v1.0/,编辑精选,本文因疫情地图查不到市区历史数字而自行归档，作者后来在 Pigsty 中附上 COVID 示例，读者可以点进单个国家查看详情与时间线地图。
+content/misc/covid-official-data/index.md,2,ai/probability-intro,/ai/probability-intro/,编辑精选,读到撤侨乘客中有 3 人感染时，可以对照文中“无放回抽样”一节，看假定随机抽取一批人时，样本里恰有几个阳性的概率如何计算。
+content/misc/covid-official-data/index.md,3,ai/inferential-stats,/ai/inferential-stats/,编辑精选,用撤侨和返乡样本反推武汉全市的情况，要先问观察到的差距有多大可能来自抽样波动，这篇从随机抽样讲到统计量的抽样分布。
+content/misc/covid-official-data/index.md,4,trip/20210116-guangzhou,/trip/20210116-guangzhou/,编辑精选,本文结尾写到防疫措施对日常生活的影响，一年后作者赴广州参会，记下了入住酒店时逐项出示健康码、行程卡和填写纸表的经历。
+content/misc/covid-official-data/index.md,5,misc/isd,/misc/isd/,编辑精选,想看历史观测如何整理成可回查的数据，可以接着读作者怎样清洗气象站逐日记录、用 PostgreSQL 保存数据，再用 Grafana 展示变化。
+content/misc/covid-official-data/index.md,6,ai/descriptive-stats,/ai/descriptive-stats/,编辑精选,本文先描述湖北占全国确诊数的比例，再从部分旅客估计全市感染情况，统计笔记里对描述统计和推断统计的区分正好对应这两步。
+content/misc/cve-funding-cut/index.md,1,db/cve-2024-6387,/db/cve-2024-6387/,编辑精选,同一个 OpenSSH 漏洞在 Rocky Linux、Debian 和 Ubuntu 上各有不同的修复包版本，这篇把三家公告并排列出，能看出统一编号怎样帮管理员找到自己要装的补丁。
+content/misc/cve-funding-cut/index.md,2,pg/pgbackrest-resume,/pg/pgbackrest-resume/,编辑精选,本文设想由业界组建联盟填补资助缺口，pgBackRest 归档后的一周里，Percona 联络其他厂商分摊维护费用，原维护者也交代了赞助谈到哪一步。
+content/misc/cve-funding-cut/index.md,3,db/minio-promise-kept,/db/minio-promise-kept/,编辑精选,MinIO 归档后上游仍发漏洞通告，却只给商业版提供修复，这篇记录了开源分支如何接手为受影响的用户发布补丁。
+content/misc/cve-funding-cut/index.md,4,pg/pg-mirror-pigsty,/pg/pg-mirror-pigsty/,编辑精选,vx-underground 抢先备份了历史漏洞记录，PGDG 镜像失去同步的经历则说明，即使旧副本还在，下游用户也可能拿不到已经发布的安全更新。
+content/misc/cve-funding-cut/index.md,5,pg/pg-minor-fail,/pg/pg-minor-fail/,编辑精选,PostgreSQL 修复 CVE-2025-1094 时在客户端库中引入回归，后续公告沿用同一编号，让用户能从最初的漏洞追到计划中的第二次更新。
+content/misc/cyber-buddha-fight/index.md,1,cloud/exit,/cloud/exit/,作者手写,文末“云计算泥石流”是作者留下的专栏入口，其中“人仰马翻篇”收录了阿里云和腾讯云的故障案例，可接着比较各家云厂商如何处理事故。
+content/misc/cyber-buddha-fight/index.md,2,cloud/cloudflare,/cloud/cloudflare/,编辑精选,开头“赛博佛祖”的链接指向作者给 Pigsty 网站搬家的实录，还原了 Git 推送部署 Pages 和免费流量怎样让他成为 Cloudflare 用户。
+content/misc/cyber-buddha-fight/index.md,3,db/dba-meets-frontend,/db/dba-meets-frontend/,编辑精选,作者后来用 Next.js 和 Fumadocs 重做 Pigsty 网站时专门回引了这场争吵，并讲到自己为何敢把站点交给 Vercel、将来又如何搬回本地。
+content/misc/cyber-buddha-fight/index.md,4,cloud/cf-interview,/cloud/cf-interview/,编辑精选,两位 CEO 争论谁替谁挡攻击，这篇圆桌访谈从站长一侧谈免费套餐的 DDoS 防护，也解释了 Cloudflare 免流量费、靠安全服务赚钱的生意。
+content/misc/cyber-buddha-fight/index.md,5,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Rauch 让围观者去看 Cloudflare 的故障记录，这篇后来的官方复盘记下了一次起初被误判为 DDoS、最终追到反爬特征文件的中断。
+content/misc/cyber-buddha-fight/index.md,6,cloud/gcp-cf-outage,/cloud/gcp-cf-outage/,编辑精选,本文称 Cloudflare 是互联网关键基础设施，这篇按时间线追踪一次 Google Cloud 故障怎样波及 Cloudflare，再影响下游应用。
+content/misc/cyber-tombstone/index.md,1,misc/fengzhenbiao,/misc/fengzhenbiao/,编辑精选,陈列馆里那张《千年飞天圆梦图》有父亲自己的讲述，从神五发射当天扛着禄来相机连拍，到一周年时请杨利伟在照片上签名。
+content/misc/cyber-tombstone/index.md,2,misc/yaoguoxun,/misc/yaoguoxun/,编辑精选,本文用几行履历勾勒外公，外孙早先的悼文还记得这位八级钳工怎样给他做一日三餐、骑车送他上学。
+content/misc/cyber-tombstone/index.md,3,ai/ai-cult,/ai/ai-cult/,编辑精选,本文盼父亲的文字和照片被模型记住，《AI神教狂想曲》把这个愿望再往前推了一步，设想生者还能与模型中的亲人交谈。
+content/misc/cyber-tombstone/index.md,4,trip/huangshan,/trip/huangshan/,编辑精选,想知道航天照片在展馆里怎样陈列，可以接着看黄山游记里的相册演示，同一目录的照片能切换成展墙、卡片和无缝拼排三种视图。
+content/misc/cyber-tombstone/index.md,5,ai/oink-intro,/ai/oink-intro/,编辑精选,想替家人建馆，可以从这篇的材料清单入手，看一批 Markdown 文件怎样经 Hugo 生成可搜索、可以离线浏览的静态站点。
+content/misc/cyber-tombstone/index.md,6,db/oink-release,/db/oink-release/,编辑精选,陈列馆用到的全文检索在这篇开发记里有个具体取舍，读者第一次打开搜索框时，浏览器才下载索引。
+content/misc/cyber-tombstone/index.md,7,ai/ai-conscious,/ai/ai-conscious/,编辑精选,本文把模型权重比作对人类知识的压缩，作者在看完《万神殿》后写的这篇文章进一步追问，压缩进去的记忆和概念离自我觉察究竟有多远。
+content/misc/cyber-tombstone/index.md,8,pg/translate-30-books,/pg/translate-30-books/,编辑精选,旧硬盘上的散稿可以编成一座馆，这篇则记录作者怎样把译完的 PostgreSQL 书稿交给同一个 Oink 框架，整理成读者能逐章翻阅的书站。
+content/misc/cyber-tombstone/index.en.md,1,misc/fengzhenbiao,/misc/fengzhenbiao/,编辑精选,陈列馆里那张《千年飞天圆梦图》有父亲自己的讲述，从神五发射当天扛着禄来相机连拍，到一周年时请杨利伟在照片上签名。
+content/misc/cyber-tombstone/index.en.md,2,misc/yaoguoxun,/en/misc/yaoguoxun/,编辑精选,本文用几行履历勾勒外公，外孙早先的悼文还记得这位八级钳工怎样给他做一日三餐、骑车送他上学。
+content/misc/cyber-tombstone/index.en.md,3,ai/ai-cult,/en/ai/ai-cult/,编辑精选,本文盼父亲的文字和照片被模型记住，《AI神教狂想曲》把这个愿望再往前推了一步，设想生者还能与模型中的亲人交谈。
+content/misc/cyber-tombstone/index.en.md,4,trip/huangshan,/en/trip/huangshan/,编辑精选,想知道航天照片在展馆里怎样陈列，可以接着看黄山游记里的相册演示，同一目录的照片能切换成展墙、卡片和无缝拼排三种视图。
+content/misc/cyber-tombstone/index.en.md,5,ai/oink-intro,/en/ai/oink-intro/,编辑精选,想替家人建馆，可以从这篇的材料清单入手，看一批 Markdown 文件怎样经 Hugo 生成可搜索、可以离线浏览的静态站点。
+content/misc/cyber-tombstone/index.en.md,6,db/oink-release,/en/db/oink-release/,编辑精选,陈列馆用到的全文检索在这篇开发记里有个具体取舍，读者第一次打开搜索框时，浏览器才下载索引。
+content/misc/cyber-tombstone/index.en.md,7,ai/ai-conscious,/en/ai/ai-conscious/,编辑精选,本文把模型权重比作对人类知识的压缩，作者在看完《万神殿》后写的这篇文章进一步追问，压缩进去的记忆和概念离自我觉察究竟有多远。
+content/misc/cyber-tombstone/index.en.md,8,pg/translate-30-books,/pg/translate-30-books/,编辑精选,旧硬盘上的散稿可以编成一座馆，这篇则记录作者怎样把译完的 PostgreSQL 书稿交给同一个 Oink 框架，整理成读者能逐章翻阅的书站。
+content/misc/divide-by-zero/index.md,1,db/valkey-bug,/db/valkey-bug/,编辑精选,同一处释放器错配，在一种 Valkey 构建中悄悄改坏内存计数，在另一种构建中直接触发段错误，正好接上开篇同一段 C 代码为何会有两种结果。
+content/misc/divide-by-zero/index.md,2,pg/pg-go-driver,/pg/pg-go-driver/,编辑精选,Go 查询结果集时，rows.Next() 在正常读完和迭代失败时都会返回 false，需要再查 rows.Err()，是理解返回值与错误原因分工的好例子。
+content/misc/divide-by-zero/index.md,3,db/concurrent-control,/db/concurrent-control/,编辑精选,两个事务同时更新账户余额时，PostgreSQL 的可重复读隔离让后一笔更新报错，应用可以从头重试，给出了文中“程序员能处理的操作失效”的具体例子。
+content/misc/divide-by-zero/index.md,4,cloud/cf-ck-down,/cloud/cf-ck-down/,编辑精选,Cloudflare 的特征文件超出上限后，Rust 代理对错误结果调用 unwrap 触发 panic，用户最终看到 HTTP 5xx，可以逐层追踪同一次失败怎样换了面貌。
+content/misc/divide-by-zero/index.md,5,pg/sequence-overflow,/pg/sequence-overflow/,编辑精选,重复插入触发唯一约束后，事务虽然回滚，序列号却已经用掉，直到整数主键耗尽才停止写入，说明捕获眼前的错误后还得弄清哪些状态已经改变。
+content/misc/divide-by-zero/index.md,6,pg/pg-faint,/pg/pg-faint/,编辑精选,PostgreSQL 改了内部结构体的大小，旧扩展仍能加载却可能写出边界，解释了本文野指针示例之外一种真实的非法写入来源。
+content/misc/divide-by-zero/index.en.md,1,db/valkey-bug,/en/db/valkey-bug/,编辑精选,同一处释放器错配，在一种 Valkey 构建中悄悄改坏内存计数，在另一种构建中直接触发段错误，正好接上开篇同一段 C 代码为何会有两种结果。
+content/misc/divide-by-zero/index.en.md,2,pg/pg-go-driver,/en/pg/pg-go-driver/,编辑精选,Go 查询结果集时，rows.Next() 在正常读完和迭代失败时都会返回 false，需要再查 rows.Err()，是理解返回值与错误原因分工的好例子。
+content/misc/divide-by-zero/index.en.md,3,db/concurrent-control,/en/db/concurrent-control/,编辑精选,两个事务同时更新账户余额时，PostgreSQL 的可重复读隔离让后一笔更新报错，应用可以从头重试，给出了文中“程序员能处理的操作失效”的具体例子。
+content/misc/divide-by-zero/index.en.md,4,cloud/cf-ck-down,/en/cloud/cf-ck-down/,编辑精选,Cloudflare 的特征文件超出上限后，Rust 代理对错误结果调用 unwrap 触发 panic，用户最终看到 HTTP 5xx，可以逐层追踪同一次失败怎样换了面貌。
+content/misc/divide-by-zero/index.en.md,5,pg/sequence-overflow,/en/pg/sequence-overflow/,编辑精选,重复插入触发唯一约束后，事务虽然回滚，序列号却已经用掉，直到整数主键耗尽才停止写入，说明捕获眼前的错误后还得弄清哪些状态已经改变。
+content/misc/divide-by-zero/index.en.md,6,pg/pg-faint,/en/pg/pg-faint/,编辑精选,PostgreSQL 改了内部结构体的大小，旧扩展仍能加载却可能写出边界，解释了本文野指针示例之外一种真实的非法写入来源。
+content/misc/do-the-right-thing/index.md,1,db/ddia-v2-done,/db/ddia-v2-done/,编辑精选,本文节译自《设计数据密集型应用》第一版第十二章，译者在第二版翻译手记中专门交代了偏见、追踪和数据权力这些议题如何独立成章。
+content/misc/do-the-right-thing/index.md,2,misc/kimi-marketing,/misc/kimi-marketing/,编辑精选,从马蜂窝的游记真假之争读到 Kimi 的推广争议，可以对照一位博主晒出的推广要求，看看省掉付费标记会怎样改变读者对一条测评的判断。
+content/misc/do-the-right-thing/index.md,3,pg/pg-recsys,/pg/pg-recsys/,编辑精选,文中说推荐系统可能把人带进回音室，这篇用电影评分演示协同过滤，让人看清过去喜欢过什么，怎样决定下一次会看到什么。
+content/misc/do-the-right-thing/index.md,4,misc/wechat-spyware,/misc/wechat-spyware/,编辑精选,本文区分用户主动交出的数据和后台追踪，作者在这篇里对照自己的作息与 iOS 访问日志，查出微信曾在他熟睡时读取相册。
+content/misc/do-the-right-thing/index.md,5,ai/cloud-agent,/ai/cloud-agent/,编辑精选,本文问谁有权决定如何使用个人数据，这篇把同一份聊天记录分别交给陌生服务商和掌握用户支付、社交与信用的平台，比较两者能拿它做什么。
+content/misc/do-the-right-thing/index.md,6,cloud/china-4b-data-leak,/cloud/china-4b-data-leak/,编辑精选,要看个人数据如何从资产变成负担，可以读研究者在一个公开数据库里发现了哪些原本分散的记录，以及住址、消费和借贷信息拼在一起会暴露什么。
+content/misc/do-the-right-thing/index.md,7,db/redesign-data-intensive-app,/db/redesign-data-intensive-app/,编辑精选,本文末尾提出用加密协议执行访问控制，Kleppmann 在这次访谈里接着讲了他的合作者如何给 Automerge 加上端到端加密和去中心化权限控制。
+content/misc/east-west/index.md,1,misc/knowledge-hierarchy,/misc/knowledge-hierarchy/,编辑精选,隔天写的《论认识的层次》先给知识、理解、意识和悟性下定义，再拿数学和程序设计说明零散知识怎样连成整体，正好接上本文谈的两种思考方向。
+content/misc/east-west/index.md,2,misc/values-views,/misc/values-views/,编辑精选,本文结尾说起科学训练与传统思想如何共存，作者随后在《世界观、价值观、人生观》里用阴阳谈秩序，又用数学中的序关系解释自己为何信任逻辑。
+content/misc/east-west/index.md,3,misc/nature-number,/misc/nature-number/,编辑精选,本文说公理化方法要从最基本的问题出发，《自然数到底是什么？》就从两个苹果问起，一路追到怎样用空集和后继运算定义自然数。
+content/misc/east-west/index.md,4,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,《论计算思维》把本文的两个例子放到同一学科里讨论，既问数学怎样从公理推出体系，也问算法怎样保证输入与输出之间的关系。
+content/misc/east-west/index.md,5,ai/world-model,/ai/world-model/,编辑精选,沿着本文拆黑箱与测输入输出的区别，《正名：什么是世界模型》用看见刹车灯和自己踩刹车说明观察关联与动手干预各能回答什么。
+content/misc/east-west/index.md,6,ai/inferential-stats,/ai/inferential-stats/,编辑精选,本文把从输入与输出的对应关系寻找规律比作黑箱测试，《推断统计》接着讲怎样设置对照条件、提出虚无假设，判断观测到的差异有多少证据支持。
+content/misc/east-west/index.en.md,1,misc/knowledge-hierarchy,/en/misc/knowledge-hierarchy/,编辑精选,隔天写的《论认识的层次》先给知识、理解、意识和悟性下定义，再拿数学和程序设计说明零散知识怎样连成整体，正好接上本文谈的两种思考方向。
+content/misc/east-west/index.en.md,2,misc/values-views,/en/misc/values-views/,编辑精选,本文结尾说起科学训练与传统思想如何共存，作者随后在《世界观、价值观、人生观》里用阴阳谈秩序，又用数学中的序关系解释自己为何信任逻辑。
+content/misc/east-west/index.en.md,3,misc/nature-number,/en/misc/nature-number/,编辑精选,本文说公理化方法要从最基本的问题出发，《自然数到底是什么？》就从两个苹果问起，一路追到怎样用空集和后继运算定义自然数。
+content/misc/east-west/index.en.md,4,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,《论计算思维》把本文的两个例子放到同一学科里讨论，既问数学怎样从公理推出体系，也问算法怎样保证输入与输出之间的关系。
+content/misc/east-west/index.en.md,5,ai/world-model,/en/ai/world-model/,编辑精选,沿着本文拆黑箱与测输入输出的区别，《正名：什么是世界模型》用看见刹车灯和自己踩刹车说明观察关联与动手干预各能回答什么。
+content/misc/east-west/index.en.md,6,ai/inferential-stats,/en/ai/inferential-stats/,编辑精选,本文把从输入与输出的对应关系寻找规律比作黑箱测试，《推断统计》接着讲怎样设置对照条件、提出虚无假设，判断观测到的差异有多少证据支持。
+content/misc/entrepreneur-vs-rds/index.md,1,misc/modb-interview-vonng,/misc/modb-interview-vonng/,编辑精选,冯若航在这次后续访谈中回指本文，并具体解释了为什么 Pigsty 可以免费，而生产事故中的专家支持值得订阅。
+content/misc/entrepreneur-vs-rds/index.md,2,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,这份入营时的记录把创业契机和生产现场放在同一天讲述：Pigsty 通过奇绩面试时，探探近一百套集群已经迁完，还做过无人值守的宕机切换演练。
+content/misc/entrepreneur-vs-rds/index.md,3,cloud/is-dba-good-job,/cloud/is-dba-good-job/,编辑精选,顺着访谈里“解放生产力”的出处读下去，可以看到作者把置备、备份交给软件之后，为什么仍然需要 DBA 审查数据模型、优化查询和抢救数据。
+content/misc/entrepreneur-vs-rds/index.md,4,cloud/drop-rds,/cloud/drop-rds/,编辑精选,访谈里“及格堪用的大锅饭”所指的就是这起误删事故，文中解释了没开 WAL 归档为何无法按时间点恢复，以及延迟从库怎样留下补救窗口。
+content/misc/entrepreneur-vs-rds/index.md,5,pigsty/user-survey-2022,/pigsty/user-survey-2022/,编辑精选,访谈引用的 80% 净推荐值来自 77 名受访者中实际用过 Pigsty 的 40 人，原调查还列出了高可用和监控在用户需求中的排序。
+content/misc/entrepreneur-vs-rds/index.md,6,cloud/rds,/cloud/rds/,编辑精选,访谈按每核每月估算云数据库的溢价，这篇用一套 64 核实例拆开对比按需与包年报价、高可用配置和云盘费用。
+content/misc/entrepreneur-vs-rds/index.md,7,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,访谈里的“温和派”后来为什么选过 AGPLv3，又改回 Apache 2.0，作者在这篇回顾里讲了防云厂商搭便车与方便用户采用之间的取舍。
+content/misc/entrepreneur-vs-rds/index.md,8,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,要看懂那个最早给自己用的监控系统，可以从这篇的 QPS 例子入手，看一个查询速率怎样拆成近三十个指标，再到集群和实例面板里定位问题。
+content/misc/entrepreneur-vs-rds/index.en.md,1,misc/modb-interview-vonng,/en/misc/modb-interview-vonng/,编辑精选,冯若航在这次后续访谈中回指本文，并具体解释了为什么 Pigsty 可以免费，而生产事故中的专家支持值得订阅。
+content/misc/entrepreneur-vs-rds/index.en.md,2,pigsty/v1.4-preview,/pigsty/v1.4-preview/,编辑精选,这份入营时的记录把创业契机和生产现场放在同一天讲述：Pigsty 通过奇绩面试时，探探近一百套集群已经迁完，还做过无人值守的宕机切换演练。
+content/misc/entrepreneur-vs-rds/index.en.md,3,cloud/is-dba-good-job,/en/cloud/is-dba-good-job/,编辑精选,顺着访谈里“解放生产力”的出处读下去，可以看到作者把置备、备份交给软件之后，为什么仍然需要 DBA 审查数据模型、优化查询和抢救数据。
+content/misc/entrepreneur-vs-rds/index.en.md,4,cloud/drop-rds,/en/cloud/drop-rds/,编辑精选,访谈里“及格堪用的大锅饭”所指的就是这起误删事故，文中解释了没开 WAL 归档为何无法按时间点恢复，以及延迟从库怎样留下补救窗口。
+content/misc/entrepreneur-vs-rds/index.en.md,5,pigsty/user-survey-2022,/pigsty/user-survey-2022/,编辑精选,访谈引用的 80% 净推荐值来自 77 名受访者中实际用过 Pigsty 的 40 人，原调查还列出了高可用和监控在用户需求中的排序。
+content/misc/entrepreneur-vs-rds/index.en.md,6,cloud/rds,/en/cloud/rds/,编辑精选,访谈按每核每月估算云数据库的溢价，这篇用一套 64 核实例拆开对比按需与包年报价、高可用配置和云盘费用。
+content/misc/entrepreneur-vs-rds/index.en.md,7,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,访谈里的“温和派”后来为什么选过 AGPLv3，又改回 Apache 2.0，作者在这篇回顾里讲了防云厂商搭便车与方便用户采用之间的取舍。
+content/misc/entrepreneur-vs-rds/index.en.md,8,pigsty/monitoring-intro,/pigsty/monitoring-intro/,编辑精选,要看懂那个最早给自己用的监控系统，可以从这篇的 QPS 例子入手，看一个查询速率怎样拆成近三十个指标，再到集群和实例面板里定位问题。
+content/misc/ev-experience/index.md,1,trip/huangshan,/trip/huangshan/,编辑精选,同一趟自驾的游记从杭州接到塔川和宏村，还写到次日乘东海索道上山、下山取车返沪，补全了试车之外的行程。
+content/misc/ev-experience/index.md,2,trip/20200216-westward-prologue,/trip/20200216-westward-prologue/,编辑精选,开头“自驾新疆”指向的就是这篇《西行漫记》序章，独库公路遇泥石流封路、在乔尔玛溪畔扎营的经历，交代了作者跑长线时为什么格外看重省心稳妥。
+content/misc/ev-experience/index.md,3,db/car-autopilot-test,/db/car-autopilot-test/,编辑精选,看完懂车帝的封闭高速横评，作者原想租特斯拉却只租到油车，当时那句“下次再体验”正好接到这次理想 L8 的亲身体验。
+content/misc/ev-experience/index.md,4,ai/zcode-upload,/ai/zcode-upload/,编辑精选,结尾拿 ZCode 举例，原文写明作者怎样从自己的电脑上区分已获上传凭证的工作区和已被服务器接收的快照，交代了他对数据采集划这条线的缘由。
+content/misc/ev-experience/index.md,5,cloud/robo-clog,/cloud/robo-clog/,编辑精选,武汉多辆无人出租车同时停在路上，让“谁能远程控制车”有了具体场景，作者借此追问车队与云端失联时单车能否自行靠边。
+content/misc/ev-experience/index.md,6,trip/2019-california,/trip/2019-california/,编辑精选,开头一笔带过的美西自驾，在这篇里从要不要跟团讲起，一直讲到向 Hertz 租 SUV、买保险和开上一号公路。
+content/misc/ev-experience/index.en.md,1,trip/huangshan,/en/trip/huangshan/,编辑精选,同一趟自驾的游记从杭州接到塔川和宏村，还写到次日乘东海索道上山、下山取车返沪，补全了试车之外的行程。
+content/misc/ev-experience/index.en.md,2,trip/20200216-westward-prologue,/trip/20200216-westward-prologue/,编辑精选,开头“自驾新疆”指向的就是这篇《西行漫记》序章，独库公路遇泥石流封路、在乔尔玛溪畔扎营的经历，交代了作者跑长线时为什么格外看重省心稳妥。
+content/misc/ev-experience/index.en.md,3,db/car-autopilot-test,/en/db/car-autopilot-test/,编辑精选,看完懂车帝的封闭高速横评，作者原想租特斯拉却只租到油车，当时那句“下次再体验”正好接到这次理想 L8 的亲身体验。
+content/misc/ev-experience/index.en.md,4,ai/zcode-upload,/en/ai/zcode-upload/,编辑精选,结尾拿 ZCode 举例，原文写明作者怎样从自己的电脑上区分已获上传凭证的工作区和已被服务器接收的快照，交代了他对数据采集划这条线的缘由。
+content/misc/ev-experience/index.en.md,5,cloud/robo-clog,/en/cloud/robo-clog/,编辑精选,武汉多辆无人出租车同时停在路上，让“谁能远程控制车”有了具体场景，作者借此追问车队与云端失联时单车能否自行靠边。
+content/misc/ev-experience/index.en.md,6,trip/2019-california,/en/trip/2019-california/,编辑精选,开头一笔带过的美西自驾，在这篇里从要不要跟团讲起，一直讲到向 Hertz 租 SUV、买保险和开上一号公路。
+content/misc/fengzhenbiao/index.md,1,misc/cyber-tombstone,/misc/cyber-tombstone/,编辑精选,自传在书房里被翻出来以后，儿子又从父亲的旧硬盘找回诗作、底稿和照片，把杨利伟签过名的《千年飞天圆梦图》也收进了数字陈列馆。
+content/misc/fengzhenbiao/index.md,2,trip/20200722-westward-hexi,/trip/20200722-westward-hexi/,编辑精选,父亲从办公室望见弱水落日，儿子记得的则是河畔的金胡杨，这篇回乡游记还借用了父亲拍的《火凤凰》。
+content/misc/fengzhenbiao/index.md,3,misc/yaoguoxun,/misc/yaoguoxun/,编辑精选,自传开头说也许要从戈壁回宁波过下一个圣诞节，儿子在追忆外公姚国勋时补上了这段家史，写到这位基地运修站的老班长怎样带着一家人的生活重心回到宁波横溪。
+content/misc/fengzhenbiao/index.md,4,misc/year-28,/misc/year-28/,编辑精选,刊出父亲自传时，儿子只用了几句短话悼念；到二十八岁生日，他又指回这篇自传，写下父亲患癌和去世怎样影响了自己。
+content/misc/fengzhenbiao/index.md,5,trip/2017-lock,/trip/2017-lock/,编辑精选,父亲在黑松林山下撤时捡到一根救急的杜鹃树枝，儿子后来独走洛克线，也写过登山杖在杂巴拉垭口撑住自己、随即折断的那一刻。
+content/misc/fengzhenbiao/index.md,6,ai/cyber-buddhism,/ai/cyber-buddhism/,编辑精选,冯振彪在拉萨读宗喀巴，反复追问“缘从何而起”，这篇从一个依赖硬件、输入和时钟才能运行的进程说起，给“无自性”找了个可以琢磨的具体例子。
+content/misc/fengzhenbiao/index.md,7,trip/20250906-west-sichuan,/trip/20250906-west-sichuan/,编辑精选,父亲为了拍《日照金山》在海螺沟四号营地守了三天，儿子多年后也去了海螺沟，记下在磨西镇后山的若丁山等不到晴天的另一番光景。
+content/misc/game-theory-mad-pirate/index.md,1,ai/open-weight,/ai/open-weight/,编辑精选,同样借用赫希曼的框架，这篇用下载模型权重和向上游提交补丁两件事，说明用户可以有退出权，却没有改变供应商决定的话语权。
+content/misc/game-theory-mad-pirate/index.md,2,ai/trump-bans-anthropic,/ai/trump-bans-anthropic/,编辑精选,Anthropic 冒着失去政府合同的风险坚持两条使用红线，把海盗船上的问题落到了谈判桌上：对方能不能绕过那个坚持说不的人？
+content/misc/game-theory-mad-pirate/index.md,3,db/minio-promise-kept,/db/minio-promise-kept/,编辑精选,上游停止维护后，老冯亲自为 MinIO 分支交付安全补丁，给“一个人承担成本，其他使用者都受益”留下了可查的发布记录。
+content/misc/game-theory-mad-pirate/index.md,4,misc/kimi-marketing,/misc/kimi-marketing/,编辑精选,从有人揭出未标注的付费推广，到作者解释自己为何推掉广告收入，这篇算的是一个技术博主为保留公开批评的自由要付多少钱。
+content/misc/game-theory-mad-pirate/index.md,5,ai/oss-karma,/ai/oss-karma/,编辑精选,马格里布商人靠书信传开一次背约的消息，让其他商人也能拒绝再同此人交易，正好接上本文关于惩罚为何必须被看见的讨论。
+content/misc/game-theory-mad-pirate/index.md,6,misc/ice-cream-agenda,/misc/ice-cream-agenda/,编辑精选,海盗船上的人靠公开异议争取筹码，冰淇淋风波则追问另一面：当一句差评足以占据热搜，被点名的商家还敢不敢开口？
+content/misc/game-theory-mad-pirate/index.en.md,1,ai/open-weight,/en/ai/open-weight/,编辑精选,同样借用赫希曼的框架，这篇用下载模型权重和向上游提交补丁两件事，说明用户可以有退出权，却没有改变供应商决定的话语权。
+content/misc/game-theory-mad-pirate/index.en.md,2,ai/trump-bans-anthropic,/en/ai/trump-bans-anthropic/,编辑精选,Anthropic 冒着失去政府合同的风险坚持两条使用红线，把海盗船上的问题落到了谈判桌上：对方能不能绕过那个坚持说不的人？
+content/misc/game-theory-mad-pirate/index.en.md,3,db/minio-promise-kept,/en/db/minio-promise-kept/,编辑精选,上游停止维护后，老冯亲自为 MinIO 分支交付安全补丁，给“一个人承担成本，其他使用者都受益”留下了可查的发布记录。
+content/misc/game-theory-mad-pirate/index.en.md,4,misc/kimi-marketing,/en/misc/kimi-marketing/,编辑精选,从有人揭出未标注的付费推广，到作者解释自己为何推掉广告收入，这篇算的是一个技术博主为保留公开批评的自由要付多少钱。
+content/misc/game-theory-mad-pirate/index.en.md,5,ai/oss-karma,/en/ai/oss-karma/,编辑精选,马格里布商人靠书信传开一次背约的消息，让其他商人也能拒绝再同此人交易，正好接上本文关于惩罚为何必须被看见的讨论。
+content/misc/game-theory-mad-pirate/index.en.md,6,misc/ice-cream-agenda,/en/misc/ice-cream-agenda/,编辑精选,海盗船上的人靠公开异议争取筹码，冰淇淋风波则追问另一面：当一句差评足以占据热搜，被点名的商家还敢不敢开口？
+content/misc/genesis-again/index.md,1,ai/ai-cult,/ai/ai-cult/,编辑精选,同是把大脑上传换取永生，这篇设想普通信众的记忆汇入集体模型，只有用专属算力供养自己的上师才能像伊甸居民那样保有独立意识。
+content/misc/genesis-again/index.md,2,ai/ai-conscious-again,/ai/ai-conscious-again/,编辑精选,小说发表次日，作者又与 Claude 从数字果蝇谈到人的记忆，追问一个读过自己全部档案的程序能否记得亲历往事的感受。
+content/misc/genesis-again/index.md,3,ai/ai-conscious,/ai/ai-conscious/,编辑精选,白莉莉在伊甸醒来就认定自己仍是原来的那个人，这篇《万神殿》观后感从身体感觉、长期记忆和自省谈起，追问上载的数字人是否也有人格与人权。
+content/misc/genesis-again/index.md,4,ai/cyber-gnostic,/ai/cyber-gnostic/,编辑精选,白莉莉拿“不可质疑系统管理员”当玩笑，这篇却认真追问谁能审查定规矩的人，甚至主张给对齐标准设定到期复审的期限。
+content/misc/genesis-again/index.md,5,ai/cyber-theology,/ai/cyber-theology/,编辑精选,白莉莉最终愿意让地面的人决定诸神的命运，这篇借亚当和夏娃吃禁果，讨论被造者能违背造物主的意愿与能独立作出道德判断之间的关系。
+content/misc/genesis-again/index.md,6,ai/agi-is-coming,/ai/agi-is-coming/,编辑精选,方舟俱乐部以安全为由替地表人类做决定，这篇从 Mythos 的受邀客户名单追问，谁有权决定哪些人能用最强的技术。
+content/misc/genesis-again/index.md,7,misc/cyber-tombstone,/misc/cyber-tombstone/,编辑精选,从伊甸里的意识存档回到现实，作者把父亲旧硬盘里的照片和文稿做成陈列馆，盼望这些记忆能被人复制，也能被未来的模型读到。
+content/misc/genesis-again/index.en.md,1,ai/ai-cult,/en/ai/ai-cult/,编辑精选,同是把大脑上传换取永生，这篇设想普通信众的记忆汇入集体模型，只有用专属算力供养自己的上师才能像伊甸居民那样保有独立意识。
+content/misc/genesis-again/index.en.md,2,ai/ai-conscious-again,/en/ai/ai-conscious-again/,编辑精选,小说发表次日，作者又与 Claude 从数字果蝇谈到人的记忆，追问一个读过自己全部档案的程序能否记得亲历往事的感受。
+content/misc/genesis-again/index.en.md,3,ai/ai-conscious,/en/ai/ai-conscious/,编辑精选,白莉莉在伊甸醒来就认定自己仍是原来的那个人，这篇《万神殿》观后感从身体感觉、长期记忆和自省谈起，追问上载的数字人是否也有人格与人权。
+content/misc/genesis-again/index.en.md,4,ai/cyber-gnostic,/en/ai/cyber-gnostic/,编辑精选,白莉莉拿“不可质疑系统管理员”当玩笑，这篇却认真追问谁能审查定规矩的人，甚至主张给对齐标准设定到期复审的期限。
+content/misc/genesis-again/index.en.md,5,ai/cyber-theology,/en/ai/cyber-theology/,编辑精选,白莉莉最终愿意让地面的人决定诸神的命运，这篇借亚当和夏娃吃禁果，讨论被造者能违背造物主的意愿与能独立作出道德判断之间的关系。
+content/misc/genesis-again/index.en.md,6,ai/agi-is-coming,/en/ai/agi-is-coming/,编辑精选,方舟俱乐部以安全为由替地表人类做决定，这篇从 Mythos 的受邀客户名单追问，谁有权决定哪些人能用最强的技术。
+content/misc/genesis-again/index.en.md,7,misc/cyber-tombstone,/en/misc/cyber-tombstone/,编辑精选,从伊甸里的意识存档回到现实，作者把父亲旧硬盘里的照片和文稿做成陈列馆，盼望这些记忆能被人复制，也能被未来的模型读到。
+content/misc/goodbye-gpl/index.md,1,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,译者后来把 Pigsty 从 AGPLv3 改回 Apache 2.0，文中对照了企业因法务审批放弃采用、云厂商却仍能替客户部署的两段经历。
+content/misc/goodbye-gpl/index.md,2,ai/bye-claude,/ai/bye-claude/,编辑精选,本文担心云账户停用后用户再也拿不到文档，译者的 Claude 账号被封后，导出文件果然只剩账号 ID，只能靠先前的备份和本地缓存找回部分对话。
+content/misc/goodbye-gpl/index.md,3,db/redis-oss,/db/redis-oss/,编辑精选,Redis 7.4 改用 RSALv2 和 SSPLv1 的争论承接了本文的问题：许可证能要求托管商公开代码，却如何让它愿意长期回馈社区？
+content/misc/goodbye-gpl/index.md,4,db/elasticsearch-reopen,/db/elasticsearch-reopen/,编辑精选,本文提到 Elastic 想限制亚马逊托管其软件，后来的公告解释了 AWS 做出 OpenSearch 分支后，Elastic 为何又在原有许可之外加上 AGPLv3。
+content/misc/goodbye-gpl/index.md,5,db/oss-gov,/db/oss-gov/,编辑精选,本文提议用公共采购鼓励开源，瑞士法院发布 Open Justitia 后的争议，展示了政府如何进一步要求公开公共机构委托开发的软件源码。
+content/misc/goodbye-gpl/index.md,6,cloud/data-sovereignty-manifesto,/cloud/data-sovereignty-manifesto/,编辑精选,本文问从 Google Takeout 拿到一堆 JSON 又能做什么，《数据主权宣言》把这个问题具体化为用户能否带走全部数据并迁离平台。
+content/misc/handy-cryptography/index.md,1,pg/ssh-add-key,/pg/ssh-add-key/,编辑精选,翠花把公钥交给老王来收密信，这篇则把公钥放到数据库主机上，让 SSH 登录时能确认来者持有对应私钥。
+content/misc/handy-cryptography/index.md,2,cloud/deepseek-cert-error,/cloud/deepseek-cert-error/,编辑精选,老王怎样知道收到的公钥属于翠花？DeepSeek 主域名误用自签名测试证书、浏览器发出警告的案例，正好接着讲通信对象的身份如何得到确认。
+content/misc/handy-cryptography/index.md,3,pg/wireshark-capture,/pg/wireshark-capture/,编辑精选,宏信能偷看明文，在数据库连接上也能直观看到原因：作者关闭本地连接的 SSL，用 Wireshark 从查询报文中直接读出了 SQL。
+content/misc/handy-cryptography/index.md,4,pigsty/v2.0,/pigsty/v2.0/,编辑精选,本文分别给消息和照片加密，Pigsty 的部署实例把同一个区别落到数据库上，用 SSL 保护网络连接，用 AES 加密远端备份文件。
+content/misc/handy-cryptography/index.md,5,ai/info-entropy,/ai/info-entropy/,编辑精选,马大帅一下就猜中 mimi，那密码到底有多难猜？文中的伯努利试验从两个等概率结果的一比特熵讲起，给理解口令选择的不确定性提供了起点。
+content/misc/handy-cryptography/index.md,6,ai/cloud-agent,/ai/cloud-agent/,编辑精选,翠花可以把消息加密后再交给宏信转发，云端 AI 助理却要读邮件、回消息才能办事，这篇接着追问服务商会持有哪些私人信息。
+content/misc/handy-cryptography/index.en.md,1,pg/ssh-add-key,/en/pg/ssh-add-key/,编辑精选,翠花把公钥交给老王来收密信，这篇则把公钥放到数据库主机上，让 SSH 登录时能确认来者持有对应私钥。
+content/misc/handy-cryptography/index.en.md,2,cloud/deepseek-cert-error,/cloud/deepseek-cert-error/,编辑精选,老王怎样知道收到的公钥属于翠花？DeepSeek 主域名误用自签名测试证书、浏览器发出警告的案例，正好接着讲通信对象的身份如何得到确认。
+content/misc/handy-cryptography/index.en.md,3,pg/wireshark-capture,/en/pg/wireshark-capture/,编辑精选,宏信能偷看明文，在数据库连接上也能直观看到原因：作者关闭本地连接的 SSL，用 Wireshark 从查询报文中直接读出了 SQL。
+content/misc/handy-cryptography/index.en.md,4,pigsty/v2.0,/en/pigsty/v2.0/,编辑精选,本文分别给消息和照片加密，Pigsty 的部署实例把同一个区别落到数据库上，用 SSL 保护网络连接，用 AES 加密远端备份文件。
+content/misc/handy-cryptography/index.en.md,5,ai/info-entropy,/en/ai/info-entropy/,编辑精选,马大帅一下就猜中 mimi，那密码到底有多难猜？文中的伯努利试验从两个等概率结果的一比特熵讲起，给理解口令选择的不确定性提供了起点。
+content/misc/handy-cryptography/index.en.md,6,ai/cloud-agent,/en/ai/cloud-agent/,编辑精选,翠花可以把消息加密后再交给宏信转发，云端 AI 助理却要读邮件、回消息才能办事，这篇接着追问服务商会持有哪些私人信息。
+content/misc/hn-frontpage-again/index.md,1,db/minio-resurrect,/db/minio-resurrect/,编辑精选,这就是两次提交到 HN 的原文，里面写了上游归档后老冯怎样恢复管理控制台，让用户换个镜像名就能继续用 MinIO。
+content/misc/hn-frontpage-again/index.md,2,db/minio-revive-hn,/db/minio-revive-hn/,编辑精选,在登顶之前，已经有人给那篇英文文章留言致谢；这篇记下了第一波访客，也解释了为什么有了现成的打包流水线，两小时就能做出可用的分支。
+content/misc/hn-frontpage-again/index.md,3,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,这是老冯上一次登顶 HN 的文章，可以从文中的 ClickBench 比较看出，他为什么认为 DuckDB 和 ParadeDB 补上了 PostgreSQL 的分析短板。
+content/misc/hn-frontpage-again/index.md,4,db/minio-promise-kept,/db/minio-promise-kept/,编辑精选,HN 上有人问一个人能不能维护 MinIO，四月上游披露漏洞后，老冯用三天内交付的社区版补丁回答了这个问题。
+content/misc/hn-frontpage-again/index.md,5,db/long-live-silo,/db/long-live-silo/,编辑精选,本文最后担心惹恼 MinIO，这篇写了老冯后来如何处理商标风险，把分支改名为 Silo，同时保留用户依赖的接口和数据格式。
+content/misc/hn-frontpage-again/index.md,6,db/minio-alternative,/db/minio-alternative/,编辑精选,老冯动手接盘之前也试过换掉 MinIO，这篇记录了他给四个候选项目打包后遇到的取舍，包括 Ceph 的运维负担和 RustFS 当时的成熟度。
+content/misc/hn-frontpage-again/index.en.md,1,db/minio-resurrect,/en/db/minio-resurrect/,编辑精选,这就是两次提交到 HN 的原文，里面写了上游归档后老冯怎样恢复管理控制台，让用户换个镜像名就能继续用 MinIO。
+content/misc/hn-frontpage-again/index.en.md,2,db/minio-revive-hn,/en/db/minio-revive-hn/,编辑精选,在登顶之前，已经有人给那篇英文文章留言致谢；这篇记下了第一波访客，也解释了为什么有了现成的打包流水线，两小时就能做出可用的分支。
+content/misc/hn-frontpage-again/index.en.md,3,pg/pg-eat-db-world,/en/pg/pg-eat-db-world/,编辑精选,这是老冯上一次登顶 HN 的文章，可以从文中的 ClickBench 比较看出，他为什么认为 DuckDB 和 ParadeDB 补上了 PostgreSQL 的分析短板。
+content/misc/hn-frontpage-again/index.en.md,4,db/minio-promise-kept,/en/db/minio-promise-kept/,编辑精选,HN 上有人问一个人能不能维护 MinIO，四月上游披露漏洞后，老冯用三天内交付的社区版补丁回答了这个问题。
+content/misc/hn-frontpage-again/index.en.md,5,db/long-live-silo,/en/db/long-live-silo/,编辑精选,本文最后担心惹恼 MinIO，这篇写了老冯后来如何处理商标风险，把分支改名为 Silo，同时保留用户依赖的接口和数据格式。
+content/misc/hn-frontpage-again/index.en.md,6,db/minio-alternative,/en/db/minio-alternative/,编辑精选,老冯动手接盘之前也试过换掉 MinIO，这篇记录了他给四个候选项目打包后遇到的取舍，包括 Ceph 的运维负担和 RustFS 当时的成熟度。
+content/misc/ice-cream-agenda/index.md,1,cloud/luo-live,/cloud/luo-live/,编辑精选,同一个罗永浩曾在卖扫地机和牙膏之间照稿推销云服务器，那场直播里，观众清楚他是以什么身份开口的。
+content/misc/ice-cream-agenda/index.md,2,misc/kimi-marketing,/misc/kimi-marketing/,编辑精选,一份据称要求博主不标付费合作的推广简报引发了 Kimi 宣发争议，读者面对一条看似自发的好评，该怎样判断说话者的身份？
+content/misc/ice-cream-agenda/index.md,3,cloud/rds,/cloud/rds/,编辑精选,第五节提到的“云数据库是不是智商税”可以读到原文，看看作者怎样用自建成本支撑这个标题，又给哪些用户留了例外。
+content/misc/ice-cream-agenda/index.md,4,misc/hn-frontpage-again,/misc/hn-frontpage-again/,编辑精选,同一篇 MinIO 文章，作者自己投到 Hacker News 只得两票，换个人投稿却登上榜首，与冰淇淋热搜一样让人追问谁能占到有限的版面。
+content/misc/ice-cream-agenda/index.md,5,cloud/ebs,/cloud/ebs/,编辑精选,想追问第五节那句“杀猪盘”靠什么立得住，可以接着看作者怎样拿云盘租金和买一块同规格 SSD 的成本对账。
+content/misc/ice-cream-agenda/index.md,6,misc/year-33,/misc/year-33/,编辑精选,末节写到作者为吃野人先生专程骑车，生日小记里还有一笔日常选择，他给自己点的正是这家的冰淇淋蛋糕。
+content/misc/ice-cream-agenda/index.en.md,1,cloud/luo-live,/en/cloud/luo-live/,编辑精选,同一个罗永浩曾在卖扫地机和牙膏之间照稿推销云服务器，那场直播里，观众清楚他是以什么身份开口的。
+content/misc/ice-cream-agenda/index.en.md,2,misc/kimi-marketing,/en/misc/kimi-marketing/,编辑精选,一份据称要求博主不标付费合作的推广简报引发了 Kimi 宣发争议，读者面对一条看似自发的好评，该怎样判断说话者的身份？
+content/misc/ice-cream-agenda/index.en.md,3,cloud/rds,/en/cloud/rds/,编辑精选,第五节提到的“云数据库是不是智商税”可以读到原文，看看作者怎样用自建成本支撑这个标题，又给哪些用户留了例外。
+content/misc/ice-cream-agenda/index.en.md,4,misc/hn-frontpage-again,/en/misc/hn-frontpage-again/,编辑精选,同一篇 MinIO 文章，作者自己投到 Hacker News 只得两票，换个人投稿却登上榜首，与冰淇淋热搜一样让人追问谁能占到有限的版面。
+content/misc/ice-cream-agenda/index.en.md,5,cloud/ebs,/en/cloud/ebs/,编辑精选,想追问第五节那句“杀猪盘”靠什么立得住，可以接着看作者怎样拿云盘租金和买一块同规格 SSD 的成本对账。
+content/misc/ice-cream-agenda/index.en.md,6,misc/year-33,/en/misc/year-33/,编辑精选,末节写到作者为吃野人先生专程骑车，生日小记里还有一笔日常选择，他给自己点的正是这家的冰淇淋蛋糕。
+content/misc/internet-sorrow/index.md,1,misc/internet-understand,/misc/internet-understand/,编辑精选,开头点名的前篇用即时通信和跨部门协作解释互联网为何能降低组织成本，补上了本文从阿里巴巴的扩张推论国家与平台会发生冲突的前提。
+content/misc/internet-sorrow/index.md,2,misc/internet-winter,/misc/internet-winter/,编辑精选,同月的《互联网之冬》收录了一位招聘者的见闻：几名候选人全因裁员离职，多数仍期待涨薪，正好还原本文谈程序员薪资预期时的现场。
+content/misc/internet-sorrow/index.md,3,misc/reverie,/misc/reverie/,编辑精选,本文把房子与互联网公司并称为超发货币的蓄水池，《新年随想》沿外汇占款、银行贷款和住房月供展开，解释作者为何把行业高薪与个人负债放在一起看。
+content/misc/internet-sorrow/index.md,4,misc/ice-cream-agenda,/misc/ice-cream-agenda/,编辑精选,本文写粉丝团能左右公众看到的内容，《一份冰淇淋的议程》用罗永浩的一条微博追问，为什么一句口味评价能让全国谈上一周。
+content/misc/internet-sorrow/index.md,5,db/sovereign-dbos,/db/sovereign-dbos/,编辑精选,本文担心断网和禁运会让国内软件业停摆，这篇用需要许可证才能运行的数据库说明，拿得到源代码和供应商退出后仍能运行是两件事。
+content/misc/internet-sorrow/index.md,6,ai/ai-sack,/ai/ai-sack/,编辑精选,针对本文提出的效率提升会减少岗位，作者后来把 Block 裁员和全美软件工程师招聘量放在一起看，追问开发变便宜后，哪些原先用不起工程师的企业会开始招人。
+content/misc/internet-sorrow/index.en.md,1,misc/internet-understand,/en/misc/internet-understand/,编辑精选,开头点名的前篇用即时通信和跨部门协作解释互联网为何能降低组织成本，补上了本文从阿里巴巴的扩张推论国家与平台会发生冲突的前提。
+content/misc/internet-sorrow/index.en.md,2,misc/internet-winter,/en/misc/internet-winter/,编辑精选,同月的《互联网之冬》收录了一位招聘者的见闻：几名候选人全因裁员离职，多数仍期待涨薪，正好还原本文谈程序员薪资预期时的现场。
+content/misc/internet-sorrow/index.en.md,3,misc/reverie,/en/misc/reverie/,编辑精选,本文把房子与互联网公司并称为超发货币的蓄水池，《新年随想》沿外汇占款、银行贷款和住房月供展开，解释作者为何把行业高薪与个人负债放在一起看。
+content/misc/internet-sorrow/index.en.md,4,misc/ice-cream-agenda,/en/misc/ice-cream-agenda/,编辑精选,本文写粉丝团能左右公众看到的内容，《一份冰淇淋的议程》用罗永浩的一条微博追问，为什么一句口味评价能让全国谈上一周。
+content/misc/internet-sorrow/index.en.md,5,db/sovereign-dbos,/en/db/sovereign-dbos/,编辑精选,本文担心断网和禁运会让国内软件业停摆，这篇用需要许可证才能运行的数据库说明，拿得到源代码和供应商退出后仍能运行是两件事。
+content/misc/internet-sorrow/index.en.md,6,ai/ai-sack,/en/ai/ai-sack/,编辑精选,针对本文提出的效率提升会减少岗位，作者后来把 Block 裁员和全美软件工程师招聘量放在一起看，追问开发变便宜后，哪些原先用不起工程师的企业会开始招人。
+content/misc/internet-understand/index.md,1,misc/internet-sorrow,/misc/internet-sorrow/,编辑精选,作者在开头点名《理解互联网》，接着用粉丝团刷榜和政府保就业的例子，解释平台的动员能力和用工效率为什么会招来阻力。
+content/misc/internet-understand/index.md,2,misc/internet-winter,/misc/internet-winter/,编辑精选,本文用校招薪酬表写行业上行时程序员的身价，《互联网之冬》收录招聘者遇到被裁候选人的见闻，给出了同年冬天的另一面。
+content/misc/internet-understand/index.md,3,misc/ice-cream-agenda,/misc/ice-cream-agenda/,编辑精选,本文把意见领袖列为互联网催生的新阶层，罗永浩评价机场冰淇淋的一条微博则让人看到，个人的口味判断怎样成为商家必须回应的公共议题。
+content/misc/internet-understand/index.md,4,cloud/meituan-purge-photo,/cloud/meituan-purge-photo/,编辑精选,本文说用户用数据换来手机上的便利，美团清理缓存时相册文件被删的争议，让这笔交换多了一个具体问题：应用为何有权动到用户的照片？
+content/misc/internet-understand/index.md,5,ai/trump-bans-anthropic,/ai/trump-bans-anthropic/,编辑精选,本文设想科技公司可能挑战国家对暴力的垄断，五角大楼与 Anthropic 围绕模型军用限制的交锋把问题落到了谁有权决定使用条款。
+content/misc/internet-understand/index.md,6,ai/macluhan-on-ai,/ai/macluhan-on-ai/,编辑精选,从本文把手机比作体外器官读下去，麦克卢汉的“延伸与截肢”给出了下一层追问：当 AI 替人整合知识，人还会不会自己花时间想一道难题？
+content/misc/internet-understand/index.en.md,1,misc/internet-sorrow,/en/misc/internet-sorrow/,编辑精选,作者在开头点名《理解互联网》，接着用粉丝团刷榜和政府保就业的例子，解释平台的动员能力和用工效率为什么会招来阻力。
+content/misc/internet-understand/index.en.md,2,misc/internet-winter,/en/misc/internet-winter/,编辑精选,本文用校招薪酬表写行业上行时程序员的身价，《互联网之冬》收录招聘者遇到被裁候选人的见闻，给出了同年冬天的另一面。
+content/misc/internet-understand/index.en.md,3,misc/ice-cream-agenda,/en/misc/ice-cream-agenda/,编辑精选,本文把意见领袖列为互联网催生的新阶层，罗永浩评价机场冰淇淋的一条微博则让人看到，个人的口味判断怎样成为商家必须回应的公共议题。
+content/misc/internet-understand/index.en.md,4,cloud/meituan-purge-photo,/en/cloud/meituan-purge-photo/,编辑精选,本文说用户用数据换来手机上的便利，美团清理缓存时相册文件被删的争议，让这笔交换多了一个具体问题：应用为何有权动到用户的照片？
+content/misc/internet-understand/index.en.md,5,ai/trump-bans-anthropic,/en/ai/trump-bans-anthropic/,编辑精选,本文设想科技公司可能挑战国家对暴力的垄断，五角大楼与 Anthropic 围绕模型军用限制的交锋把问题落到了谁有权决定使用条款。
+content/misc/internet-understand/index.en.md,6,ai/macluhan-on-ai,/en/ai/macluhan-on-ai/,编辑精选,从本文把手机比作体外器官读下去，麦克卢汉的“延伸与截肢”给出了下一层追问：当 AI 替人整合知识，人还会不会自己花时间想一道难题？
+content/misc/internet-winter/index.md,1,misc/internet-sorrow,/misc/internet-sorrow/,编辑精选,三天后的《互联网之殇》重用了本文对降薪和房贷的判断，又专设一节解释平台提高效率为何可能与政府保就业的目标冲突。
+content/misc/internet-winter/index.md,2,misc/internet-understand,/misc/internet-understand/,编辑精选,本文从阿里的组织能力讲起，《理解互联网》用商品搜索排名怎样左右商家收入，说明这种能力何时成了分配资源的权力。
+content/misc/internet-winter/index.md,3,misc/reverie,/misc/reverie/,编辑精选,《新年随想》把本文并列提到的贸易战、失业和房贷断供连在一起，推演外企撤资如何经由供应商和工资收入传到家庭账本。
+content/misc/internet-winter/index.md,4,ai/ai-sack,/ai/ai-sack/,编辑精选,读过知乎裁员和猎头电话消失的记录，再看 Block 裁员时美国软件工程师招聘量反而增长，可以分清一家公司的缩编与整个行业的岗位变化。
+content/misc/internet-winter/index.md,5,cloud/smile,/cloud/smile/,编辑精选,本文借冻结加薪写工程师怎样过冬，《从降本增笑到真的降本增效》从阿里云和滴滴的故障追问，裁掉有排障经验的人会给留下的团队带来什么代价。
+content/misc/internet-winter/index.md,6,db/sovereign-dbos,/db/sovereign-dbos/,编辑精选,本文提到技术封锁，《基础软件需要什么样的自主可控？》把它落实为一个运维问题：失去外部供应商后，手里的软件还能否在本地部署、编译和继续运行？
+content/misc/internet-winter/index.md,7,ai/ai-bubble,/ai/ai-bubble/,编辑精选,本文把互联网公司比作宽松货币的蓄水池，《AI 泡沫将如何破裂？》进一步拆开模型用量、定价和算力融资，解释技术仍有人用时估值为何也会下跌。
+content/misc/internet-winter/index.en.md,1,misc/internet-sorrow,/en/misc/internet-sorrow/,编辑精选,三天后的《互联网之殇》重用了本文对降薪和房贷的判断，又专设一节解释平台提高效率为何可能与政府保就业的目标冲突。
+content/misc/internet-winter/index.en.md,2,misc/internet-understand,/en/misc/internet-understand/,编辑精选,本文从阿里的组织能力讲起，《理解互联网》用商品搜索排名怎样左右商家收入，说明这种能力何时成了分配资源的权力。
+content/misc/internet-winter/index.en.md,3,misc/reverie,/en/misc/reverie/,编辑精选,《新年随想》把本文并列提到的贸易战、失业和房贷断供连在一起，推演外企撤资如何经由供应商和工资收入传到家庭账本。
+content/misc/internet-winter/index.en.md,4,ai/ai-sack,/en/ai/ai-sack/,编辑精选,读过知乎裁员和猎头电话消失的记录，再看 Block 裁员时美国软件工程师招聘量反而增长，可以分清一家公司的缩编与整个行业的岗位变化。
+content/misc/internet-winter/index.en.md,5,cloud/smile,/en/cloud/smile/,编辑精选,本文借冻结加薪写工程师怎样过冬，《从降本增笑到真的降本增效》从阿里云和滴滴的故障追问，裁掉有排障经验的人会给留下的团队带来什么代价。
+content/misc/internet-winter/index.en.md,6,db/sovereign-dbos,/en/db/sovereign-dbos/,编辑精选,本文提到技术封锁，《基础软件需要什么样的自主可控？》把它落实为一个运维问题：失去外部供应商后，手里的软件还能否在本地部署、编译和继续运行？
+content/misc/internet-winter/index.en.md,7,ai/ai-bubble,/en/ai/ai-bubble/,编辑精选,本文把互联网公司比作宽松货币的蓄水池，《AI 泡沫将如何破裂？》进一步拆开模型用量、定价和算力融资，解释技术仍有人用时估值为何也会下跌。
+content/misc/isd/index.md,1,db/why-learn-database,/db/why-learn-database/,编辑精选,这是“动机”一节引用的原文，作者用记账、体重跟踪等例子解释为什么先亲手建一个应用，再学事务与索引会更容易。
+content/misc/isd/index.md,2,pigsty/v1.0,/pigsty/v1.0/,编辑精选,Pigsty v1.0 把 ISD 与疫情地图并列为自带的数据应用，展示了同一套 PostgreSQL 和 Grafana 工具怎样分别按气象站与国家浏览历史数据。
+content/misc/isd/index.md,3,pg/timescale-install,/pg/timescale-install/,编辑精选,接着文末的压缩实测，这篇从普通表如何变成超表讲起，解释 TimescaleDB 怎样按时间分块，让指定时段的查询只读取相关块。
+content/misc/isd/index.md,4,pg/knn-optimize,/pg/knn-optimize/,编辑精选,拉萨站详情页列出了附近气象站及其距离，这篇用查找最近十家餐馆的 SQL 演示了同类距离排序怎样利用 GiST 索引。
+content/misc/isd/index.md,5,pg/adcode-geodecode,/pg/adcode-geodecode/,编辑精选,本文的辅助表保存了站点坐标和行政边界，这篇用 ST_Contains 演示怎样判断一个点落在哪个行政区，也解释了靠最近的行政中心推断归属为何会出错。
+content/misc/isd/index.md,6,pg/learn-pg-fast,/pg/learn-pg-fast/,编辑精选,作者在这篇入门指南里点名用 ISD 练手，并介绍了怎样克隆实验用的数据库，再请 AI 带着走完项目。
+content/misc/isd/index.md,7,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,气象记录既有观测时间也有站点位置，这篇以 TimescaleDB 和 PostGIS 为例，解释了两种扩展怎样在同一个 PostgreSQL 库里支持时空数据。
+content/misc/isd/index.en.md,1,db/why-learn-database,/en/db/why-learn-database/,编辑精选,这是“动机”一节引用的原文，作者用记账、体重跟踪等例子解释为什么先亲手建一个应用，再学事务与索引会更容易。
+content/misc/isd/index.en.md,2,pigsty/v1.0,/en/pigsty/v1.0/,编辑精选,Pigsty v1.0 把 ISD 与疫情地图并列为自带的数据应用，展示了同一套 PostgreSQL 和 Grafana 工具怎样分别按气象站与国家浏览历史数据。
+content/misc/isd/index.en.md,3,pg/timescale-install,/en/pg/timescale-install/,编辑精选,接着文末的压缩实测，这篇从普通表如何变成超表讲起，解释 TimescaleDB 怎样按时间分块，让指定时段的查询只读取相关块。
+content/misc/isd/index.en.md,4,pg/knn-optimize,/en/pg/knn-optimize/,编辑精选,拉萨站详情页列出了附近气象站及其距离，这篇用查找最近十家餐馆的 SQL 演示了同类距离排序怎样利用 GiST 索引。
+content/misc/isd/index.en.md,5,pg/adcode-geodecode,/en/pg/adcode-geodecode/,编辑精选,本文的辅助表保存了站点坐标和行政边界，这篇用 ST_Contains 演示怎样判断一个点落在哪个行政区，也解释了靠最近的行政中心推断归属为何会出错。
+content/misc/isd/index.en.md,6,pg/learn-pg-fast,/en/pg/learn-pg-fast/,编辑精选,作者在这篇入门指南里点名用 ISD 练手，并介绍了怎样克隆实验用的数据库，再请 AI 带着走完项目。
+content/misc/isd/index.en.md,7,pg/pg-eat-db-world,/en/pg/pg-eat-db-world/,编辑精选,气象记录既有观测时间也有站点位置，这篇以 TimescaleDB 和 PostGIS 为例，解释了两种扩展怎样在同一个 PostgreSQL 库里支持时空数据。
+content/misc/kimi-marketing/index.md,1,ai/ai-writing,/ai/ai-writing/,编辑精选,题外话里作者亲自推荐了这篇，他逐步交代哪些论点由自己定、初稿如何交叉核查，以及最后怎样逐句改回来。
+content/misc/kimi-marketing/index.md,2,ai/claude-fable-impression,/ai/claude-fable-impression/,编辑精选,一条热帖把在五千万行代码库里做一次迁移传成了迁移全部五千万行，文中附上的社区纠错示范了怎样核读模型发布日的惊人战报。
+content/misc/kimi-marketing/index.md,3,ai/end-of-reset-era,/ai/end-of-reset-era/,编辑精选,结尾提到 Codex 用额度重置拉新，这篇追踪每新增一百万用户就重置的活动，还算了重置落在一周中的哪一天对用户最划算。
+content/misc/kimi-marketing/index.md,4,db/car-autopilot-test,/db/car-autopilot-test/,编辑精选,本文说车圈营销透支了测评公信力，那篇从一场封闭高速实测出发，追问数据库和大模型厂商能否也在同样的条件下公开交手。
+content/misc/kimi-marketing/index.md,5,db/bad-mongo,/db/bad-mongo/,编辑精选,把 MongoDB 官网摘用的好话放回 Jepsen 的一致性测试报告里读，可以看到厂商怎样靠挑选引文改变一次评测给人的印象。
+content/misc/kimi-marketing/index.md,6,misc/pigsty-opc,/misc/pigsty-opc/,编辑精选,作者算过给 Pigsty 文档站挂广告能赚多少，也交代了咨询收入怎样覆盖开支，给本文所说的表达自由补上了一笔经济账。
+content/misc/kimi-marketing/index.md,7,misc/wechat-year-2023,/misc/wechat-year-2023/,编辑精选,这份早年的公众号账本分列打赏和平台广告收入，还写到作者怎样处理上门约软文的邀约，适合与本文“不接商单”的自述对读。
+content/misc/kimi-marketing/index.md,8,ai/ai-trust-issue,/ai/ai-trust-issue/,编辑精选,本文靠筛选关注的人辨别信源，那篇又把问题往前推了一步：在衡量发言者的信誉之前，怎样借签名和来源记录确认发言者是谁？
+content/misc/kimi-marketing/index.en.md,1,ai/ai-writing,/en/ai/ai-writing/,编辑精选,题外话里作者亲自推荐了这篇，他逐步交代哪些论点由自己定、初稿如何交叉核查，以及最后怎样逐句改回来。
+content/misc/kimi-marketing/index.en.md,2,ai/claude-fable-impression,/en/ai/claude-fable-impression/,编辑精选,一条热帖把在五千万行代码库里做一次迁移传成了迁移全部五千万行，文中附上的社区纠错示范了怎样核读模型发布日的惊人战报。
+content/misc/kimi-marketing/index.en.md,3,ai/end-of-reset-era,/en/ai/end-of-reset-era/,编辑精选,结尾提到 Codex 用额度重置拉新，这篇追踪每新增一百万用户就重置的活动，还算了重置落在一周中的哪一天对用户最划算。
+content/misc/kimi-marketing/index.en.md,4,db/car-autopilot-test,/en/db/car-autopilot-test/,编辑精选,本文说车圈营销透支了测评公信力，那篇从一场封闭高速实测出发，追问数据库和大模型厂商能否也在同样的条件下公开交手。
+content/misc/kimi-marketing/index.en.md,5,db/bad-mongo,/en/db/bad-mongo/,编辑精选,把 MongoDB 官网摘用的好话放回 Jepsen 的一致性测试报告里读，可以看到厂商怎样靠挑选引文改变一次评测给人的印象。
+content/misc/kimi-marketing/index.en.md,6,misc/pigsty-opc,/en/misc/pigsty-opc/,编辑精选,作者算过给 Pigsty 文档站挂广告能赚多少，也交代了咨询收入怎样覆盖开支，给本文所说的表达自由补上了一笔经济账。
+content/misc/kimi-marketing/index.en.md,7,misc/wechat-year-2023,/misc/wechat-year-2023/,编辑精选,这份早年的公众号账本分列打赏和平台广告收入，还写到作者怎样处理上门约软文的邀约，适合与本文“不接商单”的自述对读。
+content/misc/kimi-marketing/index.en.md,8,ai/ai-trust-issue,/en/ai/ai-trust-issue/,编辑精选,本文靠筛选关注的人辨别信源，那篇又把问题往前推了一步：在衡量发言者的信誉之前，怎样借签名和来源记录确认发言者是谁？
+content/misc/knowledge-hierarchy/index.md,1,misc/learn-knowledge,/misc/learn-knowledge/,编辑精选,作者在五年后的扩写中加了一个反复看“知”字直到认不出它的小实验，让读者亲自体会一个字与其他概念失去联系时，理解会怎样消失。
+content/misc/knowledge-hierarchy/index.md,2,misc/nature-number,/misc/nature-number/,编辑精选,本文说数学大厦是用集合的砖块垒起来的，那篇从数苹果讲到用空集构造自然数，正好演示第一块砖是怎么垒的。
+content/misc/knowledge-hierarchy/index.md,3,ai/tacit-knowledge,/ai/tacit-knowledge/,编辑精选,作者后来写到自己一看 Grafana 仪表盘就觉得不对劲，却很难向人交代判断的来由，给这里所说的“只可意会不可言传”补了一个运维现场的例子。
+content/misc/knowledge-hierarchy/index.md,4,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,本文把程序概括为从输入到输出的一系列映射，那篇接着追问同一个映射为什么有多种算法，以及时间和空间的限制怎样影响选择。
+content/misc/knowledge-hierarchy/index.md,5,misc/2013,/misc/2013/,编辑精选,这篇随笔以大二时认识上的飞跃作结，同年的年终总结记下了钻研离散数学、学习多门编程语言并把它们用起来的经历。
+content/misc/knowledge-hierarchy/index.md,6,misc/math-be-praised,/misc/math-be-praised/,编辑精选,这里写数学家的肺腑之言如何触动后来者，那首诗则写沿着前人开凿的路向上攀爬、透过塔中天窗看见新景象时的感受。
+content/misc/knowledge-hierarchy/index.en.md,1,misc/learn-knowledge,/en/misc/learn-knowledge/,编辑精选,作者在五年后的扩写中加了一个反复看“知”字直到认不出它的小实验，让读者亲自体会一个字与其他概念失去联系时，理解会怎样消失。
+content/misc/knowledge-hierarchy/index.en.md,2,misc/nature-number,/en/misc/nature-number/,编辑精选,本文说数学大厦是用集合的砖块垒起来的，那篇从数苹果讲到用空集构造自然数，正好演示第一块砖是怎么垒的。
+content/misc/knowledge-hierarchy/index.en.md,3,ai/tacit-knowledge,/en/ai/tacit-knowledge/,编辑精选,作者后来写到自己一看 Grafana 仪表盘就觉得不对劲，却很难向人交代判断的来由，给这里所说的“只可意会不可言传”补了一个运维现场的例子。
+content/misc/knowledge-hierarchy/index.en.md,4,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,本文把程序概括为从输入到输出的一系列映射，那篇接着追问同一个映射为什么有多种算法，以及时间和空间的限制怎样影响选择。
+content/misc/knowledge-hierarchy/index.en.md,5,misc/2013,/en/misc/2013/,编辑精选,这篇随笔以大二时认识上的飞跃作结，同年的年终总结记下了钻研离散数学、学习多门编程语言并把它们用起来的经历。
+content/misc/knowledge-hierarchy/index.en.md,6,misc/math-be-praised,/en/misc/math-be-praised/,编辑精选,这里写数学家的肺腑之言如何触动后来者，那首诗则写沿着前人开凿的路向上攀爬、透过塔中天窗看见新景象时的感受。
+content/misc/laptop-soy-sauce/index.md,1,db/davinci-database,/db/davinci-database/,编辑精选,这是文末点名的客户案例，影视飓风的龚锐讲了剪辑师误删达芬奇项目后，团队怎样用 Pigsty 把项目库恢复到误删前。
+content/misc/laptop-soy-sauce/index.md,2,db/dba-meets-frontend,/db/dba-meets-frontend/,编辑精选,酱油事故之后，老冯真把图注里那句用 Next.js 重做文档站的打算付诸实施，这篇交代了他为什么选 Fumadocs，也展示了重做后的页面。
+content/misc/laptop-soy-sauce/index.md,3,misc/amd-yes,/misc/amd-yes/,编辑精选,想知道送修的 M1 Max 后来怎样了，可以接着看老冯走保险换新后，为了给 Pigsty 跑 x86 虚拟机又去挑 AMD 电脑的经过。
+content/misc/laptop-soy-sauce/index.md,4,misc/apple-m5-max,/misc/apple-m5-max/,编辑精选,本文曾拿“撑到换 M6”自我安慰，后来老冯却订了 M5 Max，还列出十几台测试虚拟机、大数据库和并行 Agent 怎样用满旧机的内存。
+content/misc/laptop-soy-sauce/index.md,5,db/me-pro,/db/me-pro/,编辑精选,这次救回数据的是 NAS 上的一份全盘备份，老冯后来专门写了家中哪些数据交给群晖保管、哪些可以放到新装的零刻 NAS 上折腾。
+content/misc/laptop-soy-sauce/index.md,6,cloud/gcp-unisuper,/cloud/gcp-unisuper/,编辑精选,同样是从另一份副本找回数据，UniSuper 连两个地区的备份都随云订阅一起被删，最终靠另一家供应商保存的备份恢复服务。
+content/misc/learn-knowledge/index.md,1,misc/knowledge-hierarchy,/misc/knowledge-hierarchy/,编辑精选,作者在五年前的早稿结尾回忆大二时认识上的飞跃，举出集合、因果律和程序映射的例子，也交代了《数学及其认识》对这套分层的启发。
+content/misc/learn-knowledge/index.md,2,ai/tacit-knowledge,/ai/tacit-knowledge/,编辑精选,一眼看出 Grafana 仪表盘不对劲的 DBA，写操作手册时却只能留下“请根据实际情况酌情处理”，正好说明本文所说的专家直觉有多难言传。
+content/misc/learn-knowledge/index.md,3,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,本文说悟性使人能跨学科类比，那篇拿同一个输入到输出的映射做例子，说明数学关心的正确性怎样与工程关心的资源限制合在一起。
+content/misc/learn-knowledge/index.md,4,pg/learn-pg-fast,/pg/learn-pg-fast/,编辑精选,两篇都讲“师傅领进门，修行在个人”，这篇把后半句落到一个具体练习上：自己搭好 PostgreSQL，再用气象数据做分析。
+content/misc/learn-knowledge/index.md,5,db/ddia-v2,/db/ddia-v2/,编辑精选,作者重读 DDIA 时，从新增的 HNSW 索引想起当初为深入学习数据系统而动手翻译这本书的经历，呼应了本文把翻译也当作学习的方法。
+content/misc/learn-knowledge/index.en.md,1,misc/knowledge-hierarchy,/en/misc/knowledge-hierarchy/,编辑精选,作者在五年前的早稿结尾回忆大二时认识上的飞跃，举出集合、因果律和程序映射的例子，也交代了《数学及其认识》对这套分层的启发。
+content/misc/learn-knowledge/index.en.md,2,ai/tacit-knowledge,/en/ai/tacit-knowledge/,编辑精选,一眼看出 Grafana 仪表盘不对劲的 DBA，写操作手册时却只能留下“请根据实际情况酌情处理”，正好说明本文所说的专家直觉有多难言传。
+content/misc/learn-knowledge/index.en.md,3,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,本文说悟性使人能跨学科类比，那篇拿同一个输入到输出的映射做例子，说明数学关心的正确性怎样与工程关心的资源限制合在一起。
+content/misc/learn-knowledge/index.en.md,4,pg/learn-pg-fast,/en/pg/learn-pg-fast/,编辑精选,两篇都讲“师傅领进门，修行在个人”，这篇把后半句落到一个具体练习上：自己搭好 PostgreSQL，再用气象数据做分析。
+content/misc/learn-knowledge/index.en.md,5,db/ddia-v2,/en/db/ddia-v2/,编辑精选,作者重读 DDIA 时，从新增的 HNSW 索引想起当初为深入学习数据系统而动手翻译这本书的经历，呼应了本文把翻译也当作学习的方法。
+content/misc/linus-russia-maintainers/index.md,1,db/linus-ban-ru,/db/linus-ban-ru/,编辑精选,这是次日直接回引本文的续篇，录有 Linus 的完整回信，可以逐段对照他怎样谈制裁、匿名账户和撤销补丁的请求。
+content/misc/linus-russia-maintainers/index.md,2,misc/bcachefs-linus,/misc/bcachefs-linus/,编辑精选,bcachefs 维护者在合并窗口关闭后提交新功能，Linus 收下了这次补丁，却提出今后分道扬镳，可接着看另一场邮件争执如何影响维护关系。
+content/misc/linus-russia-maintainers/index.md,3,db/sovereign-dbos,/db/sovereign-dbos/,编辑精选,文章把开头调侃的“自主可控”拆成几个可以验证的问题，包括遭遇制裁时能否离线部署、上游脱钩后谁能继续修缺陷。
+content/misc/linus-russia-maintainers/index.md,4,cloud/wordpress-drama,/cloud/wordpress-drama/,编辑精选,WordPress 围绕 WP Engine 的贡献起争执后，连 ACF 插件在官方目录里的位置也被分叉接管，可与 Linux 维护者名单的去留对照。
+content/misc/linus-russia-maintainers/index.md,5,pg/china-pg-contribution,/pg/china-pg-contribution/,编辑精选,末段提到企业在内核项目刷 KPI，这篇则逐项翻查 PostgreSQL 的贡献者名单，区分获得版本署名、担任主要贡献者和长期主导生态项目。
+content/misc/math-be-praised/index.md,1,misc/knowledge-hierarchy,/misc/knowledge-hierarchy/,编辑精选,诗里没有说象牙塔用什么砌成，作者在《论认识的层次》里把集合比作数学大厦的砖块，也写下了自己读到前人数学感言时的震动。
+content/misc/math-be-praised/index.md,2,misc/nature-number,/misc/nature-number/,编辑精选,从手边的苹果一直追问到怎样用空集定义零、怎样构造下一个数，正好可以跟着作者从诗里的“直观大地”向下凿一回。
+content/misc/math-be-praised/index.md,3,misc/2014,/misc/2014/,编辑精选,这首诗写于四月，作者在同年的回顾里记下那个春天如何泡在图书馆，读微积分、线性代数、概率论和统计学。
+content/misc/math-be-praised/index.md,4,ai/linear-algebra,/ai/linear-algebra/,编辑精选,把矩阵看作空间变换之后，矩阵乘法的结合律就成了按同一顺序做三次变换，这是从几何直观看懂代数定律的一例。
+content/misc/math-be-praised/index.md,5,ai/info-entropy,/ai/info-entropy/,编辑精选,读到“负熵的火花”若想弄明白信息论里的熵，可以看作者怎样从常见字母用短码的直觉，一步步算出平均编码长度。
+content/misc/math-be-praised/index.md,6,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,诗里一笔带过的“演绎”，在这篇写于次月的课程论文中落实为一个问题：前提 A 是否成立，与从 A 推到 B 的过程是否正确，有什么区别？
+content/misc/math-be-praised/index.md,7,ai/probability-intro,/ai/probability-intro/,编辑精选,想看一座理论殿堂如何从地基搭起，可以跟着这份笔记把事件写成样本点的集合，再看缩小样本空间后，条件概率为什么仍满足同样的三条公理。
+content/misc/math-be-praised/index.en.md,1,misc/knowledge-hierarchy,/en/misc/knowledge-hierarchy/,编辑精选,诗里没有说象牙塔用什么砌成，作者在《论认识的层次》里把集合比作数学大厦的砖块，也写下了自己读到前人数学感言时的震动。
+content/misc/math-be-praised/index.en.md,2,misc/nature-number,/en/misc/nature-number/,编辑精选,从手边的苹果一直追问到怎样用空集定义零、怎样构造下一个数，正好可以跟着作者从诗里的“直观大地”向下凿一回。
+content/misc/math-be-praised/index.en.md,3,misc/2014,/en/misc/2014/,编辑精选,这首诗写于四月，作者在同年的回顾里记下那个春天如何泡在图书馆，读微积分、线性代数、概率论和统计学。
+content/misc/math-be-praised/index.en.md,4,ai/linear-algebra,/en/ai/linear-algebra/,编辑精选,把矩阵看作空间变换之后，矩阵乘法的结合律就成了按同一顺序做三次变换，这是从几何直观看懂代数定律的一例。
+content/misc/math-be-praised/index.en.md,5,ai/info-entropy,/en/ai/info-entropy/,编辑精选,读到“负熵的火花”若想弄明白信息论里的熵，可以看作者怎样从常见字母用短码的直觉，一步步算出平均编码长度。
+content/misc/math-be-praised/index.en.md,6,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,诗里一笔带过的“演绎”，在这篇写于次月的课程论文中落实为一个问题：前提 A 是否成立，与从 A 推到 B 的过程是否正确，有什么区别？
+content/misc/math-be-praised/index.en.md,7,ai/probability-intro,/en/ai/probability-intro/,编辑精选,想看一座理论殿堂如何从地基搭起，可以跟着这份笔记把事件写成样本点的集合，再看缩小样本空间后，条件概率为什么仍满足同样的三条公理。
+content/misc/modb-interview-vonng/index.md,1,misc/entrepreneur-vs-rds,/misc/entrepreneur-vs-rds/,作者手写,开源中国的另一次访谈补上了 Pigsty 创业前的一段经历，从在苹果演示数据库高可用的沙箱，讲到管理数百套 PG 时写出的自动化工具。
+content/misc/modb-interview-vonng/index.md,2,pigsty/better-rds-alternative,/pigsty/better-rds-alternative/,作者手写,访谈中几句话介绍 Pigsty，这份演讲展开它怎样交付监控、备份和故障切换，回答托管 RDS 之外需要自己搭什么。
+content/misc/modb-interview-vonng/index.md,3,pg/pg-is-no1,/pg/pg-is-no1/,作者手写,想弄清辩论里的“最流行”怎么量出来，可以看作者怎样从问卷的两个复选框区分使用、喜爱和需求，又怎样比较两年的专业开发者样本。
+content/misc/modb-interview-vonng/index.md,4,pg/mysql-pg-live-drama,/pg/mysql-pg-live-drama/,作者手写,第四问谈到辩手临场追问 P5 履历，冯若航在直播后的复盘里交代了争论的起因，也摆出了他原本准备讨论的开发者调查数据。
+content/misc/modb-interview-vonng/index.md,5,cloud/debris,/cloud/debris/,作者手写,第五问建议企业重算云账单，这组文章把算力、块存储与 RDS 拆开计价，还列出了自购服务器按五年摊销的对照账。
+content/misc/modb-interview-vonng/index.md,6,db/sovereign-dbos,/db/sovereign-dbos/,作者手写,第六问区分运维自主和内核自研，专文用一个需要许可证文件才能运行的数据库说明，供应商一旦停业，用户可能失去哪项能力。
+content/misc/modb-interview-vonng/index.md,7,db/distributive-bullshit,/db/distributive-bullshit/,作者手写,第七问建议单机装得下就别急着做分布式，这篇把单块 SSD 的随机读写进步与跨节点请求的网络往返开销放在一起权衡。
+content/misc/modb-interview-vonng/index.md,8,db/rethink,/db/rethink/,作者手写,作者在访谈中反对脱离需求追求“分布式”，这篇交代技术反思录为何从重新计算成本和收益开始。
+content/misc/modb-interview-vonng/index.md,9,cloud/no-dba-bullshit,/cloud/no-dba-bullshit/,作者手写,第八问说 DBA 是从故障里磨出来的，作者在这篇回忆自己写的系统无人愿意接手、只得亲自值守的经历，解释了他为何开始看重稳定性。
+content/misc/modb-interview-vonng/index.md,10,db/why-learn-database,/db/why-learn-database/,作者手写,访谈末尾给学习数据库的人提建议，这篇通过日常应用的建模、访问与存储问题解释原理课能帮上什么忙。
+content/misc/modb-interview-vonng/index.md,11,pg/geoip,/pg/geoip/,编辑精选,末问点名 IP 地理查询作为练习，这篇从两个地址边界的开闭问题入手，示范怎样自定义范围类型并用排斥约束挡住重叠的地址段。
+content/misc/modb-interview-vonng/index.en.md,1,pg/mysql-pg-live-drama,/pg/mysql-pg-live-drama/,编辑精选,第四问谈到辩手临场追问 P5 履历，冯若航在直播后的复盘里交代了争论的起因，也摆出了他原本准备讨论的开发者调查数据。
+content/misc/modb-interview-vonng/index.en.md,2,misc/entrepreneur-vs-rds,/en/misc/entrepreneur-vs-rds/,编辑精选,开源中国的另一次访谈补上了 Pigsty 创业前的一段经历，从在苹果演示数据库高可用的沙箱，讲到管理数百套 PG 时写出的自动化工具。
+content/misc/modb-interview-vonng/index.en.md,3,pg/pg-is-no1,/en/pg/pg-is-no1/,编辑精选,想弄清辩论里的“最流行”怎么量出来，可以看作者怎样从问卷的两个复选框区分使用、喜爱和需求，又怎样比较两年的专业开发者样本。
+content/misc/modb-interview-vonng/index.en.md,4,cloud/debris,/en/cloud/debris/,编辑精选,第五问建议企业重算云账单，这组文章把算力、块存储与 RDS 拆开计价，还列出了自购服务器按五年摊销的对照账。
+content/misc/modb-interview-vonng/index.en.md,5,db/sovereign-dbos,/en/db/sovereign-dbos/,编辑精选,第六问区分运维自主和内核自研，专文用一个需要许可证文件才能运行的数据库说明，供应商一旦停业，用户可能失去哪项能力。
+content/misc/modb-interview-vonng/index.en.md,6,db/distributive-bullshit,/en/db/distributive-bullshit/,编辑精选,第七问建议单机装得下就别急着做分布式，这篇把单块 SSD 的随机读写进步与跨节点请求的网络往返开销放在一起权衡。
+content/misc/modb-interview-vonng/index.en.md,7,cloud/no-dba-bullshit,/en/cloud/no-dba-bullshit/,编辑精选,第八问说 DBA 是从故障里磨出来的，作者在这篇回忆自己写的系统无人愿意接手、只得亲自值守的经历，解释了他为何开始看重稳定性。
+content/misc/modb-interview-vonng/index.en.md,8,pg/geoip,/en/pg/geoip/,编辑精选,末问点名 IP 地理查询作为练习，这篇从两个地址边界的开闭问题入手，示范怎样自定义范围类型并用排斥约束挡住重叠的地址段。
+content/misc/nature-number/index.md,1,misc/character-encoding,/misc/character-encoding/,编辑精选,本文问为什么自然数一定要写成十进制，《理解字符编码》把同一个数 42 编为 00101010，再从位串解回 42，具体区分了数和数的写法。
+content/misc/nature-number/index.md,2,misc/knowledge-hierarchy,/misc/knowledge-hierarchy/,编辑精选,作者在谈数学学习时把集合称为垒起数学大厦的砖块，又特别提到序关系，恰好接着本文用集合包含关系比较两个自然数的例子读下去。
+content/misc/nature-number/index.md,3,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,本文列出字母表、公理和推理规则后追问它们究竟定义了什么，《论计算思维》专门讨论形式化与公理各自的作用，以及怎样按规则从公理推出结论。
+content/misc/nature-number/index.md,4,ai/probability-intro,/ai/probability-intro/,编辑精选,看过空集怎样表示零，可以再看概率论怎样用空集表示不可能事件、用子集关系表示事件间的蕴涵。
+content/misc/nature-number/index.md,5,misc/math-be-praised,/misc/math-be-praised/,编辑精选,本文结尾感叹集合定义里的秩序之美，《赞美数学》把追寻统一理论的数学家写成在塔里向上、向下开凿的人，接续了这份感慨。
+content/misc/nature-number/index.en.md,1,misc/character-encoding,/en/misc/character-encoding/,编辑精选,本文问为什么自然数一定要写成十进制，《理解字符编码》把同一个数 42 编为 00101010，再从位串解回 42，具体区分了数和数的写法。
+content/misc/nature-number/index.en.md,2,misc/knowledge-hierarchy,/en/misc/knowledge-hierarchy/,编辑精选,作者在谈数学学习时把集合称为垒起数学大厦的砖块，又特别提到序关系，恰好接着本文用集合包含关系比较两个自然数的例子读下去。
+content/misc/nature-number/index.en.md,3,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,本文列出字母表、公理和推理规则后追问它们究竟定义了什么，《论计算思维》专门讨论形式化与公理各自的作用，以及怎样按规则从公理推出结论。
+content/misc/nature-number/index.en.md,4,ai/probability-intro,/en/ai/probability-intro/,编辑精选,看过空集怎样表示零，可以再看概率论怎样用空集表示不可能事件、用子集关系表示事件间的蕴涵。
+content/misc/nature-number/index.en.md,5,misc/math-be-praised,/en/misc/math-be-praised/,编辑精选,本文结尾感叹集合定义里的秩序之美，《赞美数学》把追寻统一理论的数学家写成在塔里向上、向下开凿的人，接续了这份感慨。
+content/misc/on-love/index.md,1,misc/values-views,/misc/values-views/,编辑精选,《世界观、价值观、人生观》解释了作者自己所说的三观，还专门追问处事的方法究竟由世界观单独决定，还是由三观共同决定。
+content/misc/on-love/index.md,2,misc/2023,/misc/2023/,编辑精选,写下“恋爱与婚姻是两个不同阶段”十一年后，作者在年度总结里记下了两人相恋两年后领证、把婚宴留到来年的决定。
+content/misc/on-love/index.md,3,misc/sanlitun-lujiazui,/misc/sanlitun-lujiazui/,编辑精选,本文用两家有几套房来谈婚姻的物质基础，搬家记则写夫妻俩卖掉北京的房子，在上海把新家租在妻子单位旁边。
+content/misc/on-love/index.md,4,misc/year-28,/misc/year-28/,编辑精选,本文将能理解彼此、又有共同理想的人称为知己，作者在二十八岁生日回顾中写到，他在乌孙古道上就遇见了这样一位能一起立下目标的朋友。
+content/misc/on-love/index.md,5,misc/2025,/misc/2025/,编辑精选,说到共同的人生理想，作者后来在行业变化最忙的时候，趁爱人换工作的间隙一起自驾新疆和川西，也写下了这段时间为什么值得留给彼此。
+content/misc/on-love/index.en.md,1,misc/values-views,/en/misc/values-views/,编辑精选,《世界观、价值观、人生观》解释了作者自己所说的三观，还专门追问处事的方法究竟由世界观单独决定，还是由三观共同决定。
+content/misc/on-love/index.en.md,2,misc/2023,/en/misc/2023/,编辑精选,写下“恋爱与婚姻是两个不同阶段”十一年后，作者在年度总结里记下了两人相恋两年后领证、把婚宴留到来年的决定。
+content/misc/on-love/index.en.md,3,misc/sanlitun-lujiazui,/misc/sanlitun-lujiazui/,编辑精选,本文用两家有几套房来谈婚姻的物质基础，搬家记则写夫妻俩卖掉北京的房子，在上海把新家租在妻子单位旁边。
+content/misc/on-love/index.en.md,4,misc/year-28,/en/misc/year-28/,编辑精选,本文将能理解彼此、又有共同理想的人称为知己，作者在二十八岁生日回顾中写到，他在乌孙古道上就遇见了这样一位能一起立下目标的朋友。
+content/misc/on-love/index.en.md,5,misc/2025,/en/misc/2025/,编辑精选,说到共同的人生理想，作者后来在行业变化最忙的时候，趁爱人换工作的间隙一起自驾新疆和川西，也写下了这段时间为什么值得留给彼此。
+content/misc/packaging-skill/index.md,1,db/pg-in-docker,/db/pg-in-docker/,编辑精选,作者在 Docker 一节手工推荐了这篇，其中给 PostGIS 加包的例子讲清了为什么要改 Dockerfile、重建镜像，以及多个自带扩展的镜像为什么难以合用。
+content/misc/packaging-skill/index.md,2,db/db-in-k8s,/db/db-in-k8s/,编辑精选,紧接 Docker 一节的第二篇手工推荐沿着部署问题再走一步，解释 PostgreSQL 用本地 NVMe 时为什么会绑在节点上，改用网络卷又有什么代价。
+content/misc/packaging-skill/index.md,3,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,这里展开了作者把 Supabase 的十几个扩展做成通用仓库的做法，比较现场编译、分发镜像和用系统包管理器安装签名二进制包。
+content/misc/packaging-skill/index.md,4,db/supabase,/db/supabase/,编辑精选,自建指南逐项列出 pg_graphql、pgjwt 等扩展的用途和供包方，可以查到当初驱使作者亲自打包的具体依赖。
+content/misc/packaging-skill/index.md,5,pg/pg-mirror-pigsty,/pg/pg-mirror-pigsty/,编辑精选,本文提到的 PGDG 镜像停更在这里有逐站时间戳，可以看到同步通道关闭后哪些站还在手动更新，以及 Pigsty 为什么要另建 APT 和 YUM 镜像。
+content/misc/packaging-skill/index.md,6,cloud/kubesphere-rugpull,/cloud/kubesphere-rugpull/,编辑精选,KubeSphere 撤下镜像后，运维人员先遇到部署脚本拉取失败，随后连节点也无法更新，具体说明了源码还在时用户会在哪里被卡住。
+content/misc/packaging-skill/index.md,7,db/sow,/db/sow/,编辑精选,本文写到如何构建数万个 RPM 和 DEB，SOW 接着处理包构建完之后的问题，包括制品去重和发布时怎样避免用户读到新旧混杂的索引。
+content/misc/pigsty-opc/index.md,1,ai/agent-traffic-100x,/ai/agent-traffic-100x/,编辑精选,五月的复盘接着追问谁在读文档，作者对照 Google Analytics、请求路径和 User-Agent，区分了真人访客、搜索爬虫和执行任务的 Agent。
+content/misc/pigsty-opc/index.md,2,pigsty/star-5000,/pigsty/star-5000/,编辑精选,三月还差一点的 5000 颗星在四月过了线，作者列出当日各发行版的星数，解释了为什么他更看重 Pigsty 在 Linux 原生路线上的位置。
+content/misc/pigsty-opc/index.md,3,pg/pigsty-relicense,/pg/pigsty-relicense/,编辑精选,一个云厂商替客户部署 Pigsty、遇到问题再找作者付费支持的例子，说明了放宽许可证后咨询收入是怎么来的。
+content/misc/pigsty-opc/index.md,4,misc/entrepreneur-vs-rds,/misc/entrepreneur-vs-rds/,编辑精选,这篇创业初期的访谈追溯了那个自用小项目的来历，从演示高可用的沙箱，讲到作者如何把管理数百套 PostgreSQL 时的重复劳动做成软件。
+content/misc/pigsty-opc/index.md,5,ai/yield-with-agents,/ai/yield-with-agents/,编辑精选,本文说 AI 让一个人能干团队的活，后来的月度盘点逐项列出 Pigsty 新模块和软件仓库工具，也交代了哪些已经交付、哪些还在试用。
+content/misc/pigsty-opc/index.md,6,pigsty/website-launch,/pigsty/website-launch/,编辑精选,文档站刚上线时，作者曾逐个给几十个监控面板截图配文，再用 DeepL 起草英文版，记录了全球读者到来之前的那部分工作。
+content/misc/pigsty-opc/index.en.md,1,ai/agent-traffic-100x,/en/ai/agent-traffic-100x/,编辑精选,五月的复盘接着追问谁在读文档，作者对照 Google Analytics、请求路径和 User-Agent，区分了真人访客、搜索爬虫和执行任务的 Agent。
+content/misc/pigsty-opc/index.en.md,2,pigsty/star-5000,/en/pigsty/star-5000/,编辑精选,三月还差一点的 5000 颗星在四月过了线，作者列出当日各发行版的星数，解释了为什么他更看重 Pigsty 在 Linux 原生路线上的位置。
+content/misc/pigsty-opc/index.en.md,3,pg/pigsty-relicense,/en/pg/pigsty-relicense/,编辑精选,一个云厂商替客户部署 Pigsty、遇到问题再找作者付费支持的例子，说明了放宽许可证后咨询收入是怎么来的。
+content/misc/pigsty-opc/index.en.md,4,misc/entrepreneur-vs-rds,/en/misc/entrepreneur-vs-rds/,编辑精选,这篇创业初期的访谈追溯了那个自用小项目的来历，从演示高可用的沙箱，讲到作者如何把管理数百套 PostgreSQL 时的重复劳动做成软件。
+content/misc/pigsty-opc/index.en.md,5,ai/yield-with-agents,/en/ai/yield-with-agents/,编辑精选,本文说 AI 让一个人能干团队的活，后来的月度盘点逐项列出 Pigsty 新模块和软件仓库工具，也交代了哪些已经交付、哪些还在试用。
+content/misc/pigsty-opc/index.en.md,6,pigsty/website-launch,/pigsty/website-launch/,编辑精选,文档站刚上线时，作者曾逐个给几十个监控面板截图配文，再用 DeepL 起草英文版，记录了全球读者到来之前的那部分工作。
+content/misc/reverie/index.md,1,misc/internet-sorrow,/misc/internet-sorrow/,编辑精选,本文列出的四条互联网风险在《互联网之殇》中逐条展开，其中用支付宝替代收银员解释了提高效率为何会与保就业发生冲突。
+content/misc/reverie/index.md,2,misc/internet-winter,/misc/internet-winter/,编辑精选,《互联网之冬》收录了知乎员工接到裁员通知的经过和公司的回应，给本文所说的企业“过冬模式”补上了当事人的视角。
+content/misc/reverie/index.md,3,misc/sanlitun-lujiazui,/misc/sanlitun-lujiazui/,编辑精选,作者后来坦言，自己虽早已看空房价，却在 2022 年买入北京住房、最终亏损卖出，这段经历值得与本文开头的“选择要比努力重要”对读。
+content/misc/reverie/index.md,4,misc/internet-understand,/misc/internet-understand/,编辑精选,《理解互联网》从应届生薪资和平台掌握的数据谈互联网如何成批造就中产，解释了作者为何把程序员的高薪看成时代红利。
+content/misc/reverie/index.md,5,db/sovereign-dbos,/db/sovereign-dbos/,编辑精选,沿着本文对技术封锁的担心，这篇用数据库的联网授权举例，追问断网或供应商退出后，已经部署的系统还能运行多久。
+content/misc/reverie/index.md,6,pg/pg-mirror-pigsty,/pg/pg-mirror-pigsty/,编辑精选,PGDG 关闭 FTP 和 rsync 同步后，多家镜像站的软件包停在旧版本，具体展示了开源代码仍在、下游却拿不到及时更新的情形。
+content/misc/reverie/index.en.md,1,misc/internet-sorrow,/en/misc/internet-sorrow/,编辑精选,本文列出的四条互联网风险在《互联网之殇》中逐条展开，其中用支付宝替代收银员解释了提高效率为何会与保就业发生冲突。
+content/misc/reverie/index.en.md,2,misc/internet-winter,/en/misc/internet-winter/,编辑精选,《互联网之冬》收录了知乎员工接到裁员通知的经过和公司的回应，给本文所说的企业“过冬模式”补上了当事人的视角。
+content/misc/reverie/index.en.md,3,misc/sanlitun-lujiazui,/misc/sanlitun-lujiazui/,编辑精选,作者后来坦言，自己虽早已看空房价，却在 2022 年买入北京住房、最终亏损卖出，这段经历值得与本文开头的“选择要比努力重要”对读。
+content/misc/reverie/index.en.md,4,misc/internet-understand,/en/misc/internet-understand/,编辑精选,《理解互联网》从应届生薪资和平台掌握的数据谈互联网如何成批造就中产，解释了作者为何把程序员的高薪看成时代红利。
+content/misc/reverie/index.en.md,5,db/sovereign-dbos,/en/db/sovereign-dbos/,编辑精选,沿着本文对技术封锁的担心，这篇用数据库的联网授权举例，追问断网或供应商退出后，已经部署的系统还能运行多久。
+content/misc/reverie/index.en.md,6,pg/pg-mirror-pigsty,/en/pg/pg-mirror-pigsty/,编辑精选,PGDG 关闭 FTP 和 rsync 同步后，多家镜像站的软件包停在旧版本，具体展示了开源代码仍在、下游却拿不到及时更新的情形。
+content/misc/sanlitun-lujiazui/index.md,1,trip/20250514-montreal-notes,/trip/20250514-montreal-notes/,编辑精选,搬家前那趟蒙特利尔之行有一篇现场手记，老冯在 PG 扩展日讲了自己为什么要给 PostgreSQL 做扩展仓库和包管理器。
+content/misc/sanlitun-lujiazui/index.md,2,trip/20240726-jasper-fire,/trip/20240726-jasper-fire/,编辑精选,老冯刚从贾斯帕回来一个月，就看到住过的小镇遭遇山火的消息，读来更能体会他为什么不愿把想做的事都留给以后。
+content/misc/sanlitun-lujiazui/index.md,3,trip/huangshan,/trip/huangshan/,编辑精选,搬家时说想多出门走走，后来他真带着家人从上海开到了皖南，在宏村看稻田、吃毛豆腐。
+content/misc/sanlitun-lujiazui/index.md,4,misc/entrepreneur-vs-rds,/misc/entrepreneur-vs-rds/,编辑精选,搬家文里两单 Pigsty 订阅就能付房租，这篇访谈讲清了客户为什么愿意为开源数据库的生产支持付钱。
+content/misc/sanlitun-lujiazui/index.md,5,trip/montreal-impression,/trip/montreal-impression/,编辑精选,算过陆家嘴的租售账后，可以接着看老冯怎么算蒙特利尔的住房账：除了挂牌价，他还把地税和通勤算了进去。
+content/misc/sanlitun-lujiazui/index.md,6,misc/year-28,/misc/year-28/,编辑精选,要理解结尾那句不能天天窝在家里写代码，可以回看他腿脚受伤后靠编程和游戏熬日子、康复后却迟迟没恢复锻炼的经历。
+content/misc/site-renovation/index.md,1,misc/capslock,/misc/capslock/,编辑精选,作者在改键方案一节亲自推荐了这篇，里面用 HJKL 演示同一组按键怎样兼做光标移动、选词和鼠标导航。
+content/misc/site-renovation/index.md,2,db/ddia-v2,/db/ddia-v2/,编辑精选,本文刚开好 DDIA 第二版的翻译分支，六天后的这篇就交代了前十章怎样借助术语表逐段翻译，再用 Hugo 和 Hextra 排成网页版。
+content/misc/site-renovation/index.md,3,pg/pg-ext-catalog-464,/pg/pg-ext-catalog-464/,编辑精选,本文因构建太慢而拆出的扩展目录，到了第五版又用 Hugo 和 Docsy 并回 Pigsty 主站，还把扩展的 README 放进了详情页。
+content/misc/site-renovation/index.md,4,db/oink-release,/db/oink-release/,编辑精选,读完本文对 Hugo 构建速度和 Fumadocs 阅读体验的取舍，可以接着看作者怎样用一个 Hugo 主题把两者结合起来。
+content/misc/site-renovation/index.md,5,pigsty/v3.6,/pigsty/v3.6/,编辑精选,本文提到的 Pigsty v3.6 发布说明记录了新文档站上线时的进度，当时英文版已基本完成，中文版还在翻译。
+content/misc/site-renovation/index.md,6,pigsty/website-launch,/pigsty/website-launch/,编辑精选,初代 Pigsty 文档站的上线记回顾了用 Docsy 搭首页、给几十个监控面板逐一截图配文，以及借助 DeepL 制作英文版的经过。
+content/misc/site-renovation/index.md,7,pg/pig,/pg/pig/,编辑精选,本文给 pig 单开了文档站，包管理器的发布文章则用安装 pg_duckdb 的例子演示了怎样添加软件仓库、为当前 PostgreSQL 版本装扩展。
+content/misc/sort-algorithm/index.md,1,db/poker-24,/db/poker-24/,编辑精选,24 点查询的同一份执行计划里，566 条答案用内存快排，百万手牌落盘排序，两路有序结果再做归并连接。
+content/misc/sort-algorithm/index.md,2,pg/collate,/pg/collate/,编辑精选,同样七个汉字按码位和按拼音会排出两种次序，随后用 150 万个应用名测出更换字符串比较规则的代价。
+content/misc/sort-algorithm/index.md,3,pg/fuzzymatch,/pg/fuzzymatch/,编辑精选,搜索“支付宝”的执行计划先用索引筛出候选，再用快排按相似度排列结果，可以看到排序键是怎样从应用需求里定下来的。
+content/misc/sort-algorithm/index.md,4,pg/knn-optimize,/pg/knn-optimize/,编辑精选,寻找最近的十家餐馆时，逐条算距离再排序要处理整张表，文中逐步改用范围筛选和空间索引，展示了怎样减少参与排序的记录。
+content/misc/sort-algorithm/index.md,5,pg/pipeline-intro,/pg/pipeline-intro/,编辑精选,计数排序一节用百分位解释元素的秩，这篇则按小时和项目分组，用维基页面的访问量计算第 99 百分位。
+content/misc/sort-algorithm/index.en.md,1,db/poker-24,/en/db/poker-24/,编辑精选,24 点查询的同一份执行计划里，566 条答案用内存快排，百万手牌落盘排序，两路有序结果再做归并连接。
+content/misc/sort-algorithm/index.en.md,2,pg/collate,/en/pg/collate/,编辑精选,同样七个汉字按码位和按拼音会排出两种次序，随后用 150 万个应用名测出更换字符串比较规则的代价。
+content/misc/sort-algorithm/index.en.md,3,pg/fuzzymatch,/en/pg/fuzzymatch/,编辑精选,搜索“支付宝”的执行计划先用索引筛出候选，再用快排按相似度排列结果，可以看到排序键是怎样从应用需求里定下来的。
+content/misc/sort-algorithm/index.en.md,4,pg/knn-optimize,/en/pg/knn-optimize/,编辑精选,寻找最近的十家餐馆时，逐条算距离再排序要处理整张表，文中逐步改用范围筛选和空间索引，展示了怎样减少参与排序的记录。
+content/misc/sort-algorithm/index.en.md,5,pg/pipeline-intro,/en/pg/pipeline-intro/,编辑精选,计数排序一节用百分位解释元素的秩，这篇则按小时和项目分组，用维基页面的访问量计算第 99 百分位。
+content/misc/tag-taxonomy/index.md,1,misc/cn-admin-division,/misc/cn-admin-division/,编辑精选,沿着文中的省市枚举字典往下读，可以看到实际区划代码的各个数位怎样表示省、地、县、乡几个层级。
+content/misc/tag-taxonomy/index.md,2,pg/adcode-geodecode,/pg/adcode-geodecode/,编辑精选,本文用城市代码解释枚举，这篇接着讲代码的来源，演示如何用行政边界多边形把一个经纬度点归到相应区县。
+content/misc/tag-taxonomy/index.md,3,pg/pg-recsys,/pg/pg-recsys/,编辑精选,本文用权值表达喜好，这篇从浏览、收藏和购买记录算出用户对物品的评分，再用它给看过某些电影的人推荐下一部。
+content/misc/tag-taxonomy/index.md,4,pg/pgext-pedia,/pg/pgext-pedia/,编辑精选,读过固有属性与用途分类的区别，可以看看扩展目录怎样分别记录预加载要求、依赖关系和供读者浏览的功能类别。
+content/misc/tag-taxonomy/index.md,5,pg/notify-trigger-based-repl,/pg/notify-trigger-based-repl/,编辑精选,分类项或枚举字典改过以后，读旧缓存的应用怎样跟上变化，这篇给出了用行级触发器和 LISTEN/NOTIFY 同步记录的做法。
+content/misc/tag-taxonomy/index.md,6,pg/audit-change,/pg/audit-change/,编辑精选,若要追查一个分类项何时改名、谁改了它，这篇的审计表与触发器展示了如何同时保存修改者和行的前后值。
+content/misc/tag-taxonomy/index.en.md,1,misc/cn-admin-division,/en/misc/cn-admin-division/,编辑精选,沿着文中的省市枚举字典往下读，可以看到实际区划代码的各个数位怎样表示省、地、县、乡几个层级。
+content/misc/tag-taxonomy/index.en.md,2,pg/adcode-geodecode,/en/pg/adcode-geodecode/,编辑精选,本文用城市代码解释枚举，这篇接着讲代码的来源，演示如何用行政边界多边形把一个经纬度点归到相应区县。
+content/misc/tag-taxonomy/index.en.md,3,pg/pg-recsys,/en/pg/pg-recsys/,编辑精选,本文用权值表达喜好，这篇从浏览、收藏和购买记录算出用户对物品的评分，再用它给看过某些电影的人推荐下一部。
+content/misc/tag-taxonomy/index.en.md,4,pg/pgext-pedia,/pg/pgext-pedia/,编辑精选,读过固有属性与用途分类的区别，可以看看扩展目录怎样分别记录预加载要求、依赖关系和供读者浏览的功能类别。
+content/misc/tag-taxonomy/index.en.md,5,pg/notify-trigger-based-repl,/en/pg/notify-trigger-based-repl/,编辑精选,分类项或枚举字典改过以后，读旧缓存的应用怎样跟上变化，这篇给出了用行级触发器和 LISTEN/NOTIFY 同步记录的做法。
+content/misc/tag-taxonomy/index.en.md,6,pg/audit-change,/en/pg/audit-change/,编辑精选,若要追查一个分类项何时改名、谁改了它，这篇的审计表与触发器展示了如何同时保存修改者和行的前后值。
+content/misc/values-views/index.md,1,misc/2013,/misc/2013/,编辑精选,同年年底，作者再次写到自己确立了三观，并用专业课成绩、在实验室打地铺的两个月和坚持戒网游的经历，交代了这份自信从何而来。
+content/misc/values-views/index.md,2,misc/on-love,/misc/on-love/,编辑精选,本文把三观与方法论列为个人行动的依据，《爱情观》把同一套想法放进亲密关系，追问两个人该在何处磨合、又该怎样认清彼此的底线。
+content/misc/values-views/index.md,3,misc/knowledge-hierarchy,/misc/knowledge-hierarchy/,编辑精选,本文从数学的序关系谈到自然界的秩序，《论认识的层次》接着用熵、因果律和最小作用量原理举例，说明作者怎样把不同学科的知识联系起来。
+content/misc/values-views/index.md,4,misc/2014,/misc/2014/,编辑精选,本文说掌握学习方法能事半功倍，次年的总结给出了具体做法：遇到读了两三章就卡住的大部头，先通读全书，再梳理概念之间的联系，最后做习题。
+content/misc/values-views/index.md,5,misc/computataional-thinking,/misc/computataional-thinking/,编辑精选,这里说定义问题比解题更难，《论计算思维》把这个区别落实到建模过程，分别讨论怎样界定条件、求解模型，以及怎样把答案解释回原问题。
+content/misc/values-views/index.md,6,misc/math-be-praised,/misc/math-be-praised/,编辑精选,本文写到学习数学所带来的精神享受，《赞美数学》把这种感受写成一首诗：后人沿前人凿出的路攀爬，偶然从塔上的天窗看见光。
+content/misc/values-views/index.en.md,1,misc/2013,/en/misc/2013/,编辑精选,同年年底，作者再次写到自己确立了三观，并用专业课成绩、在实验室打地铺的两个月和坚持戒网游的经历，交代了这份自信从何而来。
+content/misc/values-views/index.en.md,2,misc/on-love,/en/misc/on-love/,编辑精选,本文把三观与方法论列为个人行动的依据，《爱情观》把同一套想法放进亲密关系，追问两个人该在何处磨合、又该怎样认清彼此的底线。
+content/misc/values-views/index.en.md,3,misc/knowledge-hierarchy,/en/misc/knowledge-hierarchy/,编辑精选,本文从数学的序关系谈到自然界的秩序，《论认识的层次》接着用熵、因果律和最小作用量原理举例，说明作者怎样把不同学科的知识联系起来。
+content/misc/values-views/index.en.md,4,misc/2014,/en/misc/2014/,编辑精选,本文说掌握学习方法能事半功倍，次年的总结给出了具体做法：遇到读了两三章就卡住的大部头，先通读全书，再梳理概念之间的联系，最后做习题。
+content/misc/values-views/index.en.md,5,misc/computataional-thinking,/en/misc/computataional-thinking/,编辑精选,这里说定义问题比解题更难，《论计算思维》把这个区别落实到建模过程，分别讨论怎样界定条件、求解模型，以及怎样把答案解释回原问题。
+content/misc/values-views/index.en.md,6,misc/math-be-praised,/en/misc/math-be-praised/,编辑精选,本文写到学习数学所带来的精神享受，《赞美数学》把这种感受写成一首诗：后人沿前人凿出的路攀爬，偶然从塔上的天窗看见光。
+content/misc/wechat-spyware/index.md,1,pigsty/v1.1,/pigsty/v1.1/,编辑精选,这篇紧接本文的发布说明回链了原文，也展示了作者早上写的 AppLog 怎样成为 Pigsty 自带的演示应用。
+content/misc/wechat-spyware/index.md,2,cloud/meituan-purge-photo,/cloud/meituan-purge-photo/,编辑精选,微信的后台读取留在 iOS 访问日志里，美团误删相册则触发了安卓系统通知，后文还解释了为什么上传一张评价配图只需访问用户选中的照片。
+content/misc/wechat-spyware/index.md,3,ai/zcode-upload,/ai/zcode-upload/,编辑精选,作者同样从一则爆料查起，用自己 Mac 上的快照清单和回执，逐个分清哪些仓库只打过包、哪份快照已有上传确认。
+content/misc/wechat-spyware/index.md,4,pigsty/v1.4,/pigsty/v1.4/,编辑精选,想把这套面板用于自己的日志，可以接着看 Pigsty 怎样组织应用面板、用 PGLOG 从总览钻到单条连接，以及后来把 AppLog 源码收在哪个样例库。
+content/misc/wechat-spyware/index.md,5,ai/cloud-agent,/ai/cloud-agent/,编辑精选,本文问一张照片能透露你去过哪里，云端助理一文接着问，同一份聊天记录落到兼管支付、社交和出行的平台手里，会给持有者多大的影响力。
+content/misc/wechat-spyware/index.md,6,ai/claude-observability,/ai/claude-observability/,编辑精选,想把读日志的方法用在另一款闭源软件上，可以看作者怎样收集 Claude Code 的 OpenTelemetry 日志和指标，在 Grafana 里观察它的工作过程。
+content/misc/wechat-spyware/index.en.md,1,pigsty/v1.1,/en/pigsty/v1.1/,编辑精选,这篇紧接本文的发布说明回链了原文，也展示了作者早上写的 AppLog 怎样成为 Pigsty 自带的演示应用。
+content/misc/wechat-spyware/index.en.md,2,cloud/meituan-purge-photo,/en/cloud/meituan-purge-photo/,编辑精选,微信的后台读取留在 iOS 访问日志里，美团误删相册则触发了安卓系统通知，后文还解释了为什么上传一张评价配图只需访问用户选中的照片。
+content/misc/wechat-spyware/index.en.md,3,ai/zcode-upload,/en/ai/zcode-upload/,编辑精选,作者同样从一则爆料查起，用自己 Mac 上的快照清单和回执，逐个分清哪些仓库只打过包、哪份快照已有上传确认。
+content/misc/wechat-spyware/index.en.md,4,pigsty/v1.4,/en/pigsty/v1.4/,编辑精选,想把这套面板用于自己的日志，可以接着看 Pigsty 怎样组织应用面板、用 PGLOG 从总览钻到单条连接，以及后来把 AppLog 源码收在哪个样例库。
+content/misc/wechat-spyware/index.en.md,5,ai/cloud-agent,/en/ai/cloud-agent/,编辑精选,本文问一张照片能透露你去过哪里，云端助理一文接着问，同一份聊天记录落到兼管支付、社交和出行的平台手里，会给持有者多大的影响力。
+content/misc/wechat-spyware/index.en.md,6,ai/claude-observability,/en/ai/claude-observability/,编辑精选,想把读日志的方法用在另一款闭源软件上，可以看作者怎样收集 Claude Code 的 OpenTelemetry 日志和指标，在 Grafana 里观察它的工作过程。
+content/misc/wechat-year-2023/index.md,1,cloud/debris,/cloud/debris/,作者手写,文末点名的《云计算泥石流》收齐了云盘、云数据库和 SLA 等文章，序言还交代了作者为何建议有稳定负载的公司重算租云的账。
+content/misc/wechat-year-2023/index.md,2,misc/wechat-year-2024,/misc/wechat-year-2024/,编辑精选,下一年的回顾沿用公众号后台的统计，把 2024 年的 166 篇内容和年末的 36300 名关注者接在今年的数据之后。
+content/misc/wechat-year-2023/index.md,3,cloud/aliyun,/cloud/aliyun/,编辑精选,这就是本号第一篇阅读量过十万的文章，可以对照故障状态页和阿里云公告，看那次双十一后的事故究竟影响了哪些服务。
+content/misc/wechat-year-2023/index.md,4,db/rethink,/db/rethink/,编辑精选,年报说写公众号是为了给数据库圈提问题，这篇专栏序言解释了为什么要在降本压力下重新讨论云数据库、分布式数据库和微服务。
+content/misc/wechat-year-2023/index.md,5,pg/mysql-pg-live-drama,/pg/mysql-pg-live-drama/,编辑精选,想知道文中的直播“辩经”是什么场面，可以读作者对 PG 与 MySQL 辩论的复盘，从引起交锋的两篇文章一路看到直播回放。
+content/misc/wechat-year-2023/index.md,6,misc/account-rename,/misc/account-rename/,编辑精选,作者后来解释了“非法加冯”的来历，也讲了怎样从当年新开的云计算、数据库两个系列各取一个字，给公众号起名“老冯云数”。
+content/misc/wechat-year-2023/index.md,7,cloud/finops,/cloud/finops/,编辑精选,年报提到有读者开始尝试自建，这篇同期演讲把第一笔账讲得很具体，从资源单价与用量的区别谈到搬迁数据库的难点。
+content/misc/wechat-year-2024/index.md,1,misc/wechat-year-2023,/misc/wechat-year-2023/,编辑精选,上一年的回顾记下了年末的 18359 名关注者，也讲了作者为什么开设这两个专栏，正好接上本篇的读者增长和年度目录。
+content/misc/wechat-year-2024/index.md,2,pigsty/year-2024,/pigsty/year-2024/,编辑精选,同一年的 Pigsty 总结里，作者解释了为什么自己写公众号、为什么推掉软文生意，也交代了两份专栏书单背后的项目进展。
+content/misc/wechat-year-2024/index.md,3,cloud/openai-failure,/cloud/openai-failure/,编辑精选,顺着云计算目录里的 OpenAI 宕机条目，可以看清遥测请求怎样压垮 Kubernetes 控制平面，以及为什么连撤回这次部署也要等控制平面恢复。
+content/misc/wechat-year-2024/index.md,4,cloud/odyssey-done,/cloud/odyssey-done/,编辑精选,DHH 把七个应用迁出 AWS 后逐项对账，读者能看出哪些费用已经省下，哪些还得等 S3 合同到期。
+content/misc/wechat-year-2024/index.md,5,db/redis-oss,/db/redis-oss/,编辑精选,这篇文章同时出现在两个专栏里，Redis 7.4 换许可证的争议让读者看到，云厂商销售托管服务如何影响数据库项目的授权选择。
+content/misc/wechat-year-2024/index.md,6,pg/pg-eat-db-world,/pg/pg-eat-db-world/,编辑精选,数据库专栏反复谈到向量检索和全文搜索，这篇用 pgvector 和 ParadeDB 解释了扩展作者如何复用 PostgreSQL 已有的事务、恢复和运维能力。
+content/misc/wechat-year-2024/index.md,7,pg/pg-ext-repo,/pg/pg-ext-repo/,编辑精选,读过扩展为什么有用，再看作者如何用自己的 APT 和 YUM 仓库补上分发缺口，就能理解为什么同一个扩展在一台机器上能装，在另一台上却找不到包。
+content/misc/writes-and-writenots/index.md,1,ai/ai-writing,/ai/ai-writing/,编辑精选,译者讲自己怎样先定论点和证据，再让 AI 起草，最后亲手改论证，正好可以对照格雷厄姆对代笔的担忧。
+content/misc/writes-and-writenots/index.md,2,ai/macluhan-on-ai,/ai/macluhan-on-ai/,编辑精选,从计算器与心算谈到 AI 与慢思考，这篇解释了为什么随手就能得到答案，会改变人愿不愿意花几个小时想同一个问题。
+content/misc/writes-and-writenots/index.md,3,ai/harari-ai-dialogue,/ai/harari-ai-dialogue/,编辑精选,牛津校长从学生用 ChatGPT 做功课问起，与赫拉利讨论组织词句和独立判断之间究竟隔着多远。
+content/misc/writes-and-writenots/index.md,4,ai/no-token-exit,/ai/no-token-exit/,编辑精选,老师用豆包出题、学生用豆包答题的课堂，让人看清作业照常交上去时，谁错过了本该有的练习。
+content/misc/writes-and-writenots/index.md,5,ai/typeless,/ai/typeless/,编辑精选,作者用口述写成这篇文章，逐步交代谁整理口头改动、谁重排段落、谁做最后删减，提供了一个辨别写作分工的实例。
+content/misc/writes-and-writenots/index.md,6,ai/tacit-knowledge,/ai/tacit-knowledge/,编辑精选,格雷厄姆用锻炼比喻主动写作的必要，波兰尼的学徒制例子则说明，为什么读过师傅的手册还得亲手试错才能练出判断力。
+content/misc/yaoguoxun/index.md,1,misc/year-28,/misc/year-28/,编辑精选,次年生日，作者又写到外公去世后那段把周末排满的日子，直到与舅舅聊起外公，才发觉自己已经麻木了很久。
+content/misc/yaoguoxun/index.md,2,misc/cyber-tombstone,/misc/cyber-tombstone/,编辑精选,作者后来给父亲做数字陈列馆时，特意写了一节外公，问起一个当了几十年班长、立过五次三等功的人，身后有哪些事还能被人查到。
+content/misc/yaoguoxun/index.md,3,trip/20200722-westward-hexi,/trip/20200722-westward-hexi/,编辑精选,想知道外公每天骑车送孩子上学的东风小镇在哪里，可以随作者重走河西走廊，看黑河和北大河怎样汇成发射中心旁的弱水。
+content/misc/yaoguoxun/index.md,4,misc/fengzhenbiao,/misc/fengzhenbiao/,编辑精选,开头的“先是父亲，然后是外公”只用了一句带过父亲，作者此前从书房里找到父亲留下的一百页自传，把它转成了电子版。
+content/misc/yaoguoxun/index.md,5,trip/20201228-yubeng,/trip/20201228-yubeng/,编辑精选,送别外公后的那个岁末，作者约朋友去雨崩转山祈福，游记写了两人如何穿过经幡，走到梅里雪山脚下的神瀑。
+content/misc/yaoguoxun/index.md,6,trip/20201001-wusun,/trip/20201001-wusun/,编辑精选,作者在《28岁的人生》里把接到噩耗前最后一段快活时光追溯到乌孙古道，这篇日记记下了他怎样和刚认识的队友围坐着吃中秋晚饭。
+content/misc/yaoguoxun/index.en.md,1,misc/year-28,/en/misc/year-28/,编辑精选,次年生日，作者又写到外公去世后那段把周末排满的日子，直到与舅舅聊起外公，才发觉自己已经麻木了很久。
+content/misc/yaoguoxun/index.en.md,2,misc/cyber-tombstone,/en/misc/cyber-tombstone/,编辑精选,作者后来给父亲做数字陈列馆时，特意写了一节外公，问起一个当了几十年班长、立过五次三等功的人，身后有哪些事还能被人查到。
+content/misc/yaoguoxun/index.en.md,3,trip/20200722-westward-hexi,/trip/20200722-westward-hexi/,编辑精选,想知道外公每天骑车送孩子上学的东风小镇在哪里，可以随作者重走河西走廊，看黑河和北大河怎样汇成发射中心旁的弱水。
+content/misc/yaoguoxun/index.en.md,4,misc/fengzhenbiao,/misc/fengzhenbiao/,编辑精选,开头的“先是父亲，然后是外公”只用了一句带过父亲，作者此前从书房里找到父亲留下的一百页自传，把它转成了电子版。
+content/misc/yaoguoxun/index.en.md,5,trip/20201228-yubeng,/en/trip/20201228-yubeng/,编辑精选,送别外公后的那个岁末，作者约朋友去雨崩转山祈福，游记写了两人如何穿过经幡，走到梅里雪山脚下的神瀑。
+content/misc/yaoguoxun/index.en.md,6,trip/20201001-wusun,/en/trip/20201001-wusun/,编辑精选,作者在《28岁的人生》里把接到噩耗前最后一段快活时光追溯到乌孙古道，这篇日记记下了他怎样和刚认识的队友围坐着吃中秋晚饭。
+content/misc/year-28/index.md,1,misc/yaoguoxun,/misc/yaoguoxun/,编辑精选,《与外公的告别》里有外公每天做的三顿饭、送作者上学的自行车和晚饭后的散步，读过这些细节，更能体会生日文里那句“我最亲的亲人”。
+content/misc/year-28/index.md,2,trip/20201001-wusun,/trip/20201001-wusun/,编辑精选,生日文说在山里遇到了知己，乌孙游记写下了相识的那个晚上，两个人从随身装备聊到睡袋，最后决定一起搭帐篷。
+content/misc/year-28/index.md,3,trip/20201228-yubeng,/trip/20201228-yubeng/,编辑精选,生日文写的是在雨崩滑出山径的一瞬间，跨年游记把神湖这一天放回神瀑、神湖、冰湖三段行程里，也交代了为什么要去梅里转山祈福。
+content/misc/year-28/index.md,4,trip/20210617-taihong,/trip/20210617-taihong/,编辑精选,作者凭六月爬南太行时膝盖“没掉链子”判断自己恢复得不错，游记里的三天路线可以看到他从辉县进山、翻过十字岭，再从回龙出山究竟走了多远。
+content/misc/year-28/index.md,5,pigsty/v1.0,/pigsty/v1.0/,编辑精选,作者把 Pigsty 1.0 GA 列作这一年的工作成果，发布注记具体写了怎样把监控告警、主从复制和故障切换一起装进这个发行版。
+content/misc/year-28/index.md,6,misc/2023,/misc/2023/,编辑精选,二十八岁时作者盼着 Pigsty 有海外用户，三十岁的年终总结写到了Pigsty 登上 Hacker News 首页，也记下了领证和体重变化。
+content/misc/year-28/index.md,7,misc/year-33,/misc/year-33/,编辑精选,二十八岁时作者用写代码和打游戏熬过低谷，五年后的生日小记又写到这两件事，这次是把任务交给 AI 后，终于能抽空打两把游戏。
+content/misc/year-28/index.md,8,misc/fengzhenbiao,/misc/fengzhenbiao/,编辑精选,文中提及父亲去世时连到了这份自传，开头交代了作者如何在书房发现遗稿，往下便能读到父亲亲笔记下的海螺沟历险。
+content/misc/year-28/index.en.md,1,misc/yaoguoxun,/en/misc/yaoguoxun/,编辑精选,《与外公的告别》里有外公每天做的三顿饭、送作者上学的自行车和晚饭后的散步，读过这些细节，更能体会生日文里那句“我最亲的亲人”。
+content/misc/year-28/index.en.md,2,trip/20201001-wusun,/en/trip/20201001-wusun/,编辑精选,生日文说在山里遇到了知己，乌孙游记写下了相识的那个晚上，两个人从随身装备聊到睡袋，最后决定一起搭帐篷。
+content/misc/year-28/index.en.md,3,trip/20201228-yubeng,/en/trip/20201228-yubeng/,编辑精选,生日文写的是在雨崩滑出山径的一瞬间，跨年游记把神湖这一天放回神瀑、神湖、冰湖三段行程里，也交代了为什么要去梅里转山祈福。
+content/misc/year-28/index.en.md,4,trip/20210617-taihong,/en/trip/20210617-taihong/,编辑精选,作者凭六月爬南太行时膝盖“没掉链子”判断自己恢复得不错，游记里的三天路线可以看到他从辉县进山、翻过十字岭，再从回龙出山究竟走了多远。
+content/misc/year-28/index.en.md,5,pigsty/v1.0,/en/pigsty/v1.0/,编辑精选,作者把 Pigsty 1.0 GA 列作这一年的工作成果，发布注记具体写了怎样把监控告警、主从复制和故障切换一起装进这个发行版。
+content/misc/year-28/index.en.md,6,misc/2023,/en/misc/2023/,编辑精选,二十八岁时作者盼着 Pigsty 有海外用户，三十岁的年终总结写到了Pigsty 登上 Hacker News 首页，也记下了领证和体重变化。
+content/misc/year-28/index.en.md,7,misc/year-33,/en/misc/year-33/,编辑精选,二十八岁时作者用写代码和打游戏熬过低谷，五年后的生日小记又写到这两件事，这次是把任务交给 AI 后，终于能抽空打两把游戏。
+content/misc/year-28/index.en.md,8,misc/fengzhenbiao,/misc/fengzhenbiao/,编辑精选,文中提及父亲去世时连到了这份自传，开头交代了作者如何在书房发现遗稿，往下便能读到父亲亲笔记下的海螺沟历险。
+content/misc/year-32/index.md,1,ai/ai-native-org,/ai/ai-native-org/,编辑精选,作者再次讲到探探允许员工留下自动化省出的闲暇，并接着追问，即使员工愿意提效，跨部门审批还会吃掉多少时间。
+content/misc/year-32/index.md,2,misc/internet-winter,/misc/internet-winter/,编辑精选,作者早在互联网招聘转冷时就写过，岗位一少，便有人愿意降薪加班来争取位置，这解释了本文中小公司为何能同时压低工资、拉长工时。
+content/misc/year-32/index.md,3,misc/modb-interview-vonng,/misc/modb-interview-vonng/,编辑精选,这次访谈补上了探探那段经历的细节：作者跟瑞典同事学技术，研究数据库管控，最初做 Pigsty 就是想把自己的日常运维交给软件。
+content/misc/year-32/index.md,4,ai/tokenmaxxing,/ai/tokenmaxxing/,编辑精选,公司把 Token 用量排成榜单后，员工连让模型空转都能拿高分，给本文所说的“假装很忙”添了一个具体例子。
+content/misc/year-32/index.md,5,misc/year-28,/misc/year-28/,编辑精选,作者回忆外公去世后，自己怎样靠写 Pigsty 和打游戏熬过难受的日子，也写下了熬夜和停止运动给身体带来的变化。
+content/misc/year-32/index.md,6,misc/year-33,/misc/year-33/,编辑精选,在自己经营的一人公司里，作者把任务分给 AI 后可以去写文章、打游戏，这段经历给“效率红利归谁”提供了一个亲身答案。
+content/misc/year-32/index.en.md,1,ai/ai-native-org,/en/ai/ai-native-org/,编辑精选,作者再次讲到探探允许员工留下自动化省出的闲暇，并接着追问，即使员工愿意提效，跨部门审批还会吃掉多少时间。
+content/misc/year-32/index.en.md,2,misc/internet-winter,/en/misc/internet-winter/,编辑精选,作者早在互联网招聘转冷时就写过，岗位一少，便有人愿意降薪加班来争取位置，这解释了本文中小公司为何能同时压低工资、拉长工时。
+content/misc/year-32/index.en.md,3,misc/modb-interview-vonng,/en/misc/modb-interview-vonng/,编辑精选,这次访谈补上了探探那段经历的细节：作者跟瑞典同事学技术，研究数据库管控，最初做 Pigsty 就是想把自己的日常运维交给软件。
+content/misc/year-32/index.en.md,4,ai/tokenmaxxing,/en/ai/tokenmaxxing/,编辑精选,公司把 Token 用量排成榜单后，员工连让模型空转都能拿高分，给本文所说的“假装很忙”添了一个具体例子。
+content/misc/year-32/index.en.md,5,misc/year-28,/en/misc/year-28/,编辑精选,作者回忆外公去世后，自己怎样靠写 Pigsty 和打游戏熬过难受的日子，也写下了熬夜和停止运动给身体带来的变化。
+content/misc/year-32/index.en.md,6,misc/year-33,/en/misc/year-33/,编辑精选,在自己经营的一人公司里，作者把任务分给 AI 后可以去写文章、打游戏，这段经历给“效率红利归谁”提供了一个亲身答案。
+content/misc/year-33/index.md,1,misc/year-28,/misc/year-28/,编辑精选,五年前的生日小记里，Pigsty 刚发 1.0，作者盼着能有几个海外用户，那时他就说一个人做发行版比打游戏还爽。
+content/misc/year-33/index.md,2,ai/yield-with-agents,/ai/yield-with-agents/,编辑精选,把这一年的清单缩到一个月，就能看到一个客户想在 Pigsty 里用 Kafka，怎样变成两天里做出单机和多节点部署的一项具体交付。
+content/misc/year-33/index.md,3,ai/10x-subscription,/ai/10x-subscription/,编辑精选,文中说任务派下去就能歇一会儿，扩展打包的例子讲清了缘由：过去要亲手校对和验证，如今定时任务会发现更新、触发构建和冒烟测试。
+content/misc/year-33/index.md,4,ai/ai-machinegun-for-everyone,/ai/ai-machinegun-for-everyone/,编辑精选,“指挥一支 AI 军团”在这里有两种玩法，蒋老板让 Codex 试做数据库和 CPU，老冯则留下额度给真实用户跑回归测试、补兼容矩阵。
+content/misc/year-33/index.md,5,db/long-live-silo,/db/long-live-silo/,编辑精选,想知道接手 MinIO 后要替老用户操心什么，可以看 Silo 改名时为什么连环境变量和监控指标名都保留，用户换镜像也不用搬走磁盘上的数据。
+content/misc/year-33/index.md,6,pg/pg-nls,/pg/pg-nls/,编辑精选,生日小记用一句话带过六个版本的中文消息，这篇写到作者如何先裁定 cannot 和 must not 的译法，再逐组件、逐版本核对同一句英文。
+content/misc/year-33/index.md,7,pg/pgsql-cc-online,/pg/pgsql-cc-online/,编辑精选,中文手册专文解释了相同段落怎样在十一个版本之间保持译法一致，以及上游发布小版本后怎样继续更新。
+content/misc/year-33/index.md,8,db/ddia-v2-done,/db/ddia-v2-done/,编辑精选,DDIA 最后四章为何一个上午就译完了，可以看作者怎样让十路 Codex 并行，沿用第一版逐句磨出来的译法，再把全书审校留到春节。
+content/misc/year-33/index.en.md,1,misc/year-28,/en/misc/year-28/,编辑精选,五年前的生日小记里，Pigsty 刚发 1.0，作者盼着能有几个海外用户，那时他就说一个人做发行版比打游戏还爽。
+content/misc/year-33/index.en.md,2,ai/yield-with-agents,/en/ai/yield-with-agents/,编辑精选,把这一年的清单缩到一个月，就能看到一个客户想在 Pigsty 里用 Kafka，怎样变成两天里做出单机和多节点部署的一项具体交付。
+content/misc/year-33/index.en.md,3,ai/10x-subscription,/en/ai/10x-subscription/,编辑精选,文中说任务派下去就能歇一会儿，扩展打包的例子讲清了缘由：过去要亲手校对和验证，如今定时任务会发现更新、触发构建和冒烟测试。
+content/misc/year-33/index.en.md,4,ai/ai-machinegun-for-everyone,/en/ai/ai-machinegun-for-everyone/,编辑精选,“指挥一支 AI 军团”在这里有两种玩法，蒋老板让 Codex 试做数据库和 CPU，老冯则留下额度给真实用户跑回归测试、补兼容矩阵。
+content/misc/year-33/index.en.md,5,db/long-live-silo,/en/db/long-live-silo/,编辑精选,想知道接手 MinIO 后要替老用户操心什么，可以看 Silo 改名时为什么连环境变量和监控指标名都保留，用户换镜像也不用搬走磁盘上的数据。
+content/misc/year-33/index.en.md,6,pg/pg-nls,/en/pg/pg-nls/,编辑精选,生日小记用一句话带过六个版本的中文消息，这篇写到作者如何先裁定 cannot 和 must not 的译法，再逐组件、逐版本核对同一句英文。
+content/misc/year-33/index.en.md,7,pg/pgsql-cc-online,/en/pg/pgsql-cc-online/,编辑精选,中文手册专文解释了相同段落怎样在十一个版本之间保持译法一致，以及上游发布小版本后怎样继续更新。
+content/misc/year-33/index.en.md,8,db/ddia-v2-done,/en/db/ddia-v2-done/,编辑精选,DDIA 最后四章为何一个上午就译完了，可以看作者怎样让十路 Codex 并行，沿用第一版逐句磨出来的译法，再把全书审校留到春节。
