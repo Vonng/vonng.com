@@ -31,7 +31,16 @@ PostgreSQL 原生支持多语言本地化，服务端吐出来的每一句英文
 
 简体中文 66%，繁体中文 70%。都在线下。
 
-![PostgreSQL 19 各语言消息目录翻译完成度对比，简体中文 66%](languages.png)
+```echarts {height="316px"}
+aria: {"enabled": true, "label": {"description": "PG 19 在 2026 年 9 月 15 日的翻译覆盖率，17 种语言中简体中文为 66%。"}}
+tooltip: {"trigger": "item", "confine": true, "formatter": "{b} · {c}%"}
+grid: {"left": 4, "right": 32, "top": 5, "bottom": 6, "containLabel": true}
+xAxis: {"type": "value", "axisLabel": {"formatter": "{value}%"}, "max": 100, "interval": 25}
+yAxis: {"type": "category", "data": ["乌克兰语 · uk", "瑞典语 · sv", "格鲁吉亚语 · ka", "德语 · de", "日语 · ja", "法语 · fr", "俄语 · ru", "韩语 · ko", "西班牙语 · es", "巴西葡语 · pt_BR", "希腊语 · el", "繁体中文 · zh_TW", "意大利语 · it", "简体中文 · zh_CN", "捷克语 · cs", "土耳其语 · tr", "波兰语 · pl"], "inverse": true, "axisLabel": {"interval": 0, "fontSize": 10}}
+series: [{"name": "完成率", "type": "bar", "data": [99, 99, 99, 99, 98, 94, 91, 89, 89, 85, 75, {"value": 70, "itemStyle": {"color": "#a0acb9"}}, 70, {"value": 66, "itemStyle": {"color": "#c93631"}}, 62, 58, 46], "barMaxWidth": 10, "itemStyle": {"color": "#c5cbd2"}, "label": {"show": true, "position": "right", "formatter": "{c}%", "fontSize": 10}}]
+```
+
+2026 年 9 月 15 日的 PG 19 翻译快照，仅列出 28 个目录基本齐全的 17 种语言。 [原图](languages.png)
 
 先看横向。德语、瑞典语、乌克兰语、格鲁吉亚语 99%，日语 98%，俄语 91%，韩语 89%。格鲁吉亚人口 370 万，比上海一个区多不了多少，28 本目录全部译到 99%。
 
@@ -39,7 +48,30 @@ PostgreSQL 原生支持多语言本地化，服务端吐出来的每一句英文
 
 服务端 `postgres`，6826 条消息，占全部消息量一半以上，你平时看到的绝大多数 ERROR 都出自这里 —— 61%。`libpq`，各种语言的驱动都压在它上面，408 条 —— 12%。
 
-![简体中文 28 本消息目录完成度：只有 9 本超过 80% 打包线，postgres 主目录仅 61%](catalogs.png)
+```echarts {height="263px"}
+aria: {"enabled": true, "label": {"description": "简体中文 28 个消息目录，9 个超过 80% 打包线。点选可查条数，滑块可切换目录。"}}
+tooltip: {"trigger": "item", "confine": true}
+grid: {"left": 4, "right": 44, "top": 14, "bottom": 2, "containLabel": true}
+xAxis: {"type": "value", "axisLabel": {"formatter": "{value}%"}, "max": 100, "interval": 20}
+yAxis: {"type": "category", "inverse": true, "axisLabel": {"fontSize": 10, "interval": 0}}
+dataZoom: [{"type": "slider", "yAxisIndex": 0, "startValue": 0, "endValue": 10, "showDetail": false, "brushSelect": false, "right": 1, "width": 14}]
+visualMap: {"show": false, "dimension": 2, "pieces": [{"gte": 80, "color": "#2c7c52"}, {"gte": 50, "lt": 80, "color": "#c88b21"}, {"lt": 50, "color": "#c93631"}]}
+dataset:
+  dimensions: ["目录", "消息条数", "完成率 (%)"]
+  sourceHeader: false
+  source: [
+    ["postgres", 6826, 61], ["psql", 1536, 76], ["pg_dump", 585, 68], ["pg_basebackup", 519, 44],
+    ["libpq", 408, 12], ["pg_upgrade", 363, 23], ["pgscripts", 240, 78], ["pg_rewind", 212, 60],
+    ["initdb", 210, 94], ["pg_combinebackup", 187, 52], ["plpgsql", 177, 91], ["pg_verifybackup", 166, 48],
+    ["pg_ctl", 161, 81], ["pg_resetwal", 143, 65], ["ecpg", 132, 93], ["pg_waldump", 125, 24],
+    ["pg_amcheck", 122, 72], ["pg_controldata", 106, 74], ["plpython", 84, 96], ["pg_checksums", 83, 56],
+    ["pg_config", 48, 95], ["plperl", 43, 93], ["pg_test_fsync", 39, 58], ["pg_archivecleanup", 34, 79],
+    ["ecpglib", 33, 96], ["pg_test_timing", 33, 24], ["pg_walsummary", 33, 48], ["pltcl", 20, 95]
+  ]
+series: [{"name": "完成率", "type": "bar", "encode": {"x": 2, "y": 0, "itemName": 0, "tooltip": [2, 1]}, "barMaxWidth": 13, "label": {"show": true, "position": "right", "formatter": "{@[2]}%", "fontSize": 10}, "markLine": {"symbol": "none", "label": {"show": false}, "lineStyle": {"color": "#697786", "type": "dashed"}, "data": [{"xAxis": 80}]}}]
+```
+
+同日的 28 个简体中文目录，按消息条数排列。虚线是 80% 打包线，9 个目录过线。拖动右侧滑块可查看其余目录，点选横条可查消息条数。 [完整原图](catalogs.png)
 
 66% 不是「中文有点糙」的意思。gettext 找不到译文就回退英文原文，所以真实体验是这样的：
 一条报错前半句中文后半句英文；同一次升级里，A 工具说中文 B 工具说英文；同一个概念在两个地方是两个词。

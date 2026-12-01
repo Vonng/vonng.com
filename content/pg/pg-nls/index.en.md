@@ -35,7 +35,16 @@ Catalogs below that line do not get packaged. The status table at [babel.postgre
 
 Simplified Chinese: 66%. Traditional Chinese: 70%. Both under the line.
 
-![Message catalog completion by language for PostgreSQL 19, with Simplified Chinese at 66%](languages-en.svg)
+```echarts {height="316px"}
+aria: {"enabled": true, "label": {"description": "PG 19 translation coverage for 17 languages on September 15, 2026. Simplified Chinese was at 66%."}}
+tooltip: {"trigger": "item", "confine": true, "formatter": "{b} · {c}%"}
+grid: {"left": 4, "right": 32, "top": 5, "bottom": 6, "containLabel": true}
+xAxis: {"type": "value", "axisLabel": {"formatter": "{value}%"}, "max": 100, "interval": 25}
+yAxis: {"type": "category", "data": ["Ukrainian · uk", "Swedish · sv", "Georgian · ka", "German · de", "Japanese · ja", "French · fr", "Russian · ru", "Korean · ko", "Spanish · es", "Portuguese · pt_BR", "Greek · el", "Trad. Chinese · zh_TW", "Italian · it", "Simp. Chinese · zh_CN", "Czech · cs", "Turkish · tr", "Polish · pl"], "inverse": true, "axisLabel": {"interval": 0, "fontSize": 10}}
+series: [{"name": "Completion", "type": "bar", "data": [99, 99, 99, 99, 98, 94, 91, 89, 89, 85, 75, {"value": 70, "itemStyle": {"color": "#a0acb9"}}, 70, {"value": 66, "itemStyle": {"color": "#c93631"}}, 62, 58, 46], "barMaxWidth": 10, "itemStyle": {"color": "#c5cbd2"}, "label": {"show": true, "position": "right", "formatter": "{c}%", "fontSize": 10}}]
+```
+
+PG 19 translation coverage on September 15, 2026, for the 17 languages with nearly all 28 catalogs. [Original chart](languages-en.svg)
 
 Compare languages first. German, Swedish, Ukrainian and Georgian were at 99%, Japanese at 98%, Russian at 91%, and Korean at 89%.
 Georgia has 3.7 million people, barely more than a single district of Shanghai, and it has all 28 catalogs at 99%.
@@ -45,7 +54,30 @@ Now look within Simplified Chinese. Of its 28 catalogs, only 9 clear the line, a
 The server's own `postgres` catalog contains 6,826 strings, more than half the total and the source of most ERROR messages users see. Its coverage: 61%.
 `libpq`, which client drivers across many languages rely on, has 408 strings. Its coverage: 12%.
 
-![Simplified Chinese across all 28 catalogs: only 9 clear the 80% packaging threshold, and the main postgres catalog sits at 61%](catalogs-en.svg)
+```echarts {height="263px"}
+aria: {"enabled": true, "label": {"description": "Nine of the 28 Simplified Chinese catalogs cleared the 80% packaging threshold. Select a bar for string counts and scroll for more catalogs."}}
+tooltip: {"trigger": "item", "confine": true}
+grid: {"left": 4, "right": 44, "top": 14, "bottom": 2, "containLabel": true}
+xAxis: {"type": "value", "axisLabel": {"formatter": "{value}%"}, "max": 100, "interval": 20}
+yAxis: {"type": "category", "inverse": true, "axisLabel": {"fontSize": 10, "interval": 0}}
+dataZoom: [{"type": "slider", "yAxisIndex": 0, "startValue": 0, "endValue": 10, "showDetail": false, "brushSelect": false, "right": 1, "width": 14}]
+visualMap: {"show": false, "dimension": 2, "pieces": [{"gte": 80, "color": "#2c7c52"}, {"gte": 50, "lt": 80, "color": "#c88b21"}, {"lt": 50, "color": "#c93631"}]}
+dataset:
+  dimensions: ["Catalog", "Strings", "Completion (%)"]
+  sourceHeader: false
+  source: [
+    ["postgres", 6826, 61], ["psql", 1536, 76], ["pg_dump", 585, 68], ["pg_basebackup", 519, 44],
+    ["libpq", 408, 12], ["pg_upgrade", 363, 23], ["pgscripts", 240, 78], ["pg_rewind", 212, 60],
+    ["initdb", 210, 94], ["pg_combinebackup", 187, 52], ["plpgsql", 177, 91], ["pg_verifybackup", 166, 48],
+    ["pg_ctl", 161, 81], ["pg_resetwal", 143, 65], ["ecpg", 132, 93], ["pg_waldump", 125, 24],
+    ["pg_amcheck", 122, 72], ["pg_controldata", 106, 74], ["plpython", 84, 96], ["pg_checksums", 83, 56],
+    ["pg_config", 48, 95], ["plperl", 43, 93], ["pg_test_fsync", 39, 58], ["pg_archivecleanup", 34, 79],
+    ["ecpglib", 33, 96], ["pg_test_timing", 33, 24], ["pg_walsummary", 33, 48], ["pltcl", 20, 95]
+  ]
+series: [{"name": "Completion", "type": "bar", "encode": {"x": 2, "y": 0, "itemName": 0, "tooltip": [2, 1]}, "barMaxWidth": 13, "label": {"show": true, "position": "right", "formatter": "{@[2]}%", "fontSize": 10}, "markLine": {"symbol": "none", "label": {"show": false}, "lineStyle": {"color": "#697786", "type": "dashed"}, "data": [{"xAxis": 80}]}}]
+```
+
+The 28 Simplified Chinese catalogs on the same date, ordered by string count. Nine clear the dashed 80% packaging threshold. Drag the slider to see more catalogs and select a bar for its string count. [Full original chart](catalogs-en.svg)
 
 66% does not mean "the Chinese is a bit rough."
 When gettext cannot find a translation it falls back to the English source, so what you actually get is an error whose first half is Chinese and second half is English.
