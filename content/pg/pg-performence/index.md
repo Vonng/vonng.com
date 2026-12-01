@@ -48,23 +48,65 @@ PGBENCH是 PostgreSQL 自带的压测工具，默认使用类 TPC-B 的查询，
 
 ### **Read Write**
 
-![pg-performence-2.jpg](pg-performence-2.png)
+```echarts {height="205px"}
+aria: {"enabled": true, "label": {"description": "五种硬件配置的 pgbench 读写 TPS 汇总。"}}
+tooltip: {"trigger": "axis", "confine": true}
+grid: {"left": 4, "right": 58, "top": 15, "bottom": 6, "containLabel": true}
+xAxis: {"type": "value", "splitNumber": 3, "axisLabel": {"hideOverlap": true}}
+yAxis: {"type": "category", "data": ["c5d.metal Extreme", "AWS c5d.metal", "M1 Max 2021", "AWS z1d.2xlarge", "Intel MBP 2018"], "inverse": true, "axisLabel": {"fontSize": 11, "interval": 0}}
+series: [{"name": "TPS", "type": "bar", "data": [137127, 71624, 31903, 24808, 15141], "barMaxWidth": 19, "itemStyle": {"color": "#4675b9"}, "label": {"show": true, "position": "right", "fontSize": 11}}]
+```
 
-> 图：各硬件配置下读写 TPS 上限
+> pgbench 读写 TPS，五组配置在原文汇总表中的成绩。
 
-![pg-performence-3.png](pg-performence-3.png)
+```echarts {height="248px"}
+aria: {"enabled": true, "label": {"description": "四种配置的读写 TPS 与并发客户端数。"}}
+tooltip: {"trigger": "axis", "confine": true}
+legend: {"type": "scroll", "top": 0, "left": "center", "width": "91%", "itemWidth": 13, "itemHeight": 8, "textStyle": {"fontSize": 11}}
+color: ["#4675b9", "#d97937", "#83909e", "#d7a527"]
+grid: {"left": 4, "right": 19, "top": 38, "bottom": 6, "containLabel": true}
+xAxis: {"type": "category", "data": ["1", "2", "4", "8", "16", "32", "64", "128"], "boundaryGap": false}
+yAxis: {"type": "value", "splitNumber": 4}
+series: [
+  {"name": "M1 Max 2021", "type": "line", "data": [9254, 13201, 21549, 29882, 30130, 31903, null, null], "symbolSize": 6},
+  {"name": "Intel MBP 2018", "type": "line", "data": [3301, 4757, null, 15067, 15141, 14075, null, null], "symbolSize": 6},
+  {"name": "AWS c5d.metal", "type": "line", "data": [2947, 5602, 11199, 21607, 36237, 60636, 71624, 69629], "symbolSize": 6},
+  {"name": "c5d.metal Extreme", "type": "line", "data": [6864, 14904, 29481, 57959, 110893, 137127, 107960, 93477], "symbolSize": 6}
+]
+```
 
-> 图：各硬件配置下读写 TPS 曲线
+> 读写 TPS 随并发客户端数的变化。Intel Mac 没有 4 并发测点。 [原图数据表](https://github.com/Vonng/pgtpc/blob/9528c00/pgbench/README.md)
 
 **Read Only**
 
-![pg-performence-4.png](pg-performence-4.png)
+```echarts {height="205px"}
+aria: {"enabled": true, "label": {"description": "五种硬件配置的 pgbench 只读点查 QPS 汇总。"}}
+tooltip: {"trigger": "axis", "confine": true}
+grid: {"left": 4, "right": 58, "top": 15, "bottom": 6, "containLabel": true}
+xAxis: {"type": "value", "splitNumber": 3, "axisLabel": {"hideOverlap": true}}
+yAxis: {"type": "category", "data": ["c5d.metal Extreme", "AWS c5d.metal", "M1 Max 2021", "AWS z1d.2xlarge", "Intel MBP 2018"], "inverse": true, "axisLabel": {"fontSize": 11, "interval": 0}}
+series: [{"name": "QPS", "type": "bar", "data": [1998580, 625849, 240841, 162315, 113870], "barMaxWidth": 19, "itemStyle": {"color": "#4675b9"}, "label": {"show": true, "position": "right", "fontSize": 11}}]
+```
 
-> 图：各硬件配置下点查 QPS 上限
+> pgbench 只读点查 QPS，五组配置在原文汇总表中的成绩。
 
-![pg-performence-5.png](pg-performence-5.png)
+```echarts {height="248px"}
+aria: {"enabled": true, "label": {"description": "四种配置在不同客户端数下的只读 QPS。"}}
+tooltip: {"trigger": "axis", "confine": true}
+legend: {"type": "scroll", "top": 0, "left": "center", "width": "91%", "itemWidth": 13, "itemHeight": 8, "textStyle": {"fontSize": 11}}
+color: ["#4675b9", "#d97937", "#83909e", "#d7a527"]
+grid: {"left": 4, "right": 19, "top": 38, "bottom": 6, "containLabel": true}
+xAxis: {"type": "category", "data": ["1", "2", "4", "8", "16", "32", "64", "128", "256", "512"], "boundaryGap": false}
+yAxis: {"type": "value", "splitNumber": 4}
+series: [
+  {"name": "M1 Max 2021", "type": "line", "data": [71748, 107309, 174629, 200917, 228209, 240841, null, null, null, null], "symbolSize": 6},
+  {"name": "Intel MBP 2018", "type": "line", "data": [34715, 63141, 102741, 112033, 127438, 113870, null, null, null, null], "symbolSize": 6},
+  {"name": "AWS c5d.metal", "type": "line", "data": [21583, 39309, 91535, 91535, 347259, 540355, 689821, 687448, 662552, 625849], "symbolSize": 6},
+  {"name": "c5d.metal Extreme", "type": "line", "data": [40284, 87247, 174382, 346922, 687244, 1111431, 1362714, 1671769, 1784125, 1998580], "symbolSize": 6}
+]
+```
 
-> 图：各硬件配置下点查 QPS - 并发曲线
+> 只读点查 QPS 随并发数的变化。原图逐点表中，Intel Mac 在 16 并发为 127,438，标准 c5d.metal 在 64 并发为 689,821，均高于上方汇总表。Extreme 的 1,998,580 在原图逐点表中列为 512 并发，在单机记录中列为 555 并发。 [原图数据表](https://github.com/Vonng/pgtpc/blob/9528c00/pgbench/README.md) · [Extreme 单机记录](https://github.com/Vonng/pgtpc/blob/9528c00/pgbench/aws.c5d.metal.extreme.md)
 
 结果相当令人震惊，在 Apple M1 Max 10C 笔记本上，PG 跑出了 32K 读写，240K 点查的性能水平，在 AWS c5d.metal 生产物理机上，PG 跑出了 72K 读写，630K 点查的性能。使用极限优化压榨，最多可以达到 **单机 137K 读写，2M 点查** 的怪兽级性能。
 
@@ -110,9 +152,21 @@ MySQL 并没有提供一个官方的 sysbench 测试结果，只是在官网上�
 
 但反过来说，我们也可以使用这些 Dirty Hack，把对应的 PostgreSQL 安全特性也关闭，也看看 PostgreSQL 的最终极限在哪里？结果相当震撼，PGSQL点查QPS干到了 [233万每秒](/pg/pg-performence/)，峰值远远甩开 MySQL 一倍还多。
 
-![pg-performence-6.png](pg-performence-7.png)
+```echarts {height="250px"}
+aria: {"enabled": true, "label": {"description": "PostgreSQL 14.5 与 MySQL 8.0 的点查 QPS 及并发客户端数。"}}
+tooltip: {"trigger": "axis", "confine": true}
+legend: {"type": "scroll", "top": 0, "left": "center", "width": "91%", "itemWidth": 13, "itemHeight": 8, "textStyle": {"fontSize": 11}}
+color: ["#4675b9", "#d97937"]
+grid: {"left": 4, "right": 19, "top": 38, "bottom": 6, "containLabel": true}
+xAxis: {"type": "log", "logBase": 2, "min": 1, "max": 512, "axisLabel": {"hideOverlap": true}}
+yAxis: {"type": "value", "splitNumber": 4}
+series: [
+  {"name": "PostgreSQL 14.5", "type": "line", "data": [[1, 42227], [2, 96009], [4, 190711], [8, 375050], [16, 748081], [24, 1104704], [32, 1269137], [40, 1370115], [48, 1503656], [56, 1672842], [64, 1814404], [72, 1944281], [80, 2083453], [88, 2137042], [96, 2279107], [104, 2332928], [112, 2324248], [120, 2309965], [128, 2297587], [256, 2254737], [384, 2190990], [512, 2142912]], "symbolSize": 5},
+  {"name": "MySQL 8.0", "type": "line", "data": [[2, 30000], [4, 110000], [16, 220000], [32, 360000], [64, 700000], [256, 1050000], [512, 860000]], "symbolSize": 6}
+]
+```
 
-图：不讲武德的Benchmark：PgSQL vs MySQL
+> 点查 QPS 与客户端数（横轴按 2 倍递增）。PostgreSQL 有 22 个实测点，在 104 并发达到 2,332,928 QPS。MySQL 取原图上标了数值的 7 个点。 [测点](https://github.com/Vonng/pgtpc/blob/9528c00/sysbench/ref-mysql.md) · [原图](pg-performence-7.png)
 
 ![pg-performence-7.png](pg-performence-8.png)
 
@@ -122,9 +176,22 @@ MySQL 并没有提供一个官方的 sysbench 测试结果，只是在官网上�
 
 > 在此也期待 MYSQL 专家基于完全相同的硬件给出测评报告，更好的地进行对比。
 
-![pg-performence-8.png](pg-performence-9.png)
+```echarts {height="258px"}
+aria: {"enabled": true, "label": {"description": "MySQL 和 PostgreSQL 在四项 sysbench 工作负载下的 QPS。"}}
+tooltip: {"trigger": "axis", "confine": true}
+legend: {"type": "scroll", "top": 0, "left": "center", "width": "91%", "itemWidth": 13, "itemHeight": 8, "textStyle": {"fontSize": 11}}
+color: ["#d97937", "#36658a", "#83909e"]
+grid: {"left": 4, "right": 12, "top": 38, "bottom": 6, "containLabel": true}
+xAxis: {"type": "category", "data": ["point_select", "read_only", "read_write", "update_non_index"], "axisLabel": {"rotate": 20, "fontSize": 10}}
+yAxis: {"type": "value", "splitNumber": 4}
+series: [
+  {"name": "MySQL 48C", "type": "bar", "data": [1050000, 920000, 780000, 240000], "barMaxWidth": 27},
+  {"name": "PGSQL 48C", "type": "bar", "data": [1814404, 941694, 722907, 269233], "barMaxWidth": 27},
+  {"name": "PGSQL 96C", "type": "bar", "data": [2332928, null, 910554, null], "barMaxWidth": 27}
+]
+```
 
-> 图：MySQL 有结果的四项 sysbench 结果，c=48
+> 四项 sysbench 测试的 QPS，沿用原图分组。“PGSQL 48C”的点查柱 1,814,404 对应 96 核机器上的 64 并发；48 并发实测为 1,503,656。MySQL 混合读写按图取 780,000，测试笔记列为 900,000。 [原图](pg-performence-9.png) · [测试记录](https://github.com/Vonng/pgtpc/blob/9528c00/sysbench/ref-mysql.md)
 
 在其他测试上，MySQL 也有不错的极限表现，`otlp_read_only`, `oltp_update_non_index` 都与 PostgreSQL （c=48）接近持平，甚至在 `oltp_read_write` 上还略微超过 PostgreSQL。
 
@@ -157,13 +224,47 @@ MySQL 并没有提供一个官方的 sysbench 测试结果，只是在官网上�
 | Source                | Vonng        | TiDB 6.1                                 | OceanBase                               | PolarDB    | Cockroach      | YugaByte      |
 {.wide .expand}
 
-![pg-performence-10.png](pg-performence-10.png)
+```echarts {height="273px"}
+aria: {"enabled": true, "label": {"description": "五个数据库在十项 sysbench 工作负载下的总 QPS。"}}
+tooltip: {"trigger": "axis", "confine": true}
+legend: {"type": "scroll", "top": 0, "left": "center", "width": "91%", "itemWidth": 13, "itemHeight": 8, "textStyle": {"fontSize": 11}}
+color: ["#36658a", "#cb5754", "#9ebed3", "#d97937", "#88a45e"]
+grid: {"left": 4, "right": 12, "top": 38, "bottom": 5, "containLabel": true}
+xAxis: {"type": "category", "data": ["point_select", "read_only", "read_write", "write_only", "delete", "insert", "update_non_index", "update_index", "select_random_points", "select_random_ranges"], "axisLabel": {"rotate": 27, "fontSize": 10, "hideOverlap": true}}
+yAxis: {"type": "value", "splitNumber": 4}
+series: [
+  {"name": "PGSQL 96C", "type": "bar", "data": [1372654, 852440, 519069, 495942, 839153, 164351, 217626, 169714, 227623, 24632]},
+  {"name": "TiDB 108C", "type": "bar", "data": [407625, null, 124460, null, null, null, 62084, 26431, null, null]},
+  {"name": "OceanBase 96C", "type": "bar", "data": [401404, 279067, 157859, 119307, null, null, null, null, null, null]},
+  {"name": "PolarX 64C", "type": "bar", "data": [null, 366863, 177506, null, null, null, null, null, null, null]},
+  {"name": "Cockroach 108C", "type": "bar", "data": [336000, null, null, null, null, 112000, null, null, null, null]}
+]
+media: [{"query": {"maxWidth": 490}, "option": {"grid": {"bottom": 28}, "xAxis": {"axisLabel": {"interval": 0, "rotate": 25}}, "dataZoom": [{"type": "slider", "xAxisIndex": 0, "startValue": 0, "endValue": 3, "showDetail": false, "brushSelect": false, "bottom": 2, "height": 15}]}}]
+```
 
-> 图：sysbench 10项测试结果（QPS，越高越好）
+> 十项 sysbench 工作负载的总 QPS，空白为未报告。窄屏可拖动底部滑块查看其余负载。 [原图](pg-performence-11.png)
 
-![pg-performence-11.png](pg-performence-11.png)
+```echarts {height="251px"}
+aria: {"enabled": true, "label": {"description": "六个数据库在八项 OLTP 工作负载下的每核 QPS。"}}
+tooltip: {"trigger": "axis", "confine": true}
+legend: {"type": "scroll", "top": 0, "left": "center", "width": "91%", "itemWidth": 13, "itemHeight": 8, "textStyle": {"fontSize": 11}}
+color: ["#4675b9", "#d97937", "#83909e", "#d7a527", "#529dc9", "#6d9a54", "#314e72", "#985d2f"]
+grid: {"left": 4, "right": 12, "top": 38, "bottom": 6, "containLabel": true}
+xAxis: {"type": "category", "data": ["PGSQL", "TiDB", "OceanBase", "PolarX", "Cockroach", "Yugabyte"], "axisLabel": {"fontSize": 10, "rotate": 18, "interval": 0}}
+yAxis: {"type": "value", "splitNumber": 4}
+series: [
+  {"name": "point_select", "type": "bar", "data": [14298, 3774, 4181, null, 3111, 1994]},
+  {"name": "read_only", "type": "bar", "data": [8880, null, 2907, 5732, null, 1092]},
+  {"name": "read_write", "type": "bar", "data": [5407, 1152, 1644, 2774, null, 203]},
+  {"name": "write_only", "type": "bar", "data": [5166, null, 1243, null, null, 189]},
+  {"name": "delete", "type": "bar", "data": [8741, null, null, null, null, 1406]},
+  {"name": "insert", "type": "bar", "data": [1712, null, null, null, 1037, 132]},
+  {"name": "update_non_index", "type": "bar", "data": [2267, 575, null, null, null, 240]},
+  {"name": "update_index", "type": "bar", "data": [1768, 245, null, null, null, 84]}
+]
+```
 
-> 按数据库分类，除以核数的归一化性能对比
+> 每核 QPS。八项 OLTP 工作负载分别除以各系统的总核数，四舍五入到整数。 [原图](pg-performence-10.png)
 
 让人感到震惊的是，新一代分布式数据库（NewSQL）全线拉胯。在相近的硬件规格下，与 PostgreSQL 表现出高达数量级的差距，几种新数据库中表现最好的反而是仍然基于经典主从架构的 PolarDB。这样的性能结果，**难免不让人重新审视起分布式数据库与 NewSQL 的理念**。
 
@@ -210,9 +311,16 @@ TPC-H 是一个模拟数仓，包含8张数据表，与22条复杂分析类SQL�
 
 为了便于衡量，我们可以归一化核数与仓数，用 QPH ，即每小时，每核，执行1仓 TPC-H 查询可以执行多少轮，来近似评估数据库的相对分析性能。
 
-![pg-performence-12.png](pg-performence-12.png)
+```echarts {height="272px"}
+aria: {"enabled": true, "label": {"description": "十二组 TPC-H 测试的归一化 QPH。"}}
+tooltip: {"trigger": "axis", "confine": true}
+grid: {"left": 4, "right": 20, "top": 15, "bottom": 6, "containLabel": true}
+xAxis: {"type": "value", "max": 22, "splitNumber": 4}
+yAxis: {"type": "category", "data": ["PG M1 · SF50", "PG M1 · SF100", "TiDB · SF100", "Spark · SF100", "Greenplum · SF100", "DeepGreen · SF200", "MatrixDB · SF1000", "Hive · SF1000", "StoneDB · SF100", "ClickHouse · SF100", "OceanBase · SF100", "PolarDB · SF50"], "inverse": true, "axisLabel": {"fontSize": 10, "interval": 0}}
+series: [{"name": "QPH", "type": "bar", "data": [13.6, 7.4, 15.8, 7.7, 2.9, 19.0, 6.1, 0.2, 1.7, 0.5, 19.8, 14.5], "barMaxWidth": 12, "itemStyle": {"color": "#4675b9"}, "label": {"show": true, "position": "right", "fontSize": 10}}]
+```
 
-> QPH = (1 / 时长) * (仓数 / 核数) * 3600
+> QPH = 3,600 × 规模因子（SF）÷ 核数 ÷ 22 条查询的总秒数。MatrixDB 按上表取 SF1000，旧图轴标写成了 S2K。
 
 22个查询耗时对于不同仓数来说并非完全线性关系，因此只可作为近似参考。
 
