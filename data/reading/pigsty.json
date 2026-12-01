@@ -1,0 +1,874 @@
+{
+  "better-rds-alternative": {
+    "zh-cn": [
+      "db/demand-pyramid",
+      "pigsty/v2.0",
+      "cloud/rds",
+      "cloud/ebs",
+      "pg/pg-performence",
+      "pigsty/v1.4-preview",
+      "pg/pg-is-good",
+      "pg/pg-is-best"
+    ]
+  },
+  "db-allrounder": {
+    "zh-cn": [
+      "pg/pg-filedump",
+      "pigsty/v2.4",
+      "pg/llm-and-pgvector",
+      "db/supabase",
+      "pg/ferretdb",
+      "pg/pg-is-no1",
+      "misc/modb-interview-vonng"
+    ]
+  },
+  "first-release": {
+    "zh-cn": [
+      "pigsty/website-launch",
+      "pigsty/monitoring-intro",
+      "pigsty/v0.3",
+      "pigsty/v0.5",
+      "pigsty/v0.7",
+      "pigsty/v0.8",
+      "pigsty/v1.0"
+    ]
+  },
+  "monitor-existing-pg": {
+    "zh-cn": [
+      "pigsty/v2.4",
+      "pigsty/v1.2",
+      "pg/golden-metrics",
+      "pg/pgss",
+      "pg/slow-query",
+      "pigsty/monitoring-intro"
+    ]
+  },
+  "monitoring-intro": {
+    "zh-cn": [
+      "pg/pg-load",
+      "pg/golden-metrics",
+      "pg/slow-query",
+      "pg/pgss",
+      "pg/download-failure",
+      "pigsty/v2.2",
+      "pigsty/monitor-existing-pg"
+    ]
+  },
+  "pigsty-apache-license": {
+    "zh-cn": [
+      "pg/pigsty-relicense",
+      "pigsty/v4.0",
+      "pigsty/v2.0",
+      "db/redis-oss",
+      "db/elasticsearch-reopen",
+      "pg/pg-license",
+      "pigsty/better-rds-alternative",
+      "misc/pigsty-opc"
+    ]
+  },
+  "shanghai-oss-award": {
+    "zh-cn": [
+      "pg/pg-summit-2025",
+      "pigsty/v3.5",
+      "pigsty/star-5000",
+      "db/db-for-ai",
+      "pigsty/v3.7",
+      "misc/2025",
+      "ai/agent-traffic-100x"
+    ]
+  },
+  "star-5000": {
+    "zh-cn": [
+      "pigsty/v3.5",
+      "pg/what-is-pg-distro",
+      "pg/forge-a-pg-distro",
+      "misc/2025",
+      "pigsty/v1.4-preview",
+      "db/sow",
+      "pg/pgconfdev-china-keynote"
+    ],
+    "en": [
+      "pigsty/v3.5",
+      "pg/what-is-pg-distro",
+      "pg/forge-a-pg-distro",
+      "misc/2025",
+      "pigsty/v1.4-preview",
+      "db/sow",
+      "pg/pgconfdev-china-keynote"
+    ]
+  },
+  "user-survey-2022": {
+    "zh-cn": [
+      "pigsty/v1.4-preview",
+      "db/so2022-db",
+      "db/demand-pyramid",
+      "pigsty/v1.2",
+      "pigsty/v0.9",
+      "pg/pg-survey-2024"
+    ]
+  },
+  "v0.3": {
+    "zh-cn": [
+      "pigsty/v0.4",
+      "pigsty/monitoring-intro",
+      "pg/golden-metrics",
+      "pg/mon-table-size",
+      "pigsty/v0.7",
+      "pigsty/v1.4"
+    ],
+    "en": [
+      "pigsty/v0.4",
+      "pigsty/monitoring-intro",
+      "pg/golden-metrics",
+      "pg/mon-table-size",
+      "pigsty/v0.7",
+      "pigsty/v1.4"
+    ]
+  },
+  "v0.4": {
+    "zh-cn": [
+      "pigsty/v0.3",
+      "pigsty/v0.5",
+      "pg/slow-query",
+      "pigsty/website-launch",
+      "pigsty/v0.7",
+      "pigsty/v1.0"
+    ],
+    "en": [
+      "pigsty/v0.3",
+      "pigsty/v0.5",
+      "pg/slow-query",
+      "pigsty/website-launch",
+      "pigsty/v0.7",
+      "pigsty/v1.0"
+    ]
+  },
+  "v0.5": {
+    "zh-cn": [
+      "pigsty/v0.6",
+      "pigsty/v0.7",
+      "pg/pg-convention-2018",
+      "pigsty/v0.4",
+      "pigsty/v2.0"
+    ],
+    "en": [
+      "pigsty/v0.6",
+      "pigsty/v0.7",
+      "pg/pg-convention-2018",
+      "pigsty/v0.4",
+      "pigsty/v2.0"
+    ]
+  },
+  "v0.6": {
+    "zh-cn": [
+      "pigsty/v0.7",
+      "pigsty/v0.5",
+      "pigsty/v0.8",
+      "pigsty/monitoring-intro",
+      "pigsty/v1.2",
+      "pigsty/monitor-existing-pg"
+    ],
+    "en": [
+      "pigsty/v0.7",
+      "pigsty/v0.5",
+      "pigsty/v0.8",
+      "pigsty/monitoring-intro",
+      "pigsty/v1.2",
+      "pigsty/monitor-existing-pg"
+    ]
+  },
+  "v0.7": {
+    "zh-cn": [
+      "pigsty/v0.6",
+      "pigsty/v0.8",
+      "pigsty/v1.2",
+      "pigsty/v0.5",
+      "pigsty/v1.0",
+      "pigsty/monitor-existing-pg"
+    ],
+    "en": [
+      "pigsty/v0.6",
+      "pigsty/v0.8",
+      "pigsty/v1.2",
+      "pigsty/v0.5",
+      "pigsty/v1.0",
+      "pigsty/monitor-existing-pg"
+    ]
+  },
+  "v0.8": {
+    "zh-cn": [
+      "pigsty/v0.9",
+      "pigsty/v0.7",
+      "pg/pg-ha-design",
+      "pigsty/v0.6",
+      "pg/fuzzymatch",
+      "pg/pg-ha-sota",
+      "pg/pgbouncer-usage"
+    ],
+    "en": [
+      "pigsty/v0.9",
+      "pigsty/v0.7",
+      "pg/pg-ha-design",
+      "pigsty/v0.6",
+      "pg/fuzzymatch",
+      "pg/pg-ha-sota",
+      "pg/pgbouncer-usage"
+    ]
+  },
+  "v0.9": {
+    "zh-cn": [
+      "pigsty/v0.8",
+      "pigsty/v1.0",
+      "pg/logging",
+      "pigsty/v1.1",
+      "pigsty/v1.5",
+      "pigsty/v3.2"
+    ],
+    "en": [
+      "pigsty/v0.8",
+      "pigsty/v1.0",
+      "pg/logging",
+      "pigsty/v1.1",
+      "pigsty/v1.5",
+      "pigsty/v3.2"
+    ]
+  },
+  "v1.0": {
+    "zh-cn": [
+      "pigsty/v1.0-beta",
+      "pigsty/v1.1",
+      "pigsty/v0.9",
+      "pigsty/v1.2",
+      "pigsty/v1.3",
+      "pigsty/v0.8"
+    ],
+    "en": [
+      "pigsty/v1.0-beta",
+      "pigsty/v1.1",
+      "pigsty/v0.9",
+      "pigsty/v1.2",
+      "pigsty/v1.3",
+      "pigsty/v0.8"
+    ]
+  },
+  "v1.0-beta": {
+    "zh-cn": [
+      "pg/pigsty-intro",
+      "pigsty/v1.0",
+      "pigsty/v0.9",
+      "pg/slow-query",
+      "pg/pg-ha-design",
+      "pigsty/v1.3"
+    ]
+  },
+  "v1.1": {
+    "zh-cn": [
+      "misc/wechat-spyware",
+      "pigsty/v1.2",
+      "pigsty/v1.0",
+      "pg/logical-replication",
+      "pg/migration-without-downtime",
+      "pg/slow-query",
+      "pg/logging"
+    ],
+    "en": [
+      "misc/wechat-spyware",
+      "pigsty/v1.2",
+      "pigsty/v1.0",
+      "pg/logical-replication",
+      "pg/migration-without-downtime",
+      "pg/slow-query",
+      "pg/logging"
+    ]
+  },
+  "v1.2": {
+    "zh-cn": [
+      "pigsty/v1.3",
+      "pigsty/v0.7",
+      "pigsty/monitor-existing-pg",
+      "pg/logical-replication",
+      "pigsty/v1.1",
+      "pg/timescale-install",
+      "pigsty/v1.4"
+    ],
+    "en": [
+      "pigsty/v1.3",
+      "pigsty/v0.7",
+      "pigsty/monitor-existing-pg",
+      "pg/logical-replication",
+      "pigsty/v1.1",
+      "pg/timescale-install",
+      "pigsty/v1.4"
+    ]
+  },
+  "v1.3": {
+    "zh-cn": [
+      "pigsty/v1.2",
+      "pigsty/v1.4",
+      "pg/bloat",
+      "pigsty/v2.2",
+      "pigsty/v2.3",
+      "pigsty/v4.5"
+    ],
+    "en": [
+      "pigsty/v1.2",
+      "pigsty/v1.4",
+      "pg/bloat",
+      "pigsty/v2.2",
+      "pigsty/v2.3",
+      "pigsty/v4.5"
+    ]
+  },
+  "v1.4": {
+    "zh-cn": [
+      "pigsty/v1.4-preview",
+      "pigsty/v1.5",
+      "pigsty/v1.3",
+      "pigsty/user-survey-2022",
+      "pigsty/v1.2",
+      "pigsty/v0.9",
+      "pigsty/v2.0"
+    ],
+    "en": [
+      "pigsty/v1.4-preview",
+      "pigsty/v1.5",
+      "pigsty/v1.3",
+      "pigsty/user-survey-2022",
+      "pigsty/v1.2",
+      "pigsty/v0.9",
+      "pigsty/v2.0"
+    ]
+  },
+  "v1.4-preview": {
+    "zh-cn": [
+      "pigsty/v1.4",
+      "pg/pg-ha-sota",
+      "pigsty/v1.3",
+      "pigsty/v1.5",
+      "pg/pgss",
+      "pg/migration-without-downtime"
+    ]
+  },
+  "v1.5": {
+    "zh-cn": [
+      "pigsty/v1.4",
+      "pigsty/v2.0",
+      "cloud/drop-rds",
+      "db/no-docker-pg",
+      "db/bad-etcd",
+      "pigsty/v0.9",
+      "pigsty/v2.3"
+    ],
+    "en": [
+      "pigsty/v1.4",
+      "pigsty/v2.0",
+      "cloud/drop-rds",
+      "db/no-docker-pg",
+      "db/bad-etcd",
+      "pigsty/v0.9",
+      "pigsty/v2.3"
+    ]
+  },
+  "v2.0": {
+    "zh-cn": [
+      "pigsty/v2.0-outlook",
+      "pigsty/v2.0-launch",
+      "pigsty/better-rds-alternative",
+      "cloud/rds",
+      "pigsty/v1.5",
+      "pigsty/v2.1",
+      "db/bad-etcd"
+    ],
+    "en": [
+      "pigsty/v2.0-outlook",
+      "pigsty/v2.0-launch",
+      "pigsty/better-rds-alternative",
+      "cloud/rds",
+      "pigsty/v1.5",
+      "pigsty/v2.1",
+      "db/bad-etcd"
+    ]
+  },
+  "v2.0-launch": {
+    "zh-cn": [
+      "pigsty/v2.0",
+      "cloud/rds",
+      "pigsty/v2.0-outlook",
+      "pigsty/better-rds-alternative",
+      "pigsty/v1.4-preview",
+      "pigsty/user-survey-2022",
+      "db/need-dba-not-kernel"
+    ]
+  },
+  "v2.0-outlook": {
+    "zh-cn": [
+      "pigsty/v2.0",
+      "pigsty/v1.5",
+      "pigsty/v2.0-launch",
+      "pg/pgbouncer-usage",
+      "db/bad-etcd",
+      "pigsty/v2.5",
+      "pigsty/v3.6"
+    ]
+  },
+  "v2.1": {
+    "zh-cn": [
+      "pg/llm-and-pgvector",
+      "pigsty/v2.0",
+      "pigsty/v2.2",
+      "pigsty/v2.4",
+      "pg/slow-query",
+      "pg/migration-without-downtime",
+      "pigsty/v2.6"
+    ],
+    "en": [
+      "pg/llm-and-pgvector",
+      "pigsty/v2.0",
+      "pigsty/v2.2",
+      "pigsty/v2.4",
+      "pg/slow-query",
+      "pg/migration-without-downtime",
+      "pigsty/v2.6"
+    ]
+  },
+  "v2.2": {
+    "zh-cn": [
+      "pigsty/v2.3",
+      "pigsty/v2.1",
+      "pigsty/v1.3",
+      "pg/pgss",
+      "pigsty/v2.4",
+      "pg/mysql-pg-live-drama"
+    ],
+    "en": [
+      "pigsty/v2.3",
+      "pigsty/v2.1",
+      "pigsty/v1.3",
+      "pg/pgss",
+      "pigsty/v2.4",
+      "pg/mysql-pg-live-drama"
+    ]
+  },
+  "v2.3": {
+    "zh-cn": [
+      "pigsty/v2.2",
+      "pg/ferretdb",
+      "pigsty/v2.4",
+      "pg/mongo_fdw-install",
+      "pg/pg-lock",
+      "pigsty/v4.4"
+    ],
+    "en": [
+      "pigsty/v2.2",
+      "pg/ferretdb",
+      "pigsty/v2.4",
+      "pg/mongo_fdw-install",
+      "pg/pg-lock",
+      "pigsty/v4.4"
+    ]
+  },
+  "v2.4": {
+    "zh-cn": [
+      "pigsty/monitor-existing-pg",
+      "pigsty/db-allrounder",
+      "pigsty/v2.5",
+      "pigsty/v2.3",
+      "pigsty/v2.1",
+      "pigsty/v1.2"
+    ],
+    "en": [
+      "pigsty/monitor-existing-pg",
+      "pigsty/db-allrounder",
+      "pigsty/v2.5",
+      "pigsty/v2.3",
+      "pigsty/v2.1",
+      "pigsty/v1.2"
+    ]
+  },
+  "v2.5": {
+    "zh-cn": [
+      "pigsty/v2.4",
+      "pigsty/v2.6",
+      "pg/pgss",
+      "db/rhel-compatibility",
+      "pigsty/v3.0",
+      "pigsty/db-allrounder",
+      "pigsty/monitor-existing-pg",
+      "pigsty/v2.2"
+    ],
+    "en": [
+      "pigsty/v2.4",
+      "pigsty/v2.6",
+      "pg/pgss",
+      "db/rhel-compatibility",
+      "pigsty/v3.0",
+      "pigsty/db-allrounder",
+      "pigsty/monitor-existing-pg",
+      "pigsty/v2.2"
+    ]
+  },
+  "v2.6": {
+    "zh-cn": [
+      "pg/paradedb",
+      "pigsty/v2.5",
+      "pigsty/v2.7",
+      "pg/pg-duckdb",
+      "pg/pg-filedump",
+      "cloud/cdn",
+      "pigsty/v3.0",
+      "pg/duckdb-fdw-1-0"
+    ],
+    "en": [
+      "pg/paradedb",
+      "pigsty/v2.5",
+      "pigsty/v2.7",
+      "pg/pg-duckdb",
+      "pg/pg-filedump",
+      "cloud/cdn",
+      "pigsty/v3.0",
+      "pg/duckdb-fdw-1-0"
+    ]
+  },
+  "v2.7": {
+    "zh-cn": [
+      "pigsty/v2.6",
+      "pigsty/v3.0",
+      "pigsty/v3.6",
+      "db/sovereign-dbos",
+      "db/db-china",
+      "db/great-leap-db",
+      "pg/china-pg-contribution",
+      "db/rhel-compatibility"
+    ],
+    "en": [
+      "pigsty/v2.6",
+      "pigsty/v3.0",
+      "pigsty/v3.6",
+      "db/sovereign-dbos",
+      "db/db-china",
+      "db/great-leap-db",
+      "pg/china-pg-contribution",
+      "db/rhel-compatibility"
+    ]
+  },
+  "v3.0": {
+    "zh-cn": [
+      "pigsty/v2.7",
+      "pigsty/v3.1",
+      "pg/pg-ext-repo",
+      "pg/pg-replace-mssql",
+      "pg/ivorysql",
+      "db/supabase",
+      "db/cve-2024-6387"
+    ],
+    "en": [
+      "pigsty/v2.7",
+      "pigsty/v3.1",
+      "pg/pg-ext-repo",
+      "pg/pg-replace-mssql",
+      "pg/ivorysql",
+      "db/supabase",
+      "db/cve-2024-6387"
+    ]
+  },
+  "v3.1": {
+    "zh-cn": [
+      "db/supabase",
+      "pigsty/v3.2",
+      "pg/pg-ext-repo",
+      "pg/pg12-eol-pg17-up",
+      "pg/pg-performence",
+      "pigsty/v3.0",
+      "cloud/odyssey-done",
+      "db/cheap-polar"
+    ],
+    "en": [
+      "db/supabase",
+      "pigsty/v3.2",
+      "pg/pg-ext-repo",
+      "pg/pg12-eol-pg17-up",
+      "pg/pg-performence",
+      "pigsty/v3.0",
+      "cloud/odyssey-done",
+      "db/cheap-polar"
+    ]
+  },
+  "v3.2": {
+    "zh-cn": [
+      "pg/pig",
+      "pg/pg-ext-repo",
+      "pigsty/v3.1",
+      "pigsty/v3.3",
+      "db/supabase",
+      "pg/orioledb-is-coming",
+      "pigsty/v3.5",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "pg/pig",
+      "pg/pg-ext-repo",
+      "pigsty/v3.1",
+      "pigsty/v3.3",
+      "db/supabase",
+      "pg/orioledb-is-coming",
+      "pigsty/v3.5",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "v3.3": {
+    "zh-cn": [
+      "pigsty/v3.4",
+      "db/pdf-in-db",
+      "pg/pg-frontier",
+      "pigsty/v3.2",
+      "pg/pg-eat-db-world",
+      "pg/dify-setup",
+      "db/supabase",
+      "pg/pg-ext-repo"
+    ],
+    "en": [
+      "pigsty/v3.4",
+      "db/pdf-in-db",
+      "pg/pg-frontier",
+      "pigsty/v3.2",
+      "pg/pg-eat-db-world",
+      "pg/dify-setup",
+      "db/supabase",
+      "pg/pg-ext-repo"
+    ]
+  },
+  "v3.4": {
+    "zh-cn": [
+      "pg/collate",
+      "pigsty/v3.3",
+      "pigsty/v3.5",
+      "pigsty/v3.6",
+      "pg/pgfs",
+      "pg/openhalo-mysql",
+      "pg/ivorysql"
+    ],
+    "en": [
+      "pg/collate",
+      "pigsty/v3.3",
+      "pigsty/v3.5",
+      "pigsty/v3.6",
+      "pg/pgfs",
+      "pg/openhalo-mysql",
+      "pg/ivorysql"
+    ]
+  },
+  "v3.5": {
+    "zh-cn": [
+      "pigsty/v3.4",
+      "pigsty/v3.6",
+      "db/supabase",
+      "pg/openhalo-mysql",
+      "pg/orioledb-is-coming",
+      "pg/pg18-production-ready"
+    ],
+    "en": [
+      "pigsty/v3.4",
+      "pigsty/v3.6",
+      "db/supabase",
+      "pg/openhalo-mysql",
+      "pg/orioledb-is-coming",
+      "pg/pg18-production-ready"
+    ]
+  },
+  "v3.6": {
+    "zh-cn": [
+      "pigsty/v3.5",
+      "pigsty/v3.7",
+      "pigsty/v3.4",
+      "pg/pg-mirror-break",
+      "db/supabase",
+      "pg/orioledb-is-coming",
+      "pigsty/v4.0"
+    ],
+    "en": [
+      "pigsty/v3.5",
+      "pigsty/v3.7",
+      "pigsty/v3.4",
+      "pg/pg-mirror-break",
+      "db/supabase",
+      "pg/orioledb-is-coming",
+      "pigsty/v4.0"
+    ]
+  },
+  "v3.7": {
+    "zh-cn": [
+      "pg/pg18-production-ready",
+      "pg/pgext-cloud",
+      "db/tuna-mirror-site",
+      "pigsty/v3.6",
+      "pigsty/v4.0",
+      "pg/forge-a-pg-distro",
+      "pigsty/v3.5"
+    ],
+    "en": [
+      "pg/pg18-production-ready",
+      "pg/pgext-cloud",
+      "db/tuna-mirror-site",
+      "pigsty/v3.6",
+      "pigsty/v4.0",
+      "pg/forge-a-pg-distro",
+      "pigsty/v3.5"
+    ]
+  },
+  "v4.0": {
+    "zh-cn": [
+      "pg/pigsty-relicense",
+      "pg/pgfs",
+      "pg/pg-clone",
+      "pg/pg-ha-sota",
+      "db/victoria-stack",
+      "pigsty/v3.7",
+      "pigsty/v4.1",
+      "db/demand-pyramid"
+    ],
+    "en": [
+      "pg/pigsty-relicense",
+      "pg/pgfs",
+      "pg/pg-clone",
+      "pg/pg-ha-sota",
+      "db/victoria-stack",
+      "pigsty/v3.7",
+      "pigsty/v4.1",
+      "db/demand-pyramid"
+    ]
+  },
+  "v4.1": {
+    "zh-cn": [
+      "pg/pg-out-of-sync-202602",
+      "pg/pg-emergency-patch",
+      "pigsty/v4.2",
+      "pigsty/v4.0",
+      "pg/pg18-production-ready",
+      "pg/pg-pig-clone",
+      "pg/pig"
+    ],
+    "en": [
+      "pg/pg-out-of-sync-202602",
+      "pg/pg-emergency-patch",
+      "pigsty/v4.2",
+      "pigsty/v4.0",
+      "pg/pg18-production-ready",
+      "pg/pg-pig-clone",
+      "pg/pig"
+    ]
+  },
+  "v4.2": {
+    "zh-cn": [
+      "db/insforge",
+      "pigsty/v4.1",
+      "pg/pg-out-of-sync-202602",
+      "pg/pg-emergency-patch",
+      "pigsty/v4.3",
+      "pg/pg-replace-mssql",
+      "pg/orioledb-is-coming",
+      "pg/openhalo-mysql"
+    ],
+    "en": [
+      "db/insforge",
+      "pigsty/v4.1",
+      "pg/pg-out-of-sync-202602",
+      "pg/pg-emergency-patch",
+      "pigsty/v4.3",
+      "pg/pg-replace-mssql",
+      "pg/orioledb-is-coming",
+      "pg/openhalo-mysql"
+    ]
+  },
+  "v4.3": {
+    "zh-cn": [
+      "db/minio-promise-kept",
+      "pg/extension-504",
+      "pigsty/v4.2",
+      "pigsty/v4.4",
+      "pg/pg-ext-repo",
+      "pigsty/v4.5"
+    ],
+    "en": [
+      "db/minio-promise-kept",
+      "pg/extension-504",
+      "pigsty/v4.2",
+      "pigsty/v4.4",
+      "pg/pg-ext-repo",
+      "pigsty/v4.5"
+    ]
+  },
+  "v4.4": {
+    "zh-cn": [
+      "pg/pg-pig-clone",
+      "pigsty/v4.5",
+      "pigsty/v4.3",
+      "db/sow",
+      "pg/pg-clone",
+      "pg/what-is-pg-distro",
+      "db/supabase"
+    ],
+    "en": [
+      "pg/pg-pig-clone",
+      "pigsty/v4.5",
+      "pigsty/v4.3",
+      "db/sow",
+      "pg/pg-clone",
+      "pg/what-is-pg-distro",
+      "db/supabase"
+    ]
+  },
+  "v4.5": {
+    "zh-cn": [
+      "pigsty/v4.4",
+      "pg/pg-186-cve",
+      "db/minio-is-dead",
+      "db/minio-promise-kept",
+      "db/redis-oss",
+      "db/valkey-bug",
+      "pg/openhalo-mysql",
+      "pg/pg-vs-mysql-2026"
+    ],
+    "en": [
+      "pigsty/v4.4",
+      "pg/pg-186-cve",
+      "db/minio-is-dead",
+      "db/minio-promise-kept",
+      "db/redis-oss",
+      "db/valkey-bug",
+      "pg/openhalo-mysql",
+      "pg/pg-vs-mysql-2026"
+    ]
+  },
+  "website-launch": {
+    "zh-cn": [
+      "trip/20210116-guangzhou",
+      "pigsty/first-release",
+      "pigsty/monitoring-intro",
+      "pigsty/v0.4",
+      "pigsty/v3.6",
+      "db/oink-release"
+    ]
+  },
+  "what-is-pigsty": {
+    "zh-cn": [
+      "pg/pg-ha-design",
+      "pigsty/v1.4-preview",
+      "pigsty/v1.4",
+      "pigsty/monitor-existing-pg",
+      "pigsty/v0.5",
+      "pigsty/v1.5",
+      "cloud/rds-scam"
+    ]
+  },
+  "year-2024": {
+    "zh-cn": [
+      "misc/2023",
+      "misc/2025",
+      "pg/pg-eat-db-world",
+      "pigsty/v3.0",
+      "pg/llm-and-pgvector",
+      "pg/pig",
+      "pg/pg-ext-repo"
+    ]
+  }
+}

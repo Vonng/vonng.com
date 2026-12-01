@@ -1,0 +1,1894 @@
+{
+  "1024-festival": {
+    "zh-cn": [
+      "ai/deepseek-interview",
+      "ai/funnel",
+      "ai/llm-personaility",
+      "ai/try-codex",
+      "ai/ikigai",
+      "ai/oss-karma",
+      "ai/ai-sack"
+    ],
+    "en": [
+      "ai/deepseek-interview",
+      "ai/funnel",
+      "ai/llm-personaility",
+      "ai/try-codex",
+      "ai/ikigai",
+      "ai/oss-karma",
+      "ai/ai-sack"
+    ]
+  },
+  "7-week-7-db": {
+    "zh-cn": [
+      "db/pg-kiss-duckdb",
+      "pigsty/v3.4",
+      "pg/pg-eat-db-world",
+      "db/consistency",
+      "pg/clickhouse-peerdb",
+      "db/pavlo-2024-review",
+      "db/future-hardware",
+      "db/redesign-data-intensive-app"
+    ],
+    "en": [
+      "db/pg-kiss-duckdb",
+      "pigsty/v3.4",
+      "pg/pg-eat-db-world",
+      "db/consistency",
+      "pg/clickhouse-peerdb",
+      "db/pavlo-2024-review",
+      "db/future-hardware",
+      "db/redesign-data-intensive-app"
+    ]
+  },
+  "agent-native-db": {
+    "zh-cn": [
+      "pg/pg-pig-clone",
+      "ai/postgres-and-ai",
+      "db/agent-state-db",
+      "ai/agent-memory-framework",
+      "ai/google-mcp",
+      "db/insforge",
+      "db/db-year-review-2025",
+      "db/db-for-ai"
+    ],
+    "en": [
+      "pg/pg-pig-clone",
+      "ai/postgres-and-ai",
+      "db/agent-state-db",
+      "ai/agent-memory-framework",
+      "ai/google-mcp",
+      "db/insforge",
+      "db/db-year-review-2025",
+      "db/db-for-ai"
+    ]
+  },
+  "agent-state-db": {
+    "zh-cn": [
+      "pg/pgfs",
+      "db/db-year-review-2025",
+      "pg/pg-pig-clone",
+      "db/software-doom",
+      "cloud/drop-rds",
+      "pigsty/v4.0",
+      "ai/db-fs",
+      "ai/agent-memory-framework"
+    ],
+    "en": [
+      "pg/pgfs",
+      "db/db-year-review-2025",
+      "pg/pg-pig-clone",
+      "db/software-doom",
+      "cloud/drop-rds",
+      "pigsty/v4.0",
+      "ai/db-fs",
+      "ai/agent-memory-framework"
+    ]
+  },
+  "ai-dba-job": {
+    "zh-cn": [
+      "cloud/dba-vs-rds",
+      "ai/postgres-and-ai",
+      "ai/dba-agent-body",
+      "db/dba-meets-frontend",
+      "db/svdb-is-dead",
+      "db/openai-pg",
+      "db/supabase",
+      "ai/software-3-0"
+    ],
+    "en": [
+      "cloud/dba-vs-rds",
+      "ai/postgres-and-ai",
+      "ai/dba-agent-body",
+      "db/dba-meets-frontend",
+      "db/svdb-is-dead",
+      "db/openai-pg",
+      "db/supabase",
+      "ai/software-3-0"
+    ]
+  },
+  "ai-question": {
+    "zh-cn": [
+      "ai/ai-writing",
+      "ai/ai-bullshit-gen",
+      "ai/sdd",
+      "ai/tacit-knowledge",
+      "ai/ai-conscious-again",
+      "ai/ikigai",
+      "ai/cloud-agent"
+    ],
+    "en": [
+      "ai/ai-writing",
+      "ai/ai-bullshit-gen",
+      "ai/sdd",
+      "ai/tacit-knowledge",
+      "ai/ai-conscious-again",
+      "ai/ikigai",
+      "ai/cloud-agent"
+    ]
+  },
+  "airport-taxi-db": {
+    "zh-cn": [
+      "db/db-choke",
+      "db/sovereign-dbos",
+      "db/db-china",
+      "db/great-leap-db",
+      "db/db-national-test-2",
+      "pigsty/v3.0",
+      "pigsty/monitor-existing-pg",
+      "db/rhel-compatibility"
+    ]
+  },
+  "apple-m5-ultra": {
+    "zh-cn": [
+      "ai/bad-apple",
+      "misc/apple-m5-max",
+      "ai/local-ai-inference",
+      "ai/local-ai-movement",
+      "ai/10x-subscription",
+      "ai/local-200b",
+      "db/smalldata-decade"
+    ],
+    "en": [
+      "ai/bad-apple",
+      "misc/apple-m5-max",
+      "ai/local-ai-inference",
+      "ai/local-ai-movement",
+      "ai/10x-subscription",
+      "ai/local-200b",
+      "db/smalldata-decade"
+    ]
+  },
+  "aws-get-duckdb": {
+    "zh-cn": [
+      "pg/pg-duckdb",
+      "ai/db-fs",
+      "db/catalog-bullshit",
+      "pg/databricks-buys-again",
+      "pg/fork-pg-mooncake",
+      "db/redis-oss",
+      "db/pg-kiss-duckdb",
+      "pg/eco-update-202611"
+    ],
+    "en": [
+      "pg/pg-duckdb",
+      "ai/db-fs",
+      "db/catalog-bullshit",
+      "pg/databricks-buys-again",
+      "pg/fork-pg-mooncake",
+      "db/redis-oss",
+      "db/pg-kiss-duckdb",
+      "pg/eco-update-202611"
+    ]
+  },
+  "bad-etcd": {
+    "zh-cn": [
+      "db/davinci-database",
+      "pigsty/v2.6",
+      "pg/pg-ha-sota",
+      "pg/bloat",
+      "pigsty/v1.5",
+      "pigsty/v2.0",
+      "cloud/openai-failure"
+    ],
+    "en": [
+      "db/davinci-database",
+      "pigsty/v2.6",
+      "pg/pg-ha-sota",
+      "pg/bloat",
+      "pigsty/v1.5",
+      "pigsty/v2.0",
+      "cloud/openai-failure"
+    ]
+  },
+  "bad-mongo": {
+    "zh-cn": [
+      "db/mongo-powered-by-pg",
+      "pg/ferretdb",
+      "pg/pg-frontier",
+      "db/bad-mysql",
+      "pg/pg-performence",
+      "pg/mongo_fdw-install",
+      "pg/pg-is-no1-again",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "db/mongo-powered-by-pg",
+      "pg/ferretdb",
+      "pg/pg-frontier",
+      "db/bad-mysql",
+      "pg/pg-performence",
+      "pg/mongo_fdw-install",
+      "pg/pg-is-no1-again",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "bad-mysql": {
+    "zh-cn": [
+      "pg/pg-is-great",
+      "db/concurrent-control",
+      "pg/isolation-level",
+      "db/oracle-pg-xact",
+      "pg/pg-performence",
+      "db/mysql-vs-pgsql",
+      "pg/pg-is-no1"
+    ],
+    "en": [
+      "pg/pg-is-great",
+      "db/concurrent-control",
+      "pg/isolation-level",
+      "db/oracle-pg-xact",
+      "pg/pg-performence",
+      "db/mysql-vs-pgsql",
+      "pg/pg-is-no1"
+    ]
+  },
+  "barn-intro": {
+    "zh-cn": [
+      "pg/eco-update-202611",
+      "pigsty/v2.2",
+      "db/minio-silo-1year",
+      "ai/agent-os",
+      "ai/dba-agent-body",
+      "ai/memory-vs-context",
+      "db/oss-fork-invite"
+    ],
+    "en": [
+      "pg/eco-update-202611",
+      "pigsty/v2.2",
+      "db/minio-silo-1year",
+      "ai/agent-os",
+      "ai/dba-agent-body",
+      "ai/memory-vs-context",
+      "db/oss-fork-invite"
+    ]
+  },
+  "bio-core-cpu-core": {
+    "zh-cn": [
+      "db/distributive-bullshit",
+      "cloud/uptime",
+      "db/need-dba-not-kernel",
+      "pg/just-use-pg",
+      "db/demand-pyramid",
+      "cloud/self-hosting-industrialized"
+    ],
+    "en": [
+      "db/distributive-bullshit",
+      "cloud/uptime",
+      "db/need-dba-not-kernel",
+      "pg/just-use-pg",
+      "db/demand-pyramid",
+      "cloud/self-hosting-industrialized"
+    ]
+  },
+  "blockchian": {
+    "zh-cn": [
+      "db/consistency",
+      "db/distributive-bullshit",
+      "pg/backup-plan",
+      "pg/logical-replication",
+      "db/db-is-the-arch",
+      "pg/replication-plan"
+    ],
+    "en": [
+      "db/consistency",
+      "db/distributive-bullshit",
+      "pg/backup-plan",
+      "pg/logical-replication",
+      "db/db-is-the-arch",
+      "pg/replication-plan"
+    ]
+  },
+  "can-mysql-catchup": {
+    "zh-cn": [
+      "db/can-oracle-save-mysql",
+      "db/oracle-kill-mysql",
+      "pg/pg-vs-mysql-2026",
+      "pg/extensions-for-everyone",
+      "db/mysql-97-bye",
+      "db/redis-oss"
+    ]
+  },
+  "can-oracle-save-mysql": {
+    "zh-cn": [
+      "db/oracle-kill-mysql",
+      "db/can-mysql-catchup",
+      "db/thank-oracle",
+      "db/mysql-is-dead",
+      "db/mysql-97-bye"
+    ]
+  },
+  "car-autopilot-test": {
+    "zh-cn": [
+      "db/bad-mysql",
+      "misc/ev-experience",
+      "db/the-you-know-who",
+      "db/rhel-compatibility",
+      "db/domestic-db-acceptance",
+      "cloud/rds-failure",
+      "cloud/robo-clog"
+    ],
+    "en": [
+      "db/bad-mysql",
+      "misc/ev-experience",
+      "db/the-you-know-who",
+      "db/rhel-compatibility",
+      "db/domestic-db-acceptance",
+      "cloud/rds-failure",
+      "cloud/robo-clog"
+    ]
+  },
+  "catalog-bullshit": {
+    "zh-cn": [
+      "db/aws-get-duckdb",
+      "ai/db-fs",
+      "db/pg-kiss-duckdb",
+      "pg/fork-pg-mooncake",
+      "db/db-for-ai",
+      "db/smalldata-decade",
+      "db/open-data-standard"
+    ],
+    "en": [
+      "db/aws-get-duckdb",
+      "ai/db-fs",
+      "db/pg-kiss-duckdb",
+      "pg/fork-pg-mooncake",
+      "db/db-for-ai",
+      "db/smalldata-decade",
+      "db/open-data-standard"
+    ]
+  },
+  "character-encoding": {
+    "zh-cn": [
+      "pg/collate",
+      "pg/fuzzymatch",
+      "pg/pg-go-driver",
+      "pg/wire-protocol",
+      "db/no-docker-pg",
+      "pg/pg-convention"
+    ],
+    "en": [
+      "pg/collate",
+      "pg/fuzzymatch",
+      "pg/pg-go-driver",
+      "pg/wire-protocol",
+      "db/no-docker-pg",
+      "pg/pg-convention"
+    ]
+  },
+  "cheap-polar": {
+    "zh-cn": [
+      "db/db-national-test-2",
+      "cloud/rds",
+      "cloud/rednote-cloud-exit",
+      "pigsty/v3.0",
+      "db/why-no-connection-pool",
+      "db/domestic-db-any-good",
+      "db/drop-5tb-polardb",
+      "cloud/profit"
+    ],
+    "en": [
+      "db/db-national-test-2",
+      "cloud/rds",
+      "cloud/rednote-cloud-exit",
+      "pigsty/v3.0",
+      "db/why-no-connection-pool",
+      "db/domestic-db-any-good",
+      "db/drop-5tb-polardb",
+      "cloud/profit"
+    ]
+  },
+  "claude-360-claw": {
+    "zh-cn": [
+      "cloud/openclaw-drama",
+      "ai/openclaw-hype",
+      "misc/handy-cryptography",
+      "cloud/net-attack",
+      "cloud/apple-music-cert",
+      "cloud/deepseek-cert-error"
+    ],
+    "en": [
+      "cloud/openclaw-drama",
+      "ai/openclaw-hype",
+      "misc/handy-cryptography",
+      "cloud/net-attack",
+      "cloud/apple-music-cert",
+      "cloud/deepseek-cert-error"
+    ]
+  },
+  "concurrent-control": {
+    "zh-cn": [
+      "pg/isolation-level",
+      "db/bad-mysql",
+      "db/oracle-pg-xact",
+      "pg/pg-lock",
+      "pg/sql-exclude",
+      "db/consistency",
+      "pg/bloat"
+    ],
+    "en": [
+      "pg/isolation-level",
+      "db/bad-mysql",
+      "db/oracle-pg-xact",
+      "pg/pg-lock",
+      "pg/sql-exclude",
+      "db/consistency",
+      "pg/bloat"
+    ]
+  },
+  "consistency": {
+    "zh-cn": [
+      "db/concurrent-control",
+      "pg/pg-ha-sota",
+      "cloud/alipay-crash",
+      "db/blockchian",
+      "db/bad-etcd",
+      "db/distributive-bullshit"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ],
+    "en": [
+      "db/concurrent-control",
+      "pg/pg-ha-sota",
+      "cloud/alipay-crash",
+      "db/blockchian",
+      "db/bad-etcd",
+      "db/distributive-bullshit"
+    ]
+  },
+  "cve-2024-6387": {
+    "zh-cn": [
+      "pigsty/v3.0",
+      "misc/centos7-eol",
+      "cloud/bsod-friday",
+      "db/tuna-mirror-site",
+      "db/minio-promise-kept",
+      "misc/cve-funding-cut"
+    ],
+    "en": [
+      "pigsty/v3.0",
+      "misc/centos7-eol",
+      "cloud/bsod-friday",
+      "db/tuna-mirror-site",
+      "db/minio-promise-kept",
+      "misc/cve-funding-cut"
+    ]
+  },
+  "database-in-k8s-counterpoint": {
+    "zh-cn": [
+      "db/db-in-k8s",
+      "db/pg-in-docker",
+      "pg/pg-ha-sota",
+      "db/no-docker-pg",
+      "db/bad-etcd",
+      "cloud/self-hosting-industrialized",
+      "cloud/dba-vs-rds"
+    ]
+  },
+  "database-really-exploded": {
+    "zh-cn": [
+      "db/db-emergency-help",
+      "pg/pg-filedump",
+      "db/drop-5tb-polardb",
+      "cloud/gcp-unisuper",
+      "pg/backup-overview",
+      "cloud/drop-rds"
+    ]
+  },
+  "davinci-database": {
+    "zh-cn": [
+      "db/bad-etcd",
+      "pigsty/v3.4",
+      "pg/pg-ha-sota",
+      "cloud/drop-rds",
+      "db/pg-in-docker",
+      "db/victoria-stack",
+      "pigsty/v0.5",
+      "ai/ai-agent-era"
+    ]
+  },
+  "db-china": {
+    "zh-cn": [
+      "pg/pg-is-no1",
+      "pg/pg-eat-db-world",
+      "db/domestic-db-any-good",
+      "db/distributive-bullshit",
+      "db/db-national-test-2",
+      "cloud/dba-vs-rds"
+    ],
+    "en": [
+      "pg/pg-is-no1",
+      "pg/pg-eat-db-world",
+      "db/domestic-db-any-good",
+      "db/distributive-bullshit",
+      "db/db-national-test-2",
+      "cloud/dba-vs-rds"
+    ]
+  },
+  "db-choke": {
+    "zh-cn": [],
+    "en": [
+      "db/airport-taxi-db",
+      "pg/china-pg-contribution",
+      "db/great-leap-db",
+      "cloud/paradigm"
+    ],
+    "continueHeading": [
+      "en"
+    ]
+  },
+  "db-emergency-help": {
+    "zh-cn": [
+      "db/database-really-exploded",
+      "db/drop-5tb-polardb",
+      "pg/backup-overview"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "db-for-ai": {
+    "zh-cn": [
+      "pg/pg-capital-market",
+      "db/openai-supabase-rumor",
+      "pg/databricks-buys-again",
+      "db/pg-kiss-duckdb",
+      "pg/orioledb-is-coming",
+      "db/openai-pg",
+      "ai/ai-agent-era",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "pg/pg-capital-market",
+      "db/openai-supabase-rumor",
+      "pg/databricks-buys-again",
+      "db/pg-kiss-duckdb",
+      "pg/orioledb-is-coming",
+      "db/openai-pg",
+      "ai/ai-agent-era",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "db-in-2025": {
+    "zh-cn": [
+      "db/pavlo-2024-review",
+      "pg/pg-eat-db-world",
+      "pg/clickhouse-got-xata",
+      "db/openai-pg",
+      "db/distributive-bullshit",
+      "pg/ferretdb",
+      "pg/proprity-pg",
+      "db/db-year-review-2025"
+    ]
+  },
+  "db-in-k8s": {
+    "zh-cn": [
+      "db/pg-in-docker",
+      "db/database-in-k8s-counterpoint",
+      "cloud/smile",
+      "cloud/bonus",
+      "cloud/ebs",
+      "cloud/aliyun",
+      "cloud/sla",
+      "cloud/odyssey"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ],
+    "en": [
+      "db/pg-in-docker",
+      "db/database-in-k8s-counterpoint",
+      "cloud/smile",
+      "cloud/bonus",
+      "cloud/ebs",
+      "cloud/aliyun",
+      "cloud/sla",
+      "cloud/odyssey"
+    ]
+  },
+  "db-is-the-arch": {
+    "zh-cn": [
+      "pg/pg-frontier",
+      "pg/pg-eat-db-world",
+      "pg/pg-convention-2018",
+      "db/supabase",
+      "db/insforge",
+      "pg/pg-duckdb",
+      "pg/pig"
+    ],
+    "en": [
+      "pg/pg-frontier",
+      "pg/pg-eat-db-world",
+      "pg/pg-convention-2018",
+      "db/supabase",
+      "db/insforge",
+      "pg/pg-duckdb",
+      "pg/pig"
+    ]
+  },
+  "db-national-test-2": {
+    "zh-cn": [
+      "db/airport-taxi-db",
+      "pigsty/v3.0",
+      "db/sovereign-dbos",
+      "db/db-china",
+      "db/cheap-polar",
+      "db/domestic-db-any-good",
+      "db/db-choke",
+      "db/rhel-compatibility"
+    ]
+  },
+  "db-year-review-2025": {
+    "zh-cn": [
+      "db/agent-native-db",
+      "pg/proprity-pg",
+      "db/svdb-is-dead",
+      "db/db-in-2025",
+      "db/pavlo-2024-review",
+      "pg/orioledb-is-coming",
+      "db/thank-oracle",
+      "db/ai-dba-job"
+    ],
+    "en": [
+      "db/agent-native-db",
+      "pg/proprity-pg",
+      "db/svdb-is-dead",
+      "db/db-in-2025",
+      "db/pavlo-2024-review",
+      "pg/orioledb-is-coming",
+      "db/thank-oracle",
+      "db/ai-dba-job"
+    ]
+  },
+  "dba-meets-frontend": {
+    "zh-cn": [
+      "pigsty/v3.6",
+      "misc/site-renovation",
+      "db/oink-release",
+      "misc/laptop-soy-sauce",
+      "ai/mcp-hidden-truth",
+      "misc/cyber-buddha-fight",
+      "db/supabase"
+    ]
+  },
+  "ddia-v2": {
+    "zh-cn": [
+      "db/ddia-v2-done",
+      "db/ddia-v2-announce",
+      "db/redesign-data-intensive-app",
+      "pg/llm-and-pgvector",
+      "db/why-learn-database",
+      "pg/pg-translate",
+      "pg/translate-30-books"
+    ],
+    "en": [
+      "db/ddia-v2-done",
+      "db/ddia-v2-announce",
+      "db/redesign-data-intensive-app",
+      "pg/llm-and-pgvector",
+      "db/why-learn-database",
+      "pg/pg-translate",
+      "pg/translate-30-books"
+    ]
+  },
+  "ddia-v2-announce": {
+    "zh-cn": [
+      "db/ddia-v2",
+      "db/ddia-v2-done",
+      "db/redesign-data-intensive-app",
+      "misc/do-the-right-thing",
+      "db/why-learn-database",
+      "pg/translate-30-books"
+    ]
+  },
+  "ddia-v2-done": {
+    "zh-cn": [
+      "db/ddia-v2",
+      "db/ddia-v2-announce",
+      "db/redesign-data-intensive-app",
+      "db/openai-pg",
+      "db/concurrent-control",
+      "pg/pg-translate",
+      "pg/translate-30-books",
+      "db/minio-resurrect"
+    ],
+    "en": [
+      "db/ddia-v2",
+      "db/ddia-v2-announce",
+      "db/redesign-data-intensive-app",
+      "db/openai-pg",
+      "db/concurrent-control",
+      "pg/pg-translate",
+      "pg/translate-30-books",
+      "db/minio-resurrect"
+    ]
+  },
+  "demand-pyramid": {
+    "zh-cn": [
+      "cloud/rds",
+      "pigsty/v2.0",
+      "pigsty/user-survey-2022",
+      "db/distributive-bullshit",
+      "pg/pg-ha-sota",
+      "pg/slow-query",
+      "ai/dba-agent-body"
+    ],
+    "en": [
+      "cloud/rds",
+      "pigsty/v2.0",
+      "pigsty/user-survey-2022",
+      "db/distributive-bullshit",
+      "pg/pg-ha-sota",
+      "pg/slow-query",
+      "ai/dba-agent-body"
+    ]
+  },
+  "distributive-bullshit": {
+    "zh-cn": [
+      "pg/pg-performence",
+      "cloud/patsy",
+      "db/demand-pyramid",
+      "db/blockchian",
+      "cloud/ebs"
+    ],
+    "en": [
+      "db/htap-no-applause",
+      "cloud/bonus",
+      "db/domestic-db-any-good",
+      "pg/pg-performence",
+      "cloud/patsy",
+      "db/demand-pyramid",
+      "db/blockchian",
+      "cloud/ebs"
+    ]
+  },
+  "domestic-db-acceptance": {
+    "zh-cn": [
+      "db/sovereign-dbos",
+      "db/great-leap-db",
+      "db/db-choke",
+      "db/db-china",
+      "pg/forge-a-pg-distro",
+      "db/domestic-db-any-good",
+      "db/oss-gov"
+    ],
+    "en": [
+      "db/sovereign-dbos",
+      "db/great-leap-db",
+      "db/db-choke",
+      "db/db-china",
+      "pg/forge-a-pg-distro",
+      "db/domestic-db-any-good",
+      "db/oss-gov"
+    ]
+  },
+  "domestic-db-any-good": {
+    "zh-cn": [
+      "db/future-hardware"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "domestic-db-hype": {
+    "zh-cn": [
+      "pg/pg-convention",
+      "pg/adcode-geodecode",
+      "db/smalldata-decade",
+      "db/domestic-db-any-good",
+      "db/car-autopilot-test",
+      "db/ontology-bullshit"
+    ]
+  },
+  "drop-5tb-polardb": {
+    "zh-cn": [
+      "pg/backup-overview",
+      "db/pg-in-docker",
+      "cloud/gcp-unisuper"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "pg/backup-overview",
+      "db/pg-in-docker",
+      "cloud/gcp-unisuper"
+    ]
+  },
+  "duckcon-2026": {
+    "zh-cn": [
+      "pg/pg-duckdb",
+      "db/pg-kiss-duckdb",
+      "db/smalldata-decade",
+      "pg/wal-before-page",
+      "db/agent-native-db",
+      "pg/duckdb-fdw-1-0",
+      "db/mysql-vs-pgsql",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "elasticsearch-reopen": {
+    "zh-cn": [
+      "db/redis-oss",
+      "pg/paradedb",
+      "pg/pg-duckdb",
+      "pg/pigsty-relicense",
+      "db/goodbye-gpl",
+      "pigsty/v3.0",
+      "pg/pg-license",
+      "cloud/debris"
+    ]
+  },
+  "future-hardware": {
+    "zh-cn": [
+      "cloud/bonus",
+      "db/distributive-bullshit",
+      "db/7-week-7-db",
+      "pg/fio",
+      "pg/page-corruption",
+      "cloud/ebs",
+      "db/smalldata-decade"
+    ]
+  },
+  "goodbye-gpl": {
+    "zh-cn": [
+      "pg/pigsty-relicense",
+      "db/redis-oss",
+      "db/elasticsearch-reopen",
+      "ai/bye-claude",
+      "db/oss-gov",
+      "db/minio-resurrect",
+      "cloud/cloud-exit-2026"
+    ]
+  },
+  "great-leap-db": {
+    "zh-cn": [
+      "pg/china-pg-contribution",
+      "db/db-china",
+      "db/sovereign-dbos",
+      "db/db-choke",
+      "db/domestic-db-any-good",
+      "pigsty/better-rds-alternative",
+      "db/domestic-db-hype"
+    ]
+  },
+  "guru": {
+    "zh-cn": [
+      "db/rethink",
+      "db/demand-pyramid",
+      "db/sovereign-dbos",
+      "pg/pg-mirror-pigsty",
+      "pg/forge-a-pg-distro",
+      "cloud/dba-vs-rds",
+      "pg/pg-filedump",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "db/rethink",
+      "db/demand-pyramid",
+      "db/sovereign-dbos",
+      "pg/pg-mirror-pigsty",
+      "pg/forge-a-pg-distro",
+      "cloud/dba-vs-rds",
+      "pg/pg-filedump",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "homelab-10g": {
+    "zh-cn": [
+      "db/me-pro",
+      "ai/local-200b",
+      "misc/apple-m5-max",
+      "pigsty/v4.5",
+      "cloud/self-hosting-industrialized",
+      "cloud/ahrefs-saving"
+    ],
+    "en": [
+      "db/me-pro",
+      "ai/local-200b",
+      "misc/apple-m5-max",
+      "pigsty/v4.5",
+      "cloud/self-hosting-industrialized",
+      "cloud/ahrefs-saving"
+    ]
+  },
+  "htap-no-applause": {
+    "zh-cn": [
+      "db/distributive-bullshit",
+      "pg/pg-duckdb",
+      "pg/clickhouse-peerdb",
+      "pg/logical-decoding",
+      "db/microservice-bad-idea",
+      "db/pg-kiss-duckdb"
+    ]
+  },
+  "insforge": {
+    "zh-cn": [
+      "pigsty/v4.2",
+      "db/supabase",
+      "ai/google-mcp",
+      "db/agent-native-db",
+      "db/drop-5tb-polardb"
+    ],
+    "en": [
+      "pigsty/v4.2",
+      "db/supabase",
+      "ai/google-mcp",
+      "db/agent-native-db",
+      "db/drop-5tb-polardb"
+    ]
+  },
+  "linus-ban-ru": {
+    "zh-cn": [
+      "misc/bcachefs-linus"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ],
+    "en": [
+      "misc/linus-russia-maintainers",
+      "cloud/wordpress-drama",
+      "misc/bcachefs-linus",
+      "db/sovereign-dbos",
+      "db/db-choke",
+      "db/rhel-compatibility",
+      "db/thank-oracle"
+    ]
+  },
+  "llm-db-research": {
+    "zh-cn": [
+      "db/db-china",
+      "db/domestic-db-hype",
+      "db/great-leap-db",
+      "db/cheap-polar",
+      "db/sovereign-dbos",
+      "db/distributive-bullshit"
+    ]
+  },
+  "long-live-silo": {
+    "zh-cn": [
+      "db/silo-is-coming",
+      "pigsty/v4.5",
+      "db/minio-silo-1year"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "db/silo-is-coming",
+      "pigsty/v4.5",
+      "db/minio-silo-1year"
+    ]
+  },
+  "me-pro": {
+    "zh-cn": [
+      "db/homelab-10g",
+      "pigsty/v4.4",
+      "ai/local-200b",
+      "pg/pg-apt-loong64",
+      "ai/zcode-upload",
+      "db/apple-m5-ultra",
+      "ai/bad-apple"
+    ],
+    "en": [
+      "db/homelab-10g",
+      "pigsty/v4.4",
+      "ai/local-200b",
+      "pg/pg-apt-loong64",
+      "ai/zcode-upload",
+      "db/apple-m5-ultra",
+      "ai/bad-apple"
+    ]
+  },
+  "microservice-bad-idea": {
+    "zh-cn": [
+      "cloud/cloud-exit-faq",
+      "cloud/uptime",
+      "db/rethink",
+      "db/distributive-bullshit",
+      "cloud/openai-failure",
+      "pg/just-use-pg"
+    ]
+  },
+  "minio-alternative": {
+    "zh-cn": [
+      "db/minio-is-dead",
+      "db/rustfs-ga",
+      "db/minio-resurrect",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "pigsty/v4.5",
+      "db/minio-silo-1year"
+    ],
+    "en": [
+      "db/minio-is-dead",
+      "db/rustfs-ga",
+      "db/minio-resurrect",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "pigsty/v4.5",
+      "db/minio-silo-1year"
+    ]
+  },
+  "minio-is-dead": {
+    "zh-cn": [
+      "db/minio-resurrect",
+      "db/minio-alternative",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "db/silo-is-coming",
+      "db/rustfs-ga",
+      "db/minio-silo-1year",
+      "cloud/kubesphere-rugpull"
+    ],
+    "en": [
+      "db/minio-resurrect",
+      "db/minio-alternative",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "db/silo-is-coming",
+      "db/rustfs-ga",
+      "db/minio-silo-1year",
+      "cloud/kubesphere-rugpull"
+    ]
+  },
+  "minio-promise-kept": {
+    "zh-cn": [
+      "db/minio-resurrect",
+      "db/long-live-silo",
+      "db/silo-is-coming",
+      "db/minio-silo-1year",
+      "db/minio-is-dead",
+      "db/minio-alternative",
+      "db/oss-fork-invite",
+      "pg/pigsty-relicense"
+    ],
+    "en": [
+      "db/long-live-silo",
+      "db/silo-is-coming",
+      "db/minio-silo-1year",
+      "db/minio-is-dead",
+      "db/minio-alternative",
+      "db/oss-fork-invite"
+    ],
+    "continueHeading": [
+      "en"
+    ]
+  },
+  "minio-resurrect": {
+    "zh-cn": [
+      "db/minio-promise-kept",
+      "db/minio-revive-hn",
+      "db/long-live-silo",
+      "db/silo-is-coming",
+      "db/minio-silo-1year"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "db/minio-revive-hn",
+      "db/long-live-silo",
+      "db/silo-is-coming",
+      "db/minio-silo-1year"
+    ]
+  },
+  "minio-revive-hn": {
+    "zh-cn": [
+      "db/minio-resurrect",
+      "ai/how-much-ai-can-do",
+      "misc/hn-frontpage-again",
+      "db/minio-promise-kept",
+      "db/minio-alternative",
+      "db/minio-is-dead",
+      "db/long-live-silo"
+    ],
+    "en": [
+      "db/minio-resurrect",
+      "ai/how-much-ai-can-do",
+      "misc/hn-frontpage-again",
+      "db/minio-promise-kept",
+      "db/minio-alternative",
+      "db/minio-is-dead",
+      "db/long-live-silo"
+    ]
+  },
+  "minio-silo-1year": {
+    "zh-cn": [
+      "db/minio-resurrect",
+      "db/rustfs-ga",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "cloud/blackwall",
+      "cloud/net-attack",
+      "ai/oink-intro",
+      "ai/sota-fable52-carbon"
+    ],
+    "en": [
+      "db/minio-resurrect",
+      "db/rustfs-ga",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "cloud/blackwall",
+      "cloud/net-attack",
+      "ai/oink-intro",
+      "ai/sota-fable52-carbon"
+    ]
+  },
+  "mongo-powered-by-pg": {
+    "zh-cn": [
+      "db/bad-mongo",
+      "pg/mongo_fdw-install",
+      "pg/wire-protocol",
+      "pg/ferretdb",
+      "pg/pg-replace-mssql",
+      "pg/proprity-pg"
+    ],
+    "en": [
+      "db/bad-mongo",
+      "pg/mongo_fdw-install",
+      "pg/wire-protocol",
+      "pg/ferretdb",
+      "pg/pg-replace-mssql",
+      "pg/proprity-pg"
+    ]
+  },
+  "mysql-97-bye": {
+    "zh-cn": [
+      "db/mysql-is-dead",
+      "db/oracle-kill-mysql",
+      "pg/pg-vs-mysql-2026",
+      "pg/llm-and-pgvector",
+      "db/sakila-where-are-you-going",
+      "db/thank-oracle",
+      "pg/maintain-vchord"
+    ],
+    "en": [
+      "db/mysql-is-dead",
+      "db/oracle-kill-mysql",
+      "pg/pg-vs-mysql-2026",
+      "pg/llm-and-pgvector",
+      "db/sakila-where-are-you-going",
+      "db/thank-oracle",
+      "pg/maintain-vchord"
+    ]
+  },
+  "mysql-baijiu": {
+    "zh-cn": [
+      "db/bad-mysql",
+      "ai/db-choice-ai-era",
+      "pg/just-use-pg",
+      "db/need-dba-not-kernel",
+      "pg/so2025-pg",
+      "db/mysql-vs-pgsql"
+    ],
+    "en": [
+      "db/bad-mysql",
+      "ai/db-choice-ai-era",
+      "pg/just-use-pg",
+      "db/need-dba-not-kernel",
+      "pg/so2025-pg",
+      "db/mysql-vs-pgsql"
+    ]
+  },
+  "mysql-is-dead": {
+    "zh-cn": [],
+    "en": [
+      "db/mysql-97-bye",
+      "db/sakila-where-are-you-going",
+      "db/oracle-kill-mysql",
+      "db/can-oracle-save-mysql",
+      "db/bad-mysql",
+      "db/svdb-is-dead",
+      "pg/pg-eat-db-world",
+      "pg/pg-is-no1"
+    ]
+  },
+  "mysql-vs-pgsql": {
+    "zh-cn": [
+      "pg/pg-beats-mysql",
+      "db/pg-kiss-duckdb",
+      "ai/ai-agent-era",
+      "pg/pg-vs-mysql-2026",
+      "db/sakila-where-are-you-going",
+      "db/bad-mysql",
+      "pg/openhalo-mysql",
+      "db/mysql-97-bye"
+    ],
+    "en": [
+      "pg/pg-beats-mysql",
+      "pg/pg-vs-mysql-2026",
+      "db/sakila-where-are-you-going",
+      "db/bad-mysql",
+      "pg/openhalo-mysql",
+      "db/mysql-97-bye"
+    ]
+  },
+  "need-dba-not-kernel": {
+    "zh-cn": [
+      "pg/what-is-pg-distro",
+      "pg/xid-wrap-around"
+    ]
+  },
+  "no-docker-pg": {
+    "zh-cn": [
+      "db/pg-in-docker",
+      "db/db-in-k8s",
+      "pg/collate",
+      "pigsty/v3.4",
+      "pg/pg18-production-ready",
+      "pg/pgext-cloud",
+      "pg/pg-mirror-pigsty",
+      "db/drop-5tb-polardb"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "pg/collate",
+      "pigsty/v3.4",
+      "pg/pg18-production-ready",
+      "pg/pgext-cloud",
+      "pg/pg-mirror-pigsty",
+      "db/drop-5tb-polardb"
+    ]
+  },
+  "oink-release": {
+    "zh-cn": [
+      "ai/oink-intro",
+      "ai/oink-intro2",
+      "misc/site-renovation",
+      "ai/yield-with-agents",
+      "db/ddia-v2",
+      "misc/cyber-tombstone",
+      "pigsty/v3.6"
+    ],
+    "en": [
+      "ai/oink-intro",
+      "ai/oink-intro2",
+      "misc/site-renovation",
+      "ai/yield-with-agents",
+      "db/ddia-v2",
+      "misc/cyber-tombstone",
+      "pigsty/v3.6"
+    ]
+  },
+  "omarchy-desktop": {
+    "zh-cn": [
+      "misc/capslock",
+      "cloud/odyssey",
+      "pigsty/v4.3",
+      "misc/centos7-eol",
+      "db/me-pro",
+      "ai/claude-code-intro",
+      "db/sow",
+      "pg/so2025-pg"
+    ],
+    "en": [
+      "misc/capslock",
+      "cloud/odyssey",
+      "pigsty/v4.3",
+      "misc/centos7-eol",
+      "db/me-pro",
+      "ai/claude-code-intro",
+      "db/sow",
+      "pg/so2025-pg"
+    ]
+  },
+  "ontology-again": {
+    "zh-cn": [
+      "db/ontology-bullshit",
+      "cloud/waste",
+      "cloud/finops",
+      "pg/logical-decoding",
+      "pg/pg-eat-db-world",
+      "cloud/data-sovereignty-manifesto",
+      "db/distributive-bullshit"
+    ],
+    "en": [
+      "db/ontology-bullshit",
+      "cloud/waste",
+      "cloud/finops",
+      "pg/logical-decoding",
+      "pg/pg-eat-db-world",
+      "cloud/data-sovereignty-manifesto",
+      "db/distributive-bullshit"
+    ]
+  },
+  "ontology-bullshit": {
+    "zh-cn": [
+      "db/ontology-again",
+      "cloud/waste",
+      "db/cheap-polar",
+      "ai/trump-bans-anthropic",
+      "db/software-doom",
+      "cloud/data-sovereignty-manifesto",
+      "ai/how-much-ai-can-do"
+    ],
+    "en": [
+      "db/ontology-again",
+      "cloud/waste",
+      "db/cheap-polar",
+      "ai/trump-bans-anthropic",
+      "db/software-doom",
+      "cloud/data-sovereignty-manifesto",
+      "ai/how-much-ai-can-do"
+    ]
+  },
+  "open-data-standard": {
+    "zh-cn": [
+      "pg/pigsty-relicense",
+      "pg/pg-license",
+      "db/supabase",
+      "pg/pg-duckdb",
+      "db/catalog-bullshit",
+      "ai/claude-observability",
+      "pg/orioledb-is-coming",
+      "db/guru"
+    ]
+  },
+  "openai-pg": {
+    "zh-cn": [
+      "pg/openai-postgres",
+      "cloud/azure-openai-audit",
+      "db/distributive-bullshit",
+      "pg/pgss",
+      "pg/pg-scalability",
+      "pg/bloat",
+      "cloud/bonus",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "pg/openai-postgres",
+      "cloud/azure-openai-audit",
+      "pg/pgss",
+      "pg/pg-scalability",
+      "pg/bloat",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "openai-supabase-rumor": {
+    "zh-cn": [
+      "pg/pg-capital-market",
+      "db/db-for-ai",
+      "pg/pgext-day",
+      "trip/20250514-montreal-notes",
+      "pg/databricks-buys-again",
+      "pg/llm-and-pgvector",
+      "ai/ai-agent-era"
+    ]
+  },
+  "oracle-kill-mysql": {
+    "zh-cn": [
+      "db/can-oracle-save-mysql",
+      "db/mysql-is-dead",
+      "db/can-mysql-catchup",
+      "pg/pg-is-no1",
+      "db/mysql-97-bye"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "oracle-pg-xact": {
+    "zh-cn": [
+      "db/bad-mysql",
+      "db/concurrent-control",
+      "pg/pg-lock",
+      "pg/pg-17",
+      "pg/ivorysql",
+      "db/db-is-the-arch",
+      "db/pg-kiss-duckdb"
+    ],
+    "en": [
+      "db/bad-mysql",
+      "db/concurrent-control",
+      "pg/pg-lock",
+      "pg/pg-17",
+      "pg/ivorysql",
+      "db/db-is-the-arch",
+      "db/pg-kiss-duckdb"
+    ]
+  },
+  "oss-fork-invite": {
+    "zh-cn": [],
+    "en": []
+  },
+  "oss-gov": {
+    "zh-cn": []
+  },
+  "pavlo-2024-review": {
+    "zh-cn": [
+      "db/db-in-2025",
+      "db/redis-oss",
+      "db/elasticsearch-reopen",
+      "pg/pg-duckdb",
+      "db/catalog-bullshit",
+      "pg/clickhouse-peerdb",
+      "db/mysql-is-dead",
+      "pg/supabase-series-c"
+    ]
+  },
+  "pdf-in-db": {
+    "zh-cn": [
+      "pigsty/v2.4",
+      "pg/llm-and-pgvector",
+      "ai/rag-is-dead",
+      "pg/maintain-vchord",
+      "pg/pig",
+      "pigsty/v3.2"
+    ]
+  },
+  "pg-in-docker": {
+    "zh-cn": [
+      "db/db-in-k8s",
+      "db/no-docker-pg",
+      "db/database-in-k8s-counterpoint",
+      "cloud/smile",
+      "pg/pg-ext-repo",
+      "db/drop-5tb-polardb"
+    ],
+    "en": [
+      "db/db-in-k8s",
+      "db/no-docker-pg",
+      "db/database-in-k8s-counterpoint",
+      "cloud/smile",
+      "pg/pg-ext-repo",
+      "db/drop-5tb-polardb"
+    ]
+  },
+  "pg-kiss-duckdb": {
+    "zh-cn": [
+      "db/aws-get-duckdb",
+      "db/smalldata-decade",
+      "pg/duckdb-fdw-1-0"
+    ],
+    "en": [
+      "cloud/rds-duckdb",
+      "db/distributive-bullshit",
+      "db/pavlo-2024-review",
+      "db/aws-get-duckdb",
+      "db/smalldata-decade",
+      "pg/duckdb-fdw-1-0"
+    ],
+    "continueHeading": [
+      "en"
+    ]
+  },
+  "poker-24": {
+    "zh-cn": [
+      "pg/pg-recsys",
+      "pg/adcode-geodecode",
+      "pigsty/v2.6",
+      "pg/pgcondev-2024",
+      "pg/sql-func-volatility"
+    ],
+    "en": [
+      "pg/pg-recsys",
+      "pg/adcode-geodecode",
+      "pigsty/v2.6",
+      "pg/pgcondev-2024",
+      "pg/sql-func-volatility"
+    ]
+  },
+  "reason-about-time": {
+    "zh-cn": [
+      "pg/time-travel",
+      "pg/pg-convention",
+      "pg/uuid",
+      "pg/sql-func-volatility",
+      "pg/sql-exclude",
+      "pg/timescale-install",
+      "pg/sequence-overflow"
+    ],
+    "en": [
+      "pg/time-travel",
+      "pg/pg-convention",
+      "pg/uuid",
+      "pg/sql-func-volatility",
+      "pg/sql-exclude",
+      "pg/timescale-install",
+      "pg/sequence-overflow"
+    ]
+  },
+  "redesign-data-intensive-app": {
+    "zh-cn": [
+      "db/ddia-v2-done",
+      "pg/pg-out-of-sync-202602",
+      "db/consistency",
+      "db/bad-mysql",
+      "pg/orioledb-is-coming",
+      "cloud/s3",
+      "db/goodbye-gpl",
+      "db/ddia-v2"
+    ]
+  },
+  "redis-oss": {
+    "zh-cn": [
+      "pg/pigsty-relicense",
+      "db/elasticsearch-reopen",
+      "pg/pg-license",
+      "cloud/wordpress-drama",
+      "cloud/dba-vs-rds",
+      "db/goodbye-gpl",
+      "cloud/cloud-rebels"
+    ],
+    "en": [
+      "pg/pigsty-relicense",
+      "db/elasticsearch-reopen",
+      "pg/pg-license",
+      "cloud/wordpress-drama",
+      "cloud/dba-vs-rds",
+      "db/goodbye-gpl",
+      "cloud/cloud-rebels"
+    ]
+  },
+  "rethink": {
+    "zh-cn": [
+      "db/demand-pyramid",
+      "cloud/rds",
+      "cloud/ebs",
+      "db/distributive-bullshit",
+      "db/db-in-k8s",
+      "db/database-in-k8s-counterpoint",
+      "db/microservice-bad-idea",
+      "db/svdb-is-dead"
+    ],
+    "en": [
+      "db/demand-pyramid",
+      "cloud/rds",
+      "cloud/ebs",
+      "db/distributive-bullshit",
+      "db/db-in-k8s",
+      "db/database-in-k8s-counterpoint",
+      "db/microservice-bad-idea",
+      "db/svdb-is-dead"
+    ]
+  },
+  "rhel-compatibility": {
+    "zh-cn": [
+      "misc/centos7-eol",
+      "db/sovereign-dbos",
+      "pigsty/v2.5",
+      "pg/pgext-cloud",
+      "pg/pg-mirror-pigsty",
+      "db/barn-intro",
+      "pigsty/monitor-existing-pg"
+    ],
+    "en": [
+      "misc/centos7-eol",
+      "db/sovereign-dbos",
+      "pigsty/v2.5",
+      "pg/pgext-cloud",
+      "pg/pg-mirror-pigsty",
+      "db/barn-intro",
+      "pigsty/monitor-existing-pg"
+    ]
+  },
+  "rustfs-ga": {
+    "zh-cn": [
+      "db/minio-alternative",
+      "db/minio-silo-1year",
+      "db/silo-is-coming",
+      "db/long-live-silo",
+      "pigsty/v4.5",
+      "db/minio-is-dead",
+      "db/minio-resurrect"
+    ],
+    "en": [
+      "db/minio-alternative",
+      "db/minio-silo-1year",
+      "db/silo-is-coming",
+      "db/long-live-silo",
+      "pigsty/v4.5",
+      "db/minio-is-dead",
+      "db/minio-resurrect"
+    ]
+  },
+  "sakila-where-are-you-going": {
+    "zh-cn": [
+      "db/oracle-kill-mysql",
+      "db/can-oracle-save-mysql",
+      "db/bad-mysql",
+      "pg/sysbench",
+      "db/mysql-is-dead",
+      "pg/pg-360x-slower"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "silo-is-coming": {
+    "zh-cn": [
+      "db/long-live-silo",
+      "db/minio-resurrect",
+      "db/minio-promise-kept",
+      "db/minio-silo-1year",
+      "pigsty/v4.5",
+      "db/rustfs-ga",
+      "db/minio-is-dead",
+      "ai/yield-with-agents"
+    ],
+    "en": [
+      "db/long-live-silo",
+      "db/minio-resurrect",
+      "db/minio-promise-kept",
+      "db/minio-silo-1year",
+      "pigsty/v4.5",
+      "db/rustfs-ga",
+      "db/minio-is-dead",
+      "ai/yield-with-agents"
+    ]
+  },
+  "smalldata-decade": {
+    "zh-cn": [
+      "db/distributive-bullshit",
+      "db/openai-pg",
+      "db/pg-kiss-duckdb",
+      "pigsty/v2.6",
+      "db/htap-no-applause",
+      "db/guru"
+    ]
+  },
+  "so2022-db": {
+    "zh-cn": [
+      "pg/pg-is-best",
+      "pg/pg-is-no1",
+      "pg/pg-is-no1-again",
+      "pg/so2025-pg",
+      "pg/dbengines-2023"
+    ]
+  },
+  "software-doom": {
+    "zh-cn": [],
+    "en": []
+  },
+  "sovereign-dbos": {
+    "zh-cn": [
+      "db/rhel-compatibility",
+      "db/db-choke",
+      "cloud/kubesphere-rugpull",
+      "db/minio-resurrect",
+      "pg/fork-pg-mooncake",
+      "pg/what-is-pg-distro",
+      "db/linus-ban-ru"
+    ],
+    "en": [
+      "db/rhel-compatibility",
+      "db/db-choke",
+      "cloud/kubesphere-rugpull",
+      "db/minio-resurrect",
+      "pg/fork-pg-mooncake",
+      "pg/what-is-pg-distro",
+      "db/linus-ban-ru"
+    ]
+  },
+  "sow": {
+    "zh-cn": [
+      "pigsty/v4.5",
+      "pg/pig",
+      "pigsty/v4.4",
+      "pg/pg-ext-repo",
+      "pg/pg-mirror-pigsty",
+      "db/long-live-silo",
+      "ai/yield-with-agents"
+    ],
+    "en": [
+      "pigsty/v4.5",
+      "pg/pig",
+      "pigsty/v4.4",
+      "pg/pg-ext-repo",
+      "pg/pg-mirror-pigsty",
+      "db/long-live-silo",
+      "ai/yield-with-agents"
+    ]
+  },
+  "supabase": {
+    "zh-cn": [
+      "pigsty/v3.1",
+      "pg/pg-ha-sota",
+      "pigsty/v3.6",
+      "cloud/rds",
+      "pg/pg-eat-db-world",
+      "pg/orioledb-is-coming",
+      "cloud/ebs"
+    ],
+    "en": [
+      "pigsty/v3.1",
+      "pg/pg-ha-sota",
+      "pigsty/v3.6",
+      "cloud/rds",
+      "pg/pg-eat-db-world",
+      "pg/orioledb-is-coming",
+      "cloud/ebs"
+    ]
+  },
+  "svdb-is-dead": {
+    "zh-cn": [
+      "pg/llm-and-pgvector",
+      "ai/rag-is-dead",
+      "db/ai-dba-job",
+      "pg/vector-json-pg",
+      "db/demand-pyramid",
+      "db/db-year-review-2025",
+      "pg/maintain-vchord"
+    ],
+    "en": [
+      "pg/llm-and-pgvector",
+      "ai/rag-is-dead",
+      "db/ai-dba-job",
+      "pg/vector-json-pg",
+      "db/demand-pyramid",
+      "db/db-year-review-2025",
+      "pg/maintain-vchord"
+    ]
+  },
+  "t3-code-drama": {
+    "zh-cn": [
+      "db/long-live-silo",
+      "cloud/aliyun-supabase",
+      "pg/maintain-vchord",
+      "cloud/wordpress-drama",
+      "cloud/rds-duckdb",
+      "pg/pg-nls"
+    ],
+    "en": [
+      "db/long-live-silo",
+      "cloud/aliyun-supabase",
+      "pg/maintain-vchord",
+      "cloud/wordpress-drama",
+      "cloud/rds-duckdb",
+      "pg/pg-nls"
+    ]
+  },
+  "thank-oracle": {
+    "zh-cn": [
+      "db/can-mysql-catchup",
+      "db/oracle-kill-mysql",
+      "pg/pg-eat-db-world",
+      "pg/pg-is-no1",
+      "pg/happy-30-birthday",
+      "db/db-for-ai",
+      "db/redis-oss",
+      "pigsty/v2.0"
+    ],
+    "en": [
+      "db/can-mysql-catchup",
+      "db/oracle-kill-mysql",
+      "pg/pg-eat-db-world",
+      "pg/pg-is-no1",
+      "pg/happy-30-birthday",
+      "db/db-for-ai",
+      "db/redis-oss",
+      "pigsty/v2.0"
+    ]
+  },
+  "the-you-know-who": {
+    "zh-cn": [
+      "db/car-autopilot-test",
+      "db/sovereign-dbos",
+      "cloud/fastjson-boom",
+      "cloud/rds-failure",
+      "cloud/cf-ck-down",
+      "db/minio-is-dead",
+      "cloud/paradigm"
+    ],
+    "en": [
+      "db/car-autopilot-test",
+      "db/sovereign-dbos",
+      "cloud/fastjson-boom",
+      "cloud/rds-failure",
+      "cloud/cf-ck-down",
+      "db/minio-is-dead",
+      "cloud/paradigm"
+    ]
+  },
+  "tuna-mirror-site": {
+    "zh-cn": [
+      "pg/pg-mirror-pigsty",
+      "pg/pg-mirror-break",
+      "pg/pgext-cloud",
+      "db/sow",
+      "cloud/kubesphere-rugpull",
+      "db/minio-promise-kept"
+    ],
+    "en": [
+      "pg/pg-mirror-pigsty",
+      "pg/pg-mirror-break",
+      "pg/pgext-cloud",
+      "db/sow",
+      "cloud/kubesphere-rugpull",
+      "db/minio-promise-kept"
+    ]
+  },
+  "valkey-bug": {
+    "zh-cn": [
+      "pigsty/v4.5",
+      "pg/extensions-for-everyone",
+      "cloud/openclaw-drama",
+      "ai/bicycle",
+      "misc/packaging-skill"
+    ],
+    "en": [
+      "pigsty/v4.5",
+      "pg/extensions-for-everyone",
+      "cloud/openclaw-drama",
+      "ai/bicycle",
+      "misc/packaging-skill"
+    ]
+  },
+  "victoria-stack": {
+    "zh-cn": [
+      "pigsty/v4.0",
+      "ai/claude-observability",
+      "db/davinci-database",
+      "db/tuna-mirror-site",
+      "pg/golden-metrics",
+      "pg/slow-query",
+      "db/minio-is-dead"
+    ],
+    "en": [
+      "pigsty/v4.0",
+      "ai/claude-observability",
+      "db/davinci-database",
+      "db/tuna-mirror-site",
+      "pg/golden-metrics",
+      "pg/slow-query",
+      "db/minio-is-dead"
+    ]
+  },
+  "why-learn-database": {
+    "zh-cn": [
+      "db/ddia-v2",
+      "pg/knn-optimize",
+      "db/concurrent-control",
+      "pg/download-failure",
+      "pg/pg-ha-sota",
+      "pg/pg-recsys"
+    ],
+    "en": [
+      "db/ddia-v2",
+      "pg/knn-optimize",
+      "db/concurrent-control",
+      "pg/download-failure",
+      "pg/pg-ha-sota",
+      "pg/pg-recsys"
+    ]
+  },
+  "why-no-connection-pool": {
+    "zh-cn": [
+      "pg/pg-scalability",
+      "pg/pgbouncer-usage",
+      "pg/pg-load",
+      "pg/download-failure",
+      "pg/pg-dump-failure",
+      "pigsty/v3.1",
+      "db/cheap-polar"
+    ]
+  }
+}

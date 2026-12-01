@@ -1,0 +1,27 @@
+{{- $page := . -}}
+{{- $lang := .Language.Lang -}}
+{{- $key := strings.TrimPrefix (printf "%s/" .Section) (strings.TrimSuffix "/" .File.Dir) -}}
+{{- with index hugo.Data.reading .Section -}}
+  {{- with index . $key -}}
+    {{- $chosen := index . $lang -}}
+    {{- $continued := in (.continueHeading | default slice) $lang -}}
+    {{- with $chosen }}
+<section class="related-reading" aria-label="{{ if eq $lang "en" }}Related reading{{ else }}推荐阅读{{ end }}">
+  {{ if not $continued }}<h2>{{ if eq $lang "en" }}Related reading{{ else }}推荐阅读{{ end }}</h2>{{ end }}
+  <ul>
+    {{- range . -}}
+      {{- $target := $page.Site.GetPage (printf "/%s" .) -}}
+      {{- if and (not $target) (eq $lang "en") -}}
+        {{- $target = (index (where hugo.Sites "Language.Lang" "zh-cn") 0).GetPage (printf "/%s" .) -}}
+      {{- end -}}
+      {{- with $target }}
+    <li><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Title }}</a>{{ if ne .Language.Lang $lang }} (in Chinese){{ end }}</li>
+      {{- else -}}
+        {{- errorf "Reading target %q missing for %s" . $page.RelPermalink -}}
+      {{- end -}}
+    {{- end }}
+  </ul>
+</section>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

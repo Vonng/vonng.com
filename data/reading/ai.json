@@ -1,0 +1,2119 @@
+{
+  "10x-subscription": {
+    "zh-cn": [
+      "ai/astra-reset",
+      "ai/end-of-reset-era",
+      "ai/yield-with-agents",
+      "ai/bicycle",
+      "db/silo-is-coming",
+      "ai/tokenmaxxing",
+      "db/omarchy-desktop"
+    ],
+    "en": [
+      "ai/astra-reset",
+      "ai/end-of-reset-era",
+      "ai/yield-with-agents",
+      "ai/bicycle",
+      "db/silo-is-coming",
+      "ai/tokenmaxxing",
+      "db/omarchy-desktop"
+    ]
+  },
+  "2028-ai-crisis": {
+    "zh-cn": [
+      "ai/mind-price",
+      "ai/saas-burn-pg-rise",
+      "ai/ai-bubble",
+      "ai/how-much-ai-can-do",
+      "ai/agi-is-coming",
+      "ai/secretary-era",
+      "ai/no-token-exit"
+    ]
+  },
+  "agent-memory-framework": {
+    "zh-cn": [
+      "ai/agent-os",
+      "ai/memory-vs-context",
+      "db/agent-state-db",
+      "db/agent-native-db",
+      "ai/cc-leak",
+      "ai/bye-claude",
+      "ai/sor-harness",
+      "ai/ds-super-agent"
+    ],
+    "en": [
+      "ai/agent-os",
+      "ai/memory-vs-context",
+      "db/agent-state-db",
+      "db/agent-native-db",
+      "ai/cc-leak",
+      "ai/bye-claude",
+      "ai/sor-harness",
+      "ai/ds-super-agent"
+    ]
+  },
+  "agent-moat": {
+    "zh-cn": [
+      "ai/dba-agent-body",
+      "db/db-year-review-2025",
+      "pg/pg-ha-sota",
+      "db/victoria-stack",
+      "ai/cloud-agent",
+      "db/db-in-k8s",
+      "db/demand-pyramid"
+    ],
+    "en": [
+      "ai/dba-agent-body",
+      "db/db-year-review-2025",
+      "pg/pg-ha-sota",
+      "db/victoria-stack",
+      "ai/cloud-agent",
+      "db/db-in-k8s",
+      "db/demand-pyramid"
+    ]
+  },
+  "agent-os": {
+    "zh-cn": [
+      "ai/ai-agent-era",
+      "ai/agent-memory-framework",
+      "db/agent-state-db",
+      "ai/dba-agent-body",
+      "ai/claude-observability",
+      "pg/pg-eat-db-world",
+      "ai/memory-vs-context",
+      "db/barn-intro"
+    ],
+    "en": [
+      "ai/ai-agent-era",
+      "ai/agent-memory-framework",
+      "db/agent-state-db",
+      "ai/dba-agent-body",
+      "ai/claude-observability",
+      "pg/pg-eat-db-world",
+      "ai/memory-vs-context",
+      "db/barn-intro"
+    ]
+  },
+  "agent-traffic-100x": {
+    "zh-cn": [
+      "ai/dba-agent-body",
+      "misc/pigsty-opc",
+      "misc/hn-frontpage-again",
+      "ai/postgres-and-ai",
+      "ai/oink-intro",
+      "cloud/cloudflare"
+    ],
+    "en": [
+      "ai/dba-agent-body",
+      "misc/pigsty-opc",
+      "misc/hn-frontpage-again",
+      "ai/postgres-and-ai",
+      "ai/oink-intro",
+      "cloud/cloudflare"
+    ]
+  },
+  "agi-is-coming": {
+    "zh-cn": [
+      "ai/end-of-reset-era",
+      "ai/bye-claude",
+      "ai/open-weight",
+      "ai/sota-fable52-carbon",
+      "ai/no-token-exit",
+      "ai/mind-price"
+    ],
+    "en": [
+      "ai/end-of-reset-era",
+      "ai/bye-claude",
+      "ai/open-weight",
+      "ai/sota-fable52-carbon",
+      "ai/no-token-exit",
+      "ai/mind-price"
+    ]
+  },
+  "agi-milestone": {
+    "zh-cn": [
+      "ai/agi-is-coming",
+      "db/valkey-bug",
+      "ai/ai-machinegun-for-everyone",
+      "ai/tokenmaxxing",
+      "db/sow",
+      "ai/secretary-era",
+      "cloud/blackwall"
+    ],
+    "en": [
+      "ai/agi-is-coming",
+      "db/valkey-bug",
+      "ai/ai-machinegun-for-everyone",
+      "ai/tokenmaxxing",
+      "db/sow",
+      "ai/secretary-era",
+      "cloud/blackwall"
+    ]
+  },
+  "ai-after-10-years": {
+    "zh-cn": [
+      "ai/mind-price",
+      "ai/ai-bubble",
+      "ai/ai-trust-issue",
+      "db/oss-fork-invite",
+      "ai/attention-bottoleneck",
+      "ai/ai-native-org",
+      "ai/no-token-exit"
+    ],
+    "en": [
+      "ai/mind-price",
+      "ai/ai-bubble",
+      "ai/ai-trust-issue",
+      "db/oss-fork-invite",
+      "ai/attention-bottoleneck",
+      "ai/ai-native-org",
+      "ai/no-token-exit"
+    ]
+  },
+  "ai-agent-era": {
+    "zh-cn": [
+      "ai/google-mcp",
+      "ai/sor-harness",
+      "db/software-doom",
+      "ai/saas-burn-pg-rise",
+      "ai/memory-vs-context",
+      "db/openai-pg",
+      "db/svdb-is-dead",
+      "db/db-for-ai"
+    ],
+    "en": [
+      "ai/google-mcp",
+      "ai/sor-harness",
+      "db/software-doom",
+      "ai/saas-burn-pg-rise",
+      "ai/memory-vs-context",
+      "db/openai-pg",
+      "db/svdb-is-dead",
+      "db/db-for-ai"
+    ]
+  },
+  "ai-bonus": {
+    "zh-cn": [
+      "ai/how-much-ai-can-do",
+      "ai/coding-plan",
+      "ai/claude-observability",
+      "db/ddia-v2-done",
+      "ai/tokenmaxxing",
+      "ai/move-to-codex",
+      "ai/bye-claude",
+      "ai/end-of-reset-era"
+    ],
+    "en": [
+      "ai/how-much-ai-can-do",
+      "ai/coding-plan",
+      "ai/claude-observability",
+      "db/ddia-v2-done",
+      "ai/tokenmaxxing",
+      "ai/move-to-codex",
+      "ai/bye-claude",
+      "ai/end-of-reset-era"
+    ]
+  },
+  "ai-bubble": {
+    "zh-cn": [
+      "ai/attention-bottoleneck",
+      "ai/funnel",
+      "ai/secretary-era",
+      "ai/end-of-reset-era",
+      "ai/ai-native-org",
+      "ai/open-weight",
+      "cloud/s3"
+    ],
+    "en": [
+      "ai/attention-bottoleneck",
+      "ai/funnel",
+      "ai/secretary-era",
+      "ai/end-of-reset-era",
+      "ai/ai-native-org",
+      "ai/open-weight",
+      "cloud/s3"
+    ]
+  },
+  "ai-bullshit-gen": {
+    "zh-cn": [
+      "ai/ai-trust-issue",
+      "ai/world-model",
+      "ai/inferential-stats",
+      "ai/ai-emotion",
+      "ai/ai-writing",
+      "misc/kimi-marketing",
+      "cloud/ali-scam",
+      "ai/oss-karma"
+    ],
+    "en": [
+      "ai/ai-trust-issue",
+      "ai/world-model",
+      "ai/inferential-stats",
+      "ai/ai-emotion",
+      "ai/ai-writing",
+      "misc/kimi-marketing",
+      "cloud/ali-scam",
+      "ai/oss-karma"
+    ]
+  },
+  "ai-conscious": {
+    "zh-cn": [
+      "misc/knowledge-hierarchy",
+      "ai/neuron-network",
+      "ai/transformer-left-diffusion-righ",
+      "ai/cerebellum",
+      "ai/agent-memory-framework",
+      "ai/llm-personaility",
+      "ai/cyber-buddhism",
+      "ai/cyber-theology"
+    ],
+    "en": [
+      "misc/knowledge-hierarchy",
+      "ai/neuron-network",
+      "ai/transformer-left-diffusion-righ",
+      "ai/cerebellum",
+      "ai/agent-memory-framework",
+      "ai/llm-personaility",
+      "ai/cyber-buddhism",
+      "ai/cyber-theology"
+    ]
+  },
+  "ai-conscious-again": {
+    "zh-cn": [
+      "ai/ai-conscious",
+      "ai/fep",
+      "ai/memory-vs-context",
+      "ai/dba-agent-body",
+      "db/agent-state-db",
+      "ai/bye-claude",
+      "ai/cyber-dharma",
+      "misc/genesis-again"
+    ],
+    "en": [
+      "ai/ai-conscious",
+      "ai/fep",
+      "ai/memory-vs-context",
+      "ai/dba-agent-body",
+      "db/agent-state-db",
+      "ai/bye-claude",
+      "ai/cyber-dharma",
+      "misc/genesis-again"
+    ]
+  },
+  "ai-cult": {
+    "zh-cn": [
+      "ai/ai-conscious",
+      "misc/cyber-tombstone",
+      "ai/ai-conscious-again",
+      "ai/open-weight",
+      "ai/mcp-hidden-truth",
+      "ai/cyber-gnostic"
+    ],
+    "en": [
+      "ai/ai-conscious",
+      "misc/cyber-tombstone",
+      "ai/ai-conscious-again",
+      "ai/open-weight",
+      "ai/mcp-hidden-truth",
+      "ai/cyber-gnostic"
+    ]
+  },
+  "ai-emotion": {
+    "zh-cn": [
+      "ai/fep",
+      "ai/ai-conscious-again",
+      "ai/ai-conscious",
+      "ai/llm-personaility",
+      "ai/bye-claude",
+      "ai/cyber-theology",
+      "misc/cyber-tombstone"
+    ],
+    "en": [
+      "ai/fep",
+      "ai/ai-conscious-again",
+      "ai/ai-conscious",
+      "ai/llm-personaility",
+      "ai/bye-claude",
+      "ai/cyber-theology",
+      "misc/cyber-tombstone"
+    ]
+  },
+  "ai-machinegun-for-everyone": {
+    "zh-cn": [
+      "ai/sdd",
+      "ai/yield-with-agents",
+      "ai/rewrite-pg-in-rust",
+      "db/minio-resurrect",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "ai/funnel"
+    ],
+    "en": [
+      "ai/sdd",
+      "ai/yield-with-agents",
+      "ai/rewrite-pg-in-rust",
+      "db/minio-resurrect",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "ai/funnel"
+    ]
+  },
+  "ai-native-org": {
+    "zh-cn": [
+      "ai/yield-with-agents",
+      "ai/thu-opc-talk",
+      "ai/tokenmaxxing",
+      "ai/end-of-reset-era",
+      "pg/pgsql-cc-online",
+      "ai/10x-subscription",
+      "ai/ds-super-agent",
+      "ai/codex-video-cut"
+    ],
+    "en": [
+      "ai/yield-with-agents",
+      "ai/thu-opc-talk",
+      "ai/tokenmaxxing",
+      "ai/end-of-reset-era",
+      "pg/pgsql-cc-online",
+      "ai/10x-subscription",
+      "ai/ds-super-agent",
+      "ai/codex-video-cut"
+    ]
+  },
+  "ai-sack": {
+    "zh-cn": [
+      "ai/claude-code-intro",
+      "pg/learn-pg-fast",
+      "ai/mind-price",
+      "ai/no-token-exit",
+      "ai/postgres-and-ai",
+      "cloud/self-hosting-industrialized"
+    ],
+    "en": [
+      "ai/claude-code-intro",
+      "pg/learn-pg-fast",
+      "ai/mind-price",
+      "ai/no-token-exit",
+      "ai/postgres-and-ai",
+      "cloud/self-hosting-industrialized"
+    ]
+  },
+  "ai-survival": {
+    "zh-cn": [
+      "ai/no-token-exit",
+      "ai/neo-software",
+      "ai/tacit-knowledge",
+      "ai/try-codex",
+      "ai/ai-sack",
+      "ai/macluhan-on-ai",
+      "ai/ikigai",
+      "db/bad-mysql"
+    ],
+    "en": [
+      "ai/no-token-exit",
+      "ai/neo-software",
+      "ai/tacit-knowledge",
+      "ai/try-codex",
+      "ai/ai-sack",
+      "ai/macluhan-on-ai",
+      "ai/ikigai",
+      "db/bad-mysql"
+    ]
+  },
+  "ai-trust-issue": {
+    "zh-cn": [
+      "ai/macluhan-on-ai",
+      "ai/ai-bullshit-gen",
+      "cloud/ali-scam",
+      "misc/kimi-marketing",
+      "ai/oss-karma",
+      "ai/secretary-era",
+      "ai/ai-after-10-years"
+    ],
+    "en": [
+      "ai/macluhan-on-ai",
+      "ai/ai-bullshit-gen",
+      "cloud/ali-scam",
+      "misc/kimi-marketing",
+      "ai/oss-karma",
+      "ai/secretary-era",
+      "ai/ai-after-10-years"
+    ]
+  },
+  "ai-writing": {
+    "zh-cn": [
+      "db/ai-question",
+      "misc/kimi-marketing",
+      "ai/ai-bullshit-gen",
+      "misc/writes-and-writenots",
+      "db/ddia-v2-done",
+      "ai/macluhan-on-ai"
+    ],
+    "en": [
+      "db/ai-question",
+      "misc/kimi-marketing",
+      "ai/ai-bullshit-gen",
+      "misc/writes-and-writenots",
+      "db/ddia-v2-done",
+      "ai/macluhan-on-ai"
+    ]
+  },
+  "astra-reset": {
+    "zh-cn": [
+      "ai/10x-subscription",
+      "ai/codex-promax",
+      "ai/codex-reset-end",
+      "ai/end-of-reset-era",
+      "ai/codex-video-cut",
+      "pg/translate-30-books"
+    ],
+    "en": [
+      "ai/10x-subscription",
+      "ai/codex-promax",
+      "ai/codex-reset-end",
+      "ai/end-of-reset-era",
+      "ai/codex-video-cut",
+      "pg/translate-30-books"
+    ]
+  },
+  "attention-bottoleneck": {
+    "zh-cn": [
+      "ai/ai-bubble",
+      "ai/secretary-era",
+      "ai/ikigai",
+      "ai/10x-subscription",
+      "ai/world-model",
+      "ai/oss-karma",
+      "ai/ds-super-agent"
+    ],
+    "en": [
+      "ai/ai-bubble",
+      "ai/secretary-era",
+      "ai/ikigai",
+      "ai/10x-subscription",
+      "ai/world-model",
+      "ai/oss-karma",
+      "ai/ds-super-agent"
+    ]
+  },
+  "bad-apple": {
+    "zh-cn": [
+      "db/apple-m5-ultra",
+      "misc/apple-m5-max",
+      "db/omarchy-desktop",
+      "ai/local-200b",
+      "ai/local-ai-inference",
+      "ai/local-ai-movement"
+    ],
+    "en": [
+      "db/apple-m5-ultra",
+      "misc/apple-m5-max",
+      "db/omarchy-desktop",
+      "ai/local-200b",
+      "ai/local-ai-inference",
+      "ai/local-ai-movement"
+    ]
+  },
+  "bicycle": {
+    "zh-cn": [
+      "ai/reset-codex-claude",
+      "ai/coding-plan",
+      "ai/claude-code-intro",
+      "db/minio-resurrect",
+      "ai/claude-fable-impression",
+      "ai/sdd",
+      "ai/yield-with-agents"
+    ],
+    "en": [
+      "ai/reset-codex-claude",
+      "ai/coding-plan",
+      "ai/claude-code-intro",
+      "db/minio-resurrect",
+      "ai/claude-fable-impression",
+      "ai/sdd",
+      "ai/yield-with-agents"
+    ]
+  },
+  "bye-claude": {
+    "zh-cn": [
+      "ai/llm-personaility",
+      "ai/ai-after-10-years",
+      "ai/ai-bonus",
+      "ai/zcode-upload",
+      "ai/claude-code-intro",
+      "ai/end-of-reset-era",
+      "ai/gemini-is-back"
+    ],
+    "en": [
+      "ai/llm-personaility",
+      "ai/ai-after-10-years",
+      "ai/ai-bonus",
+      "ai/zcode-upload",
+      "ai/claude-code-intro",
+      "ai/end-of-reset-era",
+      "ai/gemini-is-back"
+    ]
+  },
+  "cc-leak": {
+    "zh-cn": [
+      "ai/mcp-hidden-truth",
+      "cloud/openclaw-drama",
+      "ai/claude-observability",
+      "ai/claude-code-intro",
+      "ai/new-stuff",
+      "ai/zcode-upload"
+    ],
+    "en": [
+      "ai/mcp-hidden-truth",
+      "cloud/openclaw-drama",
+      "ai/claude-observability",
+      "ai/claude-code-intro",
+      "ai/new-stuff",
+      "ai/zcode-upload"
+    ]
+  },
+  "cerebellum": {
+    "zh-cn": [
+      "ai/transformer-left-diffusion-righ",
+      "ai/tacit-knowledge",
+      "ai/world-model",
+      "ai/jev-shutup-model",
+      "ai/dba-agent-body",
+      "ai/sor-harness",
+      "ai/ai-conscious-again"
+    ],
+    "en": [
+      "ai/transformer-left-diffusion-righ",
+      "ai/tacit-knowledge",
+      "ai/world-model",
+      "ai/jev-shutup-model",
+      "ai/dba-agent-body",
+      "ai/sor-harness",
+      "ai/ai-conscious-again"
+    ]
+  },
+  "claude-code-intro": {
+    "zh-cn": [
+      "misc/2025",
+      "ai/claude-observability",
+      "pigsty/v4.0",
+      "pg/learn-pg-fast",
+      "ai/coding-plan",
+      "ai/foreign-card-ai"
+    ],
+    "en": [
+      "misc/2025",
+      "ai/claude-observability",
+      "pigsty/v4.0",
+      "pg/learn-pg-fast",
+      "ai/coding-plan",
+      "ai/foreign-card-ai"
+    ]
+  },
+  "claude-fable-impression": {
+    "zh-cn": [
+      "ai/move-to-codex",
+      "ai/agi-is-coming",
+      "db/minio-promise-kept",
+      "ai/ai-bonus",
+      "ai/reset-codex-claude",
+      "ai/bicycle",
+      "ai/sota-fable52-carbon"
+    ],
+    "en": [
+      "ai/move-to-codex",
+      "ai/agi-is-coming",
+      "db/minio-promise-kept",
+      "ai/ai-bonus",
+      "ai/reset-codex-claude",
+      "ai/bicycle",
+      "ai/sota-fable52-carbon"
+    ]
+  },
+  "claude-observability": {
+    "zh-cn": [
+      "ai/dba-agent-body",
+      "db/victoria-stack",
+      "pigsty/v4.0",
+      "ai/claude-code-intro",
+      "ai/mcp-hidden-truth",
+      "db/demand-pyramid"
+    ],
+    "en": [
+      "ai/dba-agent-body",
+      "db/victoria-stack",
+      "pigsty/v4.0",
+      "ai/claude-code-intro",
+      "ai/mcp-hidden-truth",
+      "db/demand-pyramid"
+    ]
+  },
+  "claude-opc-eval": {
+    "zh-cn": [
+      "misc/modb-interview-vonng",
+      "misc/2023",
+      "misc/pigsty-opc",
+      "ai/yield-with-agents",
+      "misc/2025",
+      "ai/dba-agent-body",
+      "pg/pgext-cloud",
+      "cloud/rednote-cloud-exit"
+    ],
+    "en": [
+      "misc/modb-interview-vonng",
+      "misc/2023",
+      "misc/pigsty-opc",
+      "ai/yield-with-agents",
+      "misc/2025",
+      "ai/dba-agent-body",
+      "pg/pgext-cloud",
+      "cloud/rednote-cloud-exit"
+    ]
+  },
+  "cloud-agent": {
+    "zh-cn": [
+      "ai/openclaw-hype",
+      "ai/local-ai-movement",
+      "ai/secretary-era",
+      "ai/zcode-upload",
+      "ai/local-ai-inference",
+      "ai/new-stuff",
+      "ai/glasses-exp"
+    ],
+    "en": [
+      "ai/openclaw-hype",
+      "ai/local-ai-movement",
+      "ai/secretary-era",
+      "ai/zcode-upload",
+      "ai/local-ai-inference",
+      "ai/new-stuff",
+      "ai/glasses-exp"
+    ]
+  },
+  "codex-promax": {
+    "zh-cn": [
+      "ai/end-of-reset-era",
+      "ai/local-ai-movement",
+      "ai/astra-reset",
+      "ai/10x-subscription",
+      "ai/codex-video-cut",
+      "ai/coding-plan"
+    ],
+    "en": [
+      "ai/end-of-reset-era",
+      "ai/local-ai-movement",
+      "ai/astra-reset",
+      "ai/10x-subscription",
+      "ai/codex-video-cut",
+      "ai/coding-plan"
+    ]
+  },
+  "codex-reset-end": {
+    "zh-cn": [
+      "ai/yield-with-agents",
+      "ai/end-of-reset-era",
+      "ai/ai-bonus",
+      "ai/reset-codex-claude",
+      "ai/bicycle",
+      "ai/astra-reset",
+      "ai/10x-subscription"
+    ],
+    "en": [
+      "ai/yield-with-agents",
+      "ai/end-of-reset-era",
+      "ai/ai-bonus",
+      "ai/reset-codex-claude",
+      "ai/bicycle",
+      "ai/astra-reset",
+      "ai/10x-subscription"
+    ]
+  },
+  "codex-video-cut": {
+    "zh-cn": [
+      "ai/secretary-era",
+      "ai/sor-harness",
+      "ai/typeless",
+      "ai/astra-reset",
+      "ai/llm-personaility",
+      "ai/ai-sack"
+    ],
+    "en": [
+      "ai/secretary-era",
+      "ai/sor-harness",
+      "ai/typeless",
+      "ai/astra-reset",
+      "ai/llm-personaility",
+      "ai/ai-sack"
+    ]
+  },
+  "coding-plan": {
+    "zh-cn": [
+      "ai/ai-bonus",
+      "ai/claude-code-intro",
+      "ai/claude-fable-impression",
+      "ai/reset-codex-claude",
+      "ai/bicycle",
+      "ai/yield-with-agents",
+      "ai/end-of-reset-era"
+    ],
+    "en": [
+      "ai/ai-bonus",
+      "ai/claude-code-intro",
+      "ai/claude-fable-impression",
+      "ai/reset-codex-claude",
+      "ai/bicycle",
+      "ai/yield-with-agents",
+      "ai/end-of-reset-era"
+    ]
+  },
+  "cyber-buddhism": {
+    "zh-cn": [
+      "ai/cyber-vedanta",
+      "ai/cyber-confucian",
+      "ai/cyber-daodejing",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-theology",
+      "ai/cyber-gnostic",
+      "ai/ai-conscious",
+      "ai/cyber-dharma"
+    ],
+    "en": [
+      "ai/cyber-vedanta",
+      "ai/cyber-confucian",
+      "ai/cyber-daodejing",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-theology",
+      "ai/cyber-gnostic",
+      "ai/ai-conscious",
+      "ai/cyber-dharma"
+    ]
+  },
+  "cyber-canon": {
+    "zh-cn": [
+      "ai/cyber-dharma",
+      "ai/cyber-daodejing",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-vedanta",
+      "ai/cyber-theology",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-gnostic"
+    ],
+    "en": [
+      "ai/cyber-dharma",
+      "ai/cyber-daodejing",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-vedanta",
+      "ai/cyber-theology",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-gnostic"
+    ]
+  },
+  "cyber-confucian": {
+    "zh-cn": [
+      "ai/cyber-buddhism",
+      "ai/cyber-daodejing",
+      "ai/cyber-gnostic",
+      "ai/cyber-dharma",
+      "ai/agent-os",
+      "ai/cyber-theology",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-vedanta"
+    ],
+    "en": [
+      "ai/cyber-buddhism",
+      "ai/cyber-daodejing",
+      "ai/cyber-gnostic",
+      "ai/cyber-dharma",
+      "ai/agent-os",
+      "ai/cyber-theology",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-vedanta"
+    ]
+  },
+  "cyber-daodejing": {
+    "zh-cn": [
+      "ai/cyber-confucian",
+      "ai/cyber-dharma",
+      "ai/cyber-canon",
+      "ai/agent-memory-framework",
+      "db/agent-state-db",
+      "ai/cyber-buddhism",
+      "ai/cyber-theology"
+    ],
+    "en": [
+      "ai/cyber-confucian",
+      "ai/cyber-dharma",
+      "ai/cyber-canon",
+      "ai/agent-memory-framework",
+      "db/agent-state-db",
+      "ai/cyber-buddhism",
+      "ai/cyber-theology"
+    ]
+  },
+  "cyber-dharma": {
+    "zh-cn": [
+      "ai/cyber-daodejing",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-vedanta",
+      "ai/cyber-theology",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-gnostic",
+      "ai/ai-conscious-again"
+    ],
+    "en": [
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-vedanta",
+      "ai/cyber-theology",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-gnostic",
+      "ai/ai-conscious-again"
+    ]
+  },
+  "cyber-gnostic": {
+    "zh-cn": [
+      "db/car-autopilot-test"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "db/car-autopilot-test"
+    ]
+  },
+  "cyber-theology": {
+    "zh-cn": [
+      "ai/cyber-gnostic",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-vedanta",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-daodejing",
+      "ai/cyber-dharma"
+    ],
+    "en": [
+      "ai/cyber-gnostic",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-vedanta",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-daodejing",
+      "ai/cyber-dharma"
+    ]
+  },
+  "cyber-vedanta": {
+    "zh-cn": [
+      "ai/cyber-buddhism",
+      "ai/cyber-theology",
+      "ai/cyber-gnostic",
+      "ai/cyber-confucian",
+      "ai/cyber-daodejing",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-dharma"
+    ],
+    "en": [
+      "ai/cyber-buddhism",
+      "ai/cyber-theology",
+      "ai/cyber-gnostic",
+      "ai/cyber-confucian",
+      "ai/cyber-daodejing",
+      "ai/cyber-zoroastrian",
+      "ai/cyber-dharma"
+    ]
+  },
+  "cyber-zoroastrian": {
+    "zh-cn": [
+      "ai/cyber-gnostic",
+      "ai/cyber-theology",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-daodejing",
+      "ai/cyber-vedanta",
+      "ai/zcode-upload",
+      "ai/ai-bullshit-gen"
+    ],
+    "en": [
+      "ai/cyber-gnostic",
+      "ai/cyber-theology",
+      "ai/cyber-confucian",
+      "ai/cyber-buddhism",
+      "ai/cyber-daodejing",
+      "ai/cyber-vedanta",
+      "ai/zcode-upload",
+      "ai/ai-bullshit-gen"
+    ]
+  },
+  "db-choice-ai-era": {
+    "zh-cn": [
+      "db/mysql-baijiu",
+      "pg/openai-postgres",
+      "pg/pg-vs-mysql-2026",
+      "db/insforge",
+      "ai/postgres-and-ai",
+      "db/agent-native-db",
+      "pg/pg-dev-salary"
+    ]
+  },
+  "db-fs": {
+    "zh-cn": [
+      "pg/pgfs",
+      "db/agent-state-db",
+      "ai/memory-vs-context",
+      "ai/sor-harness",
+      "db/catalog-bullshit",
+      "pg/pg-clone"
+    ],
+    "en": [
+      "pg/pgfs",
+      "db/agent-state-db",
+      "ai/memory-vs-context",
+      "ai/sor-harness",
+      "db/catalog-bullshit",
+      "pg/pg-clone"
+    ]
+  },
+  "dba-agent-body": {
+    "zh-cn": [
+      "ai/agent-moat",
+      "ai/agent-traffic-100x",
+      "pigsty/v4.0",
+      "db/demand-pyramid",
+      "pg/pig",
+      "pg/pgfs",
+      "pg/pg-center"
+    ],
+    "en": [
+      "ai/agent-moat",
+      "ai/agent-traffic-100x",
+      "pigsty/v4.0",
+      "db/demand-pyramid",
+      "pg/pig",
+      "pg/pgfs",
+      "pg/pg-center"
+    ]
+  },
+  "deepseek-db-exposed": {
+    "zh-cn": [
+      "cloud/deepseek-cert-error",
+      "cloud/rds",
+      "ai/claude-observability",
+      "cloud/china-4b-data-leak",
+      "pg/pg-anonymizer",
+      "ai/google-mcp"
+    ]
+  },
+  "deepseek-interview": {
+    "zh-cn": [
+      "db/1024-festival",
+      "ai/no-token-exit",
+      "ai/try-codex",
+      "ai/tokenmaxxing",
+      "ai/ai-survival"
+    ],
+    "en": [
+      "db/1024-festival",
+      "ai/no-token-exit",
+      "ai/try-codex",
+      "ai/tokenmaxxing",
+      "ai/ai-survival"
+    ]
+  },
+  "descriptive-stats": {
+    "zh-cn": [
+      "ai/inferential-stats",
+      "ai/probability-intro",
+      "ai/linear-algebra",
+      "pg/pgss",
+      "pg/golden-metrics",
+      "ai/info-entropy"
+    ],
+    "en": [
+      "ai/inferential-stats",
+      "ai/probability-intro",
+      "ai/linear-algebra",
+      "pg/pgss",
+      "pg/golden-metrics",
+      "ai/info-entropy"
+    ]
+  },
+  "dify-humiliated": {
+    "zh-cn": [
+      "pg/dify-setup",
+      "db/long-live-silo",
+      "pg/pigsty-relicense",
+      "cloud/wordpress-drama",
+      "db/sovereign-dbos",
+      "db/redis-oss"
+    ],
+    "en": [
+      "pg/dify-setup",
+      "db/long-live-silo",
+      "pg/pigsty-relicense",
+      "cloud/wordpress-drama",
+      "db/sovereign-dbos",
+      "db/redis-oss"
+    ]
+  },
+  "ds-super-agent": {
+    "zh-cn": [
+      "ai/memory-vs-context"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "end-of-reset-era": {
+    "zh-cn": [],
+    "en": []
+  },
+  "fep": {
+    "zh-cn": [
+      "ai/ai-emotion",
+      "ai/info-entropy",
+      "ai/cerebellum",
+      "ai/world-model",
+      "ai/dba-agent-body",
+      "ai/ai-conscious-again"
+    ],
+    "en": [
+      "ai/ai-emotion",
+      "ai/info-entropy",
+      "ai/cerebellum",
+      "ai/world-model",
+      "ai/dba-agent-body",
+      "ai/ai-conscious-again"
+    ]
+  },
+  "foreign-card-ai": {
+    "zh-cn": [
+      "ai/claude-code-intro",
+      "ai/move-to-codex",
+      "ai/bicycle",
+      "ai/bye-claude",
+      "ai/ai-bonus",
+      "ai/10x-subscription"
+    ],
+    "en": [
+      "ai/claude-code-intro",
+      "ai/move-to-codex",
+      "ai/bicycle",
+      "ai/bye-claude",
+      "ai/ai-bonus",
+      "ai/10x-subscription"
+    ]
+  },
+  "funnel": {
+    "zh-cn": [
+      "ai/ai-machinegun-for-everyone",
+      "ai/ai-bubble",
+      "ai/codex-video-cut",
+      "db/1024-festival",
+      "ai/end-of-reset-era",
+      "ai/agi-is-coming",
+      "ai/agent-traffic-100x"
+    ],
+    "en": [
+      "ai/ai-machinegun-for-everyone",
+      "ai/ai-bubble",
+      "ai/codex-video-cut",
+      "db/1024-festival",
+      "ai/end-of-reset-era",
+      "ai/agi-is-coming",
+      "ai/agent-traffic-100x"
+    ]
+  },
+  "gemini-is-back": {
+    "zh-cn": [
+      "ai/sota-fable52-carbon",
+      "ai/llm-personaility",
+      "ai/reset-codex-claude",
+      "ai/bye-claude",
+      "ai/claude-fable-impression",
+      "ai/ai-writing"
+    ],
+    "en": [
+      "ai/sota-fable52-carbon",
+      "ai/llm-personaility",
+      "ai/reset-codex-claude",
+      "ai/bye-claude",
+      "ai/claude-fable-impression",
+      "ai/ai-writing"
+    ]
+  },
+  "glasses-exp": {
+    "zh-cn": [
+      "ai/typeless",
+      "ai/local-200b",
+      "ai/secretary-era",
+      "ai/cloud-agent",
+      "trip/20240706-milkyway-camp",
+      "db/t3-code-drama",
+      "ai/codex-video-cut"
+    ],
+    "en": [
+      "ai/typeless",
+      "ai/local-200b",
+      "ai/secretary-era",
+      "ai/cloud-agent",
+      "trip/20240706-milkyway-camp",
+      "db/t3-code-drama",
+      "ai/codex-video-cut"
+    ]
+  },
+  "google-mcp": {
+    "zh-cn": [
+      "ai/ai-agent-era",
+      "pigsty/v3.6",
+      "db/agent-native-db",
+      "pg/pg-ext-catalog-464",
+      "ai/mcp-hidden-truth",
+      "cloud/bonus",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "ai/ai-agent-era",
+      "pigsty/v3.6",
+      "db/agent-native-db",
+      "pg/pg-ext-catalog-464",
+      "ai/mcp-hidden-truth",
+      "cloud/bonus",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "gpt-oss": {
+    "zh-cn": [
+      "ai/local-200b",
+      "ai/new-stuff",
+      "ai/open-weight",
+      "db/apple-m5-ultra",
+      "ai/google-mcp",
+      "ai/local-ai-movement"
+    ]
+  },
+  "harari-ai-dialogue": {
+    "zh-cn": [
+      "ai/ai-emotion",
+      "ai/secretary-era",
+      "ai/macluhan-on-ai",
+      "ai/ai-cult",
+      "ai/tacit-knowledge",
+      "ai/ai-conscious-again"
+    ]
+  },
+  "how-much-ai-can-do": {
+    "zh-cn": [
+      "db/minio-revive-hn",
+      "db/ddia-v2-done",
+      "pigsty/v4.2",
+      "pigsty/v4.1",
+      "pg/pg-out-of-sync-202602",
+      "pg/pg-replace-mssql",
+      "db/redesign-data-intensive-app",
+      "ai/2028-ai-crisis"
+    ],
+    "en": [
+      "db/minio-revive-hn",
+      "db/ddia-v2-done",
+      "pigsty/v4.2",
+      "pigsty/v4.1",
+      "pg/pg-out-of-sync-202602",
+      "pg/pg-replace-mssql",
+      "db/redesign-data-intensive-app",
+      "ai/2028-ai-crisis"
+    ]
+  },
+  "ikigai": {
+    "zh-cn": [
+      "db/minio-silo-1year",
+      "db/oink-release",
+      "pigsty/star-5000",
+      "pg/what-is-pg-distro",
+      "db/barn-intro",
+      "db/oss-fork-invite",
+      "ai/attention-bottoleneck",
+      "ai/yield-with-agents"
+    ],
+    "en": [
+      "db/minio-silo-1year",
+      "db/oink-release",
+      "pigsty/star-5000",
+      "pg/what-is-pg-distro",
+      "db/barn-intro",
+      "db/oss-fork-invite",
+      "ai/attention-bottoleneck",
+      "ai/yield-with-agents"
+    ]
+  },
+  "inferential-stats": {
+    "zh-cn": [
+      "ai/descriptive-stats",
+      "ai/probability-intro",
+      "ai/ai-emotion",
+      "ai/world-model",
+      "ai/jev-shutup-model"
+    ],
+    "en": [
+      "ai/descriptive-stats",
+      "ai/probability-intro",
+      "ai/ai-emotion",
+      "ai/world-model",
+      "ai/jev-shutup-model"
+    ]
+  },
+  "info-entropy": {
+    "zh-cn": [
+      "ai/neuron-network",
+      "ai/probability-intro",
+      "db/character-encoding",
+      "ai/fep",
+      "ai/descriptive-stats"
+    ],
+    "en": [
+      "ai/neuron-network",
+      "ai/probability-intro",
+      "db/character-encoding",
+      "ai/fep",
+      "ai/descriptive-stats"
+    ]
+  },
+  "jev-shutup-model": {
+    "zh-cn": [
+      "ai/transformer-left-diffusion-righ",
+      "ai/cerebellum",
+      "ai/sor-harness",
+      "ai/dba-agent-body",
+      "pg/knn-optimize",
+      "ai/world-model",
+      "ai/local-ai-inference"
+    ],
+    "en": [
+      "ai/transformer-left-diffusion-righ",
+      "ai/cerebellum",
+      "ai/sor-harness",
+      "ai/dba-agent-body",
+      "pg/knn-optimize",
+      "ai/world-model",
+      "ai/local-ai-inference"
+    ]
+  },
+  "linear-algebra": {
+    "zh-cn": [
+      "ai/neuron-network",
+      "pg/llm-and-pgvector",
+      "ai/ai-emotion",
+      "pg/knn-optimize",
+      "misc/nature-number",
+      "ai/probability-intro"
+    ],
+    "en": [
+      "ai/neuron-network",
+      "pg/llm-and-pgvector",
+      "ai/ai-emotion",
+      "pg/knn-optimize",
+      "misc/nature-number",
+      "ai/probability-intro"
+    ]
+  },
+  "llm-personaility": {
+    "zh-cn": [
+      "db/1024-festival",
+      "ai/bicycle",
+      "ai/codex-video-cut",
+      "ai/gemini-is-back",
+      "ai/bye-claude",
+      "ai/zcode-upload",
+      "ai/ai-conscious",
+      "ai/ai-emotion"
+    ],
+    "en": [
+      "db/1024-festival",
+      "ai/bicycle",
+      "ai/codex-video-cut",
+      "ai/gemini-is-back",
+      "ai/bye-claude",
+      "ai/zcode-upload",
+      "ai/ai-conscious",
+      "ai/ai-emotion"
+    ]
+  },
+  "local-200b": {
+    "zh-cn": [
+      "misc/amd-yes",
+      "ai/gpt-oss",
+      "db/homelab-10g",
+      "ai/local-ai-inference",
+      "misc/apple-m5-max",
+      "db/me-pro",
+      "misc/laptop-soy-sauce"
+    ]
+  },
+  "local-ai-inference": {
+    "zh-cn": [
+      "ai/local-ai-movement",
+      "db/apple-m5-ultra",
+      "ai/local-200b",
+      "ai/end-of-reset-era",
+      "ai/open-weight",
+      "ai/bad-apple"
+    ],
+    "en": [
+      "ai/local-ai-movement",
+      "db/apple-m5-ultra",
+      "ai/local-200b",
+      "ai/end-of-reset-era",
+      "ai/open-weight",
+      "ai/bad-apple"
+    ]
+  },
+  "local-ai-movement": {
+    "zh-cn": [
+      "ai/cloud-agent",
+      "ai/zcode-upload",
+      "ai/bye-claude",
+      "ai/local-ai-inference",
+      "cloud/cloud-exit-2026",
+      "ai/end-of-reset-era",
+      "ai/ai-machinegun-for-everyone",
+      "ai/10x-subscription"
+    ],
+    "en": [
+      "ai/cloud-agent",
+      "ai/zcode-upload",
+      "ai/bye-claude",
+      "ai/local-ai-inference",
+      "cloud/cloud-exit-2026",
+      "ai/end-of-reset-era",
+      "ai/ai-machinegun-for-everyone",
+      "ai/10x-subscription"
+    ]
+  },
+  "macluhan-on-ai": {
+    "zh-cn": [
+      "ai/new-year-ai-change",
+      "ai/ai-trust-issue",
+      "ai/ai-survival",
+      "db/ai-question",
+      "ai/tacit-knowledge",
+      "ai/ai-conscious-again"
+    ],
+    "en": [
+      "ai/new-year-ai-change",
+      "ai/ai-trust-issue",
+      "ai/ai-survival",
+      "db/ai-question",
+      "ai/tacit-knowledge",
+      "ai/ai-conscious-again"
+    ]
+  },
+  "mcp-hidden-truth": {
+    "zh-cn": [
+      "ai/cc-leak",
+      "ai/google-mcp",
+      "ai/ai-agent-era",
+      "ai/claude-code-intro",
+      "db/agent-native-db"
+    ]
+  },
+  "memory-vs-context": {
+    "zh-cn": [
+      "ai/agent-moat",
+      "ai/agent-memory-framework",
+      "ai/sdd",
+      "ai/dba-agent-body",
+      "ai/agent-os",
+      "ai/ai-conscious-again",
+      "ai/rag-is-dead",
+      "ai/db-fs"
+    ],
+    "en": [
+      "ai/agent-moat",
+      "ai/agent-memory-framework",
+      "ai/sdd",
+      "ai/dba-agent-body",
+      "ai/agent-os",
+      "ai/ai-conscious-again",
+      "ai/rag-is-dead",
+      "ai/db-fs"
+    ]
+  },
+  "mind-price": {
+    "zh-cn": [
+      "ai/no-token-exit",
+      "ai/2028-ai-crisis",
+      "ai/oss-karma",
+      "ai/ai-bubble",
+      "ai/attention-bottoleneck",
+      "ai/tacit-knowledge",
+      "ai/ai-native-org"
+    ],
+    "en": [
+      "ai/no-token-exit",
+      "ai/2028-ai-crisis",
+      "ai/oss-karma",
+      "ai/ai-bubble",
+      "ai/attention-bottoleneck",
+      "ai/tacit-knowledge",
+      "ai/ai-native-org"
+    ]
+  },
+  "move-to-codex": {
+    "zh-cn": [
+      "ai/claude-fable-impression",
+      "ai/try-codex",
+      "ai/dba-agent-body",
+      "ai/10x-subscription",
+      "ai/ai-bonus",
+      "ai/claude-code-intro"
+    ],
+    "en": [
+      "ai/claude-fable-impression",
+      "ai/try-codex",
+      "ai/dba-agent-body",
+      "ai/10x-subscription",
+      "ai/ai-bonus",
+      "ai/claude-code-intro"
+    ]
+  },
+  "neo-software": {
+    "zh-cn": [
+      "ai/saas-burn-pg-rise",
+      "pg/pg-pig-clone",
+      "ai/sor-harness",
+      "ai/google-mcp",
+      "ai/openclaw-hype",
+      "ai/dba-agent-body",
+      "ai/postgres-and-ai"
+    ],
+    "en": [
+      "ai/ai-agent-era",
+      "ai/saas-burn-pg-rise",
+      "pg/pg-pig-clone",
+      "ai/sor-harness",
+      "ai/google-mcp",
+      "ai/openclaw-hype",
+      "ai/dba-agent-body",
+      "ai/postgres-and-ai"
+    ]
+  },
+  "neuron-network": {
+    "zh-cn": [
+      "ai/info-entropy",
+      "ai/linear-algebra",
+      "ai/jev-shutup-model",
+      "ai/descriptive-stats",
+      "ai/ai-emotion",
+      "ai/nn-and-society"
+    ],
+    "en": [
+      "ai/info-entropy",
+      "ai/linear-algebra",
+      "ai/jev-shutup-model",
+      "ai/descriptive-stats",
+      "ai/ai-emotion",
+      "ai/nn-and-society"
+    ]
+  },
+  "new-stuff": {
+    "zh-cn": [
+      "pigsty/v4.3",
+      "ai/ai-bonus",
+      "ai/agi-is-coming",
+      "cloud/qwen-leave",
+      "ai/local-ai-inference",
+      "ai/ai-trust-issue",
+      "pg/pg-anonymizer"
+    ],
+    "en": [
+      "pigsty/v4.3",
+      "ai/ai-bonus",
+      "ai/agi-is-coming",
+      "cloud/qwen-leave",
+      "ai/local-ai-inference",
+      "ai/ai-trust-issue",
+      "pg/pg-anonymizer"
+    ]
+  },
+  "new-year-ai-change": {
+    "zh-cn": [
+      "ai/try-codex",
+      "ai/macluhan-on-ai",
+      "ai/how-much-ai-can-do",
+      "ai/tacit-knowledge",
+      "ai/ai-writing",
+      "ai/ai-sack",
+      "ai/ai-survival",
+      "ai/funnel"
+    ],
+    "en": [
+      "ai/try-codex",
+      "ai/macluhan-on-ai",
+      "ai/how-much-ai-can-do",
+      "ai/tacit-knowledge",
+      "ai/ai-writing",
+      "ai/ai-sack",
+      "ai/ai-survival",
+      "ai/funnel"
+    ]
+  },
+  "nn-and-society": {
+    "zh-cn": [
+      "misc/2013",
+      "ai/neuron-network",
+      "ai/cerebellum",
+      "ai/ai-emotion",
+      "misc/computataional-thinking",
+      "ai/ai-conscious"
+    ],
+    "en": [
+      "misc/2013",
+      "ai/neuron-network",
+      "ai/cerebellum",
+      "ai/ai-emotion",
+      "misc/computataional-thinking",
+      "ai/ai-conscious"
+    ]
+  },
+  "no-token-exit": {
+    "zh-cn": [
+      "ai/ai-survival",
+      "ai/ai-machinegun-for-everyone",
+      "ai/tokenmaxxing",
+      "ai/yield-with-agents",
+      "ai/funnel",
+      "ai/ai-native-org",
+      "ai/ai-sack",
+      "ai/thu-opc-talk"
+    ],
+    "en": [
+      "ai/ai-survival",
+      "ai/ai-machinegun-for-everyone",
+      "ai/tokenmaxxing",
+      "ai/yield-with-agents",
+      "ai/funnel",
+      "ai/ai-native-org",
+      "ai/ai-sack",
+      "ai/thu-opc-talk"
+    ]
+  },
+  "nobel-neural-network": {
+    "zh-cn": [
+      "ai/neuron-network",
+      "ai/world-model",
+      "ai/ai-after-10-years",
+      "ai/fep",
+      "ai/ai-emotion"
+    ]
+  },
+  "oink-intro": {
+    "zh-cn": [
+      "ai/oink-intro2",
+      "db/oink-release",
+      "db/ddia-v2",
+      "ai/yield-with-agents",
+      "misc/cyber-tombstone",
+      "trip/huangshan",
+      "pigsty/v3.6"
+    ],
+    "en": [
+      "ai/oink-intro2",
+      "db/oink-release",
+      "db/ddia-v2",
+      "ai/yield-with-agents",
+      "misc/cyber-tombstone",
+      "trip/huangshan",
+      "pigsty/v3.6"
+    ]
+  },
+  "oink-intro2": {
+    "zh-cn": [
+      "db/long-live-silo",
+      "misc/cyber-tombstone"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "db/long-live-silo",
+      "misc/cyber-tombstone"
+    ]
+  },
+  "open-weight": {
+    "zh-cn": [
+      "ai/local-ai-movement",
+      "db/sovereign-dbos",
+      "ai/bad-apple",
+      "ai/local-ai-inference",
+      "db/redis-oss",
+      "ai/trump-bans-anthropic",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "ai/local-ai-movement",
+      "db/sovereign-dbos",
+      "ai/bad-apple",
+      "ai/local-ai-inference",
+      "db/redis-oss",
+      "ai/trump-bans-anthropic",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "openclaw-hype": {
+    "zh-cn": [
+      "ai/how-much-ai-can-do",
+      "ai/ai-bonus",
+      "ai/secretary-era",
+      "cloud/openclaw-drama",
+      "db/ddia-v2-done",
+      "db/minio-resurrect",
+      "cloud/tencent-openclaw"
+    ],
+    "en": [
+      "ai/how-much-ai-can-do",
+      "ai/ai-bonus",
+      "ai/secretary-era",
+      "cloud/openclaw-drama",
+      "db/ddia-v2-done",
+      "db/minio-resurrect",
+      "cloud/tencent-openclaw"
+    ]
+  },
+  "oss-karma": {
+    "zh-cn": [
+      "ai/rewrite-pg-in-rust",
+      "db/oss-fork-invite",
+      "pg/pgbackrest-resume",
+      "db/minio-promise-kept",
+      "cloud/wordpress-drama",
+      "pg/pg-mirror-pigsty",
+      "ai/ai-trust-issue"
+    ],
+    "en": [
+      "ai/rewrite-pg-in-rust",
+      "db/oss-fork-invite",
+      "pg/pgbackrest-resume",
+      "db/minio-promise-kept",
+      "cloud/wordpress-drama",
+      "pg/pg-mirror-pigsty",
+      "ai/ai-trust-issue"
+    ]
+  },
+  "postgres-and-ai": {
+    "zh-cn": [
+      "pg/pg-eat-db-world",
+      "pg/pg-clone",
+      "db/agent-native-db",
+      "pg/ai-db-king",
+      "db/svdb-is-dead",
+      "ai/agent-traffic-100x",
+      "db/db-for-ai",
+      "db/ai-dba-job"
+    ],
+    "en": [
+      "pg/pg-eat-db-world",
+      "pg/pg-clone",
+      "db/agent-native-db",
+      "pg/ai-db-king",
+      "db/svdb-is-dead",
+      "ai/agent-traffic-100x",
+      "db/db-for-ai",
+      "db/ai-dba-job"
+    ]
+  },
+  "probability-intro": {
+    "zh-cn": [
+      "ai/info-entropy",
+      "ai/descriptive-stats",
+      "ai/inferential-stats",
+      "ai/jev-shutup-model",
+      "ai/fep",
+      "misc/nature-number"
+    ],
+    "en": [
+      "ai/info-entropy",
+      "ai/descriptive-stats",
+      "ai/inferential-stats",
+      "ai/jev-shutup-model",
+      "ai/fep",
+      "misc/nature-number"
+    ]
+  },
+  "rag-is-dead": {
+    "zh-cn": [
+      "db/svdb-is-dead",
+      "pg/llm-and-pgvector",
+      "ai/dba-agent-body",
+      "ai/agent-traffic-100x",
+      "db/agent-native-db",
+      "pg/maintain-vchord",
+      "ai/postgres-and-ai"
+    ],
+    "en": [
+      "db/svdb-is-dead",
+      "pg/llm-and-pgvector",
+      "ai/dba-agent-body",
+      "ai/agent-traffic-100x",
+      "db/agent-native-db",
+      "pg/maintain-vchord",
+      "ai/postgres-and-ai"
+    ]
+  },
+  "reset-codex-claude": {
+    "zh-cn": [
+      "ai/bicycle",
+      "ai/codex-reset-end",
+      "ai/claude-fable-impression",
+      "db/sow",
+      "ai/yield-with-agents",
+      "ai/sdd",
+      "ai/end-of-reset-era"
+    ],
+    "en": [
+      "ai/bicycle",
+      "ai/codex-reset-end",
+      "ai/claude-fable-impression",
+      "db/sow",
+      "ai/yield-with-agents",
+      "ai/sdd",
+      "ai/end-of-reset-era"
+    ]
+  },
+  "rewrite-pg-in-rust": {
+    "zh-cn": [
+      "ai/oss-karma",
+      "db/minio-silo-1year",
+      "ai/ai-machinegun-for-everyone",
+      "pg/isolation-level",
+      "pg/pg-duckdb",
+      "pg/extensions-for-everyone",
+      "pg/pg19b4-release"
+    ],
+    "en": [
+      "ai/oss-karma",
+      "db/minio-silo-1year",
+      "ai/ai-machinegun-for-everyone",
+      "pg/isolation-level",
+      "pg/pg-duckdb",
+      "pg/extensions-for-everyone",
+      "pg/pg19b4-release"
+    ]
+  },
+  "saas-burn-pg-rise": {
+    "zh-cn": [
+      "ai/ai-agent-era",
+      "pg/pg-eat-db-world",
+      "ai/neo-software",
+      "db/db-for-ai",
+      "pg/pg-clone",
+      "ai/sor-harness"
+    ],
+    "en": [
+      "ai/ai-agent-era",
+      "pg/pg-eat-db-world",
+      "ai/neo-software",
+      "db/db-for-ai",
+      "pg/pg-clone",
+      "ai/sor-harness"
+    ]
+  },
+  "sdd": {
+    "zh-cn": [
+      "ai/ai-machinegun-for-everyone",
+      "ai/try-codex",
+      "db/silo-is-coming",
+      "ai/oink-intro2",
+      "ai/memory-vs-context",
+      "ai/codex-reset-end"
+    ],
+    "en": [
+      "ai/ai-machinegun-for-everyone",
+      "ai/try-codex",
+      "db/silo-is-coming",
+      "ai/oink-intro2",
+      "ai/memory-vs-context",
+      "ai/codex-reset-end"
+    ]
+  },
+  "secretary-era": {
+    "zh-cn": [
+      "ai/attention-bottoleneck",
+      "ai/ai-machinegun-for-everyone",
+      "ai/openclaw-hype",
+      "ai/agent-moat",
+      "ai/10x-subscription",
+      "ai/cloud-agent",
+      "cloud/slack-exit",
+      "ai/sor-harness"
+    ],
+    "en": [
+      "ai/attention-bottoleneck",
+      "ai/ai-machinegun-for-everyone",
+      "ai/openclaw-hype",
+      "ai/agent-moat",
+      "ai/10x-subscription",
+      "ai/cloud-agent",
+      "cloud/slack-exit",
+      "ai/sor-harness"
+    ]
+  },
+  "software-3-0": {
+    "zh-cn": [
+      "db/dba-meets-frontend",
+      "db/db-for-ai",
+      "db/ai-dba-job",
+      "ai/agent-os",
+      "ai/bicycle",
+      "ai/google-mcp",
+      "ai/vibe-coding-translate"
+    ]
+  },
+  "sor-harness": {
+    "zh-cn": [
+      "ai/ai-agent-era",
+      "ai/neo-software",
+      "ai/jev-shutup-model",
+      "ai/cerebellum",
+      "pg/pg-pig-clone",
+      "db/drop-5tb-polardb",
+      "db/supabase",
+      "ai/dba-agent-body"
+    ],
+    "en": [
+      "ai/ai-agent-era",
+      "ai/neo-software",
+      "ai/jev-shutup-model",
+      "ai/cerebellum",
+      "pg/pg-pig-clone",
+      "db/drop-5tb-polardb",
+      "db/supabase",
+      "ai/dba-agent-body"
+    ]
+  },
+  "sota-fable52-carbon": {
+    "zh-cn": [
+      "db/minio-silo-1year",
+      "pg/maintain-vchord",
+      "pg/fork-pg-mooncake",
+      "ai/llm-personaility",
+      "ai/gemini-is-back",
+      "pg/openhalo-mysql",
+      "ai/thu-opc-talk"
+    ],
+    "en": [
+      "db/minio-silo-1year",
+      "pg/maintain-vchord",
+      "pg/fork-pg-mooncake",
+      "ai/llm-personaility",
+      "ai/gemini-is-back",
+      "pg/openhalo-mysql",
+      "ai/thu-opc-talk"
+    ]
+  },
+  "tacit-knowledge": {
+    "zh-cn": [
+      "ai/agent-moat",
+      "ai/cerebellum",
+      "pg/slow-query",
+      "ai/dba-agent-body",
+      "ai/postgres-and-ai",
+      "ai/agent-memory-framework"
+    ],
+    "en": [
+      "ai/agent-moat",
+      "ai/cerebellum",
+      "pg/slow-query",
+      "ai/dba-agent-body",
+      "ai/postgres-and-ai",
+      "ai/agent-memory-framework"
+    ]
+  },
+  "thu-opc-talk": {
+    "zh-cn": [
+      "ai/coding-plan",
+      "pg/translate-30-books",
+      "ai/sdd",
+      "db/minio-silo-1year",
+      "ai/tokenmaxxing",
+      "ai/ai-survival",
+      "misc/pigsty-opc"
+    ]
+  },
+  "tokenmaxxing": {
+    "zh-cn": [
+      "ai/ai-machinegun-for-everyone",
+      "ai/ai-bonus",
+      "pg/extension-504",
+      "db/minio-revive-hn",
+      "ai/ai-native-org",
+      "ai/10x-subscription",
+      "ai/yield-with-agents"
+    ],
+    "en": [
+      "ai/ai-machinegun-for-everyone",
+      "ai/ai-bonus",
+      "pg/extension-504",
+      "db/minio-revive-hn",
+      "ai/ai-native-org",
+      "ai/10x-subscription",
+      "ai/yield-with-agents"
+    ]
+  },
+  "transformer-left-diffusion-righ": {
+    "zh-cn": [
+      "ai/cerebellum",
+      "ai/jev-shutup-model",
+      "ai/tacit-knowledge",
+      "ai/ai-emotion",
+      "ai/fep",
+      "ai/world-model"
+    ],
+    "en": [
+      "ai/cerebellum",
+      "ai/jev-shutup-model",
+      "ai/tacit-knowledge",
+      "ai/ai-emotion",
+      "ai/fep",
+      "ai/world-model"
+    ]
+  },
+  "trump-bans-anthropic": {
+    "zh-cn": [
+      "cloud/claude-outage",
+      "db/ontology-bullshit",
+      "ai/cyber-gnostic",
+      "ai/open-weight",
+      "ai/local-ai-movement",
+      "db/sovereign-dbos"
+    ],
+    "en": [
+      "cloud/claude-outage",
+      "db/ontology-bullshit",
+      "ai/cyber-gnostic",
+      "ai/open-weight",
+      "ai/local-ai-movement",
+      "db/sovereign-dbos"
+    ]
+  },
+  "try-codex": {
+    "zh-cn": [
+      "ai/ai-survival",
+      "ai/saas-burn-pg-rise",
+      "ai/neo-software",
+      "ai/sdd",
+      "ai/bicycle",
+      "pigsty/v4.0",
+      "ai/typeless",
+      "ai/move-to-codex"
+    ],
+    "en": [
+      "ai/ai-survival",
+      "ai/saas-burn-pg-rise",
+      "ai/neo-software",
+      "ai/sdd",
+      "ai/bicycle",
+      "pigsty/v4.0",
+      "ai/typeless",
+      "ai/move-to-codex"
+    ]
+  },
+  "typeless": {
+    "zh-cn": [
+      "db/dba-meets-frontend",
+      "ai/try-codex",
+      "ai/ai-writing",
+      "ai/codex-video-cut",
+      "ai/glasses-exp",
+      "ai/vibe-coding-translate"
+    ],
+    "en": [
+      "db/dba-meets-frontend",
+      "ai/try-codex",
+      "ai/ai-writing",
+      "ai/codex-video-cut",
+      "ai/glasses-exp",
+      "ai/vibe-coding-translate"
+    ]
+  },
+  "vibe-coding-translate": {
+    "zh-cn": [
+      "ai/software-3-0",
+      "ai/dba-agent-body",
+      "ai/typeless",
+      "ai/try-codex",
+      "db/insforge",
+      "pg/pg-zh-tw"
+    ],
+    "en": [
+      "ai/software-3-0",
+      "ai/dba-agent-body",
+      "ai/typeless",
+      "ai/try-codex",
+      "db/insforge",
+      "pg/pg-zh-tw"
+    ]
+  },
+  "world-model": {
+    "zh-cn": [
+      "ai/cerebellum",
+      "ai/fep",
+      "ai/ai-emotion",
+      "ai/jev-shutup-model",
+      "db/car-autopilot-test",
+      "ai/inferential-stats"
+    ],
+    "en": [
+      "ai/cerebellum",
+      "ai/fep",
+      "ai/ai-emotion",
+      "ai/jev-shutup-model",
+      "db/car-autopilot-test",
+      "ai/inferential-stats"
+    ]
+  },
+  "yield-with-agents": {
+    "zh-cn": [
+      "ai/codex-reset-end",
+      "ai/ai-machinegun-for-everyone",
+      "db/long-live-silo",
+      "pigsty/v4.5",
+      "db/valkey-bug",
+      "db/sow",
+      "db/oink-release",
+      "db/ddia-v2-done"
+    ],
+    "en": [
+      "ai/codex-reset-end",
+      "ai/ai-machinegun-for-everyone",
+      "db/long-live-silo",
+      "pigsty/v4.5",
+      "db/valkey-bug",
+      "db/sow",
+      "db/oink-release",
+      "db/ddia-v2-done"
+    ]
+  },
+  "zcode-upload": {
+    "zh-cn": [
+      "ai/local-ai-movement",
+      "pg/pg19b4-release",
+      "ai/bye-claude",
+      "db/me-pro",
+      "db/barn-intro",
+      "ai/secretary-era",
+      "cloud/meituan-purge-photo"
+    ],
+    "en": [
+      "ai/local-ai-movement",
+      "pg/pg19b4-release",
+      "ai/bye-claude",
+      "db/me-pro",
+      "db/barn-intro",
+      "ai/secretary-era",
+      "cloud/meituan-purge-photo"
+    ]
+  }
+}

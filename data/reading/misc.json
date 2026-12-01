@@ -1,0 +1,973 @@
+{
+  "2013": {
+    "zh-cn": [
+      "misc/2014",
+      "misc/nature-number",
+      "misc/values-views",
+      "misc/sort-algorithm",
+      "misc/learn-knowledge",
+      "misc/2023"
+    ],
+    "en": [
+      "misc/2014",
+      "misc/nature-number",
+      "misc/values-views",
+      "misc/sort-algorithm",
+      "misc/learn-knowledge",
+      "misc/2023"
+    ]
+  },
+  "2014": {
+    "zh-cn": [
+      "misc/2013",
+      "misc/alibaba-baiji",
+      "misc/computataional-thinking",
+      "misc/sort-algorithm",
+      "misc/learn-knowledge",
+      "misc/entrepreneur-vs-rds"
+    ],
+    "en": [
+      "misc/2013",
+      "misc/alibaba-baiji",
+      "misc/computataional-thinking",
+      "misc/sort-algorithm",
+      "misc/learn-knowledge",
+      "misc/entrepreneur-vs-rds"
+    ]
+  },
+  "2023": {
+    "zh-cn": [
+      "pigsty/year-2024",
+      "misc/2025",
+      "pg/llm-and-pgvector",
+      "db/db-in-k8s",
+      "pigsty/v2.0",
+      "cloud/debris",
+      "misc/wechat-year-2023",
+      "trip/2017-lock"
+    ],
+    "en": [
+      "pigsty/year-2024",
+      "misc/2025",
+      "pg/llm-and-pgvector",
+      "db/db-in-k8s",
+      "pigsty/v2.0",
+      "cloud/debris",
+      "misc/wechat-year-2023",
+      "trip/2017-lock"
+    ]
+  },
+  "2025": {
+    "zh-cn": [
+      "pigsty/year-2024",
+      "ai/mcp-hidden-truth",
+      "pg/forge-a-pg-distro",
+      "pg/pigsty-relicense",
+      "pigsty/v4.0",
+      "db/db-year-review-2025",
+      "cloud/rednote-cloud-exit",
+      "trip/20250924-kanas-autumn"
+    ],
+    "en": [
+      "pigsty/year-2024",
+      "ai/mcp-hidden-truth",
+      "pg/forge-a-pg-distro",
+      "pg/pigsty-relicense",
+      "pigsty/v4.0",
+      "db/db-year-review-2025",
+      "cloud/rednote-cloud-exit",
+      "trip/20250924-kanas-autumn"
+    ]
+  },
+  "account-rename": {
+    "zh-cn": [
+      "cloud/exit",
+      "db/guru",
+      "misc/wechat-year-2023",
+      "misc/wechat-year-2024",
+      "pigsty/year-2024",
+      "misc/2023"
+    ]
+  },
+  "alibaba-baiji": {
+    "zh-cn": [
+      "misc/2014",
+      "misc/computataional-thinking",
+      "misc/values-views",
+      "pg/pg-recsys",
+      "misc/modb-interview-vonng",
+      "ai/thu-opc-talk",
+      "cloud/alipay-crash"
+    ],
+    "en": [
+      "misc/2014",
+      "misc/computataional-thinking",
+      "misc/values-views",
+      "pg/pg-recsys",
+      "misc/modb-interview-vonng",
+      "ai/thu-opc-talk",
+      "cloud/alipay-crash"
+    ]
+  },
+  "alibaba-vs-wangshen": {
+    "zh-cn": [
+      "cloud/exit",
+      "cloud/aliyun-domain-seized",
+      "cloud/aliyun-cdn-sla",
+      "cloud/aliyun",
+      "pg/pg-anonymizer",
+      "cloud/sla",
+      "cloud/self-hosting-industrialized",
+      "cloud/aliyun-rotten"
+    ]
+  },
+  "amd-yes": {
+    "zh-cn": [
+      "ai/local-200b",
+      "misc/laptop-soy-sauce",
+      "misc/apple-m5-max",
+      "db/homelab-10g",
+      "cloud/bonus",
+      "db/barn-intro",
+      "pigsty/v3.6"
+    ]
+  },
+  "apple-m5-max": {
+    "zh-cn": [
+      "db/apple-m5-ultra",
+      "ai/local-200b",
+      "ai/local-ai-inference",
+      "db/barn-intro",
+      "ai/10x-subscription",
+      "ai/local-ai-movement",
+      "ai/bad-apple"
+    ],
+    "en": [
+      "db/apple-m5-ultra",
+      "ai/local-200b",
+      "ai/local-ai-inference",
+      "db/barn-intro",
+      "ai/10x-subscription",
+      "ai/local-ai-movement",
+      "ai/bad-apple"
+    ]
+  },
+  "bcachefs-linus": {
+    "zh-cn": [
+      "pg/pg-filedump",
+      "pg/new-storage-engine-risk",
+      "pg/orioledb-is-coming",
+      "misc/linus-russia-maintainers",
+      "pg/pg-emergency-patch"
+    ]
+  },
+  "capslock": {
+    "zh-cn": [
+      "ai/yield-with-agents",
+      "pg/eco-update-202611",
+      "misc/site-renovation",
+      "db/omarchy-desktop",
+      "misc/year-28",
+      "ai/typeless",
+      "ai/oink-intro2"
+    ]
+  },
+  "centos7-eol": {
+    "zh-cn": [
+      "db/rhel-compatibility",
+      "pigsty/v3.0",
+      "pigsty/v2.7",
+      "pigsty/v2.5",
+      "db/cve-2024-6387",
+      "db/sow",
+      "db/sakila-where-are-you-going"
+    ]
+  },
+  "character-encoding": {
+    "zh-cn": [
+      "pg/collate",
+      "pg/pg-out-of-sync-202602",
+      "pg/fuzzymatch",
+      "pg/wire-protocol",
+      "pg/pg-go-driver",
+      "db/no-docker-pg"
+    ],
+    "en": [
+      "pg/collate",
+      "pg/pg-out-of-sync-202602",
+      "pg/fuzzymatch",
+      "pg/wire-protocol",
+      "pg/pg-go-driver",
+      "db/no-docker-pg"
+    ]
+  },
+  "cn-admin-division": {
+    "zh-cn": [
+      "pg/adcode-geodecode",
+      "pg/geoip",
+      "trip/20200722-westward-hexi",
+      "trip/20210613-manchuria",
+      "misc/isd",
+      "pg/sql-exclude"
+    ],
+    "en": [
+      "pg/adcode-geodecode",
+      "pg/geoip",
+      "trip/20200722-westward-hexi",
+      "trip/20210613-manchuria",
+      "misc/isd",
+      "pg/sql-exclude"
+    ]
+  },
+  "computataional-thinking": {
+    "zh-cn": [
+      "misc/knowledge-hierarchy",
+      "misc/nature-number",
+      "misc/sort-algorithm",
+      "db/why-learn-database",
+      "misc/game-theory-mad-pirate",
+      "ai/neuron-network"
+    ],
+    "en": [
+      "misc/knowledge-hierarchy",
+      "misc/nature-number",
+      "misc/sort-algorithm",
+      "db/why-learn-database",
+      "misc/game-theory-mad-pirate",
+      "ai/neuron-network"
+    ]
+  },
+  "computer-network": {
+    "zh-cn": [
+      "pg/wireshark-capture",
+      "pg/wire-protocol",
+      "db/homelab-10g",
+      "pg/golden-metrics",
+      "cloud/aws-dns-failure"
+    ],
+    "en": [
+      "pg/wireshark-capture",
+      "pg/wire-protocol",
+      "db/homelab-10g",
+      "pg/golden-metrics",
+      "cloud/aws-dns-failure"
+    ]
+  },
+  "covid-official-data": {
+    "zh-cn": [
+      "pigsty/v1.0",
+      "ai/probability-intro",
+      "ai/inferential-stats",
+      "trip/20210116-guangzhou",
+      "misc/isd",
+      "ai/descriptive-stats"
+    ]
+  },
+  "cve-funding-cut": {
+    "zh-cn": [
+      "db/cve-2024-6387",
+      "pg/pgbackrest-resume",
+      "db/minio-promise-kept",
+      "pg/pg-mirror-pigsty",
+      "pg/pg-minor-fail"
+    ]
+  },
+  "cyber-buddha-fight": {
+    "zh-cn": [
+      "cloud/cloudflare",
+      "db/dba-meets-frontend",
+      "cloud/cf-interview",
+      "cloud/cf-ck-down",
+      "cloud/gcp-cf-outage"
+    ]
+  },
+  "cyber-tombstone": {
+    "zh-cn": [
+      "misc/fengzhenbiao",
+      "misc/yaoguoxun",
+      "ai/ai-cult",
+      "trip/huangshan",
+      "ai/oink-intro",
+      "db/oink-release",
+      "ai/ai-conscious",
+      "pg/translate-30-books"
+    ],
+    "en": [
+      "misc/fengzhenbiao",
+      "misc/yaoguoxun",
+      "ai/ai-cult",
+      "trip/huangshan",
+      "ai/oink-intro",
+      "db/oink-release",
+      "ai/ai-conscious",
+      "pg/translate-30-books"
+    ]
+  },
+  "divide-by-zero": {
+    "zh-cn": [
+      "db/valkey-bug",
+      "pg/pg-go-driver",
+      "db/concurrent-control",
+      "cloud/cf-ck-down",
+      "pg/sequence-overflow",
+      "pg/pg-faint"
+    ],
+    "en": [
+      "db/valkey-bug",
+      "pg/pg-go-driver",
+      "db/concurrent-control",
+      "cloud/cf-ck-down",
+      "pg/sequence-overflow",
+      "pg/pg-faint"
+    ]
+  },
+  "do-the-right-thing": {
+    "zh-cn": [
+      "db/ddia-v2-done",
+      "misc/kimi-marketing",
+      "pg/pg-recsys",
+      "misc/wechat-spyware",
+      "ai/cloud-agent",
+      "cloud/china-4b-data-leak",
+      "db/redesign-data-intensive-app"
+    ]
+  },
+  "east-west": {
+    "zh-cn": [
+      "misc/knowledge-hierarchy",
+      "misc/values-views",
+      "misc/nature-number",
+      "misc/computataional-thinking",
+      "ai/world-model",
+      "ai/inferential-stats"
+    ],
+    "en": [
+      "misc/knowledge-hierarchy",
+      "misc/values-views",
+      "misc/nature-number",
+      "misc/computataional-thinking",
+      "ai/world-model",
+      "ai/inferential-stats"
+    ]
+  },
+  "entrepreneur-vs-rds": {
+    "zh-cn": [
+      "misc/modb-interview-vonng",
+      "pigsty/v1.4-preview",
+      "cloud/is-dba-good-job",
+      "cloud/drop-rds",
+      "pigsty/user-survey-2022",
+      "cloud/rds",
+      "pg/pigsty-relicense",
+      "pigsty/monitoring-intro"
+    ],
+    "en": [
+      "misc/modb-interview-vonng",
+      "pigsty/v1.4-preview",
+      "cloud/is-dba-good-job",
+      "cloud/drop-rds",
+      "pigsty/user-survey-2022",
+      "cloud/rds",
+      "pg/pigsty-relicense",
+      "pigsty/monitoring-intro"
+    ]
+  },
+  "ev-experience": {
+    "zh-cn": [
+      "trip/huangshan",
+      "trip/20200216-westward-prologue",
+      "db/car-autopilot-test",
+      "ai/zcode-upload",
+      "cloud/robo-clog",
+      "trip/2019-california"
+    ],
+    "en": [
+      "trip/huangshan",
+      "trip/20200216-westward-prologue",
+      "db/car-autopilot-test",
+      "ai/zcode-upload",
+      "cloud/robo-clog",
+      "trip/2019-california"
+    ]
+  },
+  "fengzhenbiao": {
+    "zh-cn": [
+      "misc/cyber-tombstone",
+      "trip/20200722-westward-hexi",
+      "misc/yaoguoxun",
+      "misc/year-28",
+      "trip/2017-lock",
+      "ai/cyber-buddhism",
+      "trip/20250906-west-sichuan"
+    ]
+  },
+  "game-theory-mad-pirate": {
+    "zh-cn": [
+      "ai/open-weight",
+      "ai/trump-bans-anthropic",
+      "db/minio-promise-kept",
+      "misc/kimi-marketing",
+      "ai/oss-karma",
+      "misc/ice-cream-agenda"
+    ],
+    "en": [
+      "ai/open-weight",
+      "ai/trump-bans-anthropic",
+      "db/minio-promise-kept",
+      "misc/kimi-marketing",
+      "ai/oss-karma",
+      "misc/ice-cream-agenda"
+    ]
+  },
+  "genesis-again": {
+    "zh-cn": [
+      "ai/ai-cult",
+      "ai/ai-conscious-again",
+      "ai/ai-conscious",
+      "ai/cyber-gnostic",
+      "ai/cyber-theology",
+      "ai/agi-is-coming",
+      "misc/cyber-tombstone"
+    ],
+    "en": [
+      "ai/ai-cult",
+      "ai/ai-conscious-again",
+      "ai/ai-conscious",
+      "ai/cyber-gnostic",
+      "ai/cyber-theology",
+      "ai/agi-is-coming",
+      "misc/cyber-tombstone"
+    ]
+  },
+  "goodbye-gpl": {
+    "zh-cn": [
+      "pg/pigsty-relicense",
+      "ai/bye-claude",
+      "db/redis-oss",
+      "db/elasticsearch-reopen",
+      "db/oss-gov",
+      "cloud/data-sovereignty-manifesto"
+    ]
+  },
+  "handy-cryptography": {
+    "zh-cn": [
+      "pg/ssh-add-key",
+      "cloud/deepseek-cert-error",
+      "pg/wireshark-capture",
+      "pigsty/v2.0",
+      "ai/info-entropy",
+      "ai/cloud-agent"
+    ],
+    "en": [
+      "pg/ssh-add-key",
+      "cloud/deepseek-cert-error",
+      "pg/wireshark-capture",
+      "pigsty/v2.0",
+      "ai/info-entropy",
+      "ai/cloud-agent"
+    ]
+  },
+  "hn-frontpage-again": {
+    "zh-cn": [
+      "db/minio-resurrect",
+      "db/minio-revive-hn",
+      "pg/pg-eat-db-world",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "db/minio-alternative"
+    ],
+    "en": [
+      "db/minio-resurrect",
+      "db/minio-revive-hn",
+      "pg/pg-eat-db-world",
+      "db/minio-promise-kept",
+      "db/long-live-silo",
+      "db/minio-alternative"
+    ]
+  },
+  "ice-cream-agenda": {
+    "zh-cn": [
+      "cloud/luo-live",
+      "misc/kimi-marketing",
+      "cloud/rds",
+      "misc/hn-frontpage-again",
+      "cloud/ebs",
+      "misc/year-33"
+    ],
+    "en": [
+      "cloud/luo-live",
+      "misc/kimi-marketing",
+      "cloud/rds",
+      "misc/hn-frontpage-again",
+      "cloud/ebs",
+      "misc/year-33"
+    ]
+  },
+  "internet-sorrow": {
+    "zh-cn": [
+      "misc/internet-understand",
+      "misc/internet-winter",
+      "misc/reverie",
+      "misc/ice-cream-agenda",
+      "db/sovereign-dbos",
+      "ai/ai-sack"
+    ],
+    "en": [
+      "misc/internet-understand",
+      "misc/internet-winter",
+      "misc/reverie",
+      "misc/ice-cream-agenda",
+      "db/sovereign-dbos",
+      "ai/ai-sack"
+    ]
+  },
+  "internet-understand": {
+    "zh-cn": [
+      "misc/internet-sorrow",
+      "misc/internet-winter",
+      "misc/ice-cream-agenda",
+      "cloud/meituan-purge-photo",
+      "ai/trump-bans-anthropic",
+      "ai/macluhan-on-ai"
+    ],
+    "en": [
+      "misc/internet-sorrow",
+      "misc/internet-winter",
+      "misc/ice-cream-agenda",
+      "cloud/meituan-purge-photo",
+      "ai/trump-bans-anthropic",
+      "ai/macluhan-on-ai"
+    ]
+  },
+  "internet-winter": {
+    "zh-cn": [
+      "misc/internet-sorrow",
+      "misc/internet-understand",
+      "misc/reverie",
+      "ai/ai-sack",
+      "cloud/smile",
+      "db/sovereign-dbos",
+      "ai/ai-bubble"
+    ],
+    "en": [
+      "misc/internet-sorrow",
+      "misc/internet-understand",
+      "misc/reverie",
+      "ai/ai-sack",
+      "cloud/smile",
+      "db/sovereign-dbos",
+      "ai/ai-bubble"
+    ]
+  },
+  "isd": {
+    "zh-cn": [
+      "db/why-learn-database",
+      "pigsty/v1.0",
+      "pg/timescale-install",
+      "pg/knn-optimize",
+      "pg/adcode-geodecode",
+      "pg/learn-pg-fast",
+      "pg/pg-eat-db-world"
+    ],
+    "en": [
+      "db/why-learn-database",
+      "pigsty/v1.0",
+      "pg/timescale-install",
+      "pg/knn-optimize",
+      "pg/adcode-geodecode",
+      "pg/learn-pg-fast",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "kimi-marketing": {
+    "zh-cn": [
+      "ai/ai-writing",
+      "ai/claude-fable-impression",
+      "ai/end-of-reset-era",
+      "db/car-autopilot-test",
+      "db/bad-mongo",
+      "misc/pigsty-opc",
+      "misc/wechat-year-2023",
+      "ai/ai-trust-issue"
+    ],
+    "en": [
+      "ai/ai-writing",
+      "ai/claude-fable-impression",
+      "ai/end-of-reset-era",
+      "db/car-autopilot-test",
+      "db/bad-mongo",
+      "misc/pigsty-opc",
+      "misc/wechat-year-2023",
+      "ai/ai-trust-issue"
+    ]
+  },
+  "knowledge-hierarchy": {
+    "zh-cn": [
+      "misc/learn-knowledge",
+      "misc/nature-number",
+      "ai/tacit-knowledge",
+      "misc/computataional-thinking",
+      "misc/2013",
+      "misc/math-be-praised"
+    ],
+    "en": [
+      "misc/learn-knowledge",
+      "misc/nature-number",
+      "ai/tacit-knowledge",
+      "misc/computataional-thinking",
+      "misc/2013",
+      "misc/math-be-praised"
+    ]
+  },
+  "laptop-soy-sauce": {
+    "zh-cn": [
+      "db/davinci-database",
+      "db/dba-meets-frontend",
+      "misc/amd-yes",
+      "misc/apple-m5-max",
+      "db/me-pro",
+      "cloud/gcp-unisuper"
+    ]
+  },
+  "learn-knowledge": {
+    "zh-cn": [
+      "misc/knowledge-hierarchy",
+      "ai/tacit-knowledge",
+      "misc/computataional-thinking",
+      "pg/learn-pg-fast",
+      "db/ddia-v2"
+    ],
+    "en": [
+      "misc/knowledge-hierarchy",
+      "ai/tacit-knowledge",
+      "misc/computataional-thinking",
+      "pg/learn-pg-fast",
+      "db/ddia-v2"
+    ]
+  },
+  "linus-russia-maintainers": {
+    "zh-cn": [
+      "db/linus-ban-ru",
+      "misc/bcachefs-linus",
+      "db/sovereign-dbos",
+      "cloud/wordpress-drama",
+      "pg/china-pg-contribution"
+    ]
+  },
+  "math-be-praised": {
+    "zh-cn": [
+      "misc/knowledge-hierarchy",
+      "misc/nature-number",
+      "misc/2014",
+      "ai/linear-algebra",
+      "ai/info-entropy",
+      "misc/computataional-thinking",
+      "ai/probability-intro"
+    ],
+    "en": [
+      "misc/knowledge-hierarchy",
+      "misc/nature-number",
+      "misc/2014",
+      "ai/linear-algebra",
+      "ai/info-entropy",
+      "misc/computataional-thinking",
+      "ai/probability-intro"
+    ]
+  },
+  "modb-interview-vonng": {
+    "zh-cn": [
+      "pg/geoip"
+    ],
+    "en": [
+      "pg/mysql-pg-live-drama",
+      "misc/entrepreneur-vs-rds",
+      "pg/pg-is-no1",
+      "cloud/debris",
+      "db/sovereign-dbos",
+      "db/distributive-bullshit",
+      "cloud/no-dba-bullshit",
+      "pg/geoip"
+    ]
+  },
+  "nature-number": {
+    "zh-cn": [
+      "misc/character-encoding",
+      "misc/knowledge-hierarchy",
+      "misc/computataional-thinking",
+      "ai/probability-intro",
+      "misc/math-be-praised"
+    ],
+    "en": [
+      "misc/character-encoding",
+      "misc/knowledge-hierarchy",
+      "misc/computataional-thinking",
+      "ai/probability-intro",
+      "misc/math-be-praised"
+    ]
+  },
+  "on-love": {
+    "zh-cn": [
+      "misc/values-views",
+      "misc/2023",
+      "misc/sanlitun-lujiazui",
+      "misc/year-28",
+      "misc/2025"
+    ],
+    "en": [
+      "misc/values-views",
+      "misc/2023",
+      "misc/sanlitun-lujiazui",
+      "misc/year-28",
+      "misc/2025"
+    ]
+  },
+  "packaging-skill": {
+    "zh-cn": [
+      "db/pg-in-docker",
+      "db/db-in-k8s",
+      "pg/pg-ext-repo",
+      "db/supabase",
+      "pg/pg-mirror-pigsty",
+      "cloud/kubesphere-rugpull",
+      "db/sow"
+    ]
+  },
+  "pigsty-opc": {
+    "zh-cn": [
+      "ai/agent-traffic-100x",
+      "pigsty/star-5000",
+      "pg/pigsty-relicense",
+      "misc/entrepreneur-vs-rds",
+      "ai/yield-with-agents",
+      "pigsty/website-launch"
+    ],
+    "en": [
+      "ai/agent-traffic-100x",
+      "pigsty/star-5000",
+      "pg/pigsty-relicense",
+      "misc/entrepreneur-vs-rds",
+      "ai/yield-with-agents",
+      "pigsty/website-launch"
+    ]
+  },
+  "reverie": {
+    "zh-cn": [
+      "misc/internet-sorrow",
+      "misc/internet-winter",
+      "misc/sanlitun-lujiazui",
+      "misc/internet-understand",
+      "db/sovereign-dbos",
+      "pg/pg-mirror-pigsty"
+    ],
+    "en": [
+      "misc/internet-sorrow",
+      "misc/internet-winter",
+      "misc/sanlitun-lujiazui",
+      "misc/internet-understand",
+      "db/sovereign-dbos",
+      "pg/pg-mirror-pigsty"
+    ]
+  },
+  "sanlitun-lujiazui": {
+    "zh-cn": [
+      "trip/20250514-montreal-notes",
+      "trip/20240726-jasper-fire",
+      "trip/huangshan",
+      "misc/entrepreneur-vs-rds",
+      "trip/montreal-impression",
+      "misc/year-28"
+    ]
+  },
+  "site-renovation": {
+    "zh-cn": [
+      "misc/capslock",
+      "db/ddia-v2",
+      "pg/pg-ext-catalog-464",
+      "db/oink-release",
+      "pigsty/v3.6",
+      "pigsty/website-launch",
+      "pg/pig"
+    ]
+  },
+  "sort-algorithm": {
+    "zh-cn": [
+      "db/poker-24",
+      "pg/collate",
+      "pg/fuzzymatch",
+      "pg/knn-optimize",
+      "pg/pipeline-intro"
+    ],
+    "en": [
+      "db/poker-24",
+      "pg/collate",
+      "pg/fuzzymatch",
+      "pg/knn-optimize",
+      "pg/pipeline-intro"
+    ]
+  },
+  "tag-taxonomy": {
+    "zh-cn": [
+      "misc/cn-admin-division",
+      "pg/adcode-geodecode",
+      "pg/pg-recsys",
+      "pg/pgext-pedia",
+      "pg/notify-trigger-based-repl",
+      "pg/audit-change"
+    ],
+    "en": [
+      "misc/cn-admin-division",
+      "pg/adcode-geodecode",
+      "pg/pg-recsys",
+      "pg/pgext-pedia",
+      "pg/notify-trigger-based-repl",
+      "pg/audit-change"
+    ]
+  },
+  "values-views": {
+    "zh-cn": [
+      "misc/2013",
+      "misc/on-love",
+      "misc/knowledge-hierarchy",
+      "misc/2014",
+      "misc/computataional-thinking",
+      "misc/math-be-praised"
+    ],
+    "en": [
+      "misc/2013",
+      "misc/on-love",
+      "misc/knowledge-hierarchy",
+      "misc/2014",
+      "misc/computataional-thinking",
+      "misc/math-be-praised"
+    ]
+  },
+  "wechat-spyware": {
+    "zh-cn": [
+      "pigsty/v1.1",
+      "cloud/meituan-purge-photo",
+      "ai/zcode-upload",
+      "pigsty/v1.4",
+      "ai/cloud-agent",
+      "ai/claude-observability"
+    ],
+    "en": [
+      "pigsty/v1.1",
+      "cloud/meituan-purge-photo",
+      "ai/zcode-upload",
+      "pigsty/v1.4",
+      "ai/cloud-agent",
+      "ai/claude-observability"
+    ]
+  },
+  "wechat-year-2023": {
+    "zh-cn": [
+      "misc/wechat-year-2024",
+      "cloud/aliyun",
+      "db/rethink",
+      "pg/mysql-pg-live-drama",
+      "misc/account-rename",
+      "cloud/finops"
+    ]
+  },
+  "wechat-year-2024": {
+    "zh-cn": [
+      "misc/wechat-year-2023",
+      "pigsty/year-2024",
+      "cloud/openai-failure",
+      "cloud/odyssey-done",
+      "db/redis-oss",
+      "pg/pg-eat-db-world",
+      "pg/pg-ext-repo"
+    ]
+  },
+  "writes-and-writenots": {
+    "zh-cn": [
+      "ai/ai-writing",
+      "ai/macluhan-on-ai",
+      "ai/harari-ai-dialogue",
+      "ai/no-token-exit",
+      "ai/typeless",
+      "ai/tacit-knowledge"
+    ]
+  },
+  "yaoguoxun": {
+    "zh-cn": [
+      "misc/year-28",
+      "misc/cyber-tombstone",
+      "trip/20200722-westward-hexi",
+      "misc/fengzhenbiao",
+      "trip/20201228-yubeng",
+      "trip/20201001-wusun"
+    ],
+    "en": [
+      "misc/year-28",
+      "misc/cyber-tombstone",
+      "trip/20200722-westward-hexi",
+      "misc/fengzhenbiao",
+      "trip/20201228-yubeng",
+      "trip/20201001-wusun"
+    ]
+  },
+  "year-28": {
+    "zh-cn": [
+      "misc/yaoguoxun",
+      "trip/20201001-wusun",
+      "trip/20201228-yubeng",
+      "trip/20210617-taihong",
+      "pigsty/v1.0",
+      "misc/2023",
+      "misc/year-33",
+      "misc/fengzhenbiao"
+    ],
+    "en": [
+      "misc/yaoguoxun",
+      "trip/20201001-wusun",
+      "trip/20201228-yubeng",
+      "trip/20210617-taihong",
+      "pigsty/v1.0",
+      "misc/2023",
+      "misc/year-33",
+      "misc/fengzhenbiao"
+    ]
+  },
+  "year-32": {
+    "zh-cn": [
+      "ai/ai-native-org",
+      "misc/internet-winter",
+      "misc/modb-interview-vonng",
+      "ai/tokenmaxxing",
+      "misc/year-28",
+      "misc/year-33"
+    ],
+    "en": [
+      "ai/ai-native-org",
+      "misc/internet-winter",
+      "misc/modb-interview-vonng",
+      "ai/tokenmaxxing",
+      "misc/year-28",
+      "misc/year-33"
+    ]
+  },
+  "year-33": {
+    "zh-cn": [
+      "misc/year-28",
+      "ai/yield-with-agents",
+      "ai/10x-subscription",
+      "ai/ai-machinegun-for-everyone",
+      "db/long-live-silo",
+      "pg/pg-nls",
+      "pg/pgsql-cc-online",
+      "db/ddia-v2-done"
+    ],
+    "en": [
+      "misc/year-28",
+      "ai/yield-with-agents",
+      "ai/10x-subscription",
+      "ai/ai-machinegun-for-everyone",
+      "db/long-live-silo",
+      "pg/pg-nls",
+      "pg/pgsql-cc-online",
+      "db/ddia-v2-done"
+    ]
+  }
+}

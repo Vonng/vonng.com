@@ -1,0 +1,1623 @@
+{
+  "16b-credentials-leak": {
+    "zh-cn": [
+      "cloud/dior-leak",
+      "cloud/cvv-leak",
+      "cloud/oracle-cloud-leak",
+      "cloud/china-4b-data-leak",
+      "cloud/meituan-cvv-complaint"
+    ]
+  },
+  "ahrefs-saving": {
+    "zh-cn": [
+      "cloud/odyssey",
+      "cloud/rds",
+      "cloud/ecs",
+      "cloud/odyssey-done",
+      "cloud/uptime"
+    ],
+    "en": [
+      "cloud/odyssey",
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/ecs",
+      "cloud/odyssey-done",
+      "cloud/uptime"
+    ]
+  },
+  "ali-scam": {
+    "zh-cn": [
+      "cloud/alipay-crash",
+      "cloud/meituan-purge-photo",
+      "cloud/cvv-leak",
+      "cloud/meituan-cvv-complaint",
+      "ai/ai-trust-issue",
+      "cloud/bsod-friday"
+    ],
+    "en": [
+      "cloud/alipay-crash",
+      "cloud/meituan-purge-photo",
+      "cloud/cvv-leak",
+      "cloud/meituan-cvv-complaint",
+      "ai/ai-trust-issue",
+      "cloud/bsod-friday"
+    ]
+  },
+  "alipay-crash": {
+    "zh-cn": [
+      "db/consistency",
+      "cloud/aliyun",
+      "cloud/aliyun-weekly-crash",
+      "cloud/aliyun-domain-seized",
+      "cloud/aliyun-fiber-cut",
+      "cloud/aliyun-ha",
+      "cloud/aws-postmotem"
+    ],
+    "en": [
+      "db/consistency",
+      "cloud/aliyun",
+      "cloud/aliyun-weekly-crash",
+      "cloud/aliyun-domain-seized",
+      "cloud/aliyun-fiber-cut",
+      "cloud/aliyun-ha",
+      "cloud/aws-postmotem"
+    ]
+  },
+  "alipay-subsidy-bug": {
+    "zh-cn": [
+      "cloud/alipay-crash",
+      "cloud/baidu-cloud-bill",
+      "db/consistency",
+      "cloud/cf-ck-down"
+    ]
+  },
+  "aliyun": {
+    "zh-cn": [
+      "cloud/aliyun-weekly-crash"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ],
+    "en": [
+      "cloud/aliyun-weekly-crash",
+      "cloud/qcloud",
+      "cloud/sla",
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/finops",
+      "cloud/cheap-ecs"
+    ]
+  },
+  "aliyun-cdn-sla": {
+    "zh-cn": [
+      "cloud/sla",
+      "cloud/aliyun-domain-seized",
+      "cloud/aliyun",
+      "cloud/qcloud",
+      "cloud/aliyun-fiber-cut",
+      "cloud/aliyun-ha"
+    ]
+  },
+  "aliyun-dns": {
+    "zh-cn": [
+      "cloud/cloudflare",
+      "cloud/aws-dns-failure",
+      "cloud/aliyun",
+      "cloud/aliyun-domain-seized",
+      "cloud/cdn",
+      "cloud/finops",
+      "cloud/cloud-exit-2026"
+    ],
+    "en": [
+      "cloud/cloudflare",
+      "cloud/aws-dns-failure",
+      "cloud/aliyun",
+      "cloud/aliyun-domain-seized",
+      "cloud/cdn",
+      "cloud/finops",
+      "cloud/cloud-exit-2026"
+    ]
+  },
+  "aliyun-domain-seized": {
+    "zh-cn": [
+      "cloud/aliyun-cdn-sla",
+      "cloud/openai-failure",
+      "cloud/aws-postmotem",
+      "cloud/aliyun",
+      "cloud/aliyun-fiber-cut",
+      "cloud/apple-music-cert",
+      "cloud/qcloud",
+      "cloud/sla"
+    ]
+  },
+  "aliyun-drive-bug": {
+    "zh-cn": [
+      "cloud/aliyun-ha",
+      "db/me-pro",
+      "misc/wechat-spyware",
+      "cloud/meituan-purge-photo",
+      "cloud/cvv-leak",
+      "cloud/gcp-unisuper",
+      "cloud/debris"
+    ]
+  },
+  "aliyun-fiber-cut": {
+    "zh-cn": [
+      "cloud/aliyun-ha",
+      "cloud/aliyun",
+      "cloud/aliyun-weekly-crash",
+      "cloud/aws-tokyo-outage",
+      "cloud/gcp-unisuper",
+      "cloud/tencent-disgrace",
+      "cloud/smile"
+    ]
+  },
+  "aliyun-ha": {
+    "zh-cn": [
+      "cloud/rds-failure"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "cloud/aliyun"
+    ]
+  },
+  "aliyun-rotten": {
+    "zh-cn": [
+      "pigsty/monitor-existing-pg",
+      "ai/zcode-upload",
+      "cloud/rds-mysql-crash",
+      "cloud/aliyun-solutions-team",
+      "cloud/self-hosting-industrialized"
+    ]
+  },
+  "aliyun-solutions-team": {
+    "zh-cn": [
+      "cloud/rednote-cloud-exit",
+      "cloud/exit",
+      "cloud/developers-are-db-users",
+      "cloud/ahrefs-saving",
+      "cloud/aliyun-fiber-cut",
+      "cloud/cloud-exit-faq",
+      "cloud/profit"
+    ]
+  },
+  "aliyun-supabase": {
+    "zh-cn": [
+      "cloud/rds-duckdb",
+      "cloud/wordpress-drama"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "db/supabase",
+      "cloud/rds-duckdb",
+      "db/redis-oss",
+      "cloud/wordpress-drama",
+      "pg/pigsty-relicense",
+      "db/db-for-ai",
+      "pg/orioledb-is-coming",
+      "cloud/paradigm"
+    ]
+  },
+  "aliyun-weekly-crash": {
+    "zh-cn": [
+      "cloud/qcloud"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "apple-music-cert": {
+    "zh-cn": [
+      "cloud/exit",
+      "cloud/zhihu-outage",
+      "cloud/deepseek-cert-error",
+      "cloud/netease",
+      "cloud/aws-dns-failure",
+      "cloud/aliyun",
+      "cloud/bsod-friday",
+      "cloud/aliyun-fiber-cut"
+    ]
+  },
+  "aws-dns-failure": {
+    "zh-cn": [
+      "cloud/aws-postmotem"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "cloud/aws-postmotem",
+      "cloud/gcp-cf-outage"
+    ]
+  },
+  "aws-me-bomb": {
+    "zh-cn": [
+      "cloud/aws-dns-failure",
+      "cloud/aws-postmotem",
+      "cloud/claude-outage",
+      "cloud/aliyun-ha",
+      "cloud/aliyun",
+      "cloud/cloud-exit-2026",
+      "cloud/ahrefs-saving"
+    ],
+    "en": [
+      "cloud/aws-dns-failure",
+      "cloud/aws-postmotem",
+      "cloud/claude-outage",
+      "cloud/aliyun-ha",
+      "cloud/aliyun",
+      "cloud/cloud-exit-2026",
+      "cloud/ahrefs-saving"
+    ]
+  },
+  "aws-postmotem": {
+    "zh-cn": [
+      "cloud/aws-dns-failure",
+      "cloud/gcp-cf-outage",
+      "cloud/aliyun",
+      "cloud/qcloud",
+      "cloud/openai-failure",
+      "cloud/ms-exchange-down",
+      "cloud/uptime"
+    ],
+    "en": [
+      "cloud/aws-dns-failure",
+      "cloud/gcp-cf-outage",
+      "cloud/aliyun",
+      "cloud/qcloud",
+      "cloud/openai-failure",
+      "cloud/ms-exchange-down",
+      "cloud/uptime"
+    ]
+  },
+  "aws-tokyo-outage": {
+    "zh-cn": [
+      "cloud/aws-postmotem"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "azure-openai-audit": {
+    "zh-cn": [
+      "db/openai-pg",
+      "pg/pg-eat-db-world",
+      "cloud/openai-failure",
+      "cloud/rds-castrates-pg",
+      "cloud/rds",
+      "cloud/aliyun",
+      "cloud/qcloud",
+      "cloud/aws-postmotem"
+    ]
+  },
+  "baidu-cloud-bill": {
+    "zh-cn": [
+      "cloud/cdn",
+      "cloud/s3-scam",
+      "cloud/tencent-2yuan",
+      "cloud/s3",
+      "cloud/finops",
+      "cloud/aws-postmotem"
+    ],
+    "en": [
+      "cloud/cdn",
+      "cloud/s3-scam",
+      "cloud/tencent-2yuan",
+      "cloud/s3",
+      "cloud/finops",
+      "cloud/aws-postmotem"
+    ]
+  },
+  "blackwall": {
+    "zh-cn": [
+      "cloud/net-attack",
+      "cloud/bsod-friday",
+      "cloud/self-hosting-industrialized",
+      "cloud/uptime",
+      "cloud/data-sovereignty-manifesto",
+      "cloud/paradigm",
+      "cloud/s3-scam",
+      "cloud/rds"
+    ],
+    "en": [
+      "cloud/net-attack",
+      "cloud/bsod-friday",
+      "cloud/self-hosting-industrialized",
+      "cloud/uptime",
+      "cloud/data-sovereignty-manifesto",
+      "cloud/paradigm",
+      "cloud/s3-scam",
+      "cloud/rds"
+    ]
+  },
+  "bonus": {
+    "zh-cn": [
+      "db/distributive-bullshit",
+      "db/future-hardware",
+      "cloud/odyssey",
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/cheap-ecs",
+      "cloud/ahrefs-saving",
+      "cloud/odyssey-done"
+    ],
+    "en": [
+      "db/distributive-bullshit",
+      "db/future-hardware",
+      "cloud/odyssey",
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/cheap-ecs",
+      "cloud/ahrefs-saving",
+      "cloud/odyssey-done"
+    ]
+  },
+  "bsod-friday": {
+    "zh-cn": [
+      "cloud/cf-ck-down",
+      "cloud/qcloud",
+      "cloud/paradigm",
+      "cloud/aliyun",
+      "cloud/aws-dns-failure"
+    ],
+    "en": [
+      "cloud/cf-ck-down",
+      "cloud/qcloud",
+      "cloud/paradigm",
+      "cloud/aliyun",
+      "cloud/aws-dns-failure"
+    ]
+  },
+  "cdn": {
+    "zh-cn": [
+      "pigsty/v1.4",
+      "cloud/baidu-cloud-bill",
+      "pigsty/v2.6",
+      "cloud/cloudflare",
+      "cloud/s3-scam",
+      "cloud/cf-interview",
+      "cloud/rds",
+      "cloud/aliyun-cdn-sla"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ],
+    "en": [
+      "pigsty/v1.4",
+      "cloud/baidu-cloud-bill",
+      "pigsty/v2.6",
+      "cloud/cloudflare",
+      "cloud/s3-scam",
+      "cloud/cf-interview",
+      "cloud/rds",
+      "cloud/aliyun-cdn-sla"
+    ]
+  },
+  "cf-ck-down": {
+    "zh-cn": [
+      "cloud/aws-postmotem",
+      "cloud/aws-dns-failure",
+      "cloud/gcp-cf-outage",
+      "cloud/aliyun",
+      "cloud/gcp-unisuper",
+      "cloud/qcloud",
+      "cloud/smile"
+    ],
+    "en": [
+      "cloud/aws-postmotem",
+      "cloud/aws-dns-failure",
+      "cloud/gcp-cf-outage",
+      "cloud/aliyun",
+      "cloud/gcp-unisuper",
+      "cloud/qcloud",
+      "cloud/smile"
+    ]
+  },
+  "cf-interview": {
+    "zh-cn": [
+      "cloud/cloudflare",
+      "pg/pg-scalability",
+      "cloud/s3",
+      "cloud/cdn",
+      "cloud/luo-live",
+      "cloud/aliyun",
+      "cloud/qcloud",
+      "cloud/cf-ck-down"
+    ],
+    "en": [
+      "cloud/cloudflare",
+      "pg/pg-scalability",
+      "cloud/s3",
+      "cloud/cdn",
+      "cloud/luo-live",
+      "cloud/aliyun",
+      "cloud/qcloud",
+      "cloud/cf-ck-down"
+    ]
+  },
+  "cheap-ecs": {
+    "zh-cn": [
+      "misc/isd",
+      "db/rhel-compatibility",
+      "pigsty/v2.5",
+      "pg/learn-pg-fast",
+      "pigsty/v3.3",
+      "misc/site-renovation",
+      "cloud/cheap-vps",
+      "cloud/ecs"
+    ],
+    "en": [
+      "misc/isd",
+      "db/rhel-compatibility",
+      "pigsty/v2.5",
+      "pg/learn-pg-fast",
+      "pigsty/v3.3",
+      "misc/site-renovation",
+      "cloud/cheap-vps",
+      "cloud/ecs"
+    ]
+  },
+  "cheap-vps": {
+    "zh-cn": [
+      "cloud/clawcloud-gone",
+      "pg/pg-36-stratagems",
+      "pg/learn-pg-fast",
+      "cloud/cheap-ecs",
+      "cloud/ecs",
+      "db/barn-intro",
+      "cloud/exit"
+    ]
+  },
+  "china-4b-data-leak": {
+    "zh-cn": [
+      "db/bad-mongo",
+      "cloud/dior-leak",
+      "cloud/16b-credentials-leak",
+      "cloud/oracle-cloud-leak",
+      "cloud/rds",
+      "cloud/aliyun-drive-bug"
+    ]
+  },
+  "claude-outage": {
+    "zh-cn": [
+      "ai/trump-bans-anthropic",
+      "cloud/huawei-iam",
+      "cloud/openai-failure",
+      "cloud/ms-exchange-down",
+      "cloud/aws-dns-failure",
+      "cloud/gcp-cf-outage"
+    ],
+    "en": [
+      "ai/trump-bans-anthropic",
+      "cloud/huawei-iam",
+      "cloud/openai-failure",
+      "cloud/ms-exchange-down",
+      "cloud/aws-dns-failure",
+      "cloud/gcp-cf-outage"
+    ]
+  },
+  "clawcloud-gone": {
+    "zh-cn": [
+      "cloud/cheap-vps",
+      "pg/learn-pg-fast",
+      "cloud/odyssey-done",
+      "cloud/cloudflare",
+      "cloud/aliyun-dns",
+      "cloud/cdn"
+    ],
+    "en": [
+      "cloud/cheap-vps",
+      "pg/learn-pg-fast",
+      "cloud/odyssey-done",
+      "cloud/cloudflare",
+      "cloud/aliyun-dns",
+      "cloud/cdn"
+    ]
+  },
+  "cloud-exit-2026": {
+    "zh-cn": [
+      "cloud/odyssey-done",
+      "cloud/dhh-s3-migration",
+      "cloud/uptime",
+      "cloud/finops",
+      "cloud/s3",
+      "cloud/self-hosting-industrialized",
+      "db/long-live-silo"
+    ],
+    "en": [
+      "cloud/odyssey-done",
+      "cloud/dhh-s3-migration",
+      "cloud/uptime",
+      "cloud/finops",
+      "cloud/s3",
+      "cloud/self-hosting-industrialized",
+      "db/long-live-silo"
+    ]
+  },
+  "cloud-exit-faq": {
+    "zh-cn": [
+      "cloud/odyssey",
+      "cloud/uptime",
+      "cloud/odyssey-done",
+      "cloud/dhh-s3-migration",
+      "cloud/finops",
+      "cloud/ahrefs-saving"
+    ]
+  },
+  "cloud-rebels": {
+    "zh-cn": [
+      "cloud/finops",
+      "pigsty/better-rds-alternative",
+      "cloud/ecs",
+      "cloud/ebs",
+      "cloud/rds",
+      "pg/pg-eat-db-world"
+    ]
+  },
+  "cloudflare": {
+    "zh-cn": [
+      "cloud/cf-interview",
+      "cloud/cdn",
+      "cloud/s3",
+      "cloud/aliyun-dns",
+      "cloud/cf-ck-down",
+      "cloud/finops",
+      "cloud/profit"
+    ],
+    "en": [
+      "cloud/cf-interview",
+      "cloud/cdn",
+      "cloud/s3",
+      "cloud/aliyun-dns",
+      "cloud/cf-ck-down",
+      "cloud/finops",
+      "cloud/profit"
+    ]
+  },
+  "cvv-leak": {
+    "zh-cn": [
+      "cloud/meituan-cvv-complaint",
+      "cloud/aliyun-drive-bug",
+      "cloud/dior-leak",
+      "cloud/oracle-cloud-leak",
+      "cloud/china-4b-data-leak",
+      "cloud/tencent-disgrace",
+      "cloud/s3-scam"
+    ]
+  },
+  "data-sovereignty-manifesto": {
+    "zh-cn": [
+      "cloud/slack-exit",
+      "cloud/paradigm",
+      "cloud/self-hosting-industrialized",
+      "ai/open-weight",
+      "cloud/s3",
+      "ai/agi-is-coming"
+    ],
+    "en": [
+      "cloud/slack-exit",
+      "cloud/paradigm",
+      "cloud/self-hosting-industrialized",
+      "ai/open-weight",
+      "cloud/s3",
+      "ai/agi-is-coming"
+    ]
+  },
+  "dba-vs-rds": {
+    "zh-cn": [
+      "cloud/is-dba-good-job",
+      "cloud/rds",
+      "cloud/rds-failure",
+      "pigsty/better-rds-alternative",
+      "cloud/smile",
+      "cloud/self-hosting-industrialized",
+      "cloud/cloud-exit-faq",
+      "ai/dba-agent-body"
+    ],
+    "en": [
+      "cloud/is-dba-good-job",
+      "cloud/rds",
+      "cloud/rds-failure",
+      "pigsty/better-rds-alternative",
+      "cloud/smile",
+      "cloud/self-hosting-industrialized",
+      "cloud/cloud-exit-faq",
+      "ai/dba-agent-body"
+    ]
+  },
+  "debris": {
+    "zh-cn": [
+      "cloud/odyssey",
+      "cloud/finops",
+      "cloud/profit",
+      "cloud/sla",
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/paradigm",
+      "cloud/cdn"
+    ],
+    "en": [
+      "cloud/odyssey",
+      "cloud/finops",
+      "cloud/profit",
+      "cloud/sla",
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/paradigm",
+      "cloud/cdn"
+    ]
+  },
+  "deepseek-cert-error": {
+    "zh-cn": [
+      "cloud/zhihu-outage",
+      "cloud/apple-music-cert",
+      "cloud/aliyun-domain-seized",
+      "cloud/openai-failure"
+    ]
+  },
+  "developers-are-db-users": {
+    "zh-cn": [
+      "cloud/no-dba-bullshit",
+      "db/need-dba-not-kernel",
+      "cloud/rds",
+      "cloud/dba-vs-rds",
+      "db/airport-taxi-db",
+      "cloud/is-dba-good-job"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "dhh-s3-migration": {
+    "zh-cn": [
+      "cloud/cloud-exit-2026",
+      "cloud/odyssey-done",
+      "cloud/cloud-exit-faq"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ]
+  },
+  "digoal-leave-aliyun": {
+    "zh-cn": [
+      "cloud/qwen-leave",
+      "pg/pg-turns-30",
+      "cloud/rds-failure",
+      "pg/pg-vs-mysql-2026",
+      "db/ai-dba-job",
+      "db/domestic-db-any-good",
+      "pg/duckdb-fdw-1-0"
+    ],
+    "en": [
+      "cloud/qwen-leave",
+      "pg/pg-turns-30",
+      "cloud/rds-failure",
+      "pg/pg-vs-mysql-2026",
+      "db/ai-dba-job",
+      "db/domestic-db-any-good",
+      "pg/duckdb-fdw-1-0"
+    ]
+  },
+  "dior-leak": {
+    "zh-cn": [
+      "cloud/china-4b-data-leak",
+      "cloud/16b-credentials-leak",
+      "cloud/oracle-cloud-leak",
+      "pg/pg-anonymizer",
+      "cloud/blackwall",
+      "cloud/exit"
+    ]
+  },
+  "drop-rds": {
+    "zh-cn": [
+      "cloud/is-dba-good-job",
+      "pg/backup-plan",
+      "pg/backup-overview",
+      "pigsty/v3.6",
+      "cloud/rds-failure",
+      "db/drop-5tb-polardb",
+      "cloud/gcp-unisuper"
+    ],
+    "en": [
+      "cloud/is-dba-good-job",
+      "pg/backup-plan",
+      "pg/backup-overview",
+      "pigsty/v3.6",
+      "cloud/rds-failure",
+      "db/drop-5tb-polardb",
+      "cloud/gcp-unisuper"
+    ]
+  },
+  "ebs": {
+    "zh-cn": [
+      "cloud/rds",
+      "cloud/sla",
+      "cloud/s3",
+      "cloud/ahrefs-saving",
+      "pigsty/v2.0-launch",
+      "cloud/paradigm",
+      "cloud/cdn"
+    ],
+    "en": [
+      "cloud/rds",
+      "cloud/sla",
+      "cloud/s3",
+      "cloud/ahrefs-saving",
+      "pigsty/v2.0-launch",
+      "cloud/paradigm",
+      "cloud/profit",
+      "cloud/cdn"
+    ]
+  },
+  "ecs": {
+    "zh-cn": [
+      "cloud/ebs",
+      "cloud/bonus",
+      "cloud/rds",
+      "cloud/ahrefs-saving",
+      "cloud/odyssey-done",
+      "cloud/finops",
+      "cloud/cheap-ecs",
+      "cloud/s3"
+    ],
+    "en": [
+      "cloud/ebs",
+      "cloud/bonus",
+      "cloud/rds",
+      "cloud/ahrefs-saving",
+      "cloud/odyssey-done",
+      "cloud/finops",
+      "cloud/cheap-ecs",
+      "cloud/s3"
+    ]
+  },
+  "exit": {
+    "zh-cn": [
+      "cloud/debris",
+      "cloud/odyssey-done",
+      "cloud/rednote-cloud-exit",
+      "cloud/ahrefs-saving",
+      "cloud/ecs",
+      "cloud/rds-failure",
+      "cloud/sla",
+      "cloud/finops"
+    ],
+    "en": [
+      "cloud/debris",
+      "cloud/odyssey-done",
+      "cloud/rednote-cloud-exit",
+      "cloud/ahrefs-saving",
+      "cloud/ecs",
+      "cloud/rds-failure",
+      "cloud/sla",
+      "cloud/finops"
+    ]
+  },
+  "fastjson-boom": {
+    "zh-cn": [
+      "db/bad-mysql",
+      "ai/ai-machinegun-for-everyone",
+      "ai/google-mcp",
+      "cloud/openclaw-drama",
+      "cloud/netease",
+      "cloud/smile"
+    ],
+    "en": [
+      "db/bad-mysql",
+      "ai/ai-machinegun-for-everyone",
+      "ai/google-mcp",
+      "cloud/openclaw-drama",
+      "cloud/netease",
+      "cloud/smile"
+    ]
+  },
+  "finops": {
+    "zh-cn": [
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/profit",
+      "cloud/paradigm",
+      "cloud/drop-rds",
+      "cloud/sla",
+      "cloud/odyssey-done"
+    ],
+    "en": [
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/profit",
+      "cloud/paradigm",
+      "cloud/drop-rds",
+      "cloud/sla",
+      "cloud/odyssey-done"
+    ]
+  },
+  "gcp-cf-outage": {
+    "zh-cn": [
+      "cloud/aliyun",
+      "cloud/cf-ck-down",
+      "cloud/aws-dns-failure",
+      "cloud/huawei-iam",
+      "cloud/qcloud",
+      "cloud/uptime"
+    ]
+  },
+  "gcp-unisuper": {
+    "zh-cn": [
+      "cloud/sla",
+      "cloud/aliyun",
+      "cloud/aliyun-ha",
+      "cloud/drop-rds",
+      "pg/backup-overview"
+    ],
+    "en": [
+      "cloud/sla",
+      "cloud/aliyun",
+      "cloud/aliyun-ha",
+      "cloud/drop-rds",
+      "pg/backup-overview"
+    ]
+  },
+  "github-outage": {
+    "zh-cn": [
+      "cloud/cf-ck-down",
+      "cloud/rds-failure",
+      "cloud/aws-postmotem",
+      "pg/extension",
+      "cloud/openai-failure",
+      "cloud/aliyun-weekly-crash"
+    ]
+  },
+  "huawei-iam": {
+    "zh-cn": [
+      "cloud/gcp-cf-outage",
+      "cloud/tencent-epic-fail-2",
+      "cloud/aliyun-weekly-crash",
+      "cloud/openai-failure"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "cloud/gcp-cf-outage",
+      "cloud/tencent-epic-fail-2",
+      "cloud/aliyun-weekly-crash",
+      "cloud/openai-failure"
+    ]
+  },
+  "is-dba-good-job": {
+    "zh-cn": [
+      "cloud/drop-rds",
+      "cloud/dba-vs-rds",
+      "cloud/no-dba-bullshit",
+      "pg/knn-optimize",
+      "cloud/self-hosting-industrialized",
+      "db/ai-dba-job"
+    ],
+    "en": [
+      "cloud/drop-rds",
+      "cloud/dba-vs-rds",
+      "cloud/no-dba-bullshit",
+      "pg/knn-optimize",
+      "cloud/self-hosting-industrialized",
+      "db/ai-dba-job"
+    ]
+  },
+  "jiangxi-drop-db": {
+    "zh-cn": [
+      "db/database-really-exploded",
+      "db/drop-5tb-polardb",
+      "cloud/drop-rds",
+      "pg/backup-overview",
+      "cloud/gcp-unisuper",
+      "pigsty/v3.6"
+    ]
+  },
+  "kubesphere-rugpull": {
+    "zh-cn": [
+      "pg/pg-mirror-pigsty",
+      "db/silo-is-coming",
+      "db/redis-oss",
+      "cloud/wordpress-drama",
+      "pg/proprity-pg",
+      "pg/pgbackrest-resume",
+      "pg/pigsty-relicense"
+    ],
+    "continueHeading": [
+      "zh-cn"
+    ],
+    "en": [
+      "pg/pg-mirror-pigsty",
+      "db/silo-is-coming",
+      "db/redis-oss",
+      "cloud/wordpress-drama",
+      "pg/proprity-pg",
+      "pg/pgbackrest-resume",
+      "pg/pigsty-relicense"
+    ]
+  },
+  "luo-live": {
+    "zh-cn": [
+      "cloud/rds-scam",
+      "cloud/cheap-ecs",
+      "cloud/cloudflare",
+      "cloud/profit",
+      "cloud/ecs",
+      "cloud/finops",
+      "cloud/bonus"
+    ],
+    "en": [
+      "cloud/rds-scam",
+      "cloud/cheap-ecs",
+      "cloud/cloudflare",
+      "cloud/profit",
+      "cloud/ecs",
+      "cloud/finops",
+      "cloud/bonus"
+    ]
+  },
+  "meituan-cvv-complaint": {
+    "zh-cn": [
+      "cloud/cvv-leak",
+      "cloud/dior-leak",
+      "cloud/meituan-purge-photo",
+      "cloud/china-4b-data-leak",
+      "cloud/oracle-cloud-leak"
+    ]
+  },
+  "meituan-purge-photo": {
+    "zh-cn": [
+      "misc/wechat-spyware",
+      "cloud/aliyun-drive-bug",
+      "ai/zcode-upload",
+      "cloud/gcp-unisuper",
+      "cloud/drop-rds",
+      "misc/ev-experience"
+    ],
+    "en": [
+      "misc/wechat-spyware",
+      "cloud/aliyun-drive-bug",
+      "ai/zcode-upload",
+      "cloud/gcp-unisuper",
+      "cloud/drop-rds",
+      "misc/ev-experience"
+    ]
+  },
+  "ms-exchange-down": {
+    "zh-cn": [
+      "cloud/cf-ck-down"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "cloud/cf-ck-down"
+    ]
+  },
+  "net-attack": {
+    "zh-cn": [
+      "cloud/blackwall",
+      "db/minio-promise-kept",
+      "db/silo-is-coming",
+      "pg/minor-earthquake",
+      "db/cve-2024-6387",
+      "pg/pgbackrest-resume"
+    ],
+    "en": [
+      "cloud/blackwall",
+      "db/minio-promise-kept",
+      "db/silo-is-coming",
+      "pg/minor-earthquake",
+      "db/cve-2024-6387",
+      "pg/pgbackrest-resume"
+    ]
+  },
+  "netease": {
+    "zh-cn": [],
+    "en": [
+      "db/db-in-k8s",
+      "cloud/smile",
+      "cloud/github-outage",
+      "db/minio-silo-1year",
+      "cloud/qcloud",
+      "cloud/aliyun",
+      "cloud/gcp-unisuper"
+    ]
+  },
+  "no-dba-bullshit": {
+    "zh-cn": [
+      "cloud/drop-rds",
+      "cloud/rds",
+      "cloud/dba-vs-rds",
+      "db/why-learn-database",
+      "pigsty/v2.0",
+      "db/distributive-bullshit",
+      "cloud/developers-are-db-users"
+    ],
+    "en": [
+      "cloud/drop-rds",
+      "cloud/rds",
+      "cloud/dba-vs-rds",
+      "db/why-learn-database",
+      "pigsty/v2.0",
+      "db/distributive-bullshit",
+      "cloud/developers-are-db-users"
+    ]
+  },
+  "odyssey": {
+    "zh-cn": [
+      "cloud/cloud-exit-faq",
+      "cloud/uptime",
+      "cloud/odyssey-done",
+      "cloud/dhh-s3-migration",
+      "cloud/bonus",
+      "cloud/ahrefs-saving"
+    ]
+  },
+  "odyssey-done": {
+    "zh-cn": [
+      "cloud/dhh-s3-migration",
+      "cloud/s3",
+      "cloud/finops"
+    ],
+    "en": [
+      "cloud/dhh-s3-migration",
+      "cloud/cloud-exit-faq",
+      "cloud/odyssey",
+      "cloud/uptime",
+      "cloud/s3",
+      "db/bio-core-cpu-core",
+      "cloud/single-tenant-saas",
+      "cloud/finops"
+    ]
+  },
+  "openai-failure": {
+    "zh-cn": [
+      "cloud/aws-postmotem"
+    ],
+    "en": [
+      "cloud/aliyun",
+      "db/db-in-k8s",
+      "cloud/bsod-friday",
+      "cloud/aws-postmotem",
+      "db/openai-pg",
+      "cloud/gcp-unisuper",
+      "cloud/rds-failure"
+    ]
+  },
+  "openclaw-drama": {
+    "zh-cn": [
+      "pigsty/v4.2",
+      "pigsty/v4.3",
+      "db/valkey-bug",
+      "ai/try-codex",
+      "ai/openclaw-hype",
+      "db/silo-is-coming",
+      "cloud/tencent-openclaw"
+    ],
+    "en": [
+      "pigsty/v4.2",
+      "pigsty/v4.3",
+      "db/valkey-bug",
+      "ai/try-codex",
+      "ai/openclaw-hype",
+      "db/silo-is-coming",
+      "cloud/tencent-openclaw"
+    ]
+  },
+  "oracle-cloud-leak": {
+    "zh-cn": [
+      "cloud/aliyun",
+      "cloud/16b-credentials-leak",
+      "cloud/dior-leak",
+      "cloud/china-4b-data-leak",
+      "cloud/huawei-iam",
+      "cloud/blackwall"
+    ]
+  },
+  "paradigm": {
+    "zh-cn": [
+      "db/goodbye-gpl",
+      "db/redis-oss",
+      "cloud/single-tenant-saas",
+      "cloud/slack-exit",
+      "cloud/self-hosting-industrialized",
+      "cloud/s3"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "db/goodbye-gpl",
+      "db/redis-oss",
+      "cloud/single-tenant-saas",
+      "cloud/slack-exit",
+      "cloud/self-hosting-industrialized",
+      "cloud/s3"
+    ]
+  },
+  "patsy": {
+    "zh-cn": [
+      "cloud/ebs",
+      "db/distributive-bullshit",
+      "cloud/rds",
+      "cloud/rds-failure",
+      "cloud/odyssey",
+      "cloud/odyssey-done",
+      "cloud/rds-castrates-pg",
+      "cloud/self-hosting-industrialized"
+    ],
+    "en": [
+      "cloud/ebs",
+      "db/distributive-bullshit",
+      "cloud/rds",
+      "cloud/rds-failure",
+      "cloud/odyssey",
+      "cloud/odyssey-done",
+      "cloud/rds-castrates-pg",
+      "cloud/self-hosting-industrialized"
+    ]
+  },
+  "profit": {
+    "zh-cn": [
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/sla",
+      "cloud/paradigm",
+      "cloud/ecs",
+      "cloud/s3",
+      "cloud/self-hosting-industrialized"
+    ],
+    "en": [
+      "cloud/ebs",
+      "cloud/rds",
+      "cloud/sla",
+      "cloud/paradigm",
+      "cloud/ecs",
+      "cloud/s3",
+      "cloud/self-hosting-industrialized"
+    ]
+  },
+  "qcloud": {
+    "zh-cn": [
+      "cloud/tencent-epic-fail-2",
+      "cloud/tencent-disgrace",
+      "cloud/sla",
+      "cloud/aliyun",
+      "cloud/openai-failure",
+      "cloud/ebs",
+      "cloud/finops"
+    ],
+    "en": [
+      "cloud/tencent-epic-fail-2",
+      "cloud/tencent-disgrace",
+      "cloud/sla",
+      "cloud/aliyun",
+      "cloud/openai-failure",
+      "cloud/ebs",
+      "cloud/finops"
+    ]
+  },
+  "qwen-leave": {
+    "zh-cn": [
+      "cloud/digoal-leave-aliyun",
+      "ai/new-stuff",
+      "cloud/profit",
+      "ai/tokenmaxxing",
+      "ai/open-weight",
+      "cloud/kubesphere-rugpull"
+    ],
+    "en": [
+      "cloud/digoal-leave-aliyun",
+      "ai/new-stuff",
+      "cloud/profit",
+      "ai/tokenmaxxing",
+      "ai/open-weight",
+      "cloud/kubesphere-rugpull"
+    ]
+  },
+  "rds": {
+    "zh-cn": [
+      "cloud/paradigm",
+      "cloud/drop-rds",
+      "cloud/ebs",
+      "cloud/is-dba-good-job",
+      "pigsty/v2.0",
+      "cloud/odyssey-done",
+      "cloud/sla",
+      "db/goodbye-gpl"
+    ],
+    "en": [
+      "cloud/paradigm",
+      "cloud/drop-rds",
+      "cloud/ebs",
+      "cloud/is-dba-good-job",
+      "pigsty/v2.0",
+      "cloud/odyssey-done",
+      "cloud/sla",
+      "db/goodbye-gpl"
+    ]
+  },
+  "rds-castrates-pg": {
+    "zh-cn": [
+      "pg/pg-eat-db-world",
+      "cloud/dba-vs-rds",
+      "pg/pg-ext-repo",
+      "pigsty/better-rds-alternative",
+      "pg/pigsty-relicense",
+      "cloud/paradigm",
+      "cloud/rds"
+    ]
+  },
+  "rds-duckdb": {
+    "zh-cn": [
+      "pg/pg-duckdb"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "cloud/rds-failure",
+      "pg/pg-duckdb",
+      "db/pg-kiss-duckdb",
+      "cloud/aliyun-supabase",
+      "db/redis-oss",
+      "cloud/rds",
+      "pg/fork-pg-mooncake"
+    ]
+  },
+  "rds-failure": {
+    "zh-cn": [
+      "pg/pg-ha-sota"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "pg/pg-ha-sota",
+      "cloud/drop-rds",
+      "cloud/rds-mysql-crash",
+      "cloud/rds"
+    ]
+  },
+  "rds-mysql-crash": {
+    "zh-cn": [
+      "cloud/rds-failure",
+      "cloud/aws-postmotem",
+      "pg/pg-ha-sota",
+      "pg/pg-scalability",
+      "pg/golden-metrics",
+      "pigsty/monitor-existing-pg"
+    ],
+    "en": [
+      "cloud/rds-failure",
+      "cloud/aws-postmotem",
+      "pg/pg-ha-sota",
+      "pg/pg-scalability",
+      "pg/golden-metrics",
+      "pigsty/monitor-existing-pg"
+    ]
+  },
+  "rds-scam": {
+    "zh-cn": [
+      "cloud/rds",
+      "cloud/ecs",
+      "cloud/rds-castrates-pg",
+      "cloud/dba-vs-rds",
+      "cloud/odyssey",
+      "cloud/sla",
+      "cloud/self-hosting-industrialized",
+      "cloud/luo-live"
+    ],
+    "en": [
+      "cloud/rds",
+      "cloud/ecs",
+      "cloud/rds-castrates-pg",
+      "cloud/dba-vs-rds",
+      "cloud/odyssey",
+      "cloud/sla",
+      "cloud/self-hosting-industrialized",
+      "cloud/luo-live"
+    ]
+  },
+  "rednote-cloud-exit": {
+    "zh-cn": [
+      "cloud/aliyun-fiber-cut",
+      "cloud/ecs",
+      "cloud/ebs",
+      "cloud/s3",
+      "cloud/rds",
+      "cloud/finops",
+      "cloud/ahrefs-saving",
+      "cloud/odyssey-done"
+    ],
+    "en": [
+      "cloud/aliyun-fiber-cut",
+      "cloud/ecs",
+      "cloud/ebs",
+      "cloud/s3",
+      "cloud/rds",
+      "cloud/finops",
+      "cloud/ahrefs-saving",
+      "cloud/odyssey-done"
+    ]
+  },
+  "robo-clog": {
+    "zh-cn": [
+      "cloud/bsod-friday",
+      "db/car-autopilot-test",
+      "misc/ev-experience",
+      "cloud/aliyun",
+      "cloud/smile",
+      "cloud/aws-postmotem"
+    ],
+    "en": [
+      "cloud/bsod-friday",
+      "db/car-autopilot-test",
+      "misc/ev-experience",
+      "cloud/aliyun",
+      "cloud/smile",
+      "cloud/aws-postmotem"
+    ]
+  },
+  "s3": {
+    "zh-cn": [
+      "cloud/ebs",
+      "cloud/bonus",
+      "cloud/dhh-s3-migration",
+      "cloud/cloudflare",
+      "db/minio-resurrect",
+      "cloud/odyssey"
+    ],
+    "en": [
+      "cloud/ebs",
+      "cloud/bonus",
+      "cloud/dhh-s3-migration",
+      "cloud/cloudflare",
+      "db/minio-resurrect",
+      "cloud/odyssey"
+    ]
+  },
+  "s3-scam": {
+    "zh-cn": [
+      "cloud/cf-interview",
+      "cloud/baidu-cloud-bill",
+      "cloud/cdn",
+      "cloud/cloudflare",
+      "cloud/s3",
+      "cloud/aliyun-dns"
+    ],
+    "en": [
+      "cloud/cf-interview",
+      "cloud/baidu-cloud-bill",
+      "cloud/cdn",
+      "cloud/cloudflare",
+      "cloud/s3",
+      "cloud/aliyun-dns"
+    ]
+  },
+  "self-hosting-industrialized": {
+    "zh-cn": [
+      "cloud/dba-vs-rds",
+      "cloud/rds-scam",
+      "pg/what-is-pg-distro",
+      "pigsty/v3.6",
+      "cloud/uptime",
+      "db/sovereign-dbos"
+    ],
+    "en": [
+      "cloud/dba-vs-rds",
+      "cloud/rds-scam",
+      "pg/what-is-pg-distro",
+      "pigsty/v3.6",
+      "cloud/uptime",
+      "db/sovereign-dbos"
+    ]
+  },
+  "single-tenant-saas": {
+    "zh-cn": [
+      "cloud/odyssey",
+      "db/7-week-7-db",
+      "cloud/paradigm",
+      "cloud/slack-exit",
+      "db/supabase",
+      "cloud/odyssey-done"
+    ]
+  },
+  "sla": {
+    "zh-cn": [
+      "cloud/ebs",
+      "cloud/qcloud",
+      "cloud/aliyun",
+      "cloud/aliyun-cdn-sla",
+      "cloud/aliyun-ha",
+      "cloud/tencent-disgrace",
+      "cloud/uptime"
+    ],
+    "en": [
+      "cloud/ebs",
+      "cloud/qcloud",
+      "cloud/aliyun",
+      "cloud/aliyun-cdn-sla",
+      "cloud/aliyun-ha",
+      "cloud/tencent-disgrace",
+      "cloud/uptime"
+    ]
+  },
+  "slack-exit": {
+    "zh-cn": [
+      "ai/secretary-era",
+      "ai/bye-claude",
+      "cloud/gcp-unisuper",
+      "cloud/clawcloud-gone",
+      "db/supabase",
+      "cloud/kubesphere-rugpull",
+      "cloud/data-sovereignty-manifesto"
+    ],
+    "en": [
+      "ai/secretary-era",
+      "ai/bye-claude",
+      "cloud/gcp-unisuper",
+      "cloud/clawcloud-gone",
+      "db/supabase",
+      "cloud/kubesphere-rugpull",
+      "cloud/data-sovereignty-manifesto"
+    ]
+  },
+  "smile": {
+    "zh-cn": [
+      "cloud/aliyun",
+      "cloud/aliyun-weekly-crash",
+      "db/db-in-k8s",
+      "cloud/openai-failure",
+      "pigsty/v2.2",
+      "pigsty/v2.0",
+      "cloud/uptime"
+    ],
+    "en": [
+      "cloud/aliyun",
+      "cloud/aliyun-weekly-crash",
+      "db/db-in-k8s",
+      "cloud/openai-failure",
+      "pigsty/v2.2",
+      "pigsty/v2.0",
+      "cloud/uptime"
+    ]
+  },
+  "telecom-outage": {
+    "zh-cn": [
+      "cloud/aliyun-domain-seized",
+      "cloud/aliyun-fiber-cut",
+      "cloud/aws-dns-failure",
+      "cloud/sla"
+    ]
+  },
+  "tencent-2yuan": {
+    "zh-cn": [
+      "cloud/cdn",
+      "cloud/gcp-unisuper",
+      "cloud/drop-rds",
+      "cloud/baidu-cloud-bill",
+      "cloud/sla",
+      "cloud/tencent-disgrace",
+      "cloud/cloudflare",
+      "cloud/cf-interview"
+    ]
+  },
+  "tencent-disgrace": {
+    "zh-cn": [
+      "cloud/tencent-epic-fail-2",
+      "cloud/qcloud",
+      "cloud/sla",
+      "cloud/aliyun",
+      "cloud/cdn",
+      "cloud/cf-ck-down",
+      "cloud/huawei-iam"
+    ]
+  },
+  "tencent-epic-fail-2": {
+    "zh-cn": [
+      "cloud/tencent-disgrace",
+      "cloud/qcloud",
+      "cloud/aliyun",
+      "cloud/cdn",
+      "cloud/cloudflare",
+      "cloud/rds"
+    ]
+  },
+  "tencent-openclaw": {
+    "zh-cn": [
+      "ai/openclaw-hype",
+      "db/tuna-mirror-site",
+      "pg/pgbackrest-resume",
+      "ai/dify-humiliated",
+      "db/redis-oss",
+      "pg/pg-mirror-pigsty",
+      "pg/pg-center"
+    ],
+    "en": [
+      "ai/openclaw-hype",
+      "db/tuna-mirror-site",
+      "pg/pgbackrest-resume",
+      "ai/dify-humiliated",
+      "db/redis-oss",
+      "pg/pg-mirror-pigsty",
+      "pg/pg-center"
+    ]
+  },
+  "uptime": {
+    "zh-cn": [
+      "cloud/odyssey",
+      "cloud/cloud-exit-faq",
+      "pg/pg-ha-sota"
+    ],
+    "continueHeading": [
+      "zh-cn",
+      "en"
+    ],
+    "en": [
+      "cloud/odyssey",
+      "cloud/cloud-exit-faq",
+      "pg/pg-ha-sota"
+    ]
+  },
+  "waste": {
+    "zh-cn": [
+      "cloud/cloud-exit-2026",
+      "ai/ai-native-org",
+      "db/ontology-again",
+      "cloud/uptime",
+      "ai/tacit-knowledge",
+      "cloud/self-hosting-industrialized"
+    ],
+    "en": [
+      "cloud/cloud-exit-2026",
+      "ai/ai-native-org",
+      "db/ontology-again",
+      "cloud/uptime",
+      "ai/tacit-knowledge",
+      "cloud/self-hosting-industrialized"
+    ]
+  },
+  "wordpress-drama": {
+    "zh-cn": [
+      "db/redis-oss",
+      "cloud/kubesphere-rugpull",
+      "db/linus-ban-ru",
+      "pg/pg-license",
+      "pg/pigsty-relicense",
+      "db/elasticsearch-reopen",
+      "cloud/rds-duckdb"
+    ],
+    "en": [
+      "db/redis-oss",
+      "cloud/kubesphere-rugpull",
+      "db/linus-ban-ru",
+      "pg/pg-license",
+      "pg/pigsty-relicense",
+      "db/elasticsearch-reopen",
+      "cloud/rds-duckdb"
+    ]
+  },
+  "zhihu-outage": {
+    "zh-cn": [
+      "cloud/deepseek-cert-error",
+      "cloud/apple-music-cert",
+      "cloud/cdn",
+      "cloud/cf-ck-down",
+      "cloud/aliyun-cdn-sla",
+      "cloud/cloudflare"
+    ]
+  }
+}
