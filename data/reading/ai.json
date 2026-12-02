@@ -458,6 +458,26 @@
       "ai/macluhan-on-ai"
     ]
   },
+  "aliyun-cli": {
+    "zh-cn": [
+      "ai/zcode-upload",
+      "cloud/blackwall",
+      "cloud/data-sovereignty-manifesto",
+      "ai/local-ai-movement",
+      "ai/cloud-agent",
+      "cloud/rds-mysql-crash",
+      "cloud/fastjson-boom"
+    ],
+    "en": [
+      "ai/zcode-upload",
+      "cloud/blackwall",
+      "cloud/data-sovereignty-manifesto",
+      "ai/local-ai-movement",
+      "ai/cloud-agent",
+      "cloud/rds-mysql-crash",
+      "cloud/fastjson-boom"
+    ]
+  },
   "astra-reset": {
     "zh-cn": [
       "ai/10x-subscription",
