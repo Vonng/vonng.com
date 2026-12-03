@@ -1590,6 +1590,26 @@
       "pigsty/monitor-existing-pg"
     ]
   },
+  "rsa-ecc": {
+    "zh-cn": [
+      "ai/aliyun-cli",
+      "cloud/net-attack",
+      "cloud/blackwall",
+      "db/rhel-compatibility",
+      "db/sovereign-dbos",
+      "pg/pg-mirror-pigsty",
+      "pigsty/v4.5"
+    ],
+    "en": [
+      "ai/aliyun-cli",
+      "cloud/net-attack",
+      "cloud/blackwall",
+      "db/rhel-compatibility",
+      "db/sovereign-dbos",
+      "pg/pg-mirror-pigsty",
+      "pigsty/v4.5"
+    ]
+  },
   "rustfs-ga": {
     "zh-cn": [
       "db/minio-alternative",
