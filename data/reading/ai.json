@@ -1864,6 +1864,28 @@
       "pg/pg19b4-release"
     ]
   },
+  "rust-go": {
+    "zh-cn": [
+      "ai/rewrite-pg-in-rust",
+      "db/pg-s3-md",
+      "ai/sdd-discuss",
+      "ai/sor-harness",
+      "pg/fork-pg-mooncake",
+      "db/rustfs-ga",
+      "db/long-live-silo",
+      "pg/pgext-cloud"
+    ],
+    "en": [
+      "ai/rewrite-pg-in-rust",
+      "db/pg-s3-md",
+      "ai/sdd-discuss",
+      "ai/sor-harness",
+      "pg/fork-pg-mooncake",
+      "db/rustfs-ga",
+      "db/long-live-silo",
+      "pg/pgext-cloud"
+    ]
+  },
   "saas-burn-pg-rise": {
     "zh-cn": [
       "ai/ai-agent-era",
