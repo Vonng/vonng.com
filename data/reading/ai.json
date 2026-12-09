@@ -1438,6 +1438,28 @@
       "db/agent-native-db"
     ]
   },
+  "md-vs-html-oink": {
+    "zh-cn": [
+      "db/pg-s3-md",
+      "ai/oink-intro2",
+      "ai/oink-intro",
+      "db/oink-release",
+      "ai/sdd",
+      "ai/sdd-practice",
+      "ai/sdd-discuss",
+      "misc/cyber-tombstone"
+    ],
+    "en": [
+      "db/pg-s3-md",
+      "ai/oink-intro2",
+      "ai/oink-intro",
+      "db/oink-release",
+      "ai/sdd",
+      "ai/sdd-practice",
+      "ai/sdd-discuss",
+      "misc/cyber-tombstone"
+    ]
+  },
   "memory-vs-context": {
     "zh-cn": [
       "ai/agent-moat",
