@@ -1722,6 +1722,26 @@
       "ai/ai-trust-issue"
     ]
   },
+  "pico-space-pro": {
+    "zh-cn": [
+      "ai/bad-apple",
+      "ai/typeless",
+      "ai/world-model",
+      "ai/10x-subscription",
+      "ai/try-codex",
+      "ai/sor-harness",
+      "ai/secretary-era"
+    ],
+    "en": [
+      "ai/bad-apple",
+      "ai/typeless",
+      "ai/world-model",
+      "ai/10x-subscription",
+      "ai/try-codex",
+      "ai/sor-harness",
+      "ai/secretary-era"
+    ]
+  },
   "postgres-and-ai": {
     "zh-cn": [
       "pg/pg-eat-db-world",
