@@ -26,7 +26,7 @@ hero:
     - words:
         - { text: '@Vonng' }
   lead: >-
-    [Pigsty](https://pigsty.cc) 作者与 [PGSTY](https://pgsty.com/zh) 创始人，[活跃](https://committers.top/singapore)的[独立开源贡献者](https://gitstar-ranking.com/Vonng)。<br>
+    [Pigsty](https://pigsty.cc) 作者与 [PGSTY](https://pgsty.com/zh) 创始人，[活跃](https://www.star-history.com/vonng)的[独立开源贡献者](https://gitstar-ranking.com/Vonng)。<br>
     架构师、DBA、全栈工程师 @ Alibaba、TanTan、Apple。<br>
     PostgreSQL 大法师，数据库老司机，下云布道师，资深驴友，骨灰级玩家。
   note: 本站原创文章以 CC BY 4.0 协议开放，欢迎注明出处转载与引用
@@ -66,9 +66,9 @@ metrics:
       source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
     - metric: rank
       format: '#%d'
-      label: 新加坡活跃开发者
-      desc: 按公开提交数量统计的新加坡地区排名
-      source: { label: committers.top/singapore, url: 'https://committers.top/singapore' }
+      label: GitHub Top Committer
+      desc: 全球开发者年度公开提交贡献排名
+      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
 
 bio:
   eyebrow: 个人履历

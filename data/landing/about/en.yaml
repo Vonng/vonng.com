@@ -27,7 +27,7 @@ hero:
         - { text: '@Vonng' }
   lead: >-
     Creator of [Pigsty](https://pigsty.io) &amp; founder of [PGSTY](https://pgsty.com),
-    [active](https://committers.top/singapore) [independent open-source contributor](https://gitstar-ranking.com/Vonng).<br>
+    [active](https://www.star-history.com/vonng) [independent open-source contributor](https://gitstar-ranking.com/Vonng).<br>
     Architect, DBA and full-stack engineer @ Alibaba, TanTan and Apple.<br>
     PostgreSQL mage, database KOL, cloud-exit evangelist, seasoned hiker, lifelong gamer.
   note: Original articles on this site are published under CC BY 4.0
@@ -67,9 +67,9 @@ metrics:
       source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
     - metric: rank
       format: '#%d'
-      label: Active Developer in Singapore
-      desc: Ranked by public commits among developers in Singapore
-      source: { label: committers.top/singapore, url: 'https://committers.top/singapore' }
+      label: GitHub Top Committer
+      desc: Worldwide rank by annual public commit contributions
+      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
 
 bio:
   eyebrow: Biography

@@ -1,9 +1,9 @@
 {{- /* The three GitHub numbers behind the About page, live when the build can
      reach their sources and from data/metrics.yaml when it cannot.
 
-     Returns a dict: stars, followers, rank — plus the user and country they
-     were read for. Call it through partialCached so one build makes at most
-     four requests no matter how many pages ask:
+     Returns a dict: stars, followers, rank — plus the user they were read for.
+     Call it through partialCached so one build makes at most four requests no
+     matter how many pages ask:
 
        {{ $numbers := partialCached "metrics.html" "github" }}
 
@@ -11,7 +11,6 @@
      value checked into data/metrics.yaml, which `make metrics` refreshes. */ -}}
 {{- $data := index hugo.Data "metrics" -}}
 {{- $user := $data.user -}}
-{{- $country := $data.country -}}
 {{- $stars := $data.stars -}}
 {{- $followers := $data.followers -}}
 {{- $rank := $data.rank -}}
@@ -40,12 +39,12 @@
   {{- with (unmarshal .).followers -}}{{- $followers = int . -}}{{- end -}}
 {{- end -}}
 
-{{- /* Rank, read out of the committers.top badge: "rank: Singapore #5". */ -}}
-{{- with partial "fetch.html" (printf "https://user-badge.committers.top/%s/%s.svg" $country $user) -}}
-  {{- with findRESubmatch `rank:[^<]*#([0-9]+)` (string .) 1 -}}
+{{- /* Rank, read out of the Star History Top Committer page: "Top Committer #187 of 2026". */ -}}
+{{- with partial "fetch.html" (printf "https://www.star-history.com/%s" (lower $user)) -}}
+  {{- with findRESubmatch `Top Committer #([0-9]+)` (string .) 1 -}}
     {{- $rank = int (index (index . 0) 1) -}}
   {{- end -}}
 {{- end -}}
 
-{{- return dict "user" $user "country" $country
+{{- return dict "user" $user
     "stars" $stars "followers" $followers "rank" $rank -}}

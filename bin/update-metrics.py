@@ -6,8 +6,8 @@ Three numbers, three public sources, no credentials:
   stars      sum of stargazers over every public repo the user owns
              https://api.github.com/users/<user>/repos
   followers  https://api.github.com/users/<user>
-  rank       position on committers.top for a country, read out of the badge
-             https://user-badge.committers.top/<country>/<user>.svg
+  rank       global Top Committer position on Star History
+             https://www.star-history.com/<user>
 
 The build fetches the same three sources itself (layouts/_partials/metrics.html)
 and only falls back to the file when it cannot reach them, so running this is
@@ -32,8 +32,8 @@ TIMEOUT = 20
 HEADERS = {"User-Agent": "vonng.com-metrics", "Accept": "application/vnd.github+json"}
 
 
-def get(url):
-    req = urllib.request.Request(url, headers=HEADERS)
+def get(url, accept="application/vnd.github+json"):
+    req = urllib.request.Request(url, headers={**HEADERS, "Accept": accept})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
         return resp.read().decode("utf-8")
 
@@ -56,12 +56,12 @@ def followers(user):
     return json.loads(get(f"https://api.github.com/users/{user}"))["followers"]
 
 
-def rank(country, user):
-    """Read `committers.top rank: Singapore #5` out of the badge title."""
-    svg = get(f"https://user-badge.committers.top/{country}/{user}.svg")
-    found = re.search(r"rank:[^<]*#(\d+)", svg)
+def rank(user):
+    """Read `Vonng — Top Committer #187 of 2026 | Star History` out of the page."""
+    html = get(f"https://www.star-history.com/{user.lower()}", accept="text/html")
+    found = re.search(r"Top Committer #(\d+)", html)
     if not found:
-        raise ValueError("no rank in the committers.top badge")
+        raise ValueError("no rank on the Star History Top Committer page")
     return int(found.group(1))
 
 
@@ -72,12 +72,11 @@ def main():
         for key in ("stars", "followers", "rank")
     }
     user = re.search(r"^user:\s*(\S+)", text, re.M).group(1)
-    country = re.search(r"^country:\s*(\S+)", text, re.M).group(1)
 
     fresh, failed = {}, False
     for key, fetch in (("stars", lambda: stars(user)),
                        ("followers", lambda: followers(user)),
-                       ("rank", lambda: rank(country, user))):
+                       ("rank", lambda: rank(user))):
         try:
             fresh[key] = fetch()
         except (urllib.error.URLError, ValueError, KeyError, TimeoutError) as err:

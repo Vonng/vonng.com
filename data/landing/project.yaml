@@ -44,9 +44,9 @@ zh-cn:
         source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
       - metric: rank
         format: '#%d'
-        label: 新加坡活跃开发者
-        desc: 按公开提交数量统计的新加坡地区排名
-        source: { label: committers.top/singapore, url: 'https://committers.top/singapore' }
+        label: GitHub Top Committer
+        desc: 全球开发者年度公开提交贡献排名
+        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
 
   releases:
     eyebrow: 版本发布
@@ -101,9 +101,9 @@ en:
         source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
       - metric: rank
         format: '#%d'
-        label: Active Developer in Singapore
-        desc: Ranked by public commits among developers in Singapore
-        source: { label: committers.top/singapore, url: 'https://committers.top/singapore' }
+        label: GitHub Top Committer
+        desc: Worldwide rank by annual public commit contributions
+        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
 
   releases:
     eyebrow: Releases

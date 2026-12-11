@@ -33,7 +33,7 @@ zh-cn:
     title: 老冯云数
     lead: >-
       [冯若航](/about/)（[@Vonng](https://github.com/Vonng)）：开源 PostgreSQL 发行版 [Pigsty](https://pigsty.cc/) 作者，
-      [PGSTY](https://pgsty.com/zh) 创始人，[活跃](https://committers.top/singapore)[开源贡献者](https://gitstar-ranking.com/Vonng)。<br>
+      [PGSTY](https://pgsty.com/zh) 创始人，[活跃](https://www.star-history.com/vonng)[开源贡献者](https://gitstar-ranking.com/Vonng)。<br>
       深耕[数据库](/db/)、[下云与自建基础设施](/cloud/)、[PostgreSQL 内核与生态](/pg/)，以及 [AI Agent 工程实践](/ai/)。
     actions:
       - { label: 关于老冯, url: about/, icon: fa-solid fa-circle-user, style: primary }
@@ -156,7 +156,7 @@ en:
     title: Vonng's Blog
     lead: >-
       [Ruohang Feng](/en/about/) ([@Vonng](https://github.com/Vonng)): author of [Pigsty](https://pigsty.io/), founder of [PGSTY](https://pgsty.com/),
-      and [active](https://committers.top/singapore) [OSS contributor](https://gitstar-ranking.com/Vonng).<br>
+      and [active](https://www.star-history.com/vonng) [OSS contributor](https://gitstar-ranking.com/Vonng).<br>
       Writing on [Databases](/en/db/), [Cloud-Exit & Self-Hosting](/en/cloud/), [PostgreSQL Internals](/en/pg/), and [AI Agents](/en/ai/).
     actions:
       - { label: About Vonng, url: about/, icon: fa-solid fa-circle-user, style: primary }

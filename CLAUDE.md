@@ -37,7 +37,7 @@ against the generated `public/` tree; run it after moving or deleting a page.
 - `content/dossier/` — `layout: dossier`, rendered by `layouts/dossier.html`.
 - `data/home.yaml` — the whole home page, both languages: hero copy, column cards, project and publication grids, closing CTA. Two sections take their contents from elsewhere: `recent` reads the content tree, and the two card grids read `data/works.yaml`.
 - `data/works.yaml` — the project and publication cards, both languages. The home page and the About page show the same two grids, so the items live here and each page points at them with `items_from`.
-- `data/metrics.yaml` — the GitHub numbers on the About page (stars, followers, committers.top rank) and the user and country they are read for. See *Metrics* below.
+- `data/metrics.yaml` — the GitHub numbers on the About page (stars, followers, Star History Top Committer rank) and the user they are read for. See *Metrics* below.
 - `data/landing/about/{zh-cn,en}.yaml` — the About page's sections.
 - `data/footer/{zh-cn,en}.yaml` — the fat footer's link grid.
 - `assets/scss/_variables_project.scss` / `_styles_project.scss` — the palette. Nothing else customizes appearance.
@@ -134,10 +134,10 @@ index needs its own key to win its width back. Landing pages ignore
 
 The three cards under the About page's hero are live numbers, not copy:
 GitHub stars summed over every repo Vonng owns, GitHub followers, and the
-committers.top rank for Singapore. All three come from public sources with no
-credentials:
+Star History global Top Committer rank. All three come from public sources with
+no credentials:
 
-- `data/metrics.yaml` is the **fallback**, plus the `user` and `country` the
+- `data/metrics.yaml` is the **fallback**, plus the `user` the
   numbers are read for. `make metrics` (`bin/update-metrics.py`) refreshes it,
   and `--write` is what actually rewrites the file — without it the script only
   reports the drift. It edits a tracked file, so it is a deliberate step that
