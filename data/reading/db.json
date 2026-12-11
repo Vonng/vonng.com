@@ -1866,6 +1866,26 @@
       "db/minio-promise-kept"
     ]
   },
+  "universe-architect": {
+    "zh-cn": [
+      "db/consistency",
+      "db/reason-about-time",
+      "db/concurrent-control",
+      "db/distributive-bullshit",
+      "db/ddia-v2-done",
+      "db/ontology-again",
+      "db/rsa-ecc"
+    ],
+    "en": [
+      "db/consistency",
+      "db/reason-about-time",
+      "db/concurrent-control",
+      "db/distributive-bullshit",
+      "db/ddia-v2-done",
+      "db/ontology-again",
+      "db/rsa-ecc"
+    ]
+  },
   "valkey-bug": {
     "zh-cn": [
       "pigsty/v4.5",
