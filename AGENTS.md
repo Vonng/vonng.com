@@ -2,7 +2,7 @@
 
 ## OINK build baseline
 
-The production site pins OINK v1.9.0.
+The production site pins OINK v1.9.1.
 Keep CI and local builds on this baseline. Do not enable `--panicOnWarning`
 or `HUGO_PANICONWARNING`; keep warnings visible and review them. The upstream
 LibSass deprecation warning is accepted. No external Sass compiler is required.
