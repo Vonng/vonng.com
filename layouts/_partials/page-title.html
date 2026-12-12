@@ -26,7 +26,7 @@
   {{- end }}
   <h1>{{ .Title }}</h1>
   {{- with $profile.headline }}<p class="td-column-profile__headline">{{ . | markdownify }}</p>{{ end }}
-  {{- with $.Params.description }}<p class="td-column-profile__description">{{ . | markdownify }}</p>{{ end }}
+  {{- with $.Description }}<p class="td-column-profile__description">{{ . | markdownify }}</p>{{ end }}
 </div>
 {{- else -}}
 <div class="td-page-heading">
