@@ -478,6 +478,28 @@
       "cloud/fastjson-boom"
     ]
   },
+  "astra-63-shock": {
+    "zh-cn": [
+      "ai/sota-fable52-carbon",
+      "ai/gemini-is-back",
+      "ai/sdd-practice",
+      "ai/agi-is-coming",
+      "ai/end-of-reset-era",
+      "ai/yield-with-agents",
+      "ai/llm-personaility",
+      "db/long-live-silo"
+    ],
+    "en": [
+      "ai/sota-fable52-carbon",
+      "ai/gemini-is-back",
+      "ai/sdd-practice",
+      "ai/agi-is-coming",
+      "ai/end-of-reset-era",
+      "ai/yield-with-agents",
+      "ai/llm-personaility",
+      "db/long-live-silo"
+    ]
+  },
   "astra-reset": {
     "zh-cn": [
       "ai/10x-subscription",
