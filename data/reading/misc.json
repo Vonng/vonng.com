@@ -401,6 +401,24 @@
       "trip/20250906-west-sichuan"
     ]
   },
+  "flu-a": {
+    "zh-cn": [
+      "pigsty/v4.7",
+      "misc/laptop-soy-sauce",
+      "misc/year-32",
+      "misc/year-33",
+      "ai/end-of-reset-era",
+      "misc/ev-experience"
+    ],
+    "en": [
+      "pigsty/v4.7",
+      "misc/laptop-soy-sauce",
+      "misc/year-32",
+      "misc/year-33",
+      "ai/end-of-reset-era",
+      "misc/ev-experience"
+    ]
+  },
   "game-theory-mad-pirate": {
     "zh-cn": [
       "ai/open-weight",
