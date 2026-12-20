@@ -581,6 +581,24 @@
       "cloud/profit"
     ]
   },
+  "cnblogs-geo": {
+    "zh-cn": [
+      "misc/kimi-marketing",
+      "cloud/ali-scam",
+      "ai/ai-trust-issue",
+      "ai/agent-traffic-100x",
+      "ai/md-vs-html-oink",
+      "cloud/data-sovereignty-manifesto"
+    ],
+    "en": [
+      "misc/kimi-marketing",
+      "cloud/ali-scam",
+      "ai/ai-trust-issue",
+      "ai/agent-traffic-100x",
+      "ai/md-vs-html-oink",
+      "cloud/data-sovereignty-manifesto"
+    ]
+  },
   "cvv-leak": {
     "zh-cn": [
       "cloud/meituan-cvv-complaint",
