@@ -839,6 +839,28 @@
       "pg/pg-vs-mysql-2026"
     ]
   },
+  "v4.7": {
+    "zh-cn": [
+      "pg/pg19-released",
+      "ai/astra-63-shock",
+      "db/rsa-ecc",
+      "db/minio-silo-1year",
+      "pigsty/v4.5",
+      "pg/openhalo-mysql",
+      "db/sow",
+      "db/barn-intro"
+    ],
+    "en": [
+      "ai/astra-63-shock",
+      "db/rsa-ecc",
+      "db/minio-silo-1year",
+      "pigsty/v4.5",
+      "pigsty/v4.2",
+      "pg/openhalo-mysql",
+      "db/sow",
+      "db/barn-intro"
+    ]
+  },
   "website-launch": {
     "zh-cn": [
       "trip/20210116-guangzhou",
