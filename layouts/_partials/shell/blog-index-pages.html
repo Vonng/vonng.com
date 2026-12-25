@@ -1,0 +1,14 @@
+{{- /* Site override of the theme partial: when `.Params.column_hub` is set
+     (the `/column/` hub page), aggregate all dated blog posts across every
+     column. Keeping the aggregation here lets the theme's own
+     `blog-index-presentation`, `blog-index-toggle`, `blog-index-state`, and
+     `head-css` partials see the full post list and load `/css/expo.css` for
+     gallery mode. */ -}}
+{{- $pages := .Pages -}}
+{{- if .Params.column_hub -}}
+  {{- $pages = where .Site.RegularPages "Type" "blog" -}}
+  {{- $pages = where $pages "Date" "ne" nil -}}
+{{- else if and .Parent .Parent.IsHome -}}
+  {{- $pages = .RegularPagesRecursive -}}
+{{- end -}}
+{{- return where $pages "Site.Home" .Site.Home -}}

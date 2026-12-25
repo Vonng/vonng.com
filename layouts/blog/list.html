@@ -1,3 +1,6 @@
+{{ define "td-style-layout" -}}
+{{- .Store.Set "tdStyleLayout/html" "blog" -}}
+{{ end -}}
 {{ define "main" -}}
 {{ $index := partial "shell/blog-index-state.html" . -}}
 {{ $blogPages := $index.pages -}}
@@ -52,20 +55,20 @@
         <span class="td-column-hub__toolbar-count">{{ len $blogPages }}<small>{{ $colSection.unit | default "" }}</small></span>
       </div>
       {{- if $toggle }}
-      <div class="td-column-hub__views" role="group" aria-label="{{ T "ui_blog_index_toggle" }}">
-        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="cards">
+      <div class="td-column-hub__views" role="toolbar" focusgroup="toolbar wrap" aria-label="{{ T "ui_blog_index_toggle" }}" aria-controls="td-column-hub-posts">
+        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="cards" aria-pressed="true">
           <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
           <span>{{ cond $isZH "卡片" "Cards" }}</span>
         </button>
-        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="list">
+        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="list" aria-pressed="false">
           <i class="fa-solid fa-list" aria-hidden="true"></i>
           <span>{{ cond $isZH "列表" "List" }}</span>
         </button>
-        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="table">
+        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="table" aria-pressed="false">
           <i class="fa-solid fa-table-list" aria-hidden="true"></i>
           <span>{{ cond $isZH "归档" "Archive" }}</span>
         </button>
-        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="gallery">
+        <button type="button" class="td-column-hub__view-btn" data-td-blog-view="gallery" aria-pressed="false">
           <i class="fa-solid fa-images" aria-hidden="true"></i>
           <span>{{ cond $isZH "画廊" "Gallery" }}</span>
         </button>
@@ -75,15 +78,71 @@
   </div>
   <script>
     (function () {
-      var btns = document.querySelectorAll('[data-td-blog-view]');
+      var bar = document.querySelector('.td-column-hub__views');
+      if (!bar) return;
+      var btns = Array.prototype.slice.call(bar.querySelectorAll('[data-td-blog-view]'));
       if (!btns.length) return;
+      var root = document.documentElement;
+      var STORAGE_KEY = 'td-column-hub-view';
+      var VALID = ['cards', 'list', 'table', 'gallery'];
+
+      function currentForm() {
+        var form = root.getAttribute('data-td-blog-index');
+        return VALID.indexOf(form) >= 0 ? form : 'cards';
+      }
+
+      function syncButtons(form) {
+        btns.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-td-blog-view') === form ? 'true' : 'false');
+        });
+      }
+
+      function saveForm(form) {
+        try { sessionStorage.setItem(STORAGE_KEY, form); } catch (_) {}
+      }
+
       btns.forEach(function (btn) {
         btn.addEventListener('click', function () {
           var form = btn.getAttribute('data-td-blog-view');
-          document.documentElement.setAttribute('data-td-blog-index', form);
-          try { localStorage.setItem('td-blog-index', form); } catch (_) {}
+          if (VALID.indexOf(form) < 0) return;
+          root.setAttribute('data-td-blog-index', form);
+          saveForm(form);
+          syncButtons(form);
         });
       });
+
+      syncButtons(currentForm());
+
+      if (typeof MutationObserver !== 'undefined') {
+        new MutationObserver(function () {
+          var form = currentForm();
+          syncButtons(form);
+          saveForm(form);
+        }).observe(root, { attributes: true, attributeFilter: ['data-td-blog-index'] });
+      }
+
+      if (!('focusGroup' in HTMLElement.prototype)) {
+        var activeIdx = btns.findIndex(function (b) { return b.getAttribute('aria-pressed') === 'true'; });
+        if (activeIdx < 0) activeIdx = 0;
+        btns.forEach(function (b, i) { b.tabIndex = i === activeIdx ? 0 : -1; });
+        bar.addEventListener('focusin', function (e) {
+          var idx = btns.indexOf(e.target);
+          if (idx >= 0) btns.forEach(function (b, i) { b.tabIndex = i === idx ? 0 : -1; });
+        });
+        bar.addEventListener('keydown', function (e) {
+          var idx = btns.indexOf(document.activeElement);
+          if (idx < 0) return;
+          var rtl = getComputedStyle(bar).direction === 'rtl';
+          var next = -1;
+          if (e.key === 'ArrowRight') next = (idx + (rtl ? -1 : 1) + btns.length) % btns.length;
+          else if (e.key === 'ArrowLeft') next = (idx + (rtl ? 1 : -1) + btns.length) % btns.length;
+          else if (e.key === 'Home') next = 0;
+          else if (e.key === 'End') next = btns.length - 1;
+          if (next < 0) return;
+          e.preventDefault();
+          btns[next].focus();
+        });
+      }
     })();
   </script>
 {{ else -}}
@@ -93,34 +152,17 @@
 </div>
 {{ end -}}
 
-{{/* Site override of the theme template: with the toggle on, the theme
-     narrows the table to the current page so all four forms show the same
-     posts. Here the table stays what it is on its own -- the complete
-     archive of the column, every year in one scroll -- while the list, card,
-     and gallery forms keep paginating. */ -}}
 {{ if $blogPages -}}
-<div class="td-blog-posts" data-td-blog-default="{{ $mode }}"{{ if $toggle }} data-td-blog-forms="all"{{ end }}>
+<div{{ if .Params.column_hub }} id="td-column-hub-posts"{{ end }} class="td-blog-posts" data-td-blog-default="{{ $mode }}"{{ if $toggle }} data-td-blog-forms="all"{{ end }}>
+  {{/* Table view is always a complete, unpaginated archive across the section. */ -}}
   {{ if or (eq $mode "table") $toggle -}}
   <table class="td-blog-table" data-td-blog-form="table">
-    <caption class="visually-hidden">{{ .Title }}</caption>
-    <tbody>
-      {{ range $tablePages -}}
-      {{ $manualLink := cond (isset .Params "manual_link") .Params.manual_link .RelPermalink -}}
-      {{ $isExternal := isset .Params "manual_link" -}}
-      <tr>
-        <td class="td-blog-table__date">{{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (.Param "time_format_blog") }}</time>{{ end }}</td>
-        <td class="td-blog-table__title"><a href="{{ $manualLink }}"{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ .Title }}</a>{{ if $isExternal }} <i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted" aria-hidden="true"></i>{{ end }}</td>
-        <td class="td-blog-table__tags">
-          {{- if isset .Site.Taxonomies "tags" }}{{ $icon := partial "taxonomy-icon.html" (dict "page" . "plural" "tags" "kind" "term") }}{{ range .GetTerms "tags" }}<a class="td-badge td-badge--solid" href="{{ .RelPermalink }}"><i class="{{ $icon }}" aria-hidden="true"></i>{{ .LinkTitle }}</a>{{ end }}{{ end -}}
-        </td>
-      </tr>
-      {{ end -}}
-    </tbody>
+{{ partialCached "shell/blog-table.html" (dict "section" . "pages" $tablePages) .Site.BaseURL .Site.Language.Lang .Site.Version.Name .Site.Role.Name .Path }}
   </table>
   {{ end -}}
   {{ if or (ne $mode "table") $toggle -}}
   <div class="td-blog-posts__paged">
-    {{ if or (eq $mode "gallery") $toggle -}}
+    {{ if $index.gallery -}}
     {{ partial "shell/blog-gallery.html" (dict "page" . "pages" $pager.Pages) -}}
     {{ end -}}
     {{ if or (eq $mode "cards") $toggle -}}
@@ -146,8 +188,3 @@
 {{- end -}}
 {{ partial "page-end.html" . }}
 {{ end -}}
-
-{{ define "head" -}}
-{{- $index := partial "shell/blog-index-state.html" . -}}
-{{- partial "head.html" . -}}
-{{- end }}

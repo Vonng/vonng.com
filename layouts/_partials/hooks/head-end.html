@@ -1,0 +1,12 @@
+{{- if and .Params.column_hub (eq (lower (.Store.Get "tdOutputFormat" | default "html")) "html") -}}
+<script>
+  (function () {
+    if (window.OinkComparePane) return;
+    var html = document.documentElement;
+    var saved = null;
+    try { saved = sessionStorage.getItem('td-column-hub-view'); } catch (_) {}
+    var valid = saved === 'cards' || saved === 'list' || saved === 'table' || saved === 'gallery';
+    html.setAttribute('data-td-blog-index', valid ? saved : 'cards');
+  })();
+</script>
+{{- end -}}
