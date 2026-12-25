@@ -27,7 +27,7 @@ hero:
         - { text: '@Vonng' }
   lead: >-
     Creator of [Pigsty](https://pigsty.io) &amp; founder of [PGSTY](https://pgsty.com),
-    [active](https://www.star-history.com/vonng) [independent open-source contributor](https://gitstar-ranking.com/Vonng).<br>
+    [active independent open-source contributor](https://www.star-history.com/vonng/).<br>
     Architect, DBA and full-stack engineer @ Alibaba, TanTan and Apple.<br>
     PostgreSQL mage, database KOL, cloud-exit evangelist, seasoned hiker, lifelong gamer.
   note: Original articles on this site are published under CC BY 4.0
@@ -43,8 +43,8 @@ hero:
   actions:
     - { label: GitHub, url: 'https://github.com/Vonng', icon: fa-brands fa-github, external: true, style: primary }
     - { label: PG Dossier, url: '/dossier/', icon: fa-solid fa-id-card, style: ghost }
-    - { label: Name Card, url: '/me/0/', icon: fa-solid fa-id-card, style: ghost }
-    - { label: WeChat, url: '/wechat/', icon: fa-brands fa-weixin, style: ghost }
+    - { label: Name Card, url: '/en/me/0/', icon: fa-solid fa-id-card, style: ghost }
+    - { label: WeChat, url: '/en/wechat/', icon: fa-brands fa-weixin, style: ghost }
     - { label: Send an email, url: 'mailto:rh@vonng.com', icon: fa-solid fa-envelope, style: ghost }
   detail: { label: Every bylined article is collected on the author page, url: '/authors/vonng/' }
 
@@ -55,21 +55,22 @@ metrics:
     - metric: stars
       format: compact
       label: GitHub Stars
-      desc: Stars across my public repositories
-      source: { label: github.com/Vonng, url: 'https://github.com/Vonng' }
+      desc: Combined stars across personal and PGSTY org public repos
+      source: { label: pgsty.com/report, url: 'https://pgsty.com/report/#report=github' }
     - metric: followers
       label: GitHub Followers
       desc: Developers following my work on GitHub
       source: { label: 'github.com/Vonng?tab=followers', url: 'https://github.com/Vonng?tab=followers' }
-    - value: No.585
-      label: GitHub Star Rank
-      desc: Worldwide rank by stars across personal repositories
-      source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
+    - metric: commits
+      format: compact
+      label: GitHub Commits
+      desc: Annual public commit contributions on Star History
+      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
     - metric: rank
       format: '#%d'
       label: GitHub Top Committer
       desc: Worldwide rank by annual public commit contributions
-      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
+      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
 
 bio:
   eyebrow: Biography
@@ -77,7 +78,7 @@ bio:
   body: |
     I am **Ruohang Feng**, widely known online as **Vonng**. Since 2015 I have focused on PostgreSQL and data infrastructure — building database tooling, running large-scale clusters, and writing extensively about databases and cloud economics.
 
-    In 2018 I created [**Pigsty**](https://pigsty.io) (*PostgreSQL In Great STYle*) — a battery-included, local-first open-source PostgreSQL RDS distribution. It integrates high availability (Patroni), point-in-time recovery (pgBackRest), connection pooling (PgBouncer), observability ([**pg_exporter**](https://exp.pgsty.com) + Grafana/VictoriaMetrics), and the [**pgext.cloud**](https://pgext.cloud) supply chain (**2,200+ cataloged extensions and 570+ pre-built binary packages** across 16 Linux distros) into a self-hosted RDS that gives anyone cloud-grade database capability on bare metal without paying the cloud premium.
+    In 2018 I created [**Pigsty**](https://pigsty.io) (*PostgreSQL In Great STYle*) — a battery-included, local-first open-source PostgreSQL RDS distribution. It integrates high availability (Patroni), point-in-time recovery (pgBackRest), connection pooling (PgBouncer), observability ([**pg_exporter**](https://exp.pgsty.com) + Grafana/VictoriaMetrics), and the [**pgext.cloud**](https://pgext.cloud) supply chain (**2,950+ cataloged extensions and 630+ pre-built binary packages** across 16 Linux distros) into a self-hosted RDS that gives anyone cloud-grade database capability on bare metal without paying the cloud premium.
 
     Before founding [**pgsty.com**](https://pgsty.com) to work on open-source infrastructure full-time, I served as a software engineer, lead DBA, and infrastructure architect at **Alibaba**, **TanTan**, and **Apple**, where I designed and operated hundreds of production PostgreSQL clusters.
 
@@ -128,8 +129,8 @@ cta:
   text: Whether it is about PostgreSQL, open-source collaboration, commercial consulting, or cloud-exit architecture — feel free to reach out.
   actions:
     - { label: Email, url: 'mailto:rh@vonng.com', icon: fa-solid fa-envelope, style: primary }
-    - { label: Name Card, url: '/me/0/', icon: fa-solid fa-id-card, style: ghost }
-    - { label: WeChat, url: '/wechat/', icon: fa-brands fa-weixin, style: ghost }
+    - { label: Name Card, url: '/en/me/0/', icon: fa-solid fa-id-card, style: ghost }
+    - { label: WeChat, url: '/en/wechat/', icon: fa-brands fa-weixin, style: ghost }
     - { label: GitHub, url: 'https://github.com/Vonng', icon: fa-brands fa-github, external: true, style: ghost }
     - { label: X / Twitter, url: 'https://x.com/RonVonng', icon: fa-brands fa-x-twitter, external: true, style: ghost }
     - { label: LinkedIn, url: 'https://www.linkedin.com/in/vonng/', icon: fa-brands fa-linkedin, external: true, style: ghost }

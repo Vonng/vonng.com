@@ -24,6 +24,6 @@ columns:
   - title: Portfolio
     links:
       - { label: Pigsty, url: 'https://pigsty.io/', external: true }
-      - { label: PGEXT.CLOUD, url: 'https://ext.pgsty.com/', external: true }
+      - { label: PGEXT.CLOUD, url: 'https://pgext.cloud/', external: true }
       - { label: pg.center, url: 'https://pg.center/', external: true }
       - { label: SILO, url: 'https://silo.pgsty.com/', external: true }

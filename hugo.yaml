@@ -265,7 +265,7 @@ languages:
         - { identifier: proj-oink, parent: project, name: OINK, url: 'https://oink.pgsty.com', weight: 30, params: { icon: 'fa-solid fa-palette', description: 本地优先、零外部依赖的 Hugo 工程文档与博客主题 } }
         - { identifier: proj-pig, parent: project, name: PIG, url: 'https://pig.pgsty.com', weight: 40, params: { icon: 'fa-solid fa-box-open', description: 一条命令安装任意 PostgreSQL 扩展的包管理器 } }
         - { identifier: proj-sow, parent: project, name: SOW, url: 'https://sow.pgsty.com', weight: 50, params: { icon: 'fa-solid fa-warehouse', description: 一次入库、处处分发的 APT 与 YUM 软件仓库管理器 } }
-        - { identifier: proj-exp, parent: project, name: pg_exporter, url: 'https://exp.pgsty.com', weight: 60, params: { icon: 'fa-solid fa-gauge-high', description: 用 SQL 表达的 600+ 指标声明式 Prometheus 采集器 } }
+        - { identifier: proj-exp, parent: project, name: pg_exporter, url: 'https://exp.pgsty.com', weight: 60, params: { icon: 'fa-solid fa-gauge-high', description: 用 SQL 表达的 460 项指标声明式 Prometheus 采集器 } }
         - { identifier: proj-barn, parent: project, name: Barn, url: 'https://barn.pgsty.com/', weight: 70, params: { icon: 'fa-solid fa-tractor', description: 单份 YAML 清单驱动的 Linux 与 macOS 本地虚拟机管理器 } }
         - { identifier: proj-caps, parent: project, name: Capslock, url: 'https://github.com/Vonng/Capslock', weight: 80, params: { icon: 'fa-solid fa-keyboard', description: 把闲置大写锁定键改造为第五修饰键的键盘效率方案 } }
         - { identifier: proj-acdat, parent: project, name: ACDAT, url: 'https://github.com/pgsty/acdat', weight: 90, params: { icon: 'fa-solid fa-bolt', description: 基于双数组 AC 自动机的 PostgreSQL 高速多模式匹配扩展 } }
@@ -310,13 +310,13 @@ languages:
           params: { icon: 'fa-solid fa-globe' }
         - { identifier: site-pgcenter, parent: sites, name: pg.center, url: 'https://pg.center/zh', weight: 10, params: { icon: 'fa-solid fa-sitemap', description: 串联 PostgreSQL 各大版本双语手册、参数与扩展的知识图谱 } }
         - { identifier: site-pgsqlcc, parent: sites, name: pgsql.cc, url: 'https://pgsql.cc', weight: 20, params: { icon: 'fa-solid fa-file-lines', description: Pigsty 团队维护的 PostgreSQL 中文社区门户与技术资料库 } }
-        - { identifier: site-pgext, parent: sites, name: pgext.cloud, url: 'https://pgext.cloud/zh', weight: 30, params: { icon: 'fa-solid fa-puzzle-piece', description: 2200+ PostgreSQL 扩展目录索引与 570+ 预编译包构建矩阵 } }
+        - { identifier: site-pgext, parent: sites, name: pgext.cloud, url: 'https://pgext.cloud/zh', weight: 30, params: { icon: 'fa-solid fa-puzzle-piece', description: 2,950+ PostgreSQL 扩展目录索引与 630+ 预编译包构建矩阵 } }
         - { identifier: site-vonng, parent: sites, name: vonng.com, url: '/', weight: 40, params: { icon: 'fa-solid fa-compass', description: 冯若航个人网站与技术专栏：数据库、下云、PG 与 AI } }
         - { identifier: site-pigsty, parent: sites, name: pigsty, url: 'https://pigsty.cc', weight: 50, params: { icon: 'fa-solid fa-server', description: 开箱即用的开源企业级 PostgreSQL RDS 发行版中文文档站 } }
         - { identifier: site-pgsty, parent: sites, name: pgsty.com, url: 'https://pgsty.com/zh', weight: 60, params: { icon: 'fa-solid fa-building', description: Pigsty 背后的开源工作室与企业级 PostgreSQL 订阅支持服务 } }
         - { identifier: site-docpgcenter, parent: sites, name: doc.pg.center, url: 'https://doc.pg.center/zh/', weight: 70, params: { icon: 'fa-solid fa-language', description: Patroni、pgBackRest、PgBouncer、etcd、HAProxy 八语种手册 } }
         - { identifier: site-demo, parent: sites, name: demo.pigsty.io, url: 'https://demo.pigsty.io/', weight: 80, params: { icon: 'fa-solid fa-chart-line', description: 持续运行的 Pigsty 实时演示集群与全套 Grafana 监控大盘 } }
-        - { identifier: site-oinkcase, parent: sites, name: OINK 样例站点库, url: 'https://oink.pgsty.com/zh/case/', weight: 90, params: { icon: 'fa-solid fa-palette', description: 浏览基于 OINK 主题打造的 15 个生产级文档、门户与书籍站点 } }
+        - { identifier: site-oinkcase, parent: sites, name: OINK 样例站点库, url: 'https://oink.pgsty.com/zh/case/', weight: 90, params: { icon: 'fa-solid fa-palette', description: 浏览基于 OINK 主题打造的 80+ 生产级文档、门户与书籍站点 } }
 
         # 6. 关于 (About)
         - { identifier: about, name: 关于, pageRef: /about, weight: 60, params: { icon: 'fa-solid fa-circle-user' } }
@@ -363,7 +363,7 @@ languages:
         - { identifier: proj-oink, parent: project, name: OINK, url: 'https://oink.pgsty.com', weight: 30, params: { icon: 'fa-solid fa-palette', description: 'Local-first Hugo theme for engineering docs and technical blogs' } }
         - { identifier: proj-pig, parent: project, name: PIG, url: 'https://pig.pgsty.com', weight: 40, params: { icon: 'fa-solid fa-box-open', description: 'One command, any PostgreSQL extension across EL, Debian & Ubuntu' } }
         - { identifier: proj-sow, parent: project, name: SOW, url: 'https://sow.pgsty.com', weight: 50, params: { icon: 'fa-solid fa-warehouse', description: 'Store once, serve everywhere — APT and YUM repository manager' } }
-        - { identifier: proj-exp, parent: project, name: pg_exporter, url: 'https://exp.pgsty.com', weight: 60, params: { icon: 'fa-solid fa-gauge-high', description: 'Declarative Prometheus exporter for PostgreSQL with 600+ metrics' } }
+        - { identifier: proj-exp, parent: project, name: pg_exporter, url: 'https://exp.pgsty.com', weight: 60, params: { icon: 'fa-solid fa-gauge-high', description: 'Declarative Prometheus exporter for PostgreSQL with 460 metrics' } }
         - { identifier: proj-barn, parent: project, name: Barn, url: 'https://barn.pgsty.com/', weight: 70, params: { icon: 'fa-solid fa-tractor', description: 'Local Linux labs and native macOS VMs from one YAML inventory' } }
         - { identifier: proj-caps, parent: project, name: Capslock, url: 'https://github.com/Vonng/Capslock', weight: 80, params: { icon: 'fa-solid fa-keyboard', description: 'Turn the forgotten CapsLock key into a fifth modifier (Hyper)' } }
         - { identifier: proj-acdat, parent: project, name: ACDAT, url: 'https://github.com/pgsty/acdat', weight: 90, params: { icon: 'fa-solid fa-bolt', description: 'Aho-Corasick Double-Array Trie extension for PostgreSQL in C11' } }
@@ -408,13 +408,13 @@ languages:
           params: { icon: 'fa-solid fa-globe' }
         - { identifier: site-pgcenter, parent: sites, name: pg.center, url: 'https://pg.center', weight: 10, params: { icon: 'fa-solid fa-sitemap', description: 'PostgreSQL manuals, parameters, and extension knowledge across versions' } }
         - { identifier: site-pgsqlcc, parent: sites, name: pgsql.cc, url: 'https://pgsql.cc', weight: 20, params: { icon: 'fa-solid fa-file-lines', description: 'Chinese PostgreSQL documentation, news, and tutorial portal' } }
-        - { identifier: site-pgext, parent: sites, name: pgext.cloud, url: 'https://pgext.cloud', weight: 30, params: { icon: 'fa-solid fa-puzzle-piece', description: 'Catalog of 2,200+ PostgreSQL extensions and 570+ binary packages' } }
+        - { identifier: site-pgext, parent: sites, name: pgext.cloud, url: 'https://pgext.cloud', weight: 30, params: { icon: 'fa-solid fa-puzzle-piece', description: 'Catalog of 2,950+ PostgreSQL extensions and 630+ binary packages' } }
         - { identifier: site-vonng, parent: sites, name: vonng.com, url: '/en/', weight: 40, params: { icon: 'fa-solid fa-compass', description: 'Ruohang Feng’s blog and essays on PostgreSQL, cloud-exit, and AI' } }
         - { identifier: site-pigsty, parent: sites, name: pigsty, url: 'https://pigsty.io', weight: 50, params: { icon: 'fa-solid fa-server', description: 'Battery-included open-source PostgreSQL RDS distribution portal' } }
         - { identifier: site-pgsty, parent: sites, name: pgsty.com, url: 'https://pgsty.com', weight: 60, params: { icon: 'fa-solid fa-building', description: 'The open-source studio and enterprise support behind Pigsty' } }
         - { identifier: site-docpgcenter, parent: sites, name: doc.pg.center, url: 'https://doc.pg.center/', weight: 70, params: { icon: 'fa-solid fa-language', description: '8-language manuals for Patroni, pgBackRest, PgBouncer, etcd & HAProxy' } }
         - { identifier: site-demo, parent: sites, name: demo.pigsty.io, url: 'https://demo.pigsty.io/', weight: 80, params: { icon: 'fa-solid fa-chart-line', description: 'Live Pigsty deployment with interactive Grafana observability dashboards' } }
-        - { identifier: site-oinkcase, parent: sites, name: OINK Showcase (15 Sites), url: 'https://oink.pgsty.com/case/', weight: 90, params: { icon: 'fa-solid fa-palette', description: 'Explore all 15 production documentation, book, and portal showcase sites' } }
+        - { identifier: site-oinkcase, parent: sites, name: OINK Showcase (80+ Sites), url: 'https://oink.pgsty.com/case/', weight: 90, params: { icon: 'fa-solid fa-palette', description: 'Explore 80+ production documentation, book, and portal showcase sites' } }
 
         # 6. About
         - { identifier: about, name: About, pageRef: /about, weight: 60, params: { icon: 'fa-solid fa-circle-user' } }

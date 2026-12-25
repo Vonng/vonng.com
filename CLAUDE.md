@@ -132,25 +132,28 @@ index needs its own key to win its width back. Landing pages ignore
 
 ## Metrics
 
-The three cards under the About page's hero are live numbers, not copy:
-GitHub stars summed over every repo Vonng owns, GitHub followers, and the
-Star History global Top Committer rank. All three come from public sources with
-no credentials:
+The four cards under the About page's hero (and on `/project/`) are live numbers,
+not copy: combined GitHub stars across all public repos owned by `user` (`Vonng`)
+and `org` (`pgsty`) — matching the `pgsty.com/report/` definition (forks
+retained) — GitHub followers, annual public commits, and the Star History global
+Top Committer rank. All four come from public sources with no credentials:
 
-- `data/metrics.yaml` is the **fallback**, plus the `user` the
+- `data/metrics.yaml` is the **fallback**, plus the `user` and `org` the
   numbers are read for. `make metrics` (`bin/update-metrics.py`) refreshes it,
   and `--write` is what actually rewrites the file — without it the script only
   reports the drift. It edits a tracked file, so it is a deliberate step that
   no other target runs for you.
-- `layouts/_partials/metrics.html` fetches the same three sources **at build
+- `layouts/_partials/metrics.html` fetches the same sources **at build
   time** and returns whichever it got, falling back to the file for anything it
-  could not reach. Call it through `partialCached "metrics.html" "github"`; it
-  is the only thing that should call `_partials/fetch.html`, which returns `""`
-  on any failure rather than failing the build. `caches.getresource.maxAge` in
-  `hugo.yaml` keeps a day's builds off the network.
-- The About page's `metrics` items name a number with `metric: stars |
-  followers | rank` and shape it with `format:` — `compact` turns 26912 into
-  `26.9k`, anything else is a printf verb such as `'#%d'`.
+  could not reach (a partial star walk never replaces the combined total). Call
+  it through `partialCached "metrics.html" "github"`; it is the only thing that
+  should call `_partials/fetch.html`, which returns `""` on any failure rather
+  than failing the build. `caches.getresource.maxAge` in `hugo.yaml` keeps a
+  day's builds off the network.
+- The About and Project pages' `metrics` items name a number with `metric:
+  stars | personal_stars | org_stars | followers | commits | rank` and shape it
+  with `format:` — `compact` turns 40083 into `40.1k`, anything else is a printf
+  verb such as `'#%d'`.
 
 So a normal build shows today's numbers, an offline build shows the last ones
 written to `data/metrics.yaml`, and no build ever breaks over a rate limit.

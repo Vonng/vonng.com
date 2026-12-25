@@ -26,7 +26,7 @@ hero:
     - words:
         - { text: '@Vonng' }
   lead: >-
-    [Pigsty](https://pigsty.cc) 作者与 [PGSTY](https://pgsty.com/zh) 创始人，[活跃](https://www.star-history.com/vonng)的[独立开源贡献者](https://gitstar-ranking.com/Vonng)。<br>
+    [Pigsty](https://pigsty.cc) 作者与 [PGSTY](https://pgsty.com/zh) 创始人，[活跃的独立开源贡献者](https://www.star-history.com/vonng/)。<br>
     架构师、DBA、全栈工程师 @ Alibaba、TanTan、Apple。<br>
     PostgreSQL 大法师，数据库老司机，下云布道师，资深驴友，骨灰级玩家。
   note: 本站原创文章以 CC BY 4.0 协议开放，欢迎注明出处转载与引用
@@ -54,21 +54,22 @@ metrics:
     - metric: stars
       format: compact
       label: GitHub Star
-      desc: 个人与组织公开仓库累计获得的星标
-      source: { label: github.com/Vonng, url: 'https://github.com/Vonng' }
+      desc: Vonng 个人与 PGSTY 组织公开仓库累计星标
+      source: { label: pgsty.com/zh/report, url: 'https://pgsty.com/zh/report/#report=github' }
     - metric: followers
       label: GitHub Follower
       desc: 在 GitHub 上关注我的全球开发者
       source: { label: 'github.com/Vonng?tab=followers', url: 'https://github.com/Vonng?tab=followers' }
-    - value: No.585
-      label: GitHub Star Rank
-      desc: 全球开发者个人仓库星标总榜排名
-      source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
+    - metric: commits
+      format: compact
+      label: GitHub 年度提交
+      desc: 全球开发者榜单统计的年度公开提交贡献
+      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
     - metric: rank
       format: '#%d'
       label: GitHub Top Committer
       desc: 全球开发者年度公开提交贡献排名
-      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
+      source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
 
 bio:
   eyebrow: 个人履历
@@ -76,7 +77,7 @@ bio:
   body: |
     我叫**冯若航**，在网上通常被称为 **Vonng**。自 2015 年起持续深耕 PostgreSQL 与基础设施领域 —— 我用数据库，造数据库工具，也写关于数据库的书与文章。
 
-    2018 年我发起了开源项目 [**Pigsty**](https://pigsty.cc)（*PostgreSQL In Great STYle*）：一套本地优先、开箱即用的开源 PostgreSQL RDS 发行版。它将高可用（Patroni）、时间点恢复（pgBackRest）、连接池（PgBouncer）、可观测性栈（[**pg_exporter**](https://exp.pgsty.com) + Grafana/VictoriaMetrics）以及 [**pgext.cloud**](https://pgext.cloud/zh) 收录的 **2200+ 扩展目录与 570+ 预编译扩展包** 整合成一套可自主掌控的数据基础设施，帮助全球上万名开发者与企业在裸金属和虚拟机上跑出云数据库水准的体验，而不必支付昂贵的云溢价。
+    2018 年我发起了开源项目 [**Pigsty**](https://pigsty.cc)（*PostgreSQL In Great STYle*）：一套本地优先、开箱即用的开源 PostgreSQL RDS 发行版。它将高可用（Patroni）、时间点恢复（pgBackRest）、连接池（PgBouncer）、可观测性栈（[**pg_exporter**](https://exp.pgsty.com) + Grafana/VictoriaMetrics）以及 [**pgext.cloud**](https://pgext.cloud/zh) 收录的 **2,950+ 扩展目录与 630+ 预编译扩展包** 整合成一套可自主掌控的数据基础设施，帮助全球上万名开发者与企业在裸金属和虚拟机上跑出云数据库水准的体验，而不必支付昂贵的云溢价。
 
     在创立 [**pgsty.com**](https://pgsty.com/zh) 全职投入开源之前，我曾先后在 **阿里巴巴（Alibaba）**、**探探（TanTan）** 与 **苹果（Apple）** 担任研发工程师、首席 DBA 与基础架构师，亲手设计并管理过数百套核心生产环境 PostgreSQL 集群。
 

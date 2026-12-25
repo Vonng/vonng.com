@@ -13,8 +13,8 @@ zh-cn:
       meta: 开源 PG RDS 发行版 · Apache-2.0
       image: img/works/pigsty.cc.webp
       desc: 开箱即用的 PostgreSQL 数据库发行版，本地优先的开源 RDS 替代方案。
-      detail: '开箱即用的本地优先开源 PostgreSQL RDS 发行版（PostgreSQL In Great STYle）。将 Patroni 金融级高可用、pgBackRest 时间点恢复（PITR）、PgBouncer 连接池、HAProxy 服务发现、VictoriaMetrics + Grafana 可观测性栈，以及 570+ 预编译扩展整合成一套声明式数据基础设施，帮助团队在自有裸金属或云主机上跑出超越云数据库的体验。'
-      tags: [Ansible, PostgreSQL 14–19, 570+ 预编译扩展, HA + PITR + 监控]
+      detail: '开箱即用的本地优先开源 PostgreSQL RDS 发行版（PostgreSQL In Great STYle）。将 Patroni 金融级高可用、pgBackRest 时间点恢复（PITR）、PgBouncer 连接池、HAProxy 服务发现、VictoriaMetrics + Grafana 可观测性栈，以及 630+ 预编译扩展整合成一套声明式数据基础设施，帮助团队在自有裸金属或云主机上跑出超越云数据库的体验。'
+      tags: [Ansible, PostgreSQL 14–19, 630+ 预编译扩展, HA + PITR + 监控]
       url: 'https://pigsty.cc'
       external: true
       links:
@@ -38,20 +38,20 @@ zh-cn:
       meta: Hugo 工程文档主题 · Apache-2.0
       image: img/works/oink.pgsty.com.webp
       desc: 本地优先、零运行时外部依赖的 Hugo 工程文档与博客主题，也是本站与十余个文档站的底座。
-      detail: '基于 Hugo Extended 构建的本地优先、零外部运行时依赖工程文档与技术出版主题。同一套主题外壳原生覆盖文档（Docs）、博客（Blog）、长篇书籍（Book）、落地页（Landing）、画廊（Expo）与 OpenAPI 参考六种内容形态，内置 Paper/Slate/Ink/Terminal 四套视觉预设、21 个按需加载组件与中英混合全文检索，无需 Node.js 工具链即可一条命令完成构建。'
-      tags: [Hugo 0.168+, 6 种内容外壳, 21 个原生组件, 零 npm 依赖]
+      detail: '基于 Hugo Extended 构建的本地优先、零外部运行时依赖工程文档与技术出版主题。同一套主题外壳原生覆盖文档（Docs）、博客（Blog）、长篇书籍（Book）、落地页（Landing）、画廊（Expo）与 OpenAPI 参考六种内容形态，内置 Paper/Slate/GitHub/Ink/News/Terminal 六套视觉预设、27 个按需加载组件与中英混合全文检索，无需 Node.js 工具链即可一条命令完成构建。'
+      tags: [Hugo 0.170+, 6 种内容外壳, 27 个原生组件, 零 npm 依赖]
       url: 'https://oink.pgsty.com'
       external: true
       links:
         - { label: 主题官网, url: 'https://oink.pgsty.com/zh/', icon: fa-solid fa-globe, external: true }
-        - { label: 15 个样板案例, url: 'https://oink.pgsty.com/zh/case/', icon: fa-solid fa-layer-group, external: true }
+        - { label: 80+ 样板案例, url: 'https://oink.pgsty.com/zh/case/', icon: fa-solid fa-layer-group, external: true }
         - { label: GitHub, url: 'https://github.com/pgsty/oink', icon: fa-brands fa-github, external: true }
     - title: PIG
       meta: PG 扩展与包管理器 · Apache-2.0
       image: img/works/pig.pgsty.com.webp
       desc: 一条命令安装任意 PostgreSQL 扩展，全面覆盖 EL、Debian 与 Ubuntu 发行版。
-      detail: '用 Go 编写的 PostgreSQL 命令行软件包与扩展管理器。对接系统原生 DNF/YUM 与 APT 包管理器以及 pgext.cloud 扩展目录，一条命令即可在 EL 8/9/10、Debian 12/13、Ubuntu 22.04/24.04（x86_64 与 ARM64）上完成软件源配置、PostgreSQL 内核安装与 570+ 预编译扩展的检索、安装、升级与源码构建。'
-      tags: [Go CLI, 570+ 扩展包, EL / Debian / Ubuntu, x86_64 & ARM64]
+      detail: '用 Go 编写的 PostgreSQL 命令行软件包与扩展管理器。对接系统原生 DNF/YUM 与 APT 包管理器以及 pgext.cloud 扩展目录，一条命令即可在 EL 8/9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04（x86_64 与 ARM64）上完成软件源配置、PostgreSQL 内核安装与 630+ 预编译扩展的检索、安装、升级与源码构建。'
+      tags: [Go CLI, 630+ 扩展包, EL / Debian / Ubuntu, x86_64 & ARM64]
       url: 'https://pig.pgsty.com'
       external: true
       links:
@@ -73,9 +73,9 @@ zh-cn:
     - title: pg_exporter
       meta: 可观测性与指标采集 · Apache-2.0
       image: img/works/exp.pgsty.com.webp
-      desc: 用 SQL 表达的 PostgreSQL 可观测性，内置 600+ 指标的声明式 Prometheus 采集器。
-      detail: '面向 PostgreSQL 与 PgBouncer 的声明式 Prometheus 指标导出器。所有采集逻辑均通过结构化 YAML 与 SQL 定义，无需重新编译即可按服务器版本（PG 10–19）与已安装扩展自动启用或裁剪采集分支，内置 600+ 生产级可观测性指标、超时熔断、缓存控制与健康探针，是 Pigsty 监控体系的核心采集引擎。'
-      tags: [Go, Prometheus Exporter, 600+ 声明式指标, PostgreSQL & PgBouncer]
+      desc: 用 SQL 表达的 PostgreSQL 可观测性，内置 460 项指标定义的声明式 Prometheus 采集器。
+      detail: '面向 PostgreSQL 与 PgBouncer 的声明式 Prometheus 指标导出器。所有采集逻辑均通过结构化 YAML 与 SQL 定义，无需重新编译即可按服务器版本（PG 10–19）与已安装扩展自动启用或裁剪采集分支，内置 460 项生产级可观测性指标定义、超时熔断、缓存控制与健康探针，是 Pigsty 监控体系的核心采集引擎。'
+      tags: [Go, Prometheus Exporter, 460 声明式指标, PostgreSQL & PgBouncer]
       url: 'https://exp.pgsty.com'
       external: true
       links:
@@ -326,7 +326,7 @@ zh-cn:
       image: img/works/ddia.vonng.com.webp
       desc: '分布式系统与数据工程领域的殿堂级圣经，完整收录第一版与全新第二版中英繁多语种译本。'
       detail: 'Martin Kleppmann 与 Chris Riccomini 合著的分布式与数据系统必读经典《Designing Data-Intensive Applications》。本站完整收录第一版（12 章）与大幅重构的第二版（14 章及配套研读笔记），提供简体中文、繁体中文与英文对照阅读，涵盖数据模型、存储引擎（LSM-Tree / B-Tree）、列存压缩、复制、分区、分布式事务、共识算法、批流处理与数据工程伦理。'
-      tags: [第一版 & 第二版全集, 简 / 繁 / 英三语, 130+ 编号图表与交叉引用, GitHub 20k+ Stars]
+      tags: [第一版 & 第二版全集, 简 / 繁 / 英三语, 130+ 编号图表与交叉引用, GitHub 24k+ Stars]
       url: 'https://ddia.vonng.com'
       external: true
       links:
@@ -544,7 +544,7 @@ zh-cn:
     - title: pgext.cloud
       meta: PostgreSQL 扩展云与目录
       image: img/works/ext.pgsty.com.webp
-      desc: 收录 2200+ PostgreSQL 扩展的索引、分类目录与元数据，以及 570+ 预编译包在 16 个系统上的构建矩阵。
+      desc: 收录 2,950+ PostgreSQL 扩展的索引、分类目录与元数据，以及 630+ 预编译包在 16 个系统上的构建矩阵。
       url: 'https://pgext.cloud/zh'
       external: true
     - title: vonng.com
@@ -556,7 +556,7 @@ zh-cn:
     - title: pigsty
       meta: 开源 PostgreSQL RDS 发行版
       image: img/works/pigsty.cc.webp
-      desc: 开箱即用、本地优先的开源 PostgreSQL 数据库发行版中文官网，集成高可用、PITR、监控与 470+ 扩展生态。
+      desc: 开箱即用、本地优先的开源 PostgreSQL 数据库发行版中文官网，集成高可用、PITR、监控与 630+ 扩展生态。
       url: 'https://pigsty.cc'
       external: true
     - title: pgsty.com
@@ -595,9 +595,9 @@ zh-cn:
     - title: pgext.cloud
       meta: PostgreSQL 扩展云与二进制包目录
       image: img/works/ext.pgsty.com.webp
-      desc: 收录 2200+ PostgreSQL 扩展的索引、分类目录与元数据，以及 570+ 预编译包在 16 个系统上的构建矩阵。
-      detail: '全球最完整的 PostgreSQL 扩展生态注册表与二进制构建矩阵站点（同时绑定 ext.pgsty.com）。按 16 大功能领域（时序、向量、地理空间、全文检索、列存 OLAP、外部数据包装器等）索引了 2,240+ 个扩展的源码、许可证与依赖关系，并实时呈现其中 570+ 个扩展在 PG 14–19 × 16 个 Linux 发行版平台上的 RPM/DEB 打包可用性。'
-      tags: [2240+ 扩展目录, 570+ 预编译包, 16 个 Linux 平台, OINK 数据集案例]
+      desc: 收录 2,950+ PostgreSQL 扩展的索引、分类目录与元数据，以及 630+ 预编译包在 16 个系统上的构建矩阵。
+      detail: '全球最完整的 PostgreSQL 扩展生态注册表与二进制构建矩阵站点（同时绑定 ext.pgsty.com）。按 16 大功能领域（时序、向量、地理空间、全文检索、列存 OLAP、外部数据包装器等）索引了 2,950+ 个扩展的源码、许可证与依赖关系，并实时呈现其中 630+ 个扩展在 PG 15–19 × 16 个 Linux 发行版平台上的 RPM/DEB 打包可用性。'
+      tags: [2950+ 扩展目录, 630+ 预编译包, 16 个 Linux 平台, OINK 数据集案例]
       url: 'https://pgext.cloud/zh'
       external: true
       links:
@@ -620,8 +620,8 @@ zh-cn:
       meta: 老冯云数 · 冯若航个人网站与技术专栏
       image: img/works/vonng.com.webp
       desc: 冯若航（@Vonng）的个人网站与长青技术专栏，记录数据库、下云自建、PostgreSQL 内核与 AI Agent 实践。
-      detail: '你当前正在浏览的站点（同步镜像于 blog.vonng.com）。始建于 2018 年，采用 OINK 主题构建中英双语技术专栏，下设《数据库老司机》、《云计算泥石流》、《PostgreSQL 大法师》、《AI 探路者》、《Pigsty 发行版》、《行万里路》与《人生旅途》等长青栏目，收录 340+ 篇原创长文与深度译介。'
-      tags: [中英双语博客, 340+ 篇深度长文, 6 大主题专栏, 全站独立 RSS]
+      detail: '你当前正在浏览的站点（同步镜像于 blog.vonng.com）。始建于 2018 年，采用 OINK 主题构建中英双语技术专栏，下设《数据库老司机》、《云计算泥石流》、《PostgreSQL 大法师》、《AI 探路者》、《Pigsty 发行版》、《行万里路》与《人生旅途》等长青栏目，收录 650+ 篇原创长文与深度译介。'
+      tags: [中英双语博客, 650+ 篇深度长文, 7 大主题专栏, 全站独立 RSS]
       url: 'https://vonng.com'
       external: true
       links:
@@ -646,7 +646,7 @@ zh-cn:
     - title: pigsty.cc
       meta: Pigsty 开源 PostgreSQL RDS 发行版中文官网
       image: img/works/pigsty.cc.webp
-      desc: 开箱即用、本地优先的开源 PostgreSQL 数据库发行版中文官网，集成高可用、PITR、监控与 470+ 扩展生态。
+      desc: 开箱即用、本地优先的开源 PostgreSQL 数据库发行版中文官网，集成高可用、PITR、监控与 630+ 扩展生态。
       detail: '面向中文用户的独立部署大型产品文档与社区主站。包含 1,400+ 页结构化中文运维文档、架构设计指南、参数参考、扩展目录、监控仪表盘图鉴与历次版本发布归档，是 OINK 主题处理超大规模单语工程文档树的代表性生产站点。'
       tags: [1400+ 页中文文档, 架构与运维手册, 监控大盘图鉴, OINK 大型站案例]
       url: 'https://pigsty.cc'
@@ -704,16 +704,16 @@ zh-cn:
         - { label: 英文文档站, url: 'https://silo.pgsty.com/', icon: fa-solid fa-earth-americas, external: true }
         - { label: OINK 案例, url: 'https://oink.pgsty.com/zh/case/silo/', icon: fa-solid fa-palette, external: true }
     - title: oink.pgsty.com
-      meta: OINK 主题官网 · 21 个组件画廊与 15 个生产样板
+      meta: OINK 主题官网 · 27 个组件画廊与 80+ 生产样板
       image: img/works/oink.pgsty.com.webp
-      desc: 本地优先、零外部依赖的 Hugo 工程文档与博客主题官网，收录 21 个交互式组件示例与 15 个生产级案例。
-      detail: '驱动本页所有站点的 OINK Hugo 主题官方参考主站。将快速上手指南、设计契约、6 种内容形态演示（Docs、Blog、Book、Landing、Expo、OpenAPI）、21 个实时渲染组件画廊以及 15 个生产级案例库集中在同一仓库中，所有文档示例均直接参与构建回归测试。'
-      tags: [主题官方主站, 21 个实时组件画廊, 15 个生产案例剖析, 中英双语]
+      desc: 本地优先、零外部依赖的 Hugo 工程文档与博客主题官网，收录 27 个交互式组件示例与 80+ 生产级案例。
+      detail: '驱动本页所有站点的 OINK Hugo 主题官方参考主站。将快速上手指南、设计契约、6 种内容形态演示（Docs、Blog、Book、Landing、Expo、OpenAPI）、27 个实时渲染组件画廊以及 80+ 生产级案例库集中在同一仓库中，所有文档示例均直接参与构建回归测试。'
+      tags: [主题官方主站, 27 个实时组件画廊, 80+ 生产案例剖析, 中英双语]
       url: 'https://oink.pgsty.com/zh/'
       external: true
       links:
         - { label: 中文主站, url: 'https://oink.pgsty.com/zh/', icon: fa-solid fa-globe, external: true }
-        - { label: 15 个案例库, url: 'https://oink.pgsty.com/zh/case/', icon: fa-solid fa-layer-group, external: true }
+        - { label: 80+ 案例库, url: 'https://oink.pgsty.com/zh/case/', icon: fa-solid fa-layer-group, external: true }
         - { label: 组件参考, url: 'https://oink.pgsty.com/zh/docs/components/', icon: fa-solid fa-cubes, external: true }
     - title: pig.pgsty.com
       meta: PIG 扩展包管理器官网 · CLI 工具手册与博客
@@ -740,11 +740,11 @@ zh-cn:
         - { label: 英文站点, url: 'https://sow.pgsty.com/', icon: fa-solid fa-earth-americas, external: true }
         - { label: OINK 案例, url: 'https://oink.pgsty.com/zh/case/sow/', icon: fa-solid fa-palette, external: true }
     - title: exp.pgsty.com
-      meta: pg_exporter 指标采集器官网 · 600+ 指标目录
+      meta: pg_exporter 指标采集器官网 · 460 项指标目录
       image: img/works/exp.pgsty.com.webp
-      desc: 面向 PostgreSQL 与 PgBouncer 的 Prometheus 指标导出器双语文档站，结合生成导航与结构化指标目录。
-      detail: 'PostgreSQL 与 PgBouncer 指标采集器 pg_exporter 的官方双语文档站。除了配置手册、采集器编写指南与 37 篇版本发布博客外，站点还通过结构化数据生成了涵盖 600+ 监控指标的完整参考目录，方便运维人员按采集器模块快速检索指标含义与 SQL 定义。'
-      tags: [600+ 指标参考目录, 自动生成导航, 37 篇发布归档, OINK 案例]
+      desc: 面向 PostgreSQL 与 PgBouncer 的 Prometheus 指标导出器双语文档站，结合生成导航与结构化 460 项指标目录。
+      detail: 'PostgreSQL 与 PgBouncer 指标采集器 pg_exporter 的官方双语文档站。除了配置手册、采集器编写指南与 38 篇版本发布博客外，站点还通过结构化数据生成了涵盖 460 项监控指标定义的完整参考目录，方便运维人员按采集器模块快速检索指标含义与 SQL 定义。'
+      tags: [460 项指标参考目录, 自动生成导航, 38 篇发布归档, OINK 案例]
       url: 'https://exp.pgsty.com'
       external: true
       links:
@@ -926,8 +926,8 @@ en:
       meta: FOSS PostgreSQL RDS · Apache-2.0
       image: img/works/pigsty.io.webp
       desc: A battery-included PostgreSQL distribution — the local-first, free and open-source RDS alternative.
-      detail: 'A battery-included, local-first open-source PostgreSQL RDS distribution (PostgreSQL In Great STYle). It integrates financial-grade high availability (Patroni), point-in-time recovery (pgBackRest), connection pooling (PgBouncer), service discovery (HAProxy), full-stack observability (pg_exporter + VictoriaMetrics + Grafana), and 570+ pre-packaged extensions into a self-hosted data platform on bare metal or VMs.'
-      tags: [Ansible, PostgreSQL 14–19, 570+ Extensions, HA + PITR + Monitoring]
+      detail: 'A battery-included, local-first open-source PostgreSQL RDS distribution (PostgreSQL In Great STYle). It integrates financial-grade high availability (Patroni), point-in-time recovery (pgBackRest), connection pooling (PgBouncer), service discovery (HAProxy), full-stack observability (pg_exporter + VictoriaMetrics + Grafana), and 630+ pre-packaged extensions into a self-hosted data platform on bare metal or VMs.'
+      tags: [Ansible, PostgreSQL 14–19, 630+ Extensions, HA + PITR + Monitoring]
       url: 'https://pigsty.io'
       external: true
       links:
@@ -951,20 +951,20 @@ en:
       meta: Hugo Documentation Theme · Apache-2.0
       image: img/works/oink.pgsty.com.webp
       desc: A local-first, zero-external-dependency Hugo theme for engineering documentation, books, and technical blogs.
-      detail: 'A local-first, zero-runtime-external-dependency Hugo Extended theme built for engineering documentation, multi-volume books, and technical blogs. A single unified shell powers six content models (Docs, Blog, Book, Landing, Expo, OpenAPI), four visual presets (Paper, Slate, Ink, Terminal), 21 on-demand components, and offline CJK/Latin search — with one `hugo` command and no Node.js toolchain.'
-      tags: [Hugo 0.168+, 6 Content Shells, 21 Native Components, Zero npm Toolchain]
+      detail: 'A local-first, zero-runtime-external-dependency Hugo Extended theme built for engineering documentation, multi-volume books, and technical blogs. A single unified shell powers six content models (Docs, Blog, Book, Landing, Expo, OpenAPI), six visual presets (Paper, Slate, GitHub, Ink, News, Terminal), 27 on-demand components, and offline CJK/Latin search — with one `hugo` command and no Node.js toolchain.'
+      tags: [Hugo 0.170+, 6 Content Shells, 27 Native Components, Zero npm Toolchain]
       url: 'https://oink.pgsty.com'
       external: true
       links:
         - { label: Official Site, url: 'https://oink.pgsty.com/', icon: fa-solid fa-globe, external: true }
-        - { label: 15 Showcase Cases, url: 'https://oink.pgsty.com/case/', icon: fa-solid fa-layer-group, external: true }
+        - { label: 80+ Showcase Cases, url: 'https://oink.pgsty.com/case/', icon: fa-solid fa-layer-group, external: true }
         - { label: GitHub, url: 'https://github.com/pgsty/oink', icon: fa-brands fa-github, external: true }
     - title: PIG
       meta: Postgres Package Manager · Apache-2.0
       image: img/works/pig.pgsty.com.webp
       desc: One command, any PostgreSQL extension — native RPM and DEB package management across EL, Debian, and Ubuntu.
-      detail: 'A Go command-line package manager for PostgreSQL and its extension ecosystem. Paired with the pgext.cloud catalog and native DNF/YUM and APT repositories, PIG lets engineers configure upstream repos, install PostgreSQL 14–19, and discover, install, upgrade, or build 570+ extensions with a single command across EL 8/9/10, Debian 12/13, and Ubuntu 22.04/24.04 (x86_64 & ARM64).'
-      tags: [Go CLI, 570+ Extension Packages, EL / Debian / Ubuntu, x86_64 & ARM64]
+      detail: 'A Go command-line package manager for PostgreSQL and its extension ecosystem. Paired with the pgext.cloud catalog and native DNF/YUM and APT repositories, PIG lets engineers configure upstream repos, install PostgreSQL 15–19, and discover, install, upgrade, or build 630+ extensions with a single command across EL 8/9/10, Debian 12/13, and Ubuntu 22.04/24.04/26.04 (x86_64 & ARM64).'
+      tags: [Go CLI, 630+ Extension Packages, EL / Debian / Ubuntu, x86_64 & ARM64]
       url: 'https://pig.pgsty.com'
       external: true
       links:
@@ -986,9 +986,9 @@ en:
     - title: pg_exporter
       meta: Observability & Metrics · Apache-2.0
       image: img/works/exp.pgsty.com.webp
-      desc: PostgreSQL observability expressed in SQL — 600+ metrics via declarative YAML collectors for Prometheus.
-      detail: 'A declarative Prometheus metrics exporter for PostgreSQL and PgBouncer. Every collector is defined in structured YAML and SQL with automatic server-version (PG 10–19) and extension gating, fine-grained query timeouts, caching, and health probes — exposing 600+ production observability metrics without recompiling a single line of Go.'
-      tags: [Go, Prometheus Exporter, 600+ Declarative Metrics, PostgreSQL & PgBouncer]
+      desc: PostgreSQL observability expressed in SQL — 460 metric definitions via declarative YAML collectors for Prometheus.
+      detail: 'A declarative Prometheus metrics exporter for PostgreSQL and PgBouncer. Every collector is defined in structured YAML and SQL with automatic server-version (PG 10–19) and extension gating, fine-grained query timeouts, caching, and health probes — exposing 460 production observability metric definitions without recompiling a single line of Go.'
+      tags: [Go, Prometheus Exporter, 460 Declarative Metrics, PostgreSQL & PgBouncer]
       url: 'https://exp.pgsty.com'
       external: true
       links:
@@ -1239,7 +1239,7 @@ en:
       image: img/works/ddia.vonng.com.webp
       desc: 'The definitive distributed systems and data engineering classic, published with Simplified Chinese, Traditional Chinese, and English editions.'
       detail: 'Chinese translation of Martin Kleppmann and Chris Riccomini’s landmark book Designing Data-Intensive Applications. Hosts both the 1st Edition (12 chapters) and the substantially rewritten 2nd Edition (14 chapters plus reading notes) across Simplified Chinese, Traditional Chinese, and English — covering storage engines, replication, sharding, consensus, and stream processing.'
-      tags: [1st & 2nd Editions, Simplified / Traditional / EN, 130+ Numbered Figures, 20k+ GitHub Stars]
+      tags: [1st & 2nd Editions, Simplified / Traditional / EN, 130+ Numbered Figures, 24k+ GitHub Stars]
       url: 'https://ddia.vonng.com'
       external: true
       links:
@@ -1457,7 +1457,7 @@ en:
     - title: pgext.cloud
       meta: Extension Catalog & Binary Repo
       image: img/works/ext.pgsty.com.webp
-      desc: An index, catalog, and metadata registry for 2,200+ PostgreSQL extensions, with binary packages and build matrices for 570+ of them.
+      desc: An index, catalog, and metadata registry for 2,950+ PostgreSQL extensions, with binary packages and build matrices for 630+ of them.
       url: 'https://pgext.cloud'
       external: true
     - title: vonng.com
@@ -1508,9 +1508,9 @@ en:
     - title: pgext.cloud
       meta: PostgreSQL Extension Catalog & Binary Build Matrix
       image: img/works/ext.pgsty.com.webp
-      desc: An index, catalog, and metadata registry for 2,200+ PostgreSQL extensions, with binary packages and build matrices for 570+ of them.
-      detail: 'The comprehensive PostgreSQL extension registry and binary packaging matrix (also served at ext.pgsty.com). Indexes 2,240+ extensions across 16 functional categories with source links, licenses, and dependencies, while tracking live RPM/DEB availability for 570+ packaged extensions across PG 14–19 and 16 Linux distributions.'
-      tags: [2,240+ Extensions, 570+ Binary Packages, 16 Linux Distros, OINK Dataset Case]
+      desc: An index, catalog, and metadata registry for 2,950+ PostgreSQL extensions, with binary packages and build matrices for 630+ of them.
+      detail: 'The comprehensive PostgreSQL extension registry and binary packaging matrix (also served at ext.pgsty.com). Indexes 2,950+ extensions across 16 functional categories with source links, licenses, and dependencies, while tracking live RPM/DEB availability for 630+ packaged extensions across PG 15–19 and 16 Linux distributions.'
+      tags: [2,950+ Extensions, 630+ Binary Packages, 16 Linux Distros, OINK Dataset Case]
       url: 'https://pgext.cloud'
       external: true
       links:
@@ -1533,8 +1533,8 @@ en:
       meta: Vonng’s Blog · Bilingual Engineering Columns
       image: img/works/vonng.com.webp
       desc: Ruohang Feng’s personal website and long-form engineering columns on databases, cloud repatriation, PostgreSQL internals, and AI agents.
-      detail: 'The site you are currently reading (mirrored at blog.vonng.com). Established in 2018 and built on OINK, it publishes 340+ bilingual long-form essays across six thematic columns: Database Guru, Cloud-Exiter, PostgreSQL Mage, AI Agent Explorer, Pigsty Releases, Travel Notes, and Miscellaneous.'
-      tags: [Bilingual Blog, 340+ Long-Form Essays, 6 Thematic Columns, Dedicated RSS Feeds]
+      detail: 'The site you are currently reading (mirrored at blog.vonng.com). Established in 2018 and built on OINK, it publishes 650+ bilingual long-form essays across seven thematic columns: Database Guru, Cloud-Exiter, PostgreSQL Mage, AI Agent Explorer, Pigsty Releases, Travel Notes, and Miscellaneous.'
+      tags: [Bilingual Blog, 650+ Long-Form Essays, 7 Thematic Columns, Dedicated RSS Feeds]
       url: 'https://vonng.com/en'
       external: true
       links:
@@ -1617,16 +1617,16 @@ en:
         - { label: Chinese Docs, url: 'https://silo.pgsty.com/zh/', icon: fa-solid fa-globe, external: true }
         - { label: OINK Case, url: 'https://oink.pgsty.com/case/silo/', icon: fa-solid fa-palette, external: true }
     - title: oink.pgsty.com
-      meta: OINK Theme Reference Site · 21 Components & 15 Showcases
+      meta: OINK Theme Reference Site · 27 Components & 80+ Showcases
       image: img/works/oink.pgsty.com.webp
-      desc: Official portal for the local-first OINK Hugo theme, featuring 21 live component demos and 15 production showcase sites.
-      detail: 'The full reference site for the OINK Hugo theme that powers every site on this page. Combines public documentation, live interactive examples for all 21 components, design contracts, six content shells (Docs, Blog, Book, Landing, Expo, OpenAPI), and 15 production case studies.'
-      tags: [Theme Reference Hub, 21 Live Component Demos, 15 Case Studies, Bilingual EN / ZH]
+      desc: Official portal for the local-first OINK Hugo theme, featuring 27 live component demos and 80+ production showcase sites.
+      detail: 'The full reference site for the OINK Hugo theme that powers every site on this page. Combines public documentation, live interactive examples for all 27 components, design contracts, six content shells (Docs, Blog, Book, Landing, Expo, OpenAPI), and 80+ production case studies.'
+      tags: [Theme Reference Hub, 27 Live Component Demos, 80+ Case Studies, Bilingual EN / ZH]
       url: 'https://oink.pgsty.com'
       external: true
       links:
         - { label: Official Site, url: 'https://oink.pgsty.com/', icon: fa-solid fa-earth-americas, external: true }
-        - { label: 15 Case Studies, url: 'https://oink.pgsty.com/case/', icon: fa-solid fa-layer-group, external: true }
+        - { label: 80+ Case Studies, url: 'https://oink.pgsty.com/case/', icon: fa-solid fa-layer-group, external: true }
         - { label: Component Catalog, url: 'https://oink.pgsty.com/docs/components/', icon: fa-solid fa-cubes, external: true }
     - title: pig.pgsty.com
       meta: PIG Extension Manager Portal · CLI Manual & Blog
@@ -1653,11 +1653,11 @@ en:
         - { label: Chinese Site, url: 'https://sow.pgsty.com/zh/', icon: fa-solid fa-globe, external: true }
         - { label: OINK Case, url: 'https://oink.pgsty.com/case/sow/', icon: fa-solid fa-palette, external: true }
     - title: exp.pgsty.com
-      meta: pg_exporter Documentation · 600+ Metrics Catalog
+      meta: pg_exporter Documentation · 460 Metrics Catalog
       image: img/works/exp.pgsty.com.webp
-      desc: Bilingual documentation portal for pg_exporter, combining generated navigation with a structured 600+ metric catalog.
-      detail: 'Official bilingual manual for the pg_exporter Prometheus exporter. Combines configuration guides and 37 release posts with a generated reference catalog detailing 600+ PostgreSQL and PgBouncer metrics.'
-      tags: [600+ Metrics Catalog, Generated Navigation, 37 Release Posts, OINK Case]
+      desc: Bilingual documentation portal for pg_exporter, combining generated navigation with a structured 460-metric catalog.
+      detail: 'Official bilingual manual for the pg_exporter Prometheus exporter. Combines configuration guides and 38 release posts with a generated reference catalog detailing 460 PostgreSQL and PgBouncer metric definitions.'
+      tags: [460 Metrics Catalog, Generated Navigation, 38 Release Posts, OINK Case]
       url: 'https://exp.pgsty.com'
       external: true
       links:

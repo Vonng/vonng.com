@@ -32,21 +32,22 @@ zh-cn:
       - metric: stars
         format: compact
         label: GitHub Star
-        desc: 个人与组织公开仓库累计获得的星标
-        source: { label: github.com/Vonng, url: 'https://github.com/Vonng' }
+        desc: Vonng 个人与 PGSTY 组织公开仓库累计星标
+        source: { label: pgsty.com/zh/report, url: 'https://pgsty.com/zh/report/#report=github' }
       - metric: followers
         label: GitHub Follower
         desc: 在 GitHub 上关注我的全球开发者
         source: { label: 'github.com/Vonng?tab=followers', url: 'https://github.com/Vonng?tab=followers' }
-      - value: No.585
-        label: GitHub Star Rank
-        desc: 全球开发者个人仓库星标总榜排名
-        source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
+      - metric: commits
+        format: compact
+        label: GitHub 年度提交
+        desc: 全球开发者榜单统计的年度公开提交贡献
+        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
       - metric: rank
         format: '#%d'
         label: GitHub Top Committer
         desc: 全球开发者年度公开提交贡献排名
-        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
+        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
 
   releases:
     eyebrow: 版本发布
@@ -89,21 +90,22 @@ en:
       - metric: stars
         format: compact
         label: GitHub Stars
-        desc: Stars across my public repositories
-        source: { label: github.com/Vonng, url: 'https://github.com/Vonng' }
+        desc: Combined stars across personal and PGSTY org public repos
+        source: { label: pgsty.com/report, url: 'https://pgsty.com/report/#report=github' }
       - metric: followers
         label: GitHub Followers
         desc: Developers following my work on GitHub
         source: { label: 'github.com/Vonng?tab=followers', url: 'https://github.com/Vonng?tab=followers' }
-      - value: No.585
-        label: GitHub Star Rank
-        desc: Worldwide rank by stars across personal repositories
-        source: { label: gitstar-ranking.com/Vonng, url: 'https://gitstar-ranking.com/Vonng' }
+      - metric: commits
+        format: compact
+        label: GitHub Commits
+        desc: Annual public commit contributions on Star History
+        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
       - metric: rank
         format: '#%d'
         label: GitHub Top Committer
         desc: Worldwide rank by annual public commit contributions
-        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng' }
+        source: { label: star-history.com/vonng, url: 'https://www.star-history.com/vonng/' }
 
   releases:
     eyebrow: Releases

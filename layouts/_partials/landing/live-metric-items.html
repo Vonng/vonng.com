@@ -5,7 +5,7 @@
   {{- with .metric -}}
     {{- $value := index $numbers . -}}
     {{- if not $value -}}
-      {{- errorf "live-metrics: unknown metric %q; data/metrics.yaml has stars, followers and rank" . -}}
+      {{- errorf "live-metrics: unknown metric %q; data/metrics.yaml has stars, personal_stars, org_stars, followers, commits and rank" . -}}
     {{- end -}}
     {{- with $item.format -}}
       {{- if eq . "compact" -}}

@@ -1,50 +1,126 @@
-{{- /* The three GitHub numbers behind the About page, live when the build can
-     reach their sources and from data/metrics.yaml when it cannot.
+{{- /* The GitHub numbers behind the About and Project pages, live when the
+     build can reach their sources and from data/metrics.yaml when it cannot.
 
-     Returns a dict: stars, followers, rank — plus the user they were read for.
-     Call it through partialCached so one build makes at most four requests no
-     matter how many pages ask:
+     Returns a dict: stars, personal_stars, org_stars, followers, commits, rank
+     — plus the user and org they were read for. Call it through partialCached
+     so one build makes at most one set of requests no matter how many pages ask:
 
        {{ $numbers := partialCached "metrics.html" "github" }}
 
      Every source is fetched anonymously and every failure falls through to the
-     value checked into data/metrics.yaml, which `make metrics` refreshes. */ -}}
+     value checked into data/metrics.yaml, which `make metrics` refreshes.
+
+     Star scope matches pgsty.com/report/ (GitHub Star Overview): all public
+     repositories owned by `user` plus all public repositories under `org`
+     (forks retained, people not deduplicated across repos). */ -}}
 {{- $data := index hugo.Data "metrics" -}}
 {{- $user := $data.user -}}
-{{- $stars := $data.stars -}}
-{{- $followers := $data.followers -}}
-{{- $rank := $data.rank -}}
+{{- $org := $data.org | default "" -}}
+{{- $stars := int $data.stars -}}
+{{- $personalStars := int ($data.personal_stars | default 0) -}}
+{{- $orgStars := int ($data.org_stars | default 0) -}}
+{{- $followers := int $data.followers -}}
+{{- $commits := int $data.commits -}}
+{{- $rank := int $data.rank -}}
 
-{{- /* Stars: no single endpoint gives a user's total, so walk the repo list.
+{{- /* Personal stars: walk every page of Vonng's owned public repos.
      A partial walk undercounts, so the sum only wins if the walk ran out. */ -}}
-{{- $sum := 0 -}}
-{{- $walked := false -}}
-{{- $broke := false -}}
-{{- range seq 5 -}}
-  {{- if not (or $walked $broke) -}}
+{{- $personalSum := 0 -}}
+{{- $personalWalked := false -}}
+{{- $personalBroke := false -}}
+{{- range seq 10 -}}
+  {{- if not (or $personalWalked $personalBroke) -}}
     {{- $url := printf "https://api.github.com/users/%s/repos?per_page=100&type=owner&page=%d" $user . -}}
     {{- with partial "fetch.html" $url -}}
-      {{- $repos := unmarshal . -}}
-      {{- range $repos -}}{{- $sum = add $sum (int .stargazers_count) -}}{{- end -}}
-      {{- if lt (len $repos) 100 -}}{{- $walked = true -}}{{- end -}}
+      {{- with try (unmarshal .) -}}
+        {{- with .Value -}}
+          {{- if reflect.IsSlice . -}}
+            {{- range . -}}{{- $personalSum = add $personalSum (int .stargazers_count) -}}{{- end -}}
+            {{- if lt (len .) 100 -}}{{- $personalWalked = true -}}{{- end -}}
+          {{- else -}}
+            {{- $personalBroke = true -}}
+          {{- end -}}
+        {{- else -}}
+          {{- $personalBroke = true -}}
+        {{- end -}}
+      {{- end -}}
     {{- else -}}
-      {{- $broke = true -}}
+      {{- $personalBroke = true -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- if and $walked (gt $sum 0) -}}{{- $stars = $sum -}}{{- end -}}
 
-{{- /* Followers. */ -}}
-{{- with partial "fetch.html" (printf "https://api.github.com/users/%s" $user) -}}
-  {{- with (unmarshal .).followers -}}{{- $followers = int . -}}{{- end -}}
-{{- end -}}
-
-{{- /* Rank, read out of the Star History Top Committer page: "Top Committer #187 of 2026". */ -}}
-{{- with partial "fetch.html" (printf "https://www.star-history.com/%s" (lower $user)) -}}
-  {{- with findRESubmatch `Top Committer #([0-9]+)` (string .) 1 -}}
-    {{- $rank = int (index (index . 0) 1) -}}
+{{- /* Organization stars: walk every page of PGSTY's public repos. */ -}}
+{{- $orgSum := 0 -}}
+{{- $orgWalked := eq $org "" -}}
+{{- $orgBroke := false -}}
+{{- if $org -}}
+  {{- range seq 10 -}}
+    {{- if not (or $orgWalked $orgBroke) -}}
+      {{- $url := printf "https://api.github.com/orgs/%s/repos?per_page=100&type=public&page=%d" $org . -}}
+      {{- with partial "fetch.html" $url -}}
+        {{- with try (unmarshal .) -}}
+          {{- with .Value -}}
+            {{- if reflect.IsSlice . -}}
+              {{- range . -}}{{- $orgSum = add $orgSum (int .stargazers_count) -}}{{- end -}}
+              {{- if lt (len .) 100 -}}{{- $orgWalked = true -}}{{- end -}}
+            {{- else -}}
+              {{- $orgBroke = true -}}
+            {{- end -}}
+          {{- else -}}
+            {{- $orgBroke = true -}}
+          {{- end -}}
+        {{- end -}}
+      {{- else -}}
+        {{- $orgBroke = true -}}
+      {{- end -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 
-{{- return dict "user" $user
-    "stars" $stars "followers" $followers "rank" $rank -}}
+{{- if and $personalWalked (gt $personalSum 0) -}}{{- $personalStars = $personalSum -}}{{- end -}}
+{{- if and $org $orgWalked (gt $orgSum 0) -}}{{- $orgStars = $orgSum -}}{{- end -}}
+{{- if and $personalWalked $orgWalked (gt $personalSum 0) (or (not $org) (gt $orgSum 0)) -}}
+  {{- $stars = add $personalSum $orgSum -}}
+{{- end -}}
+
+{{- /* Followers. */ -}}
+{{- with partial "fetch.html" (printf "https://api.github.com/users/%s" $user) -}}
+  {{- with try (unmarshal .) -}}
+    {{- with .Value.followers -}}{{- $followers = int . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Star History Top Committer rank & annual public commits.
+     Read window.__STATIC_PROPS__ JSON for currentYear, falling back to the
+     page title pattern ("Top Committer #201 of 2026") for rank. */ -}}
+{{- with partial "fetch.html" (printf "https://www.star-history.com/%s" (lower $user)) -}}
+  {{- $html := string . -}}
+  {{- $matchedProps := false -}}
+  {{- with findRESubmatch `(?s)window\.__STATIC_PROPS__\s*=\s*(\{.*?\})\s*;?\s*</script>` $html 1 -}}
+    {{- with try (unmarshal (index (index . 0) 1)) -}}
+      {{- with .Value -}}
+        {{- $curYear := printf "%v" (.currentYear | default "") -}}
+        {{- $chosen := dict -}}
+        {{- range .ranks -}}
+          {{- $chosen = . -}}
+          {{- if and $curYear (eq (printf "%v" .year) $curYear) -}}
+            {{- $matchedProps = true -}}
+            {{- break -}}
+          {{- end -}}
+        {{- end -}}
+        {{- with $chosen.rank -}}{{- $rank = int . -}}{{- $matchedProps = true -}}{{- end -}}
+        {{- with $chosen.commits -}}{{- $commits = int . -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $matchedProps -}}
+    {{- with findRESubmatch `Top Committer #([0-9]+)` $html 1 -}}
+      {{- $rank = int (index (index . 0) 1) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return dict "user" $user "org" $org
+    "stars" $stars "personal_stars" $personalStars "org_stars" $orgStars
+    "followers" $followers "commits" $commits "rank" $rank -}}
