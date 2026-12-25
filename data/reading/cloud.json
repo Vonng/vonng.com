@@ -1513,6 +1513,24 @@
       "cloud/uptime"
     ]
   },
+  "soft-cloud-exit": {
+    "zh-cn": [
+      "cloud/rds",
+      "cloud/cloud-exit-2026",
+      "cloud/self-hosting-industrialized",
+      "cloud/terraform-cloud-failure",
+      "cloud/exit",
+      "db/pg-s3-md"
+    ],
+    "en": [
+      "cloud/rds",
+      "cloud/cloud-exit-2026",
+      "cloud/self-hosting-industrialized",
+      "cloud/terraform-cloud-failure",
+      "cloud/exit",
+      "db/pg-s3-md"
+    ]
+  },
   "telecom-outage": {
     "zh-cn": [
       "cloud/aliyun-domain-seized",
