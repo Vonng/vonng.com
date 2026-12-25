@@ -439,12 +439,12 @@ zh-cn:
       external: true
       links:
         - { label: 在线阅读, url: 'https://pgexp.pgsql.cc/', icon: fa-solid fa-book-open, external: true }
-    - title: doc.pg.center · 生态组件八语种手册中心
-      meta: Patroni · pgBackRest · PgBouncer · pgBadger · etcd · HAProxy
+    - title: doc.pg.center · PostgreSQL 组件手册
+      meta: 数据库内核 · 运维工具 · 扩展
       image: img/works/doc.pg.center.webp
-      desc: '围绕 PostgreSQL 生产环境高可用、物理备份、连接池、日志分析与负载均衡构建的六大核心组件八语种参考手册。'
-      detail: '生产级 PostgreSQL 绝不只有数据库内核本身，还依赖一整套经过严苛考验的外围基础设施组件。doc.pg.center 将 Patroni（高可用编排）、pgBackRest（PITR 物理备份）、PgBouncer（连接池）、pgBadger（日志诊断）、etcd（分布式共识）与 HAProxy（流量接入）六大上游权威文档统一迁移至 OINK 外壳，并提供英、中、日、韩、法、德、西、俄八语种同步检索与阅读体验。'
-      tags: [6 大核心生态组件, 8 语种对照手册, 高可用与 PITR 必备, 全站统一检索]
+      desc: '25 个组件的 319 个版本均提供中英文手册，其中 11 个版本可用八种语言阅读。'
+      detail: '从项目名进入版本列表，或直接打开 Patroni 5.0.0、pgBackRest 2.60.2、Citus 15.0.0 和 pg_search 0.28.4 等手册。部分版本另有法语、日语、德语、俄语、阿拉伯语和西班牙语译本。'
+      tags: [25 个组件, 319 个版本, 中英文对照, 11 版支持八语]
       url: 'https://doc.pg.center/zh/'
       external: true
       links:
@@ -521,9 +521,9 @@ zh-cn:
         - { code: DOCS, title: PostgreSQL 14–19 中文手册, url: 'https://pgsql.cc/docs/' }
         - { code: HOWTO, title: PostgreSQL How To 锦囊, url: 'https://postgres-howto.cn/' }
         - { code: INT14, title: PostgreSQL 14 内参 (社区), url: 'https://postgres-internals.cn/docs/' }
-        - { code: GIS, title: PostGIS 官方中文手册, url: 'https://postgis.net/docs/manual-dev/zh_Hans/' }
-        - { code: HA, title: Patroni 高可用手册 (中), url: 'https://doc.pg.center/zh/patroni/' }
-        - { code: PITR, title: pgBackRest 备份手册 (中), url: 'https://doc.pg.center/zh/pgbackrest/' }
+        - { code: GIS, title: PostGIS 3.7.1 中文手册, url: 'https://doc.pg.center/postgis/zh/v3.7/' }
+        - { code: HA, title: Patroni 5.0.0 高可用手册, url: 'https://doc.pg.center/patroni/zh/v5.0/' }
+        - { code: PITR, title: pgBackRest 2.60.2 备份手册, url: 'https://doc.pg.center/pgbackrest/zh/v2.60/' }
 
   # ==========================================================================
   # 4. 站点 (6 flagship websites in 2×3 on Home; 5 grouped 2-col sections on /sites/)
@@ -605,17 +605,17 @@ zh-cn:
         - { label: 英文目录, url: 'https://pgext.cloud', icon: fa-solid fa-earth-americas, external: true }
         - { label: OINK 案例, url: 'https://oink.pgsty.com/zh/case/pgext-cloud/', icon: fa-solid fa-palette, external: true }
     - title: doc.pg.center
-      meta: PostgreSQL 生态组件八语种手册中心
+      meta: PostgreSQL 组件文档中心
       image: img/works/doc.pg.center.webp
-      desc: Patroni、pgBackRest、PgBouncer、pgBadger、etcd 与 HAProxy 生产运维工具的八语种参考手册中心。
-      detail: '围绕生产环境 PostgreSQL 高可用集群不可或缺的六大核心开源组件——Patroni（高可用自愈）、pgBackRest（物理备份与 PITR）、PgBouncer（轻量连接池）、pgBadger（日志分析）、etcd（分布式键值存储）与 HAProxy（负载均衡）——打造的聚合型运维文库，提供英、中、日、韩、法、德、西、俄八种语言的统一阅读与全文检索。'
-      tags: [6 大高可用组件, 8 语种参考手册, 统一搜索与导航, OINK 聚合站案例]
+      desc: '按组件、版本和语言查阅 PostgreSQL 内核、运维工具与扩展手册。'
+      detail: '文档中心托管 25 个组件的 319 个版本，全部提供英文与简体中文，其中 11 个版本支持八种语言。HAProxy 可选择 3.4.11 LTS 或 3.5.2，pgEdge Spock 同时列出 5.0.15 稳定版和 6.0.0-beta.2 预发布版。'
+      tags: [25 个组件, 319 个版本, 多语言手册, OINK 案例]
       url: 'https://doc.pg.center/zh/'
       external: true
       links:
         - { label: 中文文档站, url: 'https://doc.pg.center/zh/', icon: fa-solid fa-language, external: true }
         - { label: 英文主站, url: 'https://doc.pg.center/', icon: fa-solid fa-globe, external: true }
-        - { label: OINK 案例, url: 'https://oink.pgsty.com/zh/case/pgsql-cc/', icon: fa-solid fa-palette, external: true }
+        - { label: OINK 案例, url: 'https://oink.pgsty.com/zh/case/doc-pg-center/', icon: fa-solid fa-palette, external: true }
     - title: vonng.com
       meta: 老冯云数 · 冯若航个人网站与技术专栏
       image: img/works/vonng.com.webp
@@ -1352,12 +1352,12 @@ en:
       external: true
       links:
         - { label: Read Online, url: 'https://pgexp.pgsql.cc/', icon: fa-solid fa-book-open, external: true }
-    - title: doc.pg.center · 8-Language Ecosystem Manuals
-      meta: Patroni · pgBackRest · PgBouncer · pgBadger · etcd · HAProxy
+    - title: doc.pg.center · PostgreSQL component manuals
+      meta: Database engines · Operations tools · Extensions
       image: img/works/doc.pg.center.webp
-      desc: 'Multilingual reference manuals for the six core high-availability, backup, pooling, log analysis, and load-balancing components around PostgreSQL.'
-      detail: 'A unified multilingual documentation hub for the six essential components of a production PostgreSQL cluster: Patroni (HA orchestration), pgBackRest (PITR backup), PgBouncer (connection pooling), pgBadger (log analysis), etcd (distributed consensus), and HAProxy (load balancing) — published across eight languages.'
-      tags: [6 Core HA Components, 8 Languages, Unified Search, OINK Aggregate Case]
+      desc: 'Read all 319 editions for 25 projects in English and Simplified Chinese. Eleven editions are available in eight languages.'
+      detail: 'Browse each project by version or open manuals for Patroni 5.0.0, pgBackRest 2.60.2, Citus 15.0.0 and pg_search 0.28.4 directly. Selected editions also include French, Japanese, German, Russian, Arabic and Spanish translations.'
+      tags: [25 projects, 319 editions, English and Chinese, 11 editions in eight languages]
       url: 'https://doc.pg.center/'
       external: true
       links:
@@ -1434,9 +1434,9 @@ en:
         - { code: DOCS, title: PostgreSQL 14–19 Manuals (ZH), url: 'https://pgsql.cc/docs/' }
         - { code: HOWTO, title: PostgreSQL How To Runbooks, url: 'https://postgres-howto.cn/' }
         - { code: INT14, title: PostgreSQL 14 Internals (ZH), url: 'https://postgres-internals.cn/docs/' }
-        - { code: GIS, title: PostGIS Official Manual (ZH), url: 'https://postgis.net/docs/manual-dev/zh_Hans/' }
-        - { code: HA, title: Patroni HA Cluster Manual, url: 'https://doc.pg.center/patroni/' }
-        - { code: PITR, title: pgBackRest Backup Manual, url: 'https://doc.pg.center/pgbackrest/' }
+        - { code: GIS, title: PostGIS 3.7.1 manual, url: 'https://doc.pg.center/postgis/v3.7/' }
+        - { code: HA, title: Patroni 5.0.0 HA manual, url: 'https://doc.pg.center/patroni/v5.0/' }
+        - { code: PITR, title: pgBackRest 2.60.2 backup manual, url: 'https://doc.pg.center/pgbackrest/v2.60/' }
 
   # ==========================================================================
   # 4. Sites (6 flagship websites in 2×3 on Home; 5 grouped 2-col sections on /en/sites/)
@@ -1518,17 +1518,17 @@ en:
         - { label: Chinese Catalog, url: 'https://pgext.cloud/zh', icon: fa-solid fa-globe, external: true }
         - { label: OINK Case, url: 'https://oink.pgsty.com/case/pgext-cloud/', icon: fa-solid fa-palette, external: true }
     - title: doc.pg.center
-      meta: 8-Language PostgreSQL Ecosystem Component Manuals
+      meta: PostgreSQL component documentation
       image: img/works/doc.pg.center.webp
-      desc: Multilingual reference manuals for Patroni, pgBackRest, PgBouncer, pgBadger, etcd, and HAProxy across eight languages.
-      detail: 'An aggregate operations library bringing together the six foundational components of production PostgreSQL clusters — Patroni (HA), pgBackRest (PITR backup), PgBouncer (pooling), pgBadger (log analysis), etcd (consensus), and HAProxy (load balancing) — across English, Chinese, Japanese, Korean, French, German, Spanish, and Russian.'
-      tags: [6 Core HA Components, 8 Languages, Unified Search, OINK Aggregate Case]
+      desc: 'Browse database engines, operations tools and extensions by project, release and language.'
+      detail: 'All 319 editions for 25 projects are available in English and Simplified Chinese. Eleven support eight languages. Choose either HAProxy 3.4.11 LTS or 3.5.2, or compare the stable pgEdge Spock 5.0.15 manual with the 6.0.0-beta.2 preview.'
+      tags: [25 projects, 319 editions, Multilingual manuals, OINK case study]
       url: 'https://doc.pg.center/'
       external: true
       links:
         - { label: English Hub, url: 'https://doc.pg.center/', icon: fa-solid fa-earth-americas, external: true }
         - { label: Chinese Hub, url: 'https://doc.pg.center/zh/', icon: fa-solid fa-language, external: true }
-        - { label: OINK Case, url: 'https://oink.pgsty.com/case/pgsql-cc/', icon: fa-solid fa-palette, external: true }
+        - { label: OINK Case, url: 'https://oink.pgsty.com/case/doc-pg-center/', icon: fa-solid fa-palette, external: true }
     - title: vonng.com
       meta: Vonng’s Blog · Bilingual Engineering Columns
       image: img/works/vonng.com.webp

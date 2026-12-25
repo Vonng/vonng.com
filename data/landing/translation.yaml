@@ -19,7 +19,7 @@ zh-cn:
     text: 独立翻译的分布式数据系统必读经典、PostgreSQL 内核奠基之作、科技纪实专著与软件工程方法论。
     head_links:
       - { label: 教程中心 (pgsql.cc), url: 'https://pgsql.cc/docs/tutorials/', icon: fa-solid fa-book-open, external: true }
-      - { label: 组件文档 (doc.pg.center), url: 'https://doc.pg.center/zh', icon: fa-solid fa-language, external: true }
+      - { label: 组件文档 (doc.pg.center), url: 'https://doc.pg.center/zh/', icon: fa-solid fa-language, external: true }
       - { label: 中文手册 (pgsql.cc/docs), url: 'https://pgsql.cc/docs/', icon: fa-solid fa-file-lines, external: true }
     columns: 2
     detailed: true
@@ -34,7 +34,7 @@ zh-cn:
 
   curricula:
     eyebrow: 权威培训体系与多语种手册文库
-    text: 法国 Dalibo 与 Postgres Pro 两大官方认证培训课程全集（共 22 门课程），以及高可用、备份、连接池生态组件的八语种参考手册。
+    text: 收录 Dalibo 与 Postgres Pro 的 22 门培训课程，以及 25 个 PostgreSQL 组件的 319 版中英文手册，其中 11 版支持八种语言。
     series_from: training_series_full
 
 en:
@@ -71,5 +71,5 @@ en:
 
   curricula:
     eyebrow: Training Curricula & Multilingual Component Manuals
-    text: Complete open-access training curricula from Dalibo (14 courses) and Postgres Pro (8 courses), plus 8-language reference manuals for the PostgreSQL HA stack.
+    text: Explore 22 courses from Dalibo and Postgres Pro alongside 319 manual editions for 25 PostgreSQL projects. All editions are available in English and Chinese, and 11 support eight languages.
     series_from: training_series_full

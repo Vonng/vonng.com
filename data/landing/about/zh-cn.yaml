@@ -110,7 +110,7 @@ translation:
   head_links:
     - { label: 全部, url: translation/, icon: fa-solid fa-book-bookmark }
     - { label: 教程, url: 'https://pgsql.cc/docs/tutorials/', icon: fa-solid fa-book-open, external: true }
-    - { label: 文档, url: 'https://doc.pg.center/zh', icon: fa-solid fa-language, external: true }
+    - { label: 文档, url: 'https://doc.pg.center/zh/', icon: fa-solid fa-language, external: true }
   columns: 3
   items_from: translation
   series_from: training_series

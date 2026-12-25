@@ -314,7 +314,7 @@ languages:
         - { identifier: site-vonng, parent: sites, name: vonng.com, url: '/', weight: 40, params: { icon: 'fa-solid fa-compass', description: 冯若航个人网站与技术专栏：数据库、下云、PG 与 AI } }
         - { identifier: site-pigsty, parent: sites, name: pigsty, url: 'https://pigsty.cc', weight: 50, params: { icon: 'fa-solid fa-server', description: 开箱即用的开源企业级 PostgreSQL RDS 发行版中文文档站 } }
         - { identifier: site-pgsty, parent: sites, name: pgsty.com, url: 'https://pgsty.com/zh', weight: 60, params: { icon: 'fa-solid fa-building', description: Pigsty 背后的开源工作室与企业级 PostgreSQL 订阅支持服务 } }
-        - { identifier: site-docpgcenter, parent: sites, name: doc.pg.center, url: 'https://doc.pg.center/zh/', weight: 70, params: { icon: 'fa-solid fa-language', description: Patroni、pgBackRest、PgBouncer、etcd、HAProxy 八语种手册 } }
+        - { identifier: site-docpgcenter, parent: sites, name: doc.pg.center, url: 'https://doc.pg.center/zh/', weight: 70, params: { icon: 'fa-solid fa-language', description: 25 个组件、319 个版本的中英文手册，其中 11 版支持八语 } }
         - { identifier: site-demo, parent: sites, name: demo.pigsty.io, url: 'https://demo.pigsty.io/', weight: 80, params: { icon: 'fa-solid fa-chart-line', description: 持续运行的 Pigsty 实时演示集群与全套 Grafana 监控大盘 } }
         - { identifier: site-oinkcase, parent: sites, name: OINK 样例站点库, url: 'https://oink.pgsty.com/zh/case/', weight: 90, params: { icon: 'fa-solid fa-palette', description: 浏览基于 OINK 主题打造的 80+ 生产级文档、门户与书籍站点 } }
 
@@ -412,7 +412,7 @@ languages:
         - { identifier: site-vonng, parent: sites, name: vonng.com, url: '/en/', weight: 40, params: { icon: 'fa-solid fa-compass', description: 'Ruohang Feng’s blog and essays on PostgreSQL, cloud-exit, and AI' } }
         - { identifier: site-pigsty, parent: sites, name: pigsty, url: 'https://pigsty.io', weight: 50, params: { icon: 'fa-solid fa-server', description: 'Battery-included open-source PostgreSQL RDS distribution portal' } }
         - { identifier: site-pgsty, parent: sites, name: pgsty.com, url: 'https://pgsty.com', weight: 60, params: { icon: 'fa-solid fa-building', description: 'The open-source studio and enterprise support behind Pigsty' } }
-        - { identifier: site-docpgcenter, parent: sites, name: doc.pg.center, url: 'https://doc.pg.center/', weight: 70, params: { icon: 'fa-solid fa-language', description: '8-language manuals for Patroni, pgBackRest, PgBouncer, etcd & HAProxy' } }
+        - { identifier: site-docpgcenter, parent: sites, name: doc.pg.center, url: 'https://doc.pg.center/', weight: 70, params: { icon: 'fa-solid fa-language', description: '319 editions for 25 projects in English and Chinese, 11 in eight languages' } }
         - { identifier: site-demo, parent: sites, name: demo.pigsty.io, url: 'https://demo.pigsty.io/', weight: 80, params: { icon: 'fa-solid fa-chart-line', description: 'Live Pigsty deployment with interactive Grafana observability dashboards' } }
         - { identifier: site-oinkcase, parent: sites, name: OINK Showcase (80+ Sites), url: 'https://oink.pgsty.com/case/', weight: 90, params: { icon: 'fa-solid fa-palette', description: 'Explore 80+ production documentation, book, and portal showcase sites' } }
 
