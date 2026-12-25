@@ -1166,6 +1166,24 @@
       "ai/10x-subscription"
     ]
   },
+  "fuck-anthropic": {
+    "zh-cn": [
+      "ai/move-to-codex",
+      "ai/bye-claude",
+      "ai/astra-63-shock",
+      "ai/trump-bans-anthropic",
+      "cloud/claude-outage",
+      "ai/sota-fable52-carbon"
+    ],
+    "en": [
+      "ai/move-to-codex",
+      "ai/bye-claude",
+      "ai/astra-63-shock",
+      "ai/trump-bans-anthropic",
+      "cloud/claude-outage",
+      "ai/sota-fable52-carbon"
+    ]
+  },
   "funnel": {
     "zh-cn": [
       "ai/ai-machinegun-for-everyone",
