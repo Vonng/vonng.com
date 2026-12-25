@@ -415,3 +415,6 @@ I'd rather put forward a conjecture than a conclusion: any universe big enough t
 The global clocks, instantly consistent memory, and effortless copies we grew used to in the single-machine era were never how the universe actually works—just a low-interest loan from our small terrestrial greenhouse. Once we push our systems out into deep space, that loan comes due.
 
 We thought we were inventing distributed systems. We were actually rediscovering the universe's first line of code.
+
+> [!TIP] Further Exploration: The Interactive Edition
+> This essay later grew into a standalone interactive site, [**cosmos.vonng.com**](https://cosmos.vonng.com/) *(in Chinese)*, spanning seven volumes of physics, an 18-law architecture blueprint, and eight local browser simulations. See the guided overview in *[The Computational Nature of the Universe: If You Were Its Architect](/en/ai/cosmos/)*.

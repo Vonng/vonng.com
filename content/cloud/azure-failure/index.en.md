@@ -14,22 +14,25 @@ Starting at **17:30 UTC on December 13, 2026 (01:30 Beijing time on December 14)
 The failure hit Azure's **storage data plane** directly, rippling across **11 core services**, including Virtual Machines, Azure SQL Database, Cosmos DB, Key Vault, Container Registry, and Service Bus. As of press time at **01:00 UTC (09:00 Beijing time)**—**seven and a half hours** into the incident—Microsoft was still working on recovery.
 
 ![Azure's official status page showing the 00:07 UTC advisory and warning icons across 58 commercial cloud regions](azure-status.webp)
+{caption="Azure Status (00:07 UTC): Storage Accounts and Virtual Machines lit up with warnings across 58 commercial cloud regions"}
 
-## Verified Facts
+## Verified Facts {#verified-facts}
 
 On the [Azure Status page](https://azure.status.microsoft/en-us/status) ([Chinese version](https://azure.status.microsoft/zh-cn/status)) updated at **00:07 UTC (08:07 Beijing time)**, **the rows for Storage Accounts and Virtual Machines showed warnings across all 58 affected regions**. **Azure Government** and **Azure China (operated by 21Vianet)** stayed clear.
 
 Warnings also went up for **Virtual Machine Scale Sets**, **Azure Cosmos DB**, **Azure Data Explorer**, **Key Vault**, **Logic Apps**, **Service Bus**, **Azure SQL Database**, **Container Registry**, and, in a subset of regions, **Web Apps**.
 
 ![Timeline of the global Azure Storage outage from 17:30 UTC on December 13 to 00:50 UTC on December 14 (01:30–08:50 Beijing time)](timeline.webp)
+{caption="Global Azure Storage outage timeline: from 17:30 UTC on Dec 13 through ongoing phased recovery at 00:50 UTC on Dec 14"}
 
 According to Microsoft's **00:50 UTC (08:50 Beijing time)** [status update](https://azure.status.microsoft/en-us/status/feed/), **roughly 50% of impacted virtual machines had recovered** over the previous 45 minutes, while data platforms such as Azure SQL Database and MySQL continued to improve steadily. Microsoft had begun rolling out its recovery procedure to the next batch of storage stamps, though some still needed additional investigation and manual recovery.
 
-## Ecosystem Fallout
+## Ecosystem Fallout {#ecosystem-fallout}
 
 Engineers on [Hacker News (#50880412)](https://news.ycombinator.com/item?id=50880412) and Reddit's `r/AZURE` and `r/sysadmin` threads posted symptoms from the ground.
 
 ![Downdetector 24-hour outage report chart for Microsoft Azure](downdetector.webp)
+{caption="Downdetector 24-hour Microsoft Azure report spike as the storage outage hit"}
 
 - Around `19:40 UTC`, users found that Microsoft account subscription pages failed to load.
 - Operators reported that VMs appeared started in the Azure Portal and disk attachment issues looked resolved, yet boot diagnostics remained stuck on the **Hyper-V boot screen**.
@@ -48,7 +51,7 @@ India's largest airline, **IndiGo**, publicly confirmed that the global Microsof
 
 The timing was especially awkward. The outage started at 12:30 PM EST on Sunday (17:30 UTC), dragged past the seven-hour mark, and sent the recovery window crashing straight into the **Monday morning rush across Asia-Pacific**.
 
-## Failure Analysis
+## Failure Analysis {#failure-analysis}
 
 1. **Faulty component**: The **Host Agent (`RDAgent`)**, which manages the underlying servers supporting Azure Storage, unexpectedly terminated or failed to start, pushing affected hosts into an unhealthy state where they could no longer serve storage requests.
 2. **Failure signature**: Microsoft identified **indications of memory corruption** inside the Host Agent, while its initial analysis found **no evidence of a cybersecurity event**.
@@ -56,27 +59,36 @@ The timing was especially awkward. The outage started at 12:30 PM EST on Sunday 
 4. **Recovery procedure**: **Clear the Host Agent's internal state → restart the agent → reset the server's health status**, without requiring a full server reboot.
 
 ![Six-layer fault cascade diagram showing how a Host Agent crash propagated across 58 Azure regions](fault-cascade.webp)
+{caption="Six-layer fault cascade: how a Host Agent (RDAgent) crash tore through storage stamps across 58 Azure regions and downstream SaaS"}
 
-### History Rhymes
+### History Rhymes {#history-rhymes}
 
 Zoom out on the timeline, and even the failure modes feel uncannily familiar.
 
-- **November 18, 2014 · Global Azure Storage outage**: Microsoft enabled a configuration toggle meant to save CPU on Table front ends across Blob front ends as well, tripping a latent infinite-loop bug. The change bypassed staggered rollout waves, and the wedged Blob front ends could no longer accept rollback commands, forcing restarts. In its [official postmortem](https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/), Microsoft pointedly used **West Europe and North Europe** as its textbook example of why paired disaster-recovery regions must upgrade on staggered schedules. Twelve years later, `Storage Accounts` in West Europe and North Europe lit up with alerts side by side.
-- **October 29, 2025 · Azure Front Door global outage (8 hours, 24 minutes)**: Incompatible configuration metadata triggered delayed crashes that slipped past staged rollouts and even poisoned the "last known good" rollback snapshot, affecting the Azure Portal and Microsoft 365.
-- **February 2–3, 2026 · Azure storage policy change outage**: A policy update mistakenly disabled anonymous read access on a set of Microsoft-managed storage accounts, hitting VMs, AKS, Azure DevOps, and GitHub Actions.
-- **November 12–13, 2026 · [Global Exchange Online and M365 outage](/en/cloud/ms-exchange-down/)**: The process responsible for establishing secure connections overloaded, causing servers to stop processing requests.
+2014-11-18
+: **Global Azure Storage outage**: Microsoft enabled a configuration toggle meant to save CPU on Table front ends across Blob front ends as well, tripping a latent infinite-loop bug. The change bypassed staggered rollout waves, and the wedged Blob front ends could no longer accept rollback commands, forcing restarts. In its [official postmortem](https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/), Microsoft pointedly used **West Europe and North Europe** as its textbook example of why paired disaster-recovery regions must upgrade on staggered schedules. Twelve years later, `Storage Accounts` in West Europe and North Europe lit up with alerts side by side.
+
+2025-10-29
+: **Azure Front Door global outage (8 hours, 24 minutes)**: Incompatible configuration metadata triggered delayed crashes that slipped past staged rollouts and even poisoned the "last known good" rollback snapshot, affecting the Azure Portal and Microsoft 365.
+
+2026-02-02
+: **Azure storage policy change outage (Feb 2–3)**: A policy update mistakenly disabled anonymous read access on a set of Microsoft-managed storage accounts, hitting VMs, AKS, Azure DevOps, and GitHub Actions.
+
+2026-11-12
+: **[Global Exchange Online and M365 outage (Nov 12–13)](/en/cloud/ms-exchange-down/)**: The process responsible for establishing secure connections overloaded, causing servers to stop processing requests.
+{.timeline}
 
 [Cherry Servers' 2025 cloud outage report](https://www.cherryservers.com/blog/cloud-outages) compiled public incident disclosures from August 2024 through August 2025. AWS logged 38 incidents averaging 1.5 hours. Google Cloud logged 78 incidents averaging 5.8 hours. **Microsoft Azure logged 9 incidents—averaging 14.6 hours apiece.**
 
-Across the rest of the public cloud industry, the script has been much the same: Alibaba Cloud's control plane going dark, a bad API config propagating across Tencent Cloud, a global policy-check cascade hitting GCP, an automated DNS race condition wiping DynamoDB records in AWS `us-east-1`, and a permissions change blowing past proxy limits at Cloudflare.
+Across the rest of the public cloud industry, the script has been much the same: [Alibaba Cloud's control plane going dark](/en/cloud/aliyun/), [a bad API config propagating across Tencent Cloud](/en/cloud/qcloud/), [a global policy-check cascade hitting GCP](/cloud/gcp-cf-outage/), [an automated DNS race condition wiping DynamoDB records in AWS `us-east-1`](/en/cloud/aws-dns-failure/), and [a permissions change blowing past proxy limits at Cloudflare](/en/cloud/cf-ck-down/).
 
-## My Take
+## My Take {#my-take}
 
 Staring at 58 packed columns of warning icons on Microsoft's status page, I barely even blinked. This is just the latest episode in a three-year run of public-cloud demystification.
 
 With this Azure outage still unfolding, three points are worth spelling out again.
 
-### 1. Mega-Scale Has Its Own Incurable Pathologies
+### 1. Mega-Scale Has Its Own Incurable Pathologies {#mega-scale-pathology}
 
 Public cloud sales teams love intimidating small and midsize businesses with "99.99% availability," "global active-active," and "24/7 world-class experts": "How could servers you rack yourself ever be as reliable as a hyperscaler?"
 
@@ -84,7 +96,7 @@ Rent two racks in a conventional colocation facility, run a few primary-replica 
 
 On a hyperscale public cloud, supporting layers of nested PaaS services forces the provider to pile armies of automated agents, global config-distribution meshes, distributed orchestrators, and health probes underneath. At that scale, complexity turns on the architecture itself—**one small fault cascades everywhere**. Your business only ever needed a few servers, yet moving to the cloud puts you on the hook for the tail risk of a sprawling distributed beast.
 
-### 2. Never Grow Numb to the "Makeshift-Crew" Law
+### 2. Never Grow Numb to the "Makeshift-Crew" Law {#makeshift-crew-law}
 
 Plenty of people still look at cloud giants through rose-tinted glasses, assuming an outage this big must involve a natural disaster, a cut fiber trunk, or a nation-state cyberattack. Read the actual postmortems from the past few years, though, and **the usual culprits are fat-fingered edits, botched configs, code regressions, and canary rollouts that exist only on paper**.
 
@@ -94,7 +106,7 @@ Hyperscale platforms amplify that exposure many times over. If you manage a smal
 
 Never grow numb to the "makeshift-crew" law—the basic truth that even the biggest organizations are winging it behind the curtain. No matter how prestigious the brand, the people typing commands, reviewing PRs, and clicking deploy are still fallible humans. **When you buy the turnkey convenience of mega-scale, you inherit the structural risk of its constant stream of changes along with it.**
 
-### 3. Physical Redundancy Can't Fix Common-Mode Failures—and This Went Beyond the Control Plane
+### 3. Physical Redundancy Can't Fix Common-Mode Failures—and This Went Beyond the Control Plane {#common-mode-failure}
 
 After every big outage, cloud evangelists chime in with the same lecture: "Why weren't you on Multi-AZ? Why didn't you buy cross-region disaster recovery?"
 
@@ -108,10 +120,10 @@ Worse still, the damage **went well beyond the control plane**. When Tencent Clo
 
 Counting on an SLA to cover the damage afterward? I already ran the numbers in [SLA: Placebo or Insurance?](/en/cloud/sla/). Those prorated monthly billing credits aren't even a rounding error next to lost business and engineers burning through the night to put out fires. Serious disaster recovery starts with [rejecting unnecessary complexity](/en/cloud/uptime/) and keeping either a **cross-cloud escape hatch** or **a baseline of self-hosted control off the cloud**.
 
-## Official Status Bulletin (00:50 UTC)
+## Official Status Bulletin (00:50 UTC) {#official-bulletin}
 
-Microsoft's status bulletin for `Azure Storage experiencing issues across multiple regions` (`YG6T-SK8`), posted at **00:50 UTC on December 14, 2026 (08:50 Beijing time)**:
-
+> [!QUOTE]+ Microsoft Status Bulletin (`YG6T-SK8` · 2026-12-14 00:50 UTC / 08:50 Beijing time)
+>
 > **What happened**
 >
 > Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.
@@ -136,51 +148,53 @@ Microsoft's status bulletin for `Azure Storage experiencing issues across multip
 >
 > *This message was last updated at 00:50 UTC on 14 December 2026 (08:50 Beijing time).*
 
-## Further Reading
+## Further Reading {#further-reading}
 
-### AWS
+### AWS {#reading-aws}
 
-- [Outage in AWS's Largest Region Takes Down Multiple Services](https://mp.weixin.qq.com/s/hBMaPrqoMHQOf56G5fV-ag) (in Chinese)
 - [How One AWS DNS Failure Cascaded Across Half the Internet](/en/cloud/aws-dns-failure/)
 - [AWS's Official DynamoDB Outage Postmortem](/en/cloud/aws-postmotem/)
-- [AWS Tokyo Availability Zone Outage Hits 13 Services](/cloud/aws-tokyo-outage/)
+- [AWS Tokyo Availability Zone Outage Hits 13 Services](/cloud/aws-tokyo-outage/) (Chinese)
+{.cards .td-cards-list}
 
-### Alibaba Cloud
+### Alibaba Cloud {#reading-aliyun}
 
-- [Alibaba Cloud's Epic Meltdown](https://mp.weixin.qq.com/s/cTge3xOlIQCALQc8Mi-P8w) (in Chinese)
 - [What Can We Learn from Alibaba Cloud's Global Outage?](/en/cloud/aliyun/)
 - [Alibaba Cloud: The High-Availability Disaster Recovery Myth Shattered](/en/cloud/aliyun-ha/)
-- [Alibaba Cloud Singapore AZ-C Outage Amid Data Center Fire Reports](https://mp.weixin.qq.com/s/EDRmP7ninfSx-CgNDb8mpg) (in Chinese)
-- [Major Incident: Alibaba Cloud Had a Core Domain Seized](/cloud/aliyun-domain-seized/)
+- [Major Incident: Alibaba Cloud Had a Core Domain Seized](/cloud/aliyun-domain-seized/) (Chinese)
 - [Amateur Hour on Full Display: Alibaba Cloud's PostgreSQL Outage](/en/cloud/rds-failure/)
-- [Alibaba Cloud's CDN Went Down—Don't Forget to File Your SLA Claim](/cloud/aliyun-cdn-sla/)
+- [Alibaba Cloud's CDN Went Down—Don't Forget to File Your SLA Claim](/cloud/aliyun-cdn-sla/) (Chinese)
+{.cards .td-cards-list}
 
-### Tencent Cloud
+### Tencent Cloud {#reading-tencent}
 
-- [Tencent Cloud's Second Epic Meltdown](/cloud/tencent-epic-fail-2/)
-- [Tencent Cloud: Amateur Hour in Plain Sight](/cloud/tencent-disgrace/)
+- [Tencent Cloud's Second Epic Meltdown](/cloud/tencent-epic-fail-2/) (Chinese)
+- [Tencent Cloud: Amateur Hour in Plain Sight](/cloud/tencent-disgrace/) (Chinese)
 - [What Can We Learn from Tencent Cloud's Major Outage?](/en/cloud/qcloud/)
-- [Wiped Out Over an Unpaid ¥2 Tencent Cloud Bill: How a 100,000-User App Vanished](/cloud/tencent-2yuan/)
+- [Wiped Out Over an Unpaid ¥2 Tencent Cloud Bill: How a 100,000-User App Vanished](/cloud/tencent-2yuan/) (Chinese)
+{.cards .td-cards-list}
 
-### Azure and the Microsoft Ecosystem
+### Azure and the Microsoft Ecosystem {#reading-azure}
 
 - [Ten Hours Without Exchange: Inside Microsoft's Cascading M365 Outage](/en/cloud/ms-exchange-down/)
 - [Blue Screen Friday: Amateur Hour on Both Sides](/en/cloud/bsod-friday/)
-- [GitHub Sitewide Outage: Did the Database Bite Them Again?](/cloud/github-outage/)
+- [GitHub Sitewide Outage: Did the Database Bite Them Again?](/cloud/github-outage/) (Chinese)
 - [OpenAI Global Outage Postmortem: K8S Circular Dependencies](/en/cloud/openai-failure/)
+{.cards .td-cards-list}
 
-### Other Cloud Providers
+### Other Cloud Providers {#reading-others}
 
-- [Taking Down Half the Web: The Global Google Cloud and Cloudflare Outage](/cloud/gcp-cf-outage/)
+- [Taking Down Half the Web: The Global Google Cloud and Cloudflare Outage](/cloud/gcp-cf-outage/) (Chinese)
 - [Wiped Clean: How Google Cloud Nuked a Major Fund's Entire Cloud Account](/en/cloud/gcp-unisuper/)
 - [Cloudflare's Nov 18 Outage, Translated and Dissected](/en/cloud/cf-ck-down/)
-- [Someone Needs to Rein In Cloud Vendors: Cloudflare Is Down Again](https://mp.weixin.qq.com/s/vDCaWQbda-_Fhcwt3BIi_A) (in Chinese)
 - [Huawei Cloud Incident: Was IAM Involved?](/en/cloud/huawei-iam/)
-- [Oracle Cloud Fiasco: 6 Million User Authentication Records Reportedly Leaked](/cloud/oracle-cloud-leak/)
+- [Oracle Cloud Fiasco: 6 Million User Authentication Records Reportedly Leaked](/cloud/oracle-cloud-leak/) (Chinese)
 - [Claude's Global Outage: Missiles or a Success Tax?](/en/cloud/claude-outage/)
+{.cards .td-cards-list}
 
-### SLAs and Cloud Exit
+### SLAs and Cloud Exit {#reading-sla}
 
 - [SLA: Placebo or Insurance?](/en/cloud/sla/)
 - [Stop Fetishizing Complexity: Staying Reliable Off the Cloud](/en/cloud/uptime/)
 - [Column: Cloud-Exit (A Contrarian Series on the Cloud)](/en/cloud/exit/)
+{.cards .td-cards-list}

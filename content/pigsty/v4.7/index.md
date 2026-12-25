@@ -30,11 +30,11 @@ tags: [Pigsty, PostgreSQL, 安全, 对象存储]
 
 下面顺着这条主线，一项一项展开。
 
-## 一、PostgreSQL 19 全面就绪：扩展与内核齐步到位
+## 一、PostgreSQL 19 全面就绪：扩展与内核齐步到位 {#pg19-ready}
 
 一个 PostgreSQL 大版本真正能进生产，从来不只是内核发没发布。每个大版本都会调整服务端内部接口和头文件，大批在 PG 18 上编得顺顺当当的扩展，一换上 PG 19 就会编译报错。用户看到的结果很朴素：新内核装上了，手里常用的扩展没有包，最后还是没法迁。
 
-### 637 个扩展，563 个已在 PG 19 就位
+### 637 个扩展，563 个已在 PG 19 就位 {#pg19-extensions}
 
 解决扩展兼容没有什么黑魔法，办法很笨：**一个一个编，一个一个修，修好再把补丁提回上游。** 这 33 天里，我们给各个扩展项目提交了 **100 多个 PR**，又在 PIG 1.12.1 里把 PG 19 最后剩下的 26 个缺包组合（包括 EL 9/10 上的 `jsquery`、`pg_failover_slots`、PL/Lua、PL/Profiler 以及 Debian/Ubuntu 上的 `pg_variables`）逐一补齐。
 
@@ -60,7 +60,7 @@ tags: [Pigsty, PostgreSQL, 安全, 对象存储]
 
 原生支持矩阵同步收口至 **PG 15–19**（`15.20`、`16.16`、`17.12`、`18.7`、`19.0`）：EL 9/10、Debian 12/13、Ubuntu 22.04/24.04/26.04 完整覆盖 PG 15–19 双架构，EL 8 止步 PG 18，已 EOL 的原生 PG 14 仓库正式退役。出于稳健考虑，新装默认仍为 **PG 18.7**；想直接上 PG 19，选用 `pg19` 模板或加 `--pg 19` 即可从稳定 `pgsql` 仓库一路装齐内核、PostGIS、pgvector 与 `pg_repack`。
 
-### 7 个兼容内核齐步跟上 PG 19
+### 7 个兼容内核齐步跟上 PG 19 {#pg19-kernels}
 
 扩展打通之后，兼容内核分支也陆续切上 PG 19。Pigsty 支持的替代内核与方案现已达到 **13 种**（10 个内核分支 + Supabase、Citus、DocumentDB），其中 **7 个**正式完成了 PG 19 支持：
 
@@ -75,15 +75,15 @@ tags: [Pigsty, PostgreSQL, 安全, 对象存储]
 | **DocumentDB** | **1.2** | MongoDB 兼容 | 覆盖 PG 16–19（EL 8 最高 PG 18） |
 | Babelfish | 7.0（预览 α） | SQL Server 兼容 | 生产模板默认仍用 PG 18（6.2.0），PG 19 提供 7.0.0-alpha1 预览包 |
 | PolarDB | 17.12.1.0 | 共享存储兼容 | 基于 PG 17.12，新集群改用 16 MiB WAL 段并启用备份 WAL 切换 |
-{.wide .expand}
+{.wide .expand caption="Pigsty v4.7 兼容内核与方案的 PG 19 支持矩阵"}
 
 这些内核不是纸面打包就完事了。12 月 11 日，我们在 Rocky Linux 10.3 和 Debian 13.8 的 x86_64 与 ARM64 机器上，逐个拉起实例执行 `SELECT version();`，实机核验了 10 个分支的 25 个内核包和原生 PG 15–19。
 
-## 二、Mimus 19 登场，顺带把四大模块推入 RC
+## 二、Mimus 19 登场，顺带把四大模块推入 RC {#mimus-and-rc}
 
 上面这张内核表看下来，其实藏着一个老大难问题：以前的兼容分支都是“一枝管一家”——IvorySQL 管 Oracle，OpenHalo 管 MySQL，Babelfish 管 SQL Server，DocumentDB 管 MongoDB。可现实里的企业往往没那么整齐：老 ERP 跑在 MySQL 上，财务报表连着 SQL Server，文档和日志又挂着 MongoDB，以前只能各起一套集群，中间架一堆 ETL 和 CDC 来回搬数据。
 
-### Mimus 19：底层加密、中层多协议、横向多主
+### Mimus 19：底层加密、中层多协议、横向多主 {#mimus-19}
 
 这就是第十三种内核方案——[**Mimus 19.0.2**](https://mimus.pgsty.com/zh/docs/) 要解的题（前几天在《[GPT Astra 6.3：大的真来了](/ai/astra-63-shock/)》里刚露过脸）。Mimus 基于 PostgreSQL 19.0，安装在 `/usr/mimus-19`，清单里只需要写 `pg_mode: mimus`。它的设计很克制：内核只为会话型协议留一个统一钩子，语法、函数和类型全部下沉到扩展，自底向上叠出三层能力：
 
@@ -96,7 +96,7 @@ tags: [Pigsty, PostgreSQL, 安全, 对象存储]
 
 在清单里启用 Mimus 只需要四行：
 
-```yaml
+```yaml {title="pigsty.yml"}
 pg_mode: mimus
 pg_packages: [ mimus, pgsql-common ]   # 内核、contrib 与常用工具
 pg_extensions: [ mimus-extra ]         # 17 个配套扩展包
@@ -110,7 +110,7 @@ pg_libs: 'pg_tde, pg_mysql, pg_stat_statements, auto_explain'
 
 一句话概括 Mimus：**一个 PostgreSQL 19，底下是透明加密，上面接得住 MySQL、SQL Server 和 MongoDB，横向还能多主写入。** 跨协议共享 PostGIS、向量索引等边界组合仍在逐项核验，最新进展同步在 [**Mimus 手册**](https://mimus.pgsty.com/zh/docs/)。
 
-### 四大模块齐步进入 RC：VAULT、KAFKA、MYSQL 与 JUICE
+### 四大模块齐步进入 RC：VAULT、KAFKA、MYSQL 与 JUICE {#rc-modules}
 
 刚才讲 Mimus 第一层时已经点出了一个关键拼图——透明加密的主密钥交给谁管？答案是 **VAULT**。
 
@@ -125,7 +125,7 @@ pg_libs: 'pg_tde, pg_mysql, pg_stat_statements, auto_explain'
 | **KAFKA** | **RC** | Kafka 4.4，动态 KRaft | 统一单节点多数派与有效 `minISR` 门禁，支持全集群滚动重启，密钥轮换规避 `KAFKA-20774` |
 | **MYSQL** | **RC** | MySQL 8.4 LTS，单主 InnoDB Cluster | Router `6446` 读写 / `6447` 只读，主库故障自动选主与重加，16 项精简参数，原生包支持代理安装 |
 | **JUICE** | **RC** | JuiceFS POSIX 共享文件系统 | PG 存元数据 + PG/S3/Silo 存数据块；恢复 EL 9 / Debian 12 / Ansible 2.9+ 兼容，单实例挂载治理 |
-{.wide .expand}
+{.wide .expand caption="Pigsty v4.7 四大 RC 模块引擎、拓扑与关键变更"}
 
 表格之外，四个模块各扣掉了一批实战硬骨头：
 
@@ -136,20 +136,20 @@ pg_libs: 'pg_tde, pg_mysql, pg_stat_statements, auto_explain'
 
 有了 VAULT 把主密钥锁进高可用保险箱，存储层加密拼图才算严丝合缝。但安全从不是单点问题——落盘加密了，传输链路和运维控制面要是还跑在几十年前的旧密码学默认项上，照样白搭。
 
-## 三、安全加固：后量子 TLS 与全链路椭圆曲线升级
+## 三、安全加固：后量子 TLS 与全链路椭圆曲线升级 {#security-hardening}
 
 半个月前，NSA 和白宫联合发出加速迁移后量子密码（PQC）的紧急通告。老冯当时写了篇《[密码学大厦要塌了吗？](/db/rsa-ecc/)》，实测了 352 组 OS、架构与内核包组合，并在文末立了四条升级清单。v4.7 直接把最迫切的那几锤写进了代码默认值。
 
 ![Pigsty v4.7 安全加固图解：上方展示 pg_ssl_groups: auto 在 OpenSSL 3.5+ 宿主机上对现代客户端协商 X25519MLKEM768、对老客户端平滑回退 X25519 的混合握手路径；下方对比 v4.6 与 v4.7 在 SSH 密钥、管理员互信、公网 ACME 与离线包校验四项默认基线的升级](pqc-tls-hardening.webp)
 {caption="v4.7 安全加固全景：pg_ssl_groups: auto 混合后量子握手（上）与四项控制面/供应链默认基线收紧（下）"}
 
-### 混合后量子密钥交换：`pg_ssl_groups: auto`
+### 混合后量子密钥交换：`pg_ssl_groups: auto` {#pqc-tls}
 
 防量子威胁眼下最现实的风险是“**先截获、后解密**”（Harvest Now, Decrypt Later）：对手今天录下你机房出口的数据库 TLS 流量，将来一旦破解经典椭圆曲线，需要保密十几年的病历、证件号和交易记录就会被秋后算账。
 
 PostgreSQL 18 起引入 `ssl_groups` 配置 TLS 握手密钥交换组。v4.7 新增 **`pg_ssl_groups`**，默认为 `auto`：
 
-```yaml
+```yaml {title="pigsty.yml"}
 pg_ssl_groups: auto   # 可选 auto / pqtls / nist / default，或自定义 OpenSSL 组列表
 ```
 
@@ -163,17 +163,17 @@ pg_ssl_groups: auto   # 可选 auto / pqtls / nist / default，或自定义 Open
 
 顺手还补齐了一块生产常踩的 TLS 痛点：新增 **`pg_sans`** 允许往成员证书追加额外域名与 IPv4/IPv6 SAN，且专用 HAProxy 节点与 VIP 会被自动签进证书——应用经负载均衡域名连库也能安心开启 `sslmode=verify-full`。
 
-### 椭圆曲线全链路升级，顺手堵上横向移动的口子
+### 椭圆曲线全链路升级，顺手堵上横向移动的口子 {#ecc-and-ssh}
 
 - **新建 SSH 与公网证书统一升级 ECDSA P-384**：控制机 `bootstrap`、节点管理员与 PG 系统用户新生成的 SSH 密钥切换为 **ECDSA P-384**（`~/.ssh/id_ecdsa`），公网 ACME 证书默认曲线同样对齐 **`ec384`**；存量机器上的已有 RSA 密钥原样保留不破坏免密访问，Redis 用户也不再生成闲置密钥。
 - **节点管理员 SSH 互信默认关闭**：以前为了省事，手握免密 `sudo` 的 `dba` 账号在全集群互相授权，意味着任意边缘节点失陷就能横向登遍全群。v4.7 把 **`node_admin_ssh_exchange`** 默认改为 **`false`**，控制机单向纳管不受任何影响（确需全网互信可显式改回 `true`）。
 - **DBSU 互信提速与外围默认项收紧**：`pg_dbsu_ssh_exchange` 保持默认开启但改为本机批量写入 `authorized_keys`，大集群部署显著提速；离线包校验彻底告别 MD5 换用 **SHA-256**；新增 **`grafana_anon_enabled`** 开关（`ha/safe` 安全模板默认关闭）。
 
-## 四、对象存储 Silo 深度大修与生态 40 次发版
+## 四、对象存储 Silo 深度大修与生态 40 次发版 {#silo-and-ecosystem}
 
 聊完数据库内核与安全，把镜头切到旁边的对象存储和周边工具链。
 
-### Silo：33 天 6 次发版，修复 250 多个深水区问题
+### Silo：33 天 6 次发版，修复 250 多个深水区问题 {#silo-overhaul}
 
 自去年接手维护 MinIO 开源分支 [**Silo**](/db/minio-silo-1year/) 以来，它已成为 Pigsty 备份体系的默认底座。在这 33 天里（`RELEASE.2026-11-12` → **`RELEASE.2026-12-16`**），Silo 经历了一次货真价实的深度大修：**6 次发版**（12-07 一次、12-15 连发四次、12-16 一次）、**534 次提交**、改动 591 个文件（+66,461 / −16,852 行），实打实修掉 **250 多个问题**。内嵌 Console 升至 **2.8.5**，Helm Chart 升至 **7.3.5**，`mcli` 与 `kes` 同步到 `20261216`。
 
@@ -187,7 +187,7 @@ pg_ssl_groups: auto   # 可选 auto / pqtls / nist / default，或自定义 Open
 | **版本与复制** | 多目标复制下，后台清除源版本前须等**全部已登记目标**分别确认；双向实时镜像通过签名阻止事件往返循环；跨站删桶核对复制组与建桶时间防止误删重建同名桶。 |
 | **就绪与退役** | 节点须等存储、桶元数据、IAM 初始化完成且达成写入与分布式锁多数派，才报告就绪；存储池退役在删除源分片前落盘检查点，中断可安全续做。 |
 | **密钥与权限** | KES 正式支持 Vault / OpenBao Transit v2 密钥并加固连续重启重连；收紧 SSE-KMS、IAM 与 Object Lock 校验；支持 TLS 证书热重载，对无签名请求体按节点限流返回 `429`。 |
-{.wide .expand}
+{.wide .expand caption="Silo 20261216 深度大修的六个核心方向"}
 
 至于这 250 多个问题是怎么在几天内一口气啃下来的，直接看现场战报最直观——六路并发拉起 Astra 6.3 Max 逐项核实修复，每一条都经由 Gemini xhigh 或 Claude Opus 5.5 xhigh 交叉 Review 通过后才合并，连跑近 9 个小时，257 项报告拿下 255 项（其中 232 项修复合入、23 项已有修复），全套 57 个测试包一次跑过：
 
@@ -196,7 +196,7 @@ pg_ssl_groups: auto   # 可选 auto / pqtls / nist / default，或自定义 Open
 
 存量生产 Silo 升级到 `20261216` 前有几处硬性操作要求（先停 `mcli mirror`、整群停旧起新、复核同名前缀生命周期规则），详见文末**升级注意事项 #6** 与 [**Silo 20261216 升级检查清单**](https://silo.pgsty.com/zh/release/silo/20261216/#upgrade)。
 
-### 周边 7 大组件，一个月发了 40 个版本
+### 周边 7 大组件，一个月发了 40 个版本 {#companion-releases}
 
 Pigsty 从来不是孤零零一个 Ansible 仓库，背后是一整条自己维护的工具链。从 v4.6 到 v4.7 这 33 天里，周边 7 个组件一共推出了 **40 个版本**：
 
@@ -209,23 +209,23 @@ Pigsty 从来不是孤零零一个 Ansible 仓库，背后是一整条自己维�
 | [**PGEXT**](https://pgext.cloud) | 扩展目录 & 矩阵 | 10 | `1.7.2 → 1.11.2` | 2,956 收录、637 打包、563 支持 PG 19、33,965 可用构建 |
 | [**SILO**](https://silo.pgsty.com/zh/) | S3 对象存储 | 6 | `12-07 → 12-16` | 534 次提交、修复 250+ 问题、Console 2.8.5、Chart 7.3.5 |
 | [**SOW**](https://sow.pgsty.com) | RPM/DEB 仓库管理 | 4 | `0.8.0 → 0.10.0` | 单仓库 `--trim` / `--protect` 裁剪，14 份离线包压进 1.48–1.72 GiB（[介绍](/db/sow/)） |
-| [**OINK**](https://oink.pgsty.com) | 静态文档主题 | 5 | `1.6.0 → 1.9.1` | 原生多版本手册支撑，驱动新版 `doc.pigsty.io` |
+| [**OINK**](https://oink.pgsty.com) | 静态文档主题 | 5 | `1.6.0 → 1.9.1` | 原生多版本手册支撑，驱动新版 `doc.pigsty.io`（[介绍](/ai/md-vs-html-oink/)） |
 | [**BARN**](https://barn.pgsty.com) | 原生虚拟机沙箱 | 5 | `1.3.0 → 1.7.0` | 跨目录 `barn ps`、快照恢复与多平台验收主力（[介绍](/db/barn-intro/)） |
 | [**PG EXPORTER**](https://exp.pgsty.com/zh/) | 监控指标采集 | 4 | `1.7.0 → 1.8.0` | 双 INFRA 并发抓取共享查询消灭 503 断点；备库断流报 `pg_lag=NaN` 配合 `PostgresReceiverDown` |
-{.wide .expand}
+{.wide .expand caption="Pigsty 周边 7 大组件 33 天发版清单（合计 40 个版本）"}
 
 这里顺便插一句基于 OINK 1.9.1 上线的历代文档站——[**doc.pigsty.io**](https://doc.pigsty.io/zh/)。很多生产集群稳定跑了两三年还停在 v2.7 或 v3.3，照着最新文档改参数很容易踩坑。于是我们把 **v1.0 到 v4.7 全部 30 册手册**完整归档（中英双语合计 **13,376 页**，光 v4.7 就占 850 页），v4.7 的管理门户和 Grafana 帮助链接也会按集群实际安装的版本直达对应那一册。
 
 ![doc.pigsty.io 首页截图：完整列出 v4（v4.0 至 v4.7）、v3（v3.0 至 v3.7）、v2（v2.0 至 v2.7）与 v1（v1.0 至 v1.5）共 30 册历代 Pigsty 手册](doc-archive.webp)
 {caption="doc.pigsty.io：v1.0 至 v4.7 全部 30 册历代双语手册永久归档，老集群查参数不再张冠李戴"}
 
-## 五、CLI 体验重做：用 `pig sty setup` 和 `pig sty deploy` 丝滑交付
+## 五、CLI 体验重做：用 `pig sty setup` 和 `pig sty deploy` 丝滑交付 {#cli-redesign}
 
 过去老用户装 Pigsty，最常吐槽的是“前置零碎太多、部署过程像黑盒”：先 `curl | bash` 拉源码，再 `./bootstrap`、`./configure -c ... -g`，最后 `./deploy.yml` 盯着满屏滚动的 Ansible 日志干瞪眼——卡在下包时分不清是在正常下载还是网络挂了，装完还得自己逐个验服务。就算用旧版 `pig sty init`、`boot`、`conf`，光一个 `-p` 参数在三个命令里就分别代表目录、离线包和 SSH 端口，顺手敲错非常烦人。
 
 随 v4.7 发布的 [**PIG v1.14.0**](https://pig.pgsty.com/zh/release/pig-1.14.0/) 与 [**v1.14.1**](https://pig.pgsty.com/zh/release/pig-1.14.1/) 彻底理顺了这件事。围绕 **`pig sty setup`** 和 **`pig sty deploy`**，整套交付收敛为一条可预览、可观测、自动验货的标准流水线：
 
-```bash
+```bash {title="PIG 1.14 标准交付流水线"}
 pig sty template                             # 浏览对比模板（主机数、IP 槽位、PG 版本）
 pig sty setup [CONF [IP...]]                 # 一条命令搞定项目、控制端、清单与本地验收
 pig inv desc                                 # 逐台核对实例、端口与模块分布
@@ -235,11 +235,11 @@ pig sty deploy                               # 四栏 TUI 实时部署 + 自动�
 pig sty status                               # 日后随时独立复查集群各服务健康状态
 ```
 
-### `pig sty setup`：把部署前的杂碎活一次收口
+### `pig sty setup`：把部署前的杂碎活一次收口 {#pig-sty-setup}
 
 `pig sty setup [CONF [IP...]]` 把原来的 `init`、`boot`、`conf` 和本地静态验收严丝合缝地串成一步：
 
-```bash
+```bash {title="pig sty setup 常用示例"}
 pig sty setup rich --pg 19 -m                # rich 模板 + PG 19 + 中国镜像
 pig sty setup trio 10.0.0.10 10.0.0.11 10.0.0.12
 pig sty setup ha/trio 10.0.0.10,10.0.0.11,10.0.0.12 --plan   # 只读预览
@@ -251,7 +251,7 @@ pig sty setup ha/trio 10.0.0.10,10.0.0.11,10.0.0.12 --plan   # 只读预览
 - **控制端自举与失败回滚**：自动修好 Debian 缺少 `en_US.UTF-8` 导致 Ansible 崩溃的顽疾，按需装齐 Ansible 与签名软件源（失败自动回滚旧源），并生成 **ECDSA P-384** 免密 SSH 密钥。
 - **清单硬校验与克制的停止点**：按连续槽位绑定最多 10 个 IPv4，自动生成高强度随机密码并以 `0600` 落盘，过静态校验和 `ansible-inventory` 解析才放行。**`setup` 会在本地验收完成后刻意停下来**——不把“准备控制机”和“变更目标生产主机”混成一次授权，加 `-o json/yaml` 输出结构化 `local_ready` 与 `next_actions`，人、脚本和 Agent 共用同一套接口。
 
-### `pig sty deploy`：告别满屏盲滚，装完自动验货
+### `pig sty deploy`：告别满屏盲滚，装完自动验货 {#pig-sty-deploy}
 
 用 `pig sty deploy --plan` 核对好剧本和主机范围后，直接跑 `pig sty deploy`。一跑起来不再是眼花缭乱的原始刷屏，而是 **4 栏 24 步的实时 TUI 进度仪表盘**，下方逐台刷新状态、模块和循环进度：
 
@@ -265,7 +265,7 @@ pig sty setup ha/trio 10.0.0.10,10.0.0.11,10.0.0.12 --plan   # 只读预览
 
 顺带一提，PIG 1.14 还开放了五个模块命令家族（`pig pgsql`、`pig node`、`pig infra`、`pig etcd`、`pig redis`），新增 **59 条**日常运维命令（其中 49 条变更命令均支持 `--plan` 和同款进度条）。PIG 1.14.1 还顺手堵掉了一个极隐蔽的 PITR 大坑：`--xid` 现在严格拒绝前导零——以前要是不小心传了 `--xid 02000`，PostgreSQL 会把它当成八进制，回放到事务 **1024** 就提前停下了。
 
-## 六、其他值得顺带一提的打磨
+## 六、其他值得顺带一提的打磨 {#foundation-polish}
 
 除了上面五条主线，v4.7 还有五块扎实的基础打磨：
 
@@ -279,37 +279,36 @@ pig sty setup ha/trio 10.0.0.10,10.0.0.11,10.0.0.12 --plan   # 只读预览
 
 - **应用模板、瘦身离线包与全平台实机验收**：新增 **Keycloak 26.8.2** 单节点模板，Supabase 升至自建版 **0.8.6**（新装改用 `supabase_vault` 取代已弃用的 `pgsodium` 并收紧权限），Dify 升至 **1.20.0**，JumpServer 升至 **5.2.1**。得益于精简默认包组与 SOW 仓库裁剪，14 份 PG 18 离线包瘦身至 **1.48–1.72 GiB**（SHA-256 校验）。发布前在 7 种 OS × 双架构共 **14 台主库**上各写入 512 笔事务（合计 **7,168 笔**），逐台完成 pgBackRest 增量备份与具名恢复点 PITR 精确截断验证，全部过关。
 
-## 升级注意事项
+## 升级注意事项 {#upgrade-notes}
 
-从 v4.6 升级到 v4.7 之前，这六处变化建议先瞄一眼（完整对照表见 [**v4.7.0 升级说明**](https://pigsty.cc/docs/about/release/#v470-upgrade)）：
+> [!WARNING] 从 v4.6 升级到 v4.7 前的六处注意
+> 完整对照表见 [**v4.7.0 升级说明**](https://pigsty.cc/docs/about/release/#v470-upgrade)：
+>
+> 1. **原生 PG 14 仓库已退役**：存量集群升级 Pigsty 前，务必在清单中显式保留原来的 `pg_version`。
+> 2. **管理员 SSH 互信默认关闭**：依赖节点管理员互信的存量自动化脚本，请显式设置 `node_admin_ssh_exchange: true`；已有 RSA 密钥和已授权公钥不会被撤销。
+> 3. **公网证书切到 `lego`**：旧配置中的 `certbot_sign` 与门户 `certbot` 保持兼容，但旧命令行选项不会自动传给 `lego`，新配置建议使用 `acme` / `acme_sign` / `acme_curve`。
+> 4. **TDE 内核切 `checksum-page=n` 后先做全备**：Mimus、Percona TDE 与 AgensGraph 切换该配置后，请先在主库执行一次 `/pg/bin/pg-backup full` 建立新备份链。
+> 5. **跨大版本扩展多看一眼升级脚本**：Citus `14.3-1 → 15.0-1` 缺少直接 SQL 升级脚本；VectorChord `1.3.0 → 1.5.0` 需先经 `1.4.0` 过渡；TimescaleDB `2.32.2+` 要求 PG 小版本至少为 `16.16`、`17.12` 或 `18.7`。
+> 6. **Silo 升级前先停 `mcli mirror`**：分布式 Silo 不支持跨版本逐节点滚动，需停旧起新统一切换；因同名前缀子键修复后历史被遮蔽对象可能首次进入生命周期扫描，升级前请先过一遍 [**Silo 20261216 升级检查清单**](https://silo.pgsty.com/zh/release/silo/20261216/#upgrade)。
 
-1. **原生 PG 14 仓库已退役**：存量集群升级 Pigsty 前，务必在清单中显式保留原来的 `pg_version`。
-2. **管理员 SSH 互信默认关闭**：依赖节点管理员互信的存量自动化脚本，请显式设置 `node_admin_ssh_exchange: true`；已有 RSA 密钥和已授权公钥不会被撤销。
-3. **公网证书切到 `lego`**：旧配置中的 `certbot_sign` 与门户 `certbot` 保持兼容，但旧命令行选项不会自动传给 `lego`，新配置建议使用 `acme` / `acme_sign` / `acme_curve`。
-4. **TDE 内核切 `checksum-page=n` 后先做全备**：Mimus、Percona TDE 与 AgensGraph 切换该配置后，请先在主库执行一次 `/pg/bin/pg-backup full` 建立新备份链。
-5. **跨大版本扩展多看一眼升级脚本**：Citus `14.3-1 → 15.0-1` 缺少直接 SQL 升级脚本；VectorChord `1.3.0 → 1.5.0` 需先经 `1.4.0` 过渡；TimescaleDB `2.32.2+` 要求 PG 小版本至少为 `16.16`、`17.12` 或 `18.7`。
-6. **Silo 升级前先停 `mcli mirror`**：分布式 Silo 不支持跨版本逐节点滚动，需停旧起新统一切换；因同名前缀子键修复后历史被遮蔽对象可能首次进入生命周期扫描，升级前请先过一遍 [**Silo 20261216 升级检查清单**](https://silo.pgsty.com/zh/release/silo/20261216/#upgrade)。
+## 获取 Pigsty v4.7 {#get-pigsty}
 
-## 获取 Pigsty v4.7
+在全新 Linux 节点上，最推荐用 **PIG 1.14** 一路跑完（中国大陆用户给 `pig sty setup` 加 `-m` 走国内镜像）；经典脚本安装方式同样保留（国内镜像将 `repo.pigsty.io` 换为 `repo.pigsty.cc`）：
 
-在全新 Linux 节点上，最推荐用 **PIG 1.14** 一路跑完（中国大陆用户给 `pig sty setup` 加 `-m` 走国内镜像）：
-
-```bash
+```bash {tab="PIG 1.14（推荐）" group="pigsty-install" value="pig" title="全新 Linux 节点快速安装"}
 curl -fsSL https://repo.pigsty.io/pig | bash
 pig sty setup                  # 准备 v4.7.0 项目、控制端与清单（尝鲜 PG 19 用 pig sty setup pg19）
 pig sty deploy                 # 四栏 TUI 实时部署 + 自动服务健康验收
 ```
 
-经典安装方式照旧可用（国内镜像把 `repo.pigsty.io` 换为 `repo.pigsty.cc`）：
-
-```bash
+```bash {tab="经典脚本安装" value="classic" title="经典引导脚本"}
 curl -fsSL https://repo.pigsty.io/get | bash -s v4.7.0
 cd ~/pigsty && ./configure -g && ./deploy.yml    # 尝鲜 PG 19 加 -c pg19
 ```
 
 内网离线交付可直接从 [**GitHub Release**](https://github.com/pgsty/pigsty/releases/tag/v4.7.0) 或 [**国内镜像**](https://pigsty.cc/docs/setup/offline/) 获取源码包、平台离线包与 `SHA256SUMS`，先跑 `sha256sum --check --ignore-missing SHA256SUMS` 确认校验通过后再部署。
 
-## 写在最后
+## 写在最后 {#closing}
 
 做发行版，大部分功夫都花在用户平时看不见的地方：改头文件、提上百个上游 PR、抠分布式存储的边界一致性、把默认安全策略一点点收紧、把三十册老文档一册不少地归档留存。可也正是这些枯燥的地基打实了，一个全新的大版本才算真正走进全盛状态。
 

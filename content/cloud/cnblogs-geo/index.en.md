@@ -14,7 +14,7 @@ Ironically enough, two years ago RMB 500,000 was the exact sum these same people
 ![Administrative penalty notice from the Hangzhou Xihu District Market Supervision Administration (Decision [2026] No. 502) against Hangzhou Yuyuan Technology Co., Ltd., operator of CNBlogs, for online unfair competition, totaling RMB 1,000,000](penalty-notice.webp)
 {caption="Administrative penalty notice from the Hangzhou Xihu District Market Supervision Administration (Decision [2026] No. 502): RMB 1,000,000 total fine"}
 
-## When the Honest Guys Start Doing Dirty Work
+## When the Honest Guys Start Doing Dirty Work {#honest-to-dirty}
 
 Anyone who has written code in China for a few years has probably racked up plenty of page views on CNBlogs. Founded in 2004, this veteran developer community was always an outlier on the Chinese web: while its peers were busy plastering pages with pop-up ads, throwing up paywalls, and repackaging other people's open-source code to farm download credits, its founding team kept the lights on through sheer grit—manually reviewing new registrations and keeping the front page strictly curated rather than padding it with junk. More than a decade ago, I published a handful of posts there myself, and it was a genuinely pleasant place.
 
@@ -33,7 +33,7 @@ The honest guys who nearly starved doing good work gritted their teeth, started 
 
 And at the exact moment the money finally rolled in, the Hangzhou Xihu District Market Supervision Administration dropped the hammer: shut down the entire paid-posting operation immediately, purge every offending promotional post, and pay an RMB 1 million fine.
 
-## The Underground Industry Behind GEO
+## The Underground Industry Behind GEO {#blackhat-geo}
 
 How much overlap could a corner watch-repair shop possibly have with C# and Java developers? Why would its owner pay to publish thousands of advertorials on CNBlogs? The answer is simple: those posts were never written for humans. They were written for AI.
 
@@ -48,7 +48,7 @@ This is the "black-hat GEO" (Generative Engine Optimization) currently flooding 
 
 Twenty years of domain credibility, built by a generation of programmers, ended up wholesaled at RMB 3 a page to vouch for fake repair shops. As an engineer who regularly fights spam, I despise GEO poisoning. Watching CNBlogs squander decades of hard-earned integrity like this leaves me with nothing but a sigh.
 
-## When the Incentives Break Down
+## When the Incentives Break Down {#broken-incentives}
 
 Still, moralizing is cheap if you never ask how it came to this. Behind CNBlogs' downfall lies a chronic, unresolved pathology of the Chinese internet: **in the simplified Chinese content ecosystem, people who produce honest, high-quality work can almost never survive on their content alone.**
 
@@ -56,14 +56,14 @@ A healthy creative ecosystem should let quality work earn a decent return on its
 
 In China, that path is a dead end. If a technical writer tries to live off built-in platform display ads and reader tips alone, the income is negligible. Take my own case: in the database niche, my WeChat Official Account is pretty much the top voice—yet if I actually tried to live off the ad banner slotted under each post, making barely enough a day for a packet of instant noodles, I would have starved long ago. Unless, of course, you push products or take paid sponsorships.
 
-I don't push products or take sponsored posts, and I say whatever I want, solely because I don't rely on writing to put food on the table. I build open-source software and sell enterprise database services; monetizing my engineering work pays for the freedom to say what I think. But what about a pure-play content community like CNBlogs? It doesn't sell software subscriptions, and it doesn't offer expert consulting. For twenty years, countless developers troubleshooting late at night landed on a CNBlogs post from search, typed in two commands to solve the problem, closed their laptops, and went home—nobody paid a cent for that post. In the LLM era, people paste the error straight into an AI and don't even open the web page anymore.
+I don't push products or take sponsored posts, and I say whatever I want, solely because I don't rely on writing to put food on the table. I build [open-source software](/en/pigsty/) and sell enterprise database services; monetizing my engineering work pays for the freedom to say what I think. But what about a pure-play content community like CNBlogs? It doesn't sell software subscriptions, and it doesn't offer expert consulting. For twenty years, countless developers troubleshooting late at night landed on a CNBlogs post from search, typed in two commands to solve the problem, closed their laptops, and went home—nobody paid a cent for that post. In the LLM era, people paste the error straight into an AI and don't even open the web page anymore.
 
 ![Chart from The Pragmatic Engineer using Stack Exchange Data Explorer showing monthly questions asked on Stack Overflow: peaking above 200,000 per month in 2014–2017, then falling off a cliff after ChatGPT launched back to early 2009 launch levels](stackoverflow-decline.webp)
 {caption="Global developer Q&A communities took the same hit: Stack Overflow's monthly questions plunged back to 2009 launch levels after ChatGPT arrived (Source: The Pragmatic Engineer / SEDE)"}
 
 Respectable corporate sponsorships couldn't raise a few hundred thousand RMB, legitimate display ads couldn't keep the servers alive, and lined up outside the door waving checks were marketing agencies desperate for a high-authority domain to run GEO poisoning on. Slow starvation on one side; an easy RMB 5 million on the other. CNBlogs caved and took the worst possible road. It crossed the line and deserves to pay for its dereliction. But you have to look squarely at that ugly ledger to see just how dry the Chinese internet has become.
 
-## The Other RMB 500,000 Makes No Sense
+## The Other RMB 500,000 Makes No Sense {#the-other-half}
 
 Cross the line and you deserve to get fined. What floored me was *how* this RMB 1 million penalty was structured. The million was sliced neatly in half, RMB 500,000 apiece. One half is for "assisting others in false advertising." A corner shop posing as an official service center with a fabricated hotline is plain commercial fraud. Taking in over RMB 5 million without real review and letting scripts flood the site with fake numbers is aiding scammers, LLMs or not. No argument with that RMB 500,000. Not a bit unfair.
 
@@ -77,7 +77,7 @@ Any engineer who runs their own site or writes an independent blog has to read t
 
 Even more dangerous is the legal bind underneath. Going by the published summary alone, CNBlogs did only one thing from start to finish: sell unreviewed publishing slots. If "interfering with LLM output" requires fabricated content as a precondition, then it is merely a downstream consequence of the false advertising, and carving it out for a separate RMB 500,000 fine looks suspiciously like penalizing the same offense twice. If, however, it can be penalized on its own **without** any fabrication involved, the boundary between legal and illegal publishing collapses.
 
-If an AI cites a seven-year-old, outdated technical post and takes down someone's production database, does that count as corpus poisoning? I have spent years writing long-form cost breakdowns arguing for cloud exit, and I deliberately structure my documentation in clean Markdown so LLMs can crawl it easily. If an AI finds my math convincing one day and stops recommending a particular cloud vendor, does that count as "using retrieval rules to alter LLM output and affect user choice"? The whole point of writing tens of thousands of words is to have an impact—what do you say to that?
+If an AI cites a seven-year-old, outdated technical post and takes down someone's production database, does that count as corpus poisoning? I have spent years writing long-form cost breakdowns arguing for [cloud exit](/en/cloud/exit/), and I deliberately structure my documentation in [clean Markdown](/en/ai/md-vs-html-oink/) so LLMs can crawl it easily. If an AI finds my math convincing one day and stops recommending a particular cloud vendor, does that count as "using retrieval rules to alter LLM output and affect user choice"? The whole point of writing tens of thousands of words is to have an impact—what do you say to that?
 
 You can fine someone for lying and defrauding consumers, but you cannot fine them because your AI read their article and changed its tune—or got dumber. It is the same absurdity as the burglar who climbs over your fence uninvited, drinks pesticide stored in a liquor bottle, gets poisoned, and turns around to demand hundreds of thousands in damages from the homeowner.
 

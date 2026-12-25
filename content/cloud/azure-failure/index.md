@@ -14,26 +14,27 @@ tags: [云计算, 下云, 故障复盘, 技术评论]
 这场故障直接打穿了 Azure 的**存储数据面**，波及虚拟机、Azure SQL Database、Cosmos DB、Key Vault、容器注册表、服务总线等 **11 项核心服务**。截至北京时间 **09:00** 截稿，故障已持续 **7 个半小时**，微软仍在抢修。
 
 ![Azure 官方状态页 00:07 UTC 通告与 58 个商业云区域告警矩阵](azure-status.webp)
+{caption="Azure 官方状态页（00:07 UTC）：Storage Accounts 与 Virtual Machines 在全球 58 个商业云区域同时亮起告警"}
 
-
-
-## 事实核验
+## 事实核验 {#verified-facts}
 
 北京时间 **08:07（00:07 UTC）** 更新的 [Azure 官方状态页（中文）](https://azure.status.microsoft/zh-cn/status) / [英文页](https://azure.status.microsoft/en-us/status) 上，**存储账户和虚拟机这两行，58 个区域满屏告警**。**Azure Government（美国政务云）** 与 **Azure China（世纪互联运营）** 未挂警。
 
 同样挂警的还有**虚拟机规模集**、**Azure Cosmos DB**、**Azure 数据资源管理器**、**Key Vault**、**逻辑应用**、**服务总线**、**Azure SQL 数据库**、**容器注册表**，以及部分区域的 **Web 应用**。
 
 ![Azure 全球存储大故障时间线（北京时间 01:30 至 08:50）](timeline.webp)
+{caption="Azure 全球存储大故障时间线：从北京时间 01:30 爆发至 08:50 仍在分批恢复"}
 
 据微软北京时间 **08:50（00:50 UTC）** 的[官方通告](https://azure.status.microsoft/en-us/status/feed/)，过去 45 分钟内，**约 50% 受影响的虚拟机已恢复**，Azure SQL Database、MySQL 等数据平台持续改善。微软已开始向下一批存储集群推广恢复流程，仍有部分集群需要额外排查和人工恢复。
 
 
 
-## 生态影响
+## 生态影响 {#ecosystem-fallout}
 
 在 [Hacker News (#50880412)](https://news.ycombinator.com/item?id=50880412) 以及 Reddit `r/AZURE`、`r/sysadmin` 等一线运维社区中，有工程师贴出了现场症状。
 
 ![Downdetector 过去 24 小时 Microsoft Azure 故障报障曲线](downdetector.webp)
+{caption="Downdetector 24 小时报障曲线：故障爆发后用户报障量瞬间飙升"}
 
 - 有用户在 `19:40 UTC` 前后发现微软账户订阅页无法打开。
 - 有运维反馈，Azure Portal 里虚拟机看似已启动，磁盘连接问题也已修复，启动诊断里却一直卡在 **Hyper-V 启动画面**。
@@ -52,7 +53,7 @@ tags: [云计算, 下云, 故障复盘, 技术评论]
 
 更微妙的是时间窗口。故障爆发于美东时间周日中午 12:30，拖过 7 个小时之后，恢复期迎头撞上**亚太区周一早高峰**。
 
-## 故障分析
+## 故障分析 {#failure-analysis}
 
 1. **故障组件**：管理 Azure Storage 底层服务器的 **Host Agent（`RDAgent`）** 意外终止或无法启动，导致受影响的服务器进入不健康状态，无法响应存储请求。
 2. **异常特征**：微软在 Host Agent 中观察到**内存损坏（memory corruption）的迹象**，初步分析**未发现网络安全事件的证据**。
@@ -60,27 +61,36 @@ tags: [云计算, 下云, 故障复盘, 技术评论]
 4. **恢复手段**：**清除 Host Agent 的内部状态 → 重启 Agent → 重置服务器健康状态**，无需重启整台服务器。
 
 ![一次宿主机代理崩溃如何层层击穿全球 58 个云区域的六层传导架构图](fault-cascade.webp)
+{caption="六层故障传导链：宿主机代理 RDAgent 崩溃如何从底层存储层层击穿全球 58 个云区域与下游 SaaS"}
 
-### 历史总是押韵
+### 历史总是押韵 {#history-rhymes}
 
 把时间轴拉长，连“死法”都带着强烈的既视感。
 
-- **2014 年 11 月 18 日 · Azure Storage 全球大故障**：微软把一项本意为 Table 前端省 CPU 的配置开关误开到 Blob 前端，触发潜在死循环 Bug。配置变更绕过了分批灰度，陷入死循环的 Blob 前端无法接收回滚指令，只能重启。当时微软在[官方复盘报告](https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/)里信誓旦旦地拿**西欧和北欧**举例，解释为什么互为灾备的配对区域要错峰升级。十二年后的今天早上，西欧和北欧的 `Storage Accounts` 一块儿亮起了告警。
-- **2025 年 10 月 29 日 · Azure Front Door 全球故障 8 小时 24 分钟**：配置元数据不兼容，延迟崩溃穿透灰度，连“last known good”回滚快照都被污染，波及 Azure Portal 和 Microsoft 365。
-- **2026 年 2 月 2–3 日 · Azure 存储策略变更故障**：一次策略变更误将微软自管的部分存储账户设为禁止匿名读取，波及 VM、AKS、Azure DevOps 与 GitHub Actions。
-- **2026 年 11 月 12–13 日 · [微软 Exchange Online / M365 全球故障](/cloud/ms-exchange-down/)**：负责建立安全连接的进程过载，导致服务器停止处理请求。
+2014-11-18
+: **Azure Storage 全球大故障**：微软把一项本意为 Table 前端省 CPU 的配置开关误开到 Blob 前端，触发潜在死循环 Bug。配置变更绕过了分批灰度，陷入死循环的 Blob 前端无法接收回滚指令，只能重启。当时微软在[官方复盘报告](https://azure.microsoft.com/en-us/blog/final-root-cause-analysis-and-improvement-areas-nov-18-azure-storage-service-interruption/)里信誓旦旦地拿**西欧和北欧**举例，解释为什么互为灾备的配对区域要错峰升级。十二年后的今天早上，西欧和北欧的 `Storage Accounts` 一块儿亮起了告警。
+
+2025-10-29
+: **Azure Front Door 全球故障 8 小时 24 分钟**：配置元数据不兼容，延迟崩溃穿透灰度，连“last known good”回滚快照都被污染，波及 Azure Portal 和 Microsoft 365。
+
+2026-02-02
+: **Azure 存储策略变更故障（2–3 日）**：一次策略变更误将微软自管的部分存储账户设为禁止匿名读取，波及 VM、AKS、Azure DevOps 与 GitHub Actions。
+
+2026-11-12
+: **[微软 Exchange Online / M365 全球故障（12–13 日）](/cloud/ms-exchange-down/)**：负责建立安全连接的进程过载，导致服务器停止处理请求。
+{.timeline}
 
 [Cherry Servers 2025 年的云厂商故障统计](https://www.cherryservers.com/blog/cloud-outages)收录了 2024 年 8 月至 2025 年 8 月各家的公开故障报告。AWS 38 起，平均持续 1.5 小时。Google Cloud 78 起，平均持续 5.8 小时。**Microsoft Azure 9 起，平均持续 14.6 小时。**
 
-放眼整个公有云行业，这几年我们围观过阿里云管控面故障、腾讯云 API 错误配置扩散、GCP 全局策略检查雪崩、AWS `us-east-1` DynamoDB 自动化 DNS 竞态清空记录、Cloudflare 权限变更撑爆代理上限。
+放眼整个公有云行业，这几年我们围观过[阿里云管控面故障](/cloud/aliyun/)、[腾讯云 API 错误配置扩散](/cloud/qcloud/)、[GCP 全局策略检查雪崩](/cloud/gcp-cf-outage/)、[AWS `us-east-1` DynamoDB 自动化 DNS 竞态清空记录](/cloud/aws-dns-failure/)、[Cloudflare 权限变更撑爆代理上限](/cloud/cf-ck-down/)。
 
-## 老冯评论
+## 老冯评论 {#my-take}
 
 看着微软状态页上密密麻麻的 58 列告警，老冯心里毫无波澜 —— 这不过是过去三年公有云故障祛魅大戏的最新一集。
 
 借今天这场 Azure 全球大故障，有三个判断必须再讲透一遍。
 
-### 1. Mega-scale 有自己的绝症
+### 1. Mega-scale 有自己的绝症 {#mega-scale-pathology}
 
 公有云销售最拿手的话术，是拿“99.99% 可用性”“全球多活”“顶级专家 7×24 护航”去吓唬中小企业：“你们自己买服务器放机房，哪有我们大厂稳？”
 
@@ -88,7 +98,7 @@ tags: [云计算, 下云, 故障复盘, 技术评论]
 
 但在超大规模公有云里，为了撑起层层嵌套的 PaaS 服务，云厂商必须在底下堆出海量自动化代理、全局配置分发网、分布式编排器与健康探针。到了这个体量，复杂度会开始反噬架构本身，**牵一发而动全身**。你的业务本来只需要几台机器，上云之后，却被迫替这个分布式怪兽扛风险。
 
-### 2. 不要对“草台班子定理”脱敏
+### 2. 不要对“草台班子定理”脱敏 {#makeshift-crew-law}
 
 很多人对云大厂自带滤镜，总觉得出这么大事肯定是遇到什么天灾人祸、光缆被挖，或者国家级黑客攻击。但翻翻这些年的云故障复盘，**常见的倒是“胖手指”、配置失误、代码回归和形同虚设的灰度发布**。
 
@@ -98,7 +108,7 @@ Parametrix《Cloud Outage Risk Report》指出，头部云厂商的故障按根�
 
 千万不要对“草台班子定理”脱敏。大厂的招牌再亮，底下敲键盘、审 PR、点发布按钮的依然是会犯错的人类。**当你贪图 Mega-scale 拎包入住的便捷服务时，你顺带继承的，就是它高频变更背后的结构性风险。**
 
-### 3. 物理冗余救不了共因故障，而且这一次还不止是控制面
+### 3. 物理冗余救不了共因故障，而且这一次还不止是控制面 {#common-mode-failure}
 
 大故障之后，云布道师总爱问，“谁让你没上多可用区（Multi-AZ）？谁让你没买异地容灾？”
 
@@ -112,10 +122,10 @@ Parametrix《Cloud Outage Risk Report》指出，头部云厂商的故障按根�
 
 至于指望事后靠 SLA 挽回损失？老冯早就在[《云 SLA 是不是安慰剂？》](/cloud/sla/)里算过账，那点按月折算的账单抵扣额，跟业务中断、工程师通宵救火的真实成本比起来，连零头都算不上。真正靠谱的容灾哲学是[拒绝不必要的复杂度](/cloud/uptime/)，保留**跨云逃生通道**或**云下自主可控的底线能力**。
 
-## 公告译文
+## 公告译文 {#official-bulletin}
 
-微软 **2026 年 12 月 14 日 00:50 UTC（北京时间 08:50）** 的通告 `Azure Storage experiencing issues across multiple regions`（`YG6T-SK8`）。
-
+> [!QUOTE]+ 微软官方故障通告（`YG6T-SK8` · 2026-12-14 00:50 UTC / 北京时间 08:50）
+>
 > **发生了什么（What happened）**
 >
 > 自 2026 年 12 月 13 日约 17:30 UTC 起，我们发现一个影响多个区域部分 Azure Storage 基础设施的问题，导致部分存储资源不可用，客户访问受影响资源时出现失败。依赖受影响存储基础设施的其他 Azure 服务也可能出现中断。
@@ -140,51 +150,53 @@ Parametrix《Cloud Outage Risk Report》指出，头部云厂商的故障按根�
 >
 > *最后更新时间：2026 年 12 月 14 日 00:50 UTC（北京时间 08:50）*
 
-## 参考阅读
+## 参考阅读 {#further-reading}
 
-### AWS
+### AWS {#reading-aws}
 
-- [AWS 最大区域故障，带崩多项服务](https://mp.weixin.qq.com/s/hBMaPrqoMHQOf56G5fV-ag)
 - [一次 AWS DNS 故障如何级联瘫痪半个互联网](/cloud/aws-dns-failure/)
 - [AWS 故障官方复盘报告](/cloud/aws-postmotem/)
 - [AWS 东京可用区故障：影响 13 项服务](/cloud/aws-tokyo-outage/)
+{.cards .td-cards-list}
 
-### 阿里云
+### 阿里云 {#reading-aliyun}
 
-- [【阿里】云计算史诗级大翻车来了](https://mp.weixin.qq.com/s/cTge3xOlIQCALQc8Mi-P8w)
 - [我们能从阿里云全球故障中学到什么？](/cloud/aliyun/)
 - [阿里云：高可用容灾神话的破灭](/cloud/aliyun-ha/)
-- [阿里云新加坡可用区 C 故障，网传机房着火](https://mp.weixin.qq.com/s/EDRmP7ninfSx-CgNDb8mpg)
 - [大故障：阿里云核心域名被拖走了](/cloud/aliyun-domain-seized/)
 - [草台班子唱大戏，阿里云 PG 翻车记](/cloud/rds-failure/)
 - [阿里云故障，CDN 挂了，记得申请 SLA 赔付](/cloud/aliyun-cdn-sla/)
+{.cards .td-cards-list}
 
-### 腾讯云
+### 腾讯云 {#reading-tencent}
 
 - [【腾讯】云计算史诗级二翻车来了](/cloud/tencent-epic-fail-2/)
 - [腾讯云：颜面尽失的草台班子](/cloud/tencent-disgrace/)
 - [我们能从腾讯云大故障中学到什么？](/cloud/qcloud/)
 - [10 万用户的软件，因腾讯云欠费 2 元灰飞烟灭？](/cloud/tencent-2yuan/)
+{.cards .td-cards-list}
 
-### Azure 与微软生态
+### Azure 与微软生态 {#reading-azure}
 
 - [微软邮箱全球宕机：故障近十小时](/cloud/ms-exchange-down/)
 - [全球 Windows 蓝屏：甲乙双方都是草台班子](/cloud/bsod-friday/)
 - [GitHub 全站故障，又是数据库上翻的车？](/cloud/github-outage/)
 - [OpenAI 全球宕机复盘：K8S 循环依赖](/cloud/openai-failure/)
+{.cards .td-cards-list}
 
-### 其他云厂商
+### 其他云厂商 {#reading-others}
 
 - [带瘫全球互联网，Google 云 / Cloudflare 全球故障](/cloud/gcp-cf-outage/)
 - [删库：Google 云爆破了大基金的整个云账户](/cloud/gcp-unisuper/)
 - [Cloudflare 11-18 断网故障复盘报告](/cloud/cf-ck-down/)
-- [云厂商需要有人管起来，CloudFlare 又宕机了](https://mp.weixin.qq.com/s/vDCaWQbda-_Fhcwt3BIi_A)
 - [华为云国际站故障：疑似 IAM 升级故障](/cloud/huawei-iam/)
 - [Oracle 云大翻车：传 6 百万用户认证数据泄漏](/cloud/oracle-cloud-leak/)
 - [Claude 全球大宕机复盘：导弹还是成功税？](/cloud/claude-outage/)
+{.cards .td-cards-list}
 
-### SLA 与下云
+### SLA 与下云 {#reading-sla}
 
 - [云 SLA 是不是安慰剂？](/cloud/sla/)
 - [拒绝用复杂度自慰，下云也保稳定运行](/cloud/uptime/)
 - [专栏：云计算泥石流](/cloud/exit/)
+{.cards .td-cards-list}

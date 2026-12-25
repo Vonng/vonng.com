@@ -20,10 +20,12 @@ My wife wanted to take me to the hospital back on Wednesday, but the fever had m
 The hospital visit wasn't expensive: RMB 400 (~$55) for a panel of tests, a two-hour wait for the report, and sure enough, Influenza A.
 
 ![ER nucleic acid lab report: Influenza A virus RNA (Flu A RNA) positive (+), Influenza B virus RNA negative (-)](flu-a-report.webp)
+{caption="ER nucleic acid lab report: Influenza A virus RNA positive (+)"}
 
 The doctor prescribed two boxes of baloxavir marboxil (Xofluza) for another RMB 400, and I took all four tablets in one go as soon as I got home. Today is day one after the dose, and my temperature has finally dropped to just over 37°C. My head is still buzzing, but at least I can sit up and write a post; another couple of days and I should be back to normal.
 
 ![Two boxes of Roche Xofluza baloxavir marboxil tablets (20 mg, 2 tablets/box)](xofluza.webp)
+{caption="Two boxes of Roche Xofluza (baloxavir marboxil): I had two boxes sitting at home the whole time, yet fever brain completely forgot"}
 
 One thing I really regret: a friend visiting from Beijing was supposed to meet me for coffee yesterday. Between the fever haze, sleeping through the day, and the trip to the hospital, I forgot about it completely. By the time I remembered, I had already missed it. I feel terrible about that; please accept my sincere apologies.
 
