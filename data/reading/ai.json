@@ -808,6 +808,24 @@
       "ai/end-of-reset-era"
     ]
   },
+  "cosmos": {
+    "zh-cn": [
+      "ai/cyber-dharma",
+      "ai/md-vs-html-oink",
+      "ai/oink-intro2",
+      "misc/cyber-tombstone",
+      "db/consistency",
+      "db/reason-about-time"
+    ],
+    "en": [
+      "ai/cyber-dharma",
+      "ai/md-vs-html-oink",
+      "ai/oink-intro2",
+      "misc/cyber-tombstone",
+      "db/consistency",
+      "db/reason-about-time"
+    ]
+  },
   "cyber-buddhism": {
     "zh-cn": [
       "ai/cyber-vedanta",
