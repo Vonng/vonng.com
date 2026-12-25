@@ -1844,6 +1844,24 @@
       "db/ai-dba-job"
     ]
   },
+  "pray-to-ai": {
+    "zh-cn": [
+      "ai/orca-overkill",
+      "db/victoria-stack",
+      "ai/rewrite-pg-in-rust",
+      "db/minio-silo-1year",
+      "ai/sdd-discuss",
+      "ai/ai-cult"
+    ],
+    "en": [
+      "ai/orca-overkill",
+      "db/victoria-stack",
+      "ai/rewrite-pg-in-rust",
+      "db/minio-silo-1year",
+      "ai/sdd-discuss",
+      "ai/ai-cult"
+    ]
+  },
   "probability-intro": {
     "zh-cn": [
       "ai/info-entropy",
